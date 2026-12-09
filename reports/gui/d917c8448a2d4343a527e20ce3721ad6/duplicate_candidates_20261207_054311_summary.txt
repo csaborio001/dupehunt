@@ -1,0 +1,55 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T05:43:11.486521+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/d917c8448a2d4343a527e20ce3721ad6/music_scan_20261207_054308.json
+Scan generated at: 2026-12-07T05:43:08.487876+00:00
+Artist filter: Anna Nalick
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 2
+Tracks in duplicate groups: 4
+Extra copies beyond one per group: 2
+Timing: matching_and_master_selection: 0.002s
+Timing: candidate_memberships: 2.994s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'breathe', 'artist': 'anna nalick', 'album': 'studio 7 live from the archives vol 3', 'albums': ['Studio 7: Live From The Archives, Vol. 3'], 'duration_seconds': '265'}
+- MASTER: Breathe (2AM) (Live)
+  persistent ID: E98E6CD90A38EDF1
+  album: Studio 7: Live From The Archives, Vol. 3
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Anna Nalick/Studio 7_ Live From The Archives, Vol. 3/Breathe (2AM) (Live).mp3
+- copy: Breathe (2AM) (Live)
+  persistent ID: 6BCCB576E9C3249D
+  album: Studio 7: Live From The Archives, Vol. 3
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Anna Nalick/Studio 7_ Live From The Archives, Vol. 3/Breathe (2AM) (Live).mp3
+
+[high-2] HIGH - same name, artist, album, and duration
+Key: {'name': 'breathe', 'artist': 'anna nalick', 'album': 'wreck of the day', 'albums': ['Wreck Of The Day'], 'duration_seconds': '280'}
+- MASTER: Breathe (2 AM)
+  persistent ID: 610C7E8CCCF237EA
+  album: Wreck Of The Day
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Anna Nalick/Wreck Of The Day/Breathe (2 AM).m4a
+- copy: Breathe (2 AM)
+  persistent ID: 7F6C01B1AD055157
+  album: Wreck Of The Day
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: ChillSheilla
+  location: /Volumes/Musique/iTunes/Music/Anna Nalick/Wreck Of The Day/Breathe (2 AM).mp3

@@ -1,0 +1,437 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-02T11:01:18.864891+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/46c6727ed52e4a82a39bd41ffeda0d6a/music_scan_20261202_110118.json
+Scan generated at: 2026-12-02T11:01:18.738266+00:00
+Artist filter: Air
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 20
+Tracks in duplicate groups: 41
+Extra copies beyond one per group: 21
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 1 top-level warnings
+- source scan had 11 playlist warnings
+- source scan had 60 track warnings/location errors
+
+[high-2] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'alpha beta gaga', 'artist': 'air', 'album': 'Talkie Walkie', 'albums': ['Talkie Walkie'], 'duration_seconds': '280'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+Warning: no master selected because no candidate file could be verified on disk
+- copy: Alpha Beta Gaga
+  persistent ID: 40118E187C04EE26
+  album: Talkie Walkie
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Alpha Beta Gaga
+  persistent ID: E9E99C6578D9A9DB
+  album: Talkie Walkie
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-3] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'camille', 'artist': 'air', 'album': 'LateNightTales: Air', 'albums': ['LateNightTales: Air'], 'duration_seconds': '150'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Camille
+  persistent ID: 251C897ACB86382E
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 146; sample rate: 44100
+  quality score: 112903; reasons: MP3/MPEG lossy format, 146 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/LateNightTales_ Air/05 Camille.mp3
+- copy: Camille
+  persistent ID: 86EA4CE9995CF3B4
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 146; sample rate: <missing>
+  quality score: 56462; reasons: MP3/MPEG lossy format, 146 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-6] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'come wander with me', 'artist': 'air', 'album': 'LateNightTales: Air', 'albums': ['LateNightTales: Air'], 'duration_seconds': '175'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Come Wander With Me
+  persistent ID: E3128FF9DE21C773
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 127; sample rate: 44100
+  quality score: 112713; reasons: MP3/MPEG lossy format, 127 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/LateNightTales_ Air/1-08 Come Wander With Me.mp3
+- copy: Come Wander With Me
+  persistent ID: 2609577E7CEB7AB4
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 127; sample rate: <missing>
+  quality score: 56273; reasons: MP3/MPEG lossy format, 127 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-7] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'cousin jane', 'artist': 'air', 'album': 'LateNightTales: Air', 'albums': ['LateNightTales: Air'], 'duration_seconds': '144'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Cousin Jane
+  persistent ID: 562FB30F564671BD
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 127; sample rate: 44100
+  quality score: 112713; reasons: MP3/MPEG lossy format, 127 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/LateNightTales_ Air/1-16 Cousin Jane.mp3
+- copy: Cousin Jane
+  persistent ID: DB3B919F2A78A80B
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 127; sample rate: <missing>
+  quality score: 56272; reasons: MP3/MPEG lossy format, 127 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-8] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'for the world', 'artist': 'air', 'album': 'LateNightTales: Air', 'albums': ['LateNightTales: Air'], 'duration_seconds': '253'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+Warning: no master selected because no candidate file could be verified on disk
+- copy: For the World
+  persistent ID: 7204D1CF3BC28FF8
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 197; sample rate: <missing>
+  quality score: 56976; reasons: MP3/MPEG lossy format, 197 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: For The World
+  persistent ID: 64D345294DC2F80B
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 197; sample rate: <missing>
+  quality score: 56976; reasons: MP3/MPEG lossy format, 197 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-9] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'ghosts', 'artist': 'air', 'album': 'LateNightTales: Air', 'albums': ['LateNightTales: Air'], 'duration_seconds': '249'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+Warning: no master selected because no candidate file could be verified on disk
+- copy: Ghosts
+  persistent ID: 2A58B5E5FDD54D61
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 191; sample rate: <missing>
+  quality score: 56916; reasons: MP3/MPEG lossy format, 191 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Ghosts
+  persistent ID: 943D5CB7EB10F9B1
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 191; sample rate: <missing>
+  quality score: 56916; reasons: MP3/MPEG lossy format, 191 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-10] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'i shall be released', 'artist': 'air', 'album': 'LateNightTales: Air', 'albums': ['LateNightTales: Air'], 'duration_seconds': '189'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: I Shall Be Released
+  persistent ID: 41D19E0B7D37CFF3
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 196; sample rate: 44100
+  quality score: 113405; reasons: MP3/MPEG lossy format, 196 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/LateNightTales_ Air/1-04 I Shall Be Released.mp3
+- copy: I Shall Be Released
+  persistent ID: 5A3420C99947C998
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 196; sample rate: <missing>
+  quality score: 56964; reasons: MP3/MPEG lossy format, 196 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-11] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'le long de la riviere tendre', 'artist': 'air', 'album': 'LateNightTales: Air', 'albums': ['LateNightTales: Air'], 'duration_seconds': '166'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+Warning: no master selected because no candidate file could be verified on disk
+- copy: Le Long de la rivière Tendre
+  persistent ID: 8530CF2592601DC9
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 168; sample rate: <missing>
+  quality score: 56683; reasons: MP3/MPEG lossy format, 168 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Le Long De La Riviere Tendre
+  persistent ID: 46A0498F1AA8BF91
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 168; sample rate: <missing>
+  quality score: 56683; reasons: MP3/MPEG lossy format, 168 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-12] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'lets get lost', 'artist': 'air', 'album': 'LateNightTales: Air', 'albums': ['LateNightTales: Air'], 'duration_seconds': '145'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Let's Get Lost
+  persistent ID: 9AEA407B571330F3
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 167; sample rate: 44100
+  quality score: 113114; reasons: MP3/MPEG lossy format, 167 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/LateNightTales_ Air/1-15 Let's Get Lost.mp3
+- copy: Let's Get Lost
+  persistent ID: 13F89983B8330895
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 167; sample rate: <missing>
+  quality score: 56673; reasons: MP3/MPEG lossy format, 167 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-13] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'loving you', 'artist': 'air', 'album': 'LateNightTales: Air', 'albums': ['LateNightTales: Air'], 'duration_seconds': '239-242'}
+- MASTER: Loving You
+  persistent ID: 1546B9CDFBAA301D
+  album: LateNightTales: Air
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/LateNightTales_ Air/10 Loving You.m4a
+- copy: Loving You
+  persistent ID: 3F279C926000ED9A
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 173; sample rate: 44100
+  quality score: 113176; reasons: MP3/MPEG lossy format, 173 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/LateNightTales_ Air/1-09 Loving You.mp3
+
+[high-14] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'metal heart', 'artist': 'air', 'album': 'LateNightTales: Air', 'albums': ['LateNightTales: Air'], 'duration_seconds': '219'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Metal Heart
+  persistent ID: C4DF5D6027F721D1
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 176; sample rate: 44100
+  quality score: 113205; reasons: MP3/MPEG lossy format, 176 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/LateNightTales_ Air/1-10 Metal Heart.mp3
+- copy: Metal Heart
+  persistent ID: 43925D627BC55D97
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 176; sample rate: <missing>
+  quality score: 56765; reasons: MP3/MPEG lossy format, 176 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-15] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'musica', 'artist': 'air', 'album': 'LateNightTales: Air', 'albums': ['LateNightTales: Air'], 'duration_seconds': '185'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Musica
+  persistent ID: F303F5F00609CA91
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 187; sample rate: 44100
+  quality score: 113315; reasons: MP3/MPEG lossy format, 187 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/LateNightTales_ Air/17 Musica.mp3
+- copy: Musica
+  persistent ID: 219107A8B0538083
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 187; sample rate: <missing>
+  quality score: 56874; reasons: MP3/MPEG lossy format, 187 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-16] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'o venezia venaga venusia', 'artist': 'air', 'album': 'LateNightTales: Air', 'albums': ['LateNightTales: Air'], 'duration_seconds': '219'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+Warning: no master selected because no candidate file could be verified on disk
+- copy: O' Venezia Venaga Venusia
+  persistent ID: 8E8D98A6B46F7A3C
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 202; sample rate: <missing>
+  quality score: 57025; reasons: MP3/MPEG lossy format, 202 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: O' Venezia Venaga Venusia
+  persistent ID: 608967A2C888DD97
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 202; sample rate: <missing>
+  quality score: 57025; reasons: MP3/MPEG lossy format, 202 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-17] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'pavane pour une infante defunte', 'artist': 'air', 'album': 'LateNightTales: Air', 'albums': ['LateNightTales: Air'], 'duration_seconds': '297'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Pavane pour une infante défunte
+  persistent ID: AF022470E4D51803
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 190; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 190 kbps, 44100 Hz, has local file path, preferred local track, rating 20
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/LateNightTales_ Air/18 Pavane pour une infante défunte.mp3
+- copy: Pavane Pour Une Infante Defunte
+  persistent ID: 0F7E35E50707522F
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 190; sample rate: <missing>
+  quality score: 56907; reasons: MP3/MPEG lossy format, 190 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-18] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'pla', 'artist': 'air', 'album': 'LateNightTales: Air', 'albums': ['LateNightTales: Air'], 'duration_seconds': '145'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: P.L.A.
+  persistent ID: F78DC31EB8704E02
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 170; sample rate: 44100
+  quality score: 113144; reasons: MP3/MPEG lossy format, 170 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/LateNightTales_ Air/1-14 P.L.A..mp3
+- copy: P.L.A.
+  persistent ID: C633DEFE88B85961
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 170; sample rate: <missing>
+  quality score: 56703; reasons: MP3/MPEG lossy format, 170 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-19] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'planet caravan', 'artist': 'air', 'album': 'LateNightTales: Air', 'albums': ['LateNightTales: Air'], 'duration_seconds': '259'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Planet Caravan
+  persistent ID: A34A860711902D7A
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 208; sample rate: 44100
+  quality score: 113527; reasons: MP3/MPEG lossy format, 208 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/LateNightTales_ Air/1-02 Planet Caravan.mp3
+- copy: Planet Caravan
+  persistent ID: C3276E2E143BC995
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 208; sample rate: <missing>
+  quality score: 57086; reasons: MP3/MPEG lossy format, 208 kbps, missing file path
+  editable playlists: Mellow Drama
+  location: <missing>
+
+[high-20] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'sexy boy', 'artist': 'air', 'album': 'Moon Safari', 'albums': ['Moon Safari'], 'duration_seconds': '298'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+Warning: no master selected because no candidate file could be verified on disk
+- copy: Sexy Boy
+  persistent ID: 12D20F4F9A96D403
+  album: Moon Safari
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Véngase pa'cá
+  location: <missing>
+- copy: Sexy Boy
+  persistent ID: 872FE6B089F0CC14
+  album: Moon Safari
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Enigmatic Encounter
+  location: <missing>
+
+[high-21] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'the old mans back again', 'artist': 'air', 'album': 'LateNightTales: Air', 'albums': ['LateNightTales: Air'], 'duration_seconds': '218'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+Warning: no master selected because no candidate file could be verified on disk
+- copy: The Old Man's Back Again
+  persistent ID: C6B0322E740DD913
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 209; sample rate: <missing>
+  quality score: 57095; reasons: MP3/MPEG lossy format, 209 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: The Old Man's Back Again
+  persistent ID: 64832DCC60EB2C8B
+  album: LateNightTales: Air
+  kind: MPEG audio file; bit rate: 209; sample rate: <missing>
+  quality score: 57095; reasons: MP3/MPEG lossy format, 209 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-1] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'all i need', 'artist': 'air', 'album': '<multiple>', 'albums': ['All I Need', 'Moon Safari'], 'duration_seconds': '268'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: All I Need
+  persistent ID: 7F0055DAABFF5BBA
+  album: All I Need
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Classic Oldies
+  location: /Volumes/Musique/iTunes/Music/Air/All I Need/01 All I Need.m4a
+- copy: All I Need
+  persistent ID: 1A116B0BCEEADA42
+  album: Moon Safari
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: 2024_07, All Mixed Tapes Static, Lounge
+  location: <missing>
+
+[cross-album-high-4] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'cherry blossom girl', 'artist': 'air', 'album': '<multiple>', 'albums': ['Cherry Blossom Girl (US)', 'Intelligent Music Favorites', 'Talkie Walkie'], 'duration_seconds': '220-223'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Cherry Blossom Girl (Radio Mix)
+  persistent ID: DABEF5FB8174DE78
+  album: Cherry Blossom Girl (US)
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Mellow Drama
+  location: /Volumes/Musique/iTunes/Music/Air/Cherry Blossom Girl (US)/01 Cherry Blossom Girl (Radio Mix).m4a
+- copy: Cherry Blossom Girl
+  persistent ID: 836CD992B8436511
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: <missing>
+  quality score: 56283; reasons: MP3/MPEG lossy format, 128 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Cherry Blossom Girl
+  persistent ID: A25F723235247878
+  album: Talkie Walkie
+  kind: MPEG audio file; bit rate: 128; sample rate: <missing>
+  quality score: 56283; reasons: MP3/MPEG lossy format, 128 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>

@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-01T02:38:50.378419+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/de5775d454444f4aa87e703c8774b295/cleanup_plan_20261201_023850.json",
+  "cleanup_plan_generated_at": "2026-12-01T02:38:50.378026+00:00",
+  "status": "blocked",
+  "dry_run": true,
+  "group_count": 1,
+  "issue_count": 7,
+  "blocker_count": 4,
+  "warning_count": 3,
+  "issues": [
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "backup has not been verified"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "source scan had 2 top-level warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "source scan had 9 playlist warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-1",
+      "message": "playlist memberships were not captured"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-1",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-1",
+      "message": "one or more duplicate copies has no captured playlist memberships; refresh playlist data before staging"
+    }
+  ]
+}

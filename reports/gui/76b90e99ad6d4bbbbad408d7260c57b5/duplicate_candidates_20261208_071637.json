@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-08T07:16:37.050094+00:00",
+  "source_scan": "/Users/csaborio/code/dupe-hunt/reports/gui/76b90e99ad6d4bbbbad408d7260c57b5/music_scan_20261208_071637.json",
+  "scan_generated_at": "2026-12-08T07:16:37.048646+00:00",
+  "artist_filter": null,
+  "include_non_local": true,
+  "allow_trailing_number_duplicates": true,
+  "allow_different_albums": true,
+  "master_preference": "local",
+  "groups": [],
+  "playlist_filter": "Corporate Rock",
+  "loose_title_matching": true,
+  "warnings": [
+    "source scan had 1 top-level warnings"
+  ],
+  "timings_seconds": {
+    "matching_and_master_selection": 2.3500004317611456e-05,
+    "candidate_memberships": 0.00021083399769850075
+  },
+  "memberships_verified": true
+}

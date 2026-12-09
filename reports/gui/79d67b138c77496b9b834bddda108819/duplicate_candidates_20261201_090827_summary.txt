@@ -1,0 +1,44 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-01T09:08:27.971020+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/79d67b138c77496b9b834bddda108819/music_scan_20261201_090827.json
+Scan generated at: 2026-12-01T09:08:27.811432+00:00
+Artist filter: 10,000 Maniacs
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 1
+Tracks in duplicate groups: 2
+Extra copies beyond one per group: 1
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 16 track warnings/location errors
+
+[cross-album-high-1] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'trouble me', 'artist': '10000 maniacs', 'album': '<multiple>', 'albums': ["Blind Man's Zoo", "Trouble Me / The Lion's Share [Digital 45] - Single"], 'duration_seconds': '193-194'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Trouble Me
+  persistent ID: 992EF2DC5F34C7EC
+  album: Blind Man's Zoo
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Blind Man's Zoo/04 Trouble Me.m4a
+- copy: Trouble Me
+  persistent ID: 0E09F2D39EF3941E
+  album: Trouble Me / The Lion's Share [Digital 45] - Single
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Alternamellow
+  location: <missing>

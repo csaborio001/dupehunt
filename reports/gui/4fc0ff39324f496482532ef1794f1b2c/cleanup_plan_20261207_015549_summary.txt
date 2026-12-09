@@ -1,0 +1,390 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T01:55:49.022990+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/4fc0ff39324f496482532ef1794f1b2c/duplicate_candidates_20261207_015549.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/4fc0ff39324f496482532ef1794f1b2c/duplicate_decisions_20261207_015549.json
+Dry run: yes
+Duplicate groups planned: 30
+Copies considered for later removal: 44
+Playlist migrations needed: 0
+Metadata preservation items: 24
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 30
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 10 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-1] high
+Master: 505 [055102EB2B730B42]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- 505 [B37D7D37541F7642]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-2] high
+Master: A Certain Romance [E5F193C54B5305A1]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- A Certain Romance [AFAA3371E116C913]
+- A Certain Romance [8BB9CA8EF0F3B533]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- skipped_count: copy has higher skip count (2 from AFAA3371E116C913)
+- comment: copy has a distinct comment ('www.torrentazos.com' from AFAA3371E116C913)
+
+[high-4] high
+Master: A Certain Romance [01B03B2801E16686]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- A Certain Romance [7AB1AC686AE8E001]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-5] high
+Master: Balaclava [BBBD613081084C18]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Balaclava [886751A06E624AA3]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-6] high
+Master: Brianstorm [2318DC9D917DD55A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Brianstorm [1C308F638328E95F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-7] high
+Master: D Is for Dangerous [7A73AA01A7EE4188]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- D Is for Dangerous [06BCFC6E1C1801EB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-8] high
+Master: Dancing Shoes [C288D01C8BAC9FE9]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Dancing Shoes [8FBBD043A2959AE2]
+- Dancing Shoes [778C13A30A16477F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 8FBBD043A2959AE2)
+- skipped_count: copy has higher skip count (1 from 8FBBD043A2959AE2)
+- comment: copy has a distinct comment ('www.torrentazos.com' from 8FBBD043A2959AE2)
+
+[high-10] high
+Master: Do Me a Favour [5953C2E529C25581]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Do Me a Favour [35DF408DA6B31C44]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-11] high
+Master: Fake Tales Of San Francisco [FCC8D95F9F3E586D]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Fake Tales Of San Francisco [A59E70D95BA19F0E]
+- Fake Tales Of San Francisco [45D73473475BE390]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from A59E70D95BA19F0E)
+- skipped_count: copy has higher skip count (1 from A59E70D95BA19F0E)
+- comment: copy has a distinct comment ('www.torrentazos.com' from A59E70D95BA19F0E)
+- skipped_count: copy has higher skip count (3 from 45D73473475BE390)
+
+[high-13] high
+Master: Fluorescent Adolescent [9C8C45F073DA1AD7]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Fluorescent Adolescent [43C123D5FCAFD6CD]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-14] high
+Master: From The Ritz To The Rubble [9A9E5F5A95A0B2AF]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- From The Ritz To The Rubble [0429D8A2240BD773]
+- From The Ritz To The Rubble [576187EB8116767C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('www.torrentazos.com' from 0429D8A2240BD773)
+
+[high-16] high
+Master: I Bet You Look Good On The Dancefloor [79B5DA9DECC9D0F8]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- I Bet You Look Good On The Dancefloor [45AD1DDE0A6E07B0]
+- I Bet You Look Good On The Dancefloor [11EE512F60C3E2D7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (3 from 45AD1DDE0A6E07B0)
+- comment: copy has a distinct comment ('www.torrentazos.com' from 45AD1DDE0A6E07B0)
+
+[high-18] high
+Master: I Wanna Be Yours [4846F2A12E0A44C4]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- I Wanna Be Yours [08CD2FD5C2EDA6C9]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-19] high
+Master: If You Were There, Beware [9421AF6F2B88681B]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- If You Were There, Beware [C0DB0EFCF5B47955]
+- If You Were There, Beware [054EED75E5B90596]
+- If You Were There, Beware [7E0D69BA1EFB035D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- skipped_count: copy has higher skip count (2 from C0DB0EFCF5B47955)
+
+[high-22] high
+Master: IF You Were There,Beware [D3F0596A4C98DEDC]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- IF You Were There,Beware [81BF498C302542EE]
+- IF You Were There,Beware [0B4D1C49CD1E722E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-24] high
+Master: It's A Shame [643FA4B26897F28E]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- It's A Shame [DF6C21A4477EA2CC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-25] high
+Master: Love Is a Laserquest [CEE03406EC02F9FC]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Love Is a Laserquest [B4500E8092610FC1]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-26] high
+Master: Mardy Bum [D58FA2440C51A349]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Mardy Bum [60D64F3EA79849F8]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-27] high
+Master: Old Yellow Bricks [1631C8CF989A1BE0]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Old Yellow Bricks [66263A2C86DABCEC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- skipped_count: copy has higher skip count (1 from 66263A2C86DABCEC)
+
+[high-28] high
+Master: Only Ones Who Know [8718258A6BCBB826]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Only Ones Who Know [AA514176BBE1E664]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-29] high
+Master: Perhaps Vampires Is a Bit Strong But... [FFD330E79624AF78]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Perhaps Vampires Is A Bit Strong But [EBF09E2FBF85643E]
+- Perhaps Vampires Is a Bit Strong But... [71F77E1235DFE30C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('www.torrentazos.com' from EBF09E2FBF85643E)
+- skipped_count: copy has higher skip count (1 from 71F77E1235DFE30C)
+
+[high-31] high
+Master: Red Light Indicates Doors Are Secured [EBB6E5CDDE1DE462]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Red Light Indicates Doors Are Secured [1B56B0BA1B93C633]
+- Red Light Indicates Doors Are Secured [7ADEC58C45CADF07]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (5 from 1B56B0BA1B93C633)
+- comment: copy has a distinct comment ('www.torrentazos.com' from 1B56B0BA1B93C633)
+
+[high-33] high
+Master: Riot Van [FF5FA9E03712CA70]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Riot Van [C2F557E5CADBBFF7]
+- Riot Van [CB60E5CDF5EF2FA7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from C2F557E5CADBBFF7)
+- skipped_count: copy has higher skip count (1 from C2F557E5CADBBFF7)
+
+[high-35] high
+Master: Still Take You Home [29EFFBDE9DCB3D81]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Still Take You Home [C9FAB8429E5DD3B8]
+- Still Take You Home [9BD26C4049B628DB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- skipped_count: copy has higher skip count (2 from C9FAB8429E5DD3B8)
+- comment: copy has a distinct comment ('www.torrentazos.com' from C9FAB8429E5DD3B8)
+
+[high-37] high
+Master: Teddy Pickers [8C92169D424FF461]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Teddy Pickers [C01A58D0A3F875DD]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-38] high
+Master: The Bad Thing [6F4FF252CB1B1104]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Bad Thing [92E68D6EDAEBE3EF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-39] high
+Master: The View From The Afternoon [68A055AA282F55CD]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The View From The Afternoon [C3B1595915C46D2F]
+- The View From The Afternoon [305CB9D619132EDB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('www.torrentazos.com' from C3B1595915C46D2F)
+
+[high-41] high
+Master: This House Is a Circus [1D209C7EFF588611]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- This House Is a Circus [F32246C843CA079B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-42] high
+Master: When The Sun Goes Down [C80C9464272AE82C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- When The Sun Goes Down [03448DD4C62FC553]
+- When The Sun Goes Down [DC4C8B490F403D27]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('www.torrentazos.com' from 03448DD4C62FC553)
+
+[high-44] high
+Master: You Probably Couldn't See For The Lights But You Were Staring Straight At Me [A7B6804F492DE263]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- You Probably Couldn't See For The Lights But You Were Staring Straight At Me [47F1D3E83105F148]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

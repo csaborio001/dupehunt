@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-08T05:26:04.193000+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/47694e51f1bb444d871cfaa4a687e472/cleanup_plan_20261208_052535.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "5FF478FC8439FDB0",
+      "source_copy_persistent_id": "6494C4CCD05DF38B",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

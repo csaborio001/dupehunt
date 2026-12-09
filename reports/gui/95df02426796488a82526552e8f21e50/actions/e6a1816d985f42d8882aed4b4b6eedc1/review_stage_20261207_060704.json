@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-07T06:07:04.071288+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/95df02426796488a82526552e8f21e50/cleanup_plan_20261207_060652.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "07E9887EF7EC4FAD",
+      "copy_track_name": "Satellite Heart",
+      "copy_track_album": "New Moon Soundtrack",
+      "copy_track_artist": "Anya Marina",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Anya Marina/New Moon Soundtrack/Satellite Heart.mp3",
+      "master_track_persistent_id": "60EDE3FA2CF350EA",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

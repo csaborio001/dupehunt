@@ -1,0 +1,24 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T02:02:27.993166+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/5af71b87aad2400aac21b54be53aece0/cleanup_plan_20261207_020200.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 5
+Applied: 5
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Juegale, Apuestale [D2BEF0AE7D98EF21] from group high-4 -> DupeHunt Review (track added to review playlist)
+- applied: Juegale, Apuestale [AE21EC18514AE13E] from group high-4 -> DupeHunt Review (track added to review playlist)
+- applied: Bolero Falaz [BBB4FFA444D16C24] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Boléro Falaz [624E3D1E81162AA6] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Boléro Falaz [DD999A1C2AE47A2D] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)

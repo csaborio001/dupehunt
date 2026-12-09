@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-12-01T09:29:37.455422+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/7785852ed4f744158fb6fd92a05590be/cleanup_plan_20261201_092825.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "55E6A7C71E24B48B",
+      "copy_track_persistent_id": "A0CFAA5A4A5B388A",
+      "copy_track_name": "Come Out (Come Down, Fade Out, Be Gone",
+      "copy_track_album": "120 Days",
+      "copy_track_artist": "120 Days",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/120 Days/120 Days/01 Come Out (Come Down, Fade Out, Be Gone 1.mp3",
+      "master_track_persistent_id": "CA4BEBE5C01D375B",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "55E6A7C71E24B48B",
+      "copy_track_persistent_id": "F925D6FE9DBF542E",
+      "copy_track_name": "Come Out (Come Down, Fade Out, Be Gone",
+      "copy_track_album": "120 Days",
+      "copy_track_artist": "120 Days",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/120 Days/120 Days/01 Come Out (Come Down, Fade Out, Be Gone 2.mp3",
+      "master_track_persistent_id": "CA4BEBE5C01D375B",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-3",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": null,
+      "copy_track_persistent_id": "9381D6746DD69CF1",
+      "copy_track_name": "keep on smiling",
+      "copy_track_album": "120 Days",
+      "copy_track_artist": "120 Days",
+      "copy_track_location": null,
+      "master_track_persistent_id": null,
+      "status": "skipped",
+      "message": "playlist application failed or was skipped; preserve playlists before staging",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-3",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": null,
+      "copy_track_persistent_id": "A70E8E19E31B1D1E",
+      "copy_track_name": "Keep on Smiling",
+      "copy_track_album": "120 Days",
+      "copy_track_artist": "120 Days",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/120 Days/120 Days/06 Keep on Smiling.mp3",
+      "master_track_persistent_id": null,
+      "status": "skipped",
+      "message": "playlist application failed or was skipped; preserve playlists before staging",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

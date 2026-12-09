@@ -1,0 +1,23 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T02:22:18.704169+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/29d6e8381d894344b752782d0478dc87/cleanup_plan_20261207_022210.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 1
+Dry run: no
+Actions: 1
+Applied: 1
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Warnings:
+- Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed.
+
+Actions:
+- applied: Te Dejo Libre [D3493F296BE24177] from group high-1 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)

@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-07T07:15:21.285831+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/0a68f99471154bac8adf627ab7e1e2f4/cleanup_plan_20261207_071515.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "74FADBD0D97FC90B",
+      "copy_track_name": "Hang Him Higher (Instrumental)",
+      "copy_track_album": "Preferential Tribe",
+      "copy_track_artist": "Wumpscut",
+      "copy_track_location": null,
+      "master_track_persistent_id": "EDA1A3E8E71F530C",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

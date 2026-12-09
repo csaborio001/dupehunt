@@ -1,0 +1,21 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-04T11:06:15.367405+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/8f61d13d65ba401c9dcddd22a4401bc7/cleanup_plan_20261204_110312.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 2
+Applied: 2
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: 04 - Domino dancing (alternative version) [47B7405508F40156] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Here (PSB New Extended Dub) [08AE7B039760615E] from group high-2 -> DupeHunt Review (track added to review playlist)

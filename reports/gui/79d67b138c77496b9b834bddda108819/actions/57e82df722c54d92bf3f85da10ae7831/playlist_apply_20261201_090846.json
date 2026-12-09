@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-01T09:08:46.386668+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/79d67b138c77496b9b834bddda108819/cleanup_plan_20261201_090827.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "Alternamellow",
+      "playlist_id": 339541,
+      "playlist_persistent_id": "38D82B48F0DD915F",
+      "master_track_persistent_id": "992EF2DC5F34C7EC",
+      "source_copy_persistent_id": "0E09F2D39EF3941E",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

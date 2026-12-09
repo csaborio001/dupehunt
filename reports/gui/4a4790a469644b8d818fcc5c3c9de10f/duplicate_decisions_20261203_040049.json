@@ -1,0 +1,221 @@
+{
+  "generated_at": "2026-12-03T04:00:49.566943+00:00",
+  "source_duplicate_report": "/Users/csaborio/code/dupe-hunt/reports/gui/4a4790a469644b8d818fcc5c3c9de10f/duplicate_candidates_20261203_040049.json",
+  "duplicate_report_generated_at": "2026-12-03T04:00:49.558561+00:00",
+  "dry_run": true,
+  "decisions": [
+    {
+      "group_id": "cross-album-high-13",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-17",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-18",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-21",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-24",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-3",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-31",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-38",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-43",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-44",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-45",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-49",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-51",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-55",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-56",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-57",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-59",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-1",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-11",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-12",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-22",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-26",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-27",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-29",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-34",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-35",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-37",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-40",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-41",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-42",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-46",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-47",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-48",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-5",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-50",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-53",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-54",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-58",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-6",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-7",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-8",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-9",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    }
+  ],
+  "unresolved_group_ids": [],
+  "invalid_group_ids": [],
+  "warnings": []
+}

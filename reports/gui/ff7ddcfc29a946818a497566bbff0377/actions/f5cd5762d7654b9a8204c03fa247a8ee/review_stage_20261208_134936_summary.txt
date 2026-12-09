@@ -1,0 +1,86 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-08T13:49:36.817650+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/ff7ddcfc29a946818a497566bbff0377/cleanup_plan_20261208_133607.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 67
+Applied: 65
+Already present: 0
+Skipped: 0
+Failed: 2
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Adiós [9E73EF14588EE556] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Adios [193CA7FA7D846F7F] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Andromeda (feat. DRAM) [Bonobo Remix] [5DFA72065EE23E73] from group high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Brazil [465BCEA036F5CB24] from group high-5 -> DupeHunt Review (track added to review playlist)
+- applied: Cactus [2855CB867C22D069] from group high-6 -> DupeHunt Review (track added to review playlist)
+- applied: Cali Pachanguero [6B7355FC2C173841] from group high-7 -> DupeHunt Review (track added to review playlist)
+- applied: Cali Pachanguero [CBD7ADAC55F6C2DD] from group high-7 -> DupeHunt Review (track added to review playlist)
+- applied: Cherry Lips (Go Baby Go) [7DC2E71B53BDA2A1] from group high-9 -> DupeHunt Review (track added to review playlist)
+- applied: Cherry Lips [3EECB11375AEC8C7] from group high-10 -> DupeHunt Review (track added to review playlist)
+- applied: Conteo Regresivo (Versión Salsa) [CED6C3750A777BB7] from group high-11 -> DupeHunt Review (track added to review playlist)
+- applied: Cosas Imposibles [EDC34E6EEF8654F8] from group high-12 -> DupeHunt Review (track added to review playlist)
+- applied: Cuando Se Acaba el Amor [E08ED4ECB371E449] from group high-13 -> DupeHunt Review (track added to review playlist)
+- applied: Dem Gone [DD25D6493631CFEB] from group high-14 -> DupeHunt Review (track added to review playlist)
+- applied: Don't Cross the Tracks [FA59DF65E014F6C5] from group high-15 -> DupeHunt Review (track added to review playlist)
+- applied: Don't Let the Sun Go Down On Me (with Elton John) [With Elton John] [47AF6AC2BEA63592] from group high-16 -> DupeHunt Review (track added to review playlist)
+- failed: Emenius Sleepus [BAD65889D93F752B] from group high-17 -> DupeHunt Review (Error: Message not understood.)
+- applied: Engaña [A7804120D0206750] from group high-18 -> DupeHunt Review (track added to review playlist)
+- applied: Firth of Fifth (2007 Stereo Mix) [0DFE1D6718C5B309] from group high-19 -> DupeHunt Review (track added to review playlist)
+- applied: Heart's a Mess [2C4B2C62E728A0C1] from group high-20 -> DupeHunt Review (track added to review playlist)
+- applied: Humility (feat. George Benson) [DJ Koze Remix] [5A64BC741D25B3A1] from group high-21 -> DupeHunt Review (track added to review playlist)
+- applied: I Fell In Love [A4C34E23AF1838E2] from group high-22 -> DupeHunt Review (track added to review playlist)
+- applied: I Think I'm Paranoid (Chrystal Method) [1E2549DB0DAE0B42] from group high-23 -> DupeHunt Review (track added to review playlist)
+- applied: I Will Survive [F4A629E4B91F8591] from group high-24 -> DupeHunt Review (track added to review playlist)
+- applied: I'd Have You Anytime (2020 Mix) [BEECF8BA92E23B86] from group high-25 -> DupeHunt Review (track added to review playlist)
+- applied: I'll Never Know [D36605999C57DC2B] from group high-26 -> DupeHunt Review (track added to review playlist)
+- failed: In the End [B5AB4C766D5491B2] from group high-27 -> DupeHunt Review (Error: Message not understood.)
+- applied: I've Been Thinking About You (Passo Dopo Passo) [C041976E60686DAB] from group high-29 -> DupeHunt Review (track added to review playlist)
+- applied: Je M'Suis Fait Tout Petit [7ED985996A6B195A] from group high-30 -> DupeHunt Review (track added to review playlist)
+- applied: Just the Two of Us (feat. Bill Withers) [53955BE57EEC22A2] from group high-31 -> DupeHunt Review (track added to review playlist)
+- applied: Kissing A Fool [845745FF923A49EB] from group high-32 -> DupeHunt Review (track added to review playlist)
+- applied: La Agarró Bajando [2B5636CCC7095109] from group high-33 -> DupeHunt Review (track added to review playlist)
+- applied: La Piragua [C6818F74778566AC] from group high-34 -> DupeHunt Review (track added to review playlist)
+- applied: Lago En El Cielo [42B9CC164AFDEB35] from group high-35 -> DupeHunt Review (track added to review playlist)
+- applied: Les Aléas de l'Hiver [9DC45BC261FB64D8] from group high-36 -> DupeHunt Review (track added to review playlist)
+- applied: Lit [C7EA10D1704FF7DF] from group high-37 -> DupeHunt Review (track added to review playlist)
+- applied: Mad World [F265311B41C6F1FA] from group high-38 -> DupeHunt Review (track added to review playlist)
+- applied: Milk (Massive Attack) [1B64556170BCA25E] from group high-39 -> DupeHunt Review (track added to review playlist)
+- applied: Naci Para Esto [D922EDD7BEC0D37A] from group high-40 -> DupeHunt Review (track added to review playlist)
+- applied: Nací Para Esto [95F3BD370AEAFAC7] from group high-40 -> DupeHunt Review (track added to review playlist)
+- applied: Numbers [B75DB7C7A4A35512] from group high-42 -> DupeHunt Review (track added to review playlist)
+- applied: On Melancholy Hill [4C53AAC0D1A52006] from group high-43 -> DupeHunt Review (track added to review playlist)
+- applied: Parlay [85B653FEBBC1BEA2] from group high-44 -> DupeHunt Review (track added to review playlist)
+- applied: Push It (Boom Boom Satellites) [DC4187ECE6960BC2] from group high-45 -> DupeHunt Review (track added to review playlist)
+- applied: Queer (Rabbit In The Moon) [E3852A12C2337904] from group high-46 -> DupeHunt Review (track added to review playlist)
+- applied: Queer [5D3C042A3BBDF731] from group high-47 -> DupeHunt Review (track added to review playlist)
+- applied: Quitter's Raga [885FCADDFDBB6A91] from group high-48 -> DupeHunt Review (track added to review playlist)
+- applied: Road To Somewhere [9C465770AB50800B] from group high-49 -> DupeHunt Review (track added to review playlist)
+- applied: Solid Rock [304B4217978C00B9] from group high-50 -> DupeHunt Review (track added to review playlist)
+- applied: Sounds Of Then (This Is Australia) [207FF24DB50D010B] from group high-52 -> DupeHunt Review (track added to review playlist)
+- applied: Special (Brothers In Rhythym) [A106E49F78CE2319] from group high-53 -> DupeHunt Review (track added to review playlist)
+- applied: Stanley [42E310EB0E7D213D] from group high-54 -> DupeHunt Review (track added to review playlist)
+- applied: Strict Machine (We Are Glitter Mix) (Bonus Track) [678852EC9D6BB3DE] from group high-55 -> DupeHunt Review (track added to review playlist)
+- applied: Stupid Girl (Todd Terry) [1B0BE429DC8BA3D4] from group high-56 -> DupeHunt Review (track added to review playlist)
+- applied: Survive It [A70C8BD9132CB08A] from group high-57 -> DupeHunt Review (track added to review playlist)
+- applied: This Is Not Real Love (feat. Mutya) [feat. Mutya] [62C343775B01ABF9] from group high-58 -> DupeHunt Review (track added to review playlist)
+- applied: Ticker Tape (feat. Carly Simon & Kali Uchis) [1E9F49CF5A8B578D] from group high-59 -> DupeHunt Review (track added to review playlist)
+- applied: Time Eater [AC4C57BDC60BD1F0] from group high-60 -> DupeHunt Review (track added to review playlist)
+- applied: Un pèu aprés minuit [5A26BBB0A8B59EB9] from group high-61 -> DupeHunt Review (track added to review playlist)
+- applied: Un Peu Après Minuit [EA96F917FCCC9745] from group high-61 -> DupeHunt Review (track added to review playlist)
+- applied: Underneath The Weeping Willow [EBAA8EBD05BE92C6] from group high-63 -> DupeHunt Review (track added to review playlist)
+- applied: Vow [8A6B8B367F4DA9A9] from group high-64 -> DupeHunt Review (track added to review playlist)
+- applied: Warned You [675149F520EC197E] from group high-65 -> DupeHunt Review (track added to review playlist)
+- applied: When I Come Around [A14C0635F5D8C8AD] from group high-66 -> DupeHunt Review (track added to review playlist)
+- applied: Wiyathul [2DBD3D36142C4482] from group high-67 -> DupeHunt Review (track added to review playlist)
+- applied: You Look So Fine [6DE3369BCD20C9F0] from group high-69 -> DupeHunt Review (track added to review playlist)
+- applied: You Look So Fine [BA7BF25F2E12C57D] from group high-69 -> DupeHunt Review (track added to review playlist)
+- applied: You Look So Fine (Fun Lovin' Criminals) [7FD6E86B0DAF281E] from group high-68 -> DupeHunt Review (track added to review playlist)

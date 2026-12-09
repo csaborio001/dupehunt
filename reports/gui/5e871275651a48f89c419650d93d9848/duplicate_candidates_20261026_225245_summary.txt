@@ -1,0 +1,61 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-10-26T22:52:45.900880+00:00
+Source scan: /Users/csaborio/Library/CloudStorage/OneDrive-Personal/ScorpioTek/DupeHunt/reports/gui/5e871275651a48f89c419650d93d9848/music_scan_20261026_225245.json
+Scan generated at: 2026-10-26T22:52:45.763758+00:00
+Artist filter: The Ramones
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 2
+Tracks in duplicate groups: 4
+Extra copies beyond one per group: 2
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 9 playlist warnings
+- source scan had 2 track warnings/location errors
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'baby i love you', 'artist': 'the ramones', 'album': 'Greates Hits', 'albums': ['Greates Hits'], 'duration_seconds': '225'}
+- MASTER: Baby, I Love You
+  persistent ID: 0F02B5EBE491C025
+  album: Greates Hits
+  kind: MPEG audio file; bit rate: 210; sample rate: 44100
+  quality score: 113547; reasons: MP3/MPEG lossy format, 210 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/The Ramones/Greates Hits/15 Baby, I Love You.mp3
+- copy: Baby, I Love You
+  persistent ID: 0E9FCDD8DA3BB5F6
+  album: Greates Hits
+  kind: MPEG audio file; bit rate: 210; sample rate: 44100
+  quality score: 113547; reasons: MP3/MPEG lossy format, 210 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/The Ramones/Greates Hits/15 Baby, I Love You 1.mp3
+
+[cross-album-high-2] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'i wanna be sedated', 'artist': 'the ramones', 'album': '<multiple>', 'albums': ['Greates Hits', 'Loco Live'], 'duration_seconds': '150-152'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: I Wanna Be Sedated
+  persistent ID: AF68BD1F3F9C2A6E
+  album: Greates Hits
+  kind: MPEG audio file; bit rate: 233; sample rate: 44100
+  quality score: 113775; reasons: MP3/MPEG lossy format, 233 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/The Ramones/Greates Hits/12 I Wanna Be Sedated.mp3
+- copy: I Wanna Be Sedated
+  persistent ID: 3316192D3F0ECD8A
+  album: Loco Live
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67565; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>

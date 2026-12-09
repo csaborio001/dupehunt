@@ -1,0 +1,136 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T06:07:17.434159+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/3c50d82482f44bbf80fcca38505be563/music_scan_20261207_060714.json
+Scan generated at: 2026-12-07T06:07:14.446296+00:00
+Artist filter: Aphex Twin
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 6
+Tracks in duplicate groups: 12
+Extra copies beyond one per group: 6
+Timing: matching_and_master_selection: 0.003s
+Timing: candidate_memberships: 2.980s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 12 track warnings/location errors
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'avril 14th', 'artist': 'aphex twin', 'album': 'drukqs', 'albums': ['Drukqs'], 'duration_seconds': '126'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Avril 14th
+  persistent ID: 460DB1C7A35FBA7D
+  album: Drukqs
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68005; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Avril 14th
+  persistent ID: 33ADCAEC142E151A
+  album: Drukqs
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68005; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-2] HIGH - same name, artist, album, and duration
+Key: {'name': 'bbydhyonchord', 'artist': 'aphex twin', 'album': 'drukqs', 'albums': ['Drukqs'], 'duration_seconds': '153'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Bbydhyonchord
+  persistent ID: CEA8B5121C21146A
+  album: Drukqs
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Bbydhyonchord
+  persistent ID: 5391342FEF1A81EB
+  album: Drukqs
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-3] HIGH - same name, artist, album, and duration
+Key: {'name': 'flim', 'artist': 'aphex twin', 'album': 'come to daddy', 'albums': ['Come to Daddy'], 'duration_seconds': '177'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Flim
+  persistent ID: 51877203E04700DA
+  album: Come to Daddy
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Flim
+  persistent ID: 8281DF7251764B6D
+  album: Come to Daddy
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-4] HIGH - same name, artist, album, and duration
+Key: {'name': 'iz  us', 'artist': 'aphex twin', 'album': 'come to daddy', 'albums': ['Come to Daddy'], 'duration_seconds': '177'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Iz - Us
+  persistent ID: EC3DBA79668E3DA1
+  album: Come to Daddy
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Iz - Us
+  persistent ID: 6E8F00215AB855B0
+  album: Come to Daddy
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-5] HIGH - same name, artist, album, and duration
+Key: {'name': 'pulsewidth', 'artist': 'aphex twin', 'album': 'selected ambient works 8592', 'albums': ['Selected Ambient Works 85-92'], 'duration_seconds': '228'}
+- MASTER: Pulsewidth
+  persistent ID: 3BAAF831889EA563
+  album: Selected Ambient Works 85-92
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Aphex Twin/Selected Ambient Works 85-92/Pulsewidth.m4a
+- copy: Pulsewidth
+  persistent ID: 535D39A9398DE442
+  album: Selected Ambient Works 85-92
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Aphex Twin/Selected Ambient Works 85-92/Pulsewidth.mp3
+
+[high-6] HIGH - same name, artist, album, and duration
+Key: {'name': 'xtal', 'artist': 'aphex twin', 'album': 'selected ambient works 8592', 'albums': ['Selected Ambient Works 85-92'], 'duration_seconds': '294'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Xtal
+  persistent ID: F8C4C98849563407
+  album: Selected Ambient Works 85-92
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Xtal
+  persistent ID: 5481A7CFC6AC2D7F
+  album: Selected Ambient Works 85-92
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>

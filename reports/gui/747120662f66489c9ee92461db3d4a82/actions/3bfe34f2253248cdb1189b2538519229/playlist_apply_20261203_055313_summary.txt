@@ -1,0 +1,41 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-12-03T05:53:13.089731+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/747120662f66489c9ee92461db3d4a82/cleanup_plan_20261203_044036.json
+Dry run: no
+Actions: 25
+Applied: 25
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Music.app playlist additions were attempted because --apply was used.
+
+Actions:
+- applied: add master 2DF6C68715B2BCCB to C->P for group high-4 before removing copy 51AD91669071757E (track added to playlist; membership verified)
+- applied: add master 548154697171F7C5 to Relaxing for group high-12 before removing copy E5ACC246AE11FF9B (track added to playlist; membership verified)
+- applied: add master 902B329EC48A7E4B to All India Radio for group high-13 before removing copy E4E7D9272B869BEF (track added to playlist; membership verified)
+- applied: add master 902B329EC48A7E4B to Mellow Drama for group high-13 before removing copy E4E7D9272B869BEF (track added to playlist; membership verified)
+- applied: add master DDF0EDA9A6804F6B to Relaxing for group high-19 before removing copy 5867DA8027E991DB (track added to playlist; membership verified)
+- applied: add master 4877E5FD7FF51DDF to Relaxing for group high-20 before removing copy 5B26BD184EF2047D (track added to playlist; membership verified)
+- applied: add master 3D05564E1D1FCB49 to Relaxing for group high-32 before removing copy F10F781CA8AF23DF (track added to playlist; membership verified)
+- applied: add master AF8B84113A148EC5 to Relaxing for group high-41 before removing copy 2A2C842E52F0BD46 (track added to playlist; membership verified)
+- applied: add master 1AF89E2B47F2DFA5 to Relaxing for group high-42 before removing copy 861B5F70BD34A6DA (track added to playlist; membership verified)
+- applied: add master 35C763C97C168F52 to All India Radio for group cross-album-high-2 before removing copy 0C44911F07C252D6 (track added to playlist; membership verified)
+- applied: add master 59CC7B6E5949F029 to All India Radio for group cross-album-high-3 before removing copy 1AB6F552DBEA4B3F (track added to playlist; membership verified)
+- applied: add master D61510A79C56B62D to All India Radio for group cross-album-high-10 before removing copy CBF0DCE7F2F6CC6C (track added to playlist; membership verified)
+- applied: add master 507B38B6F8441C75 to Old Linner for group cross-album-high-14 before removing copy 96311902C722CCC8 (track added to playlist; membership verified)
+- applied: add master 507B38B6F8441C75 to Dinner for group cross-album-high-14 before removing copy 96311902C722CCC8 (track added to playlist; membership verified)
+- applied: add master 507B38B6F8441C75 to All India Radio for group cross-album-high-14 before removing copy 33A821859FB1CAC7 (track added to playlist; membership verified)
+- applied: add master 507B38B6F8441C75 to Relaxing for group cross-album-high-14 before removing copy 59C47C9FC5D78E47 (track added to playlist; membership verified)
+- applied: add master E82C98C4750ACF1C to All India Radio for group cross-album-high-18 before removing copy C7A00F61D02E5E43 (track added to playlist; membership verified)
+- applied: add master E90204FFC6E99762 to All India Radio for group cross-album-high-21 before removing copy 64ABD228440EAA8D (track added to playlist; membership verified)
+- applied: add master FB71903AE53FED58 to Relaxing for group cross-album-high-22 before removing copy BABC6113CEAB3E37 (track added to playlist; membership verified)
+- applied: add master F70240741947195A to Relaxing for group cross-album-high-28 before removing copy AB69ADC4B1C9F708 (track added to playlist; membership verified)
+- applied: add master B72CDB8F8D20A5CC to Relaxing for group cross-album-high-38 before removing copy 9039A7883B8E1E38 (track added to playlist; membership verified)
+- applied: add master EB81B778787A18D8 to Relaxing for group cross-album-high-50 before removing copy 176B2C0F68D4E172 (track added to playlist; membership verified)
+- applied: add master 9E9FA74A94615FC8 to All India Radio for group cross-album-high-52 before removing copy 531EB065727AC104 (track added to playlist; membership verified)
+- applied: add master C94390212C048DEB to All India Radio for group cross-album-high-53 before removing copy FA5F2F3834CA679D (track added to playlist; membership verified)
+- applied: add master EFC8498EED02B999 to Relaxing for group cross-album-high-54 before removing copy BB45DA9716553C01 (track added to playlist; membership verified)

@@ -1,0 +1,17 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-12-08T05:26:04.193000+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/47694e51f1bb444d871cfaa4a687e472/cleanup_plan_20261208_052535.json
+Dry run: no
+Actions: 1
+Applied: 1
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Music.app playlist additions were attempted because --apply was used.
+
+Actions:
+- applied: add master 5FF478FC8439FDB0 to Techno Alternative Progressive Music for group cross-album-high-1 before removing copy 6494C4CCD05DF38B (track added to playlist; membership verified)

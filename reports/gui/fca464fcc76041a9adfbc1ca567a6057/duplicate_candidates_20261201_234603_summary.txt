@@ -1,0 +1,73 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-01T23:46:03.581678+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/fca464fcc76041a9adfbc1ca567a6057/music_scan_20261201_234603.json
+Scan generated at: 2026-12-01T23:46:03.448135+00:00
+Artist filter: 2:54
+Playlist filter: none
+Non-local/cloud tracks included: no
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 3
+Tracks in duplicate groups: 6
+Extra copies beyond one per group: 3
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 10 playlist warnings
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'easy undercover', 'artist': '254', 'album': '254', 'albums': ['2:54'], 'duration_seconds': '224'}
+- MASTER: Easy Undercover
+  persistent ID: 49071D48B74EA102
+  album: 2:54
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Mellow Drama
+  location: /Volumes/Musique/iTunes/Music/2_54/2_54/03 Easy Undercover.m4a
+- copy: Easy Undercover
+  persistent ID: EEE2BE890FCD3F51
+  album: 2:54
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/2_54/2_54/03 Easy Undercover.mp3
+
+[high-2] HIGH - same name, artist, album, and duration
+Key: {'name': 'revolving', 'artist': '254', 'album': '254', 'albums': ['2:54'], 'duration_seconds': '241'}
+- MASTER: Revolving
+  persistent ID: C945EB76BBBDB687
+  album: 2:54
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/2_54/2_54/01 Revolving 1.mp3
+- copy: Revolving
+  persistent ID: 557E4D593BC00476
+  album: 2:54
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113466; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/2_54/2_54/01 Revolving.mp3
+
+[high-3] HIGH - same name, artist, album, and duration
+Key: {'name': 'youre early', 'artist': '254', 'album': 'youre early single', 'albums': ["You're Early [Single]"], 'duration_seconds': '250'}
+- MASTER: You're Early (Instrumental)
+  persistent ID: D5A15D2AB77BE30B
+  album: You're Early [Single]
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/2_54/You're Early [Single]/03 You're Early (Instrumental).mp3
+- copy: You're Early (Album Version)
+  persistent ID: A8D5443B7FCCCDB5
+  album: You're Early [Single]
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/2_54/You're Early [Single]/02 You're Early (Album Version).mp3

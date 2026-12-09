@@ -1,0 +1,21 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-01T04:23:30.688732+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/94bc2a81a55c4bbb9aa2964213e08038/cleanup_plan_20261201_042254.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 2
+Applied: 2
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: So Long, Goodbye [EE23DA2F08B77BA6] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: So Long, Goodbye [8A571E8DA896F5D1] from group high-1 -> DupeHunt Review (track added to review playlist)

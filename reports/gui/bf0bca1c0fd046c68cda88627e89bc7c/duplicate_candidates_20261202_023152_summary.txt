@@ -1,0 +1,39 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-02T02:31:52.058522+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/bf0bca1c0fd046c68cda88627e89bc7c/music_scan_20261202_023151.json
+Scan generated at: 2026-12-02T02:31:51.859240+00:00
+Artist filter: 311
+Playlist filter: none
+Non-local/cloud tracks included: no
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 1
+Tracks in duplicate groups: 2
+Extra copies beyond one per group: 1
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 11 playlist warnings
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'amber', 'artist': '311', 'album': 'greatest hits 9303', 'albums': ['Greatest Hits 93-03'], 'duration_seconds': '207-210'}
+- MASTER: Amber
+  persistent ID: 3177D943EB4025BB
+  album: Greatest Hits 93-03
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/311/Greatest Hits 93-03/Amber.mp3
+- copy: Amber
+  persistent ID: 7CF91051716C4689
+  album: Greatest Hits 93-03
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/311/Greatest Hits 93-03/04 Amber.mp3

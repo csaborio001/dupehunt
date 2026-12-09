@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-08T05:25:35.150789+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/47694e51f1bb444d871cfaa4a687e472/cleanup_plan_20261208_052535.json",
+  "cleanup_plan_generated_at": "2026-12-08T05:25:35.150206+00:00",
+  "status": "blocked",
+  "dry_run": true,
+  "group_count": 3,
+  "issue_count": 7,
+  "blocker_count": 5,
+  "warning_count": 2,
+  "issues": [
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "backup has not been verified"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data."
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-3",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-6",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-1",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-1",
+      "message": "tracks are from different albums"
+    }
+  ]
+}

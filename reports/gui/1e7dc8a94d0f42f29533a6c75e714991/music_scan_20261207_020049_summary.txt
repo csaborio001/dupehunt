@@ -1,0 +1,44 @@
+Dupe Hunt Phase 1 Scan Summary
+===================================
+Generated at: 2026-12-07T02:00:49.471108+00:00
+Music.app version: 1.7.2
+Tracks reported by Music.app: 54356
+Local file tracks reported by Music.app: 29090
+Non-local/cloud tracks included: yes
+Artist filter: Armando Manzanero
+Playlist filter: none
+Playlist seed tracks: 0
+Tracks scanned: 38
+Playlists reported by Music.app: 456
+Playlists scanned: 0
+Playlist cache source: none
+Playlist memberships attached to scanned tracks: 0
+
+Safety:
+- Read-only scan only
+- No deletion, modification, moving, renaming, downloading, or audio decoding performed
+
+Track classes:
+- sharedTrack: 33
+- fileTrack: 5
+
+Media kinds:
+- song: 38
+
+Cloud statuses:
+- subscription: 33
+- duplicate: 3
+- matched: 2
+
+Tracks with file locations: 5
+Tracks without file locations: 33
+Top-level warnings: 0
+Track warnings/location errors: 33
+Playlist warnings: 0
+
+Stage timings (seconds; scan total includes the scan stages):
+- library_overview: 0.352
+- track_metadata: 2.883
+- playlist_metadata: 0.000
+- membership_attachment: 0.000
+- scan_total: 3.236

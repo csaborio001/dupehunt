@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-01T09:08:27.971605+00:00",
+  "source_duplicate_report": "/Users/csaborio/code/dupe-hunt/reports/gui/79d67b138c77496b9b834bddda108819/duplicate_candidates_20261201_090827.json",
+  "duplicate_report_generated_at": "2026-12-01T09:08:27.971020+00:00",
+  "dry_run": true,
+  "decisions": [
+    {
+      "group_id": "cross-album-high-1",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    }
+  ],
+  "unresolved_group_ids": [],
+  "invalid_group_ids": [],
+  "warnings": []
+}

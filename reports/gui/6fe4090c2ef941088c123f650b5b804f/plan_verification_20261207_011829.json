@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-07T01:18:29.991124+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/6fe4090c2ef941088c123f650b5b804f/cleanup_plan_20261207_011829.json",
+  "cleanup_plan_generated_at": "2026-12-07T01:18:29.989455+00:00",
+  "status": "blocked",
+  "dry_run": true,
+  "group_count": 10,
+  "issue_count": 22,
+  "blocker_count": 16,
+  "warning_count": 6,
+  "issues": [
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "backup has not been verified"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "source scan had 15 track warnings/location errors"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data."
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-1",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-1",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-1",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-1",
+      "message": "F5A638C8B6483701: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-1",
+      "message": "F5A638C8B6483701: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-2",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-3",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-5",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-6",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-7",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-9",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-10",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-12",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-11",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-11",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-11",
+      "message": "tracks are from different albums"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-11",
+      "message": "5DA981F9D0BD08A7: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-11",
+      "message": "5DA981F9D0BD08A7: copy has scan warnings"
+    }
+  ]
+}

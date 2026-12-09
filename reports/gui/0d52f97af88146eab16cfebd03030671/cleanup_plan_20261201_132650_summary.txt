@@ -1,0 +1,309 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-01T13:26:50.109794+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/0d52f97af88146eab16cfebd03030671/duplicate_candidates_20261201_132650.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/0d52f97af88146eab16cfebd03030671/duplicate_decisions_20261201_132650.json
+Dry run: yes
+Duplicate groups planned: 20
+Copies considered for later removal: 22
+Playlist migrations needed: 2
+Metadata preservation items: 12
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 20
+- Rejected groups: 0
+- Unresolved groups: 54
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 114 track warnings/location errors
+- decision report leaves 54 duplicate groups unresolved
+
+[high-1] high
+Master: Blue - (bird shake remix) [A733047E5B2BBA71]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Blue - (bird shake remix) [C191864B74500EF5]
+- Blue - (bird shake remix) [06581A710A792A07]
+Required editable playlist memberships before any future removal:
+- add master A733047E5B2BBA71 to Techno Alternative Progressive Music before removing copy 06581A710A792A07
+Metadata preservation:
+- played_count: copy has higher play count (19 from C191864B74500EF5)
+- skipped_count: copy has higher skip count (2 from C191864B74500EF5)
+- played_count: copy has higher play count (24 from 06581A710A792A07)
+- skipped_count: copy has higher skip count (2 from 06581A710A792A07)
+- rating: copy has higher rating (100 from 06581A710A792A07)
+
+[high-3] high
+Master: Brena (Live) [FFD4EB7E901E4FDB]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Brena (Live) [8D6758F1B1BEDF97]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-4] high
+Master: Brena [52AC37D888E53C39]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Breña [26D5271BCC9B431E]
+Required editable playlist memberships before any future removal:
+- add master 52AC37D888E53C39 to Maynard Projects before removing copy 26D5271BCC9B431E
+Metadata preservation:
+- none
+
+[high-5] high
+Master: Brena (LIVE) [14EBB86DA3C38286]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Brena (LIVE) [832A56B5A8FD1BE3]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 832A56B5A8FD1BE3)
+
+[high-6] high
+Master: Breсa (Live) [0C59129CCD9771D0]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Breсa (Live) [EC8726A4FCDF1D3E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-7] high
+Master: Counting Bodies Like Sheep to [F3502769218C1777]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Counting Bodies Like Sheep to [5C2A1D481E9D3D52]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-8] high
+Master: Fiddle and the Drum (LIVE) [5FEFEAF0440BE6EF]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Fiddle and the Drum (LIVE) [C826C295C3DB559E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-9] high
+Master: Fiddle And The Drum (Live) [C6FDDA6130101178]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Fiddle And The Drum (Live) [F1EE3114C4DEE19A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from F1EE3114C4DEE19A)
+
+[high-10] high
+Master: Hollow - (the bunk remix) [3421FE732C257567]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Hollow - (the bunk remix) [1C44C1CBF4E97739]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-11] high
+Master: Hollow - (constantly consuming remix) [73B502739F1CEA9C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Hollow - (constantly consuming remix) [81C9F232B7B9218C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-12] high
+Master: Imagine [8D7C2ADBEDE9CF15]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Imagine [F79DFB31C9A682F1]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- skipped_count: copy has higher skip count (1 from F79DFB31C9A682F1)
+
+[high-13] high
+Master: Imagine [3FDDB3FDDC8C697A]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Imagine [49AD34E0BC3D130C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-14] high
+Master: Imagine [2FAECBDEAD05A200]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Imagine [CB3E9399411D7101]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from CB3E9399411D7101)
+
+[high-15] high
+Master: Imagine [13A62F9197F1FD3C]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Imagine [5E5FD1BDE7DCA3E9]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from 5E5FD1BDE7DCA3E9)
+
+[high-16] high
+Master: Judith (Live) [368615F6CC16CE35]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Judith (Live) [88FA0BE200E2DB54]
+- Judith (Live In Phoenix) [8D3FCBD34433EF59]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (3 from 88FA0BE200E2DB54)
+- comment: copy has a distinct comment ('by Ps1Gh0sT' from 8D3FCBD34433EF59)
+
+[high-18] high
+Master: Judith (Renholder Mix) [D94B859EE41CA93B]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Judith (Renholder Mix) [692743EEFF9EC11D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-19] high
+Master: Judith (Renholder Mix) [D0058E9DA8E4B7F1]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Judith (Renholder Mix) [8966FE2FB5B37769]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-20] high
+Master: Judith (Live) [26BDBF19EAAE7429]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Judith (Live) [4C46DDFD8B243EE6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-21] high
+Master: Judith [9BCF18AE8D8CBD84]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Judith [53880843D30A6F5D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-22] high
+Master: Judith [9F6508BE0F0C67AD]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Judith [A50E49D810C7CFE9]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

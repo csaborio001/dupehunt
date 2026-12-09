@@ -1,0 +1,39 @@
+Dupe Hunt Plan Verification Summary
+===================================
+Generated at: 2026-12-07T01:18:29.991124+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/6fe4090c2ef941088c123f650b5b804f/cleanup_plan_20261207_011829.json
+Cleanup plan generated at: 2026-12-07T01:18:29.989455+00:00
+Status: blocked
+Dry run: yes
+Groups checked: 10
+Issues: 22
+Blockers: 16
+Warnings: 6
+
+Safety:
+- This is a read-only verification report.
+- No Music.app or file changes were made.
+
+Issues:
+- BLOCKER [global]: duplicate removal is not implemented
+- BLOCKER [global]: backup has not been verified
+- WARNING [global]: source scan had 15 track warnings/location errors
+- WARNING [global]: Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+- BLOCKER [high-1]: duplicate removal is not implemented
+- WARNING [high-1]: one or more tracks has scan warnings
+- WARNING [high-1]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-1]: F5A638C8B6483701: copy has no readable local file path
+- BLOCKER [high-1]: F5A638C8B6483701: copy has scan warnings
+- BLOCKER [high-2]: duplicate removal is not implemented
+- BLOCKER [high-3]: duplicate removal is not implemented
+- BLOCKER [high-5]: duplicate removal is not implemented
+- BLOCKER [high-6]: duplicate removal is not implemented
+- BLOCKER [high-7]: duplicate removal is not implemented
+- BLOCKER [high-9]: duplicate removal is not implemented
+- BLOCKER [high-10]: duplicate removal is not implemented
+- BLOCKER [high-12]: duplicate removal is not implemented
+- BLOCKER [cross-album-high-11]: duplicate removal is not implemented
+- WARNING [cross-album-high-11]: one or more tracks has scan warnings
+- WARNING [cross-album-high-11]: tracks are from different albums
+- BLOCKER [cross-album-high-11]: 5DA981F9D0BD08A7: copy has no readable local file path
+- BLOCKER [cross-album-high-11]: 5DA981F9D0BD08A7: copy has scan warnings

@@ -1,0 +1,916 @@
+{
+  "generated_at": "2026-12-08T07:48:37.007013+00:00",
+  "source_duplicate_report": "/Users/csaborio/code/dupe-hunt/reports/gui/b299f3025f2b4180a51dadf94fb7bb54/duplicate_candidates_20261208_074836.json",
+  "duplicate_report_generated_at": "2026-12-08T07:48:36.983439+00:00",
+  "dry_run": true,
+  "decisions": [
+    {
+      "group_id": "cross-album-high-1",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-101",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-102",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-103",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-107",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-11",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-110",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-113",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-115",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-117",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-119",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-12",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-120",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-121",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-124",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-125",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-129",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-133",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-134",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-135",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-136",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-137",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-138",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-139",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-14",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-140",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-144",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-145",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-146",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-147",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-148",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-149",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-150",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-151",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-152",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-154",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-156",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-16",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-160",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-166",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-167",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-168",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-169",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-17",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-170",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-171",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-172",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-173",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-174",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-175",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-176",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-178",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-179",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-180",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-183",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-184",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-187",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-189",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-19",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-192",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-193",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-197",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-198",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-199",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-2",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-204",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-207",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-208",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-21",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-210",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-211",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-217",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-219",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-22",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-220",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-221",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-222",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-223",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-224",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-226",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-227",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-228",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-229",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-231",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-233",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-234",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-237",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-238",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-240",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-241",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-243",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-244",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-246",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-247",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-248",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-25",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-250",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-252",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-256",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-257",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-258",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-259",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-26",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-262",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-263",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-264",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-265",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-266",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-269",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-275",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-278",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-279",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-280",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-281",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-282",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-286",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-288",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-291",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-292",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-293",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-294",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-298",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-3",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-30",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-301",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-302",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-303",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-305",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-309",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-310",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-311",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-312",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-313",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-315",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-317",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-35",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-36",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-39",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-4",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-40",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-43",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-44",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-47",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-50",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-53",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-58",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-59",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-6",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-60",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-63",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-64",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-65",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-67",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-68",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-69",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-70",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-72",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-74",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-76",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-77",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-79",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-8",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-81",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-83",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-84",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-85",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-86",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-9",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-91",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-92",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-93",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-94",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-95",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "cross-album-high-98",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-116",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-13",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-15",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-158",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-274",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-55",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-75",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    }
+  ],
+  "unresolved_group_ids": [],
+  "invalid_group_ids": [],
+  "warnings": []
+}

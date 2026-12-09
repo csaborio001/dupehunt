@@ -1,0 +1,131 @@
+Dupe Hunt Plan Verification Summary
+===================================
+Generated at: 2026-12-07T22:41:27.684476+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/0b8698868b6744e38e648464cc7b044f/cleanup_plan_20261207_224127.json
+Cleanup plan generated at: 2026-12-07T22:41:27.671872+00:00
+Status: blocked
+Dry run: yes
+Groups checked: 79
+Issues: 114
+Blockers: 101
+Warnings: 13
+
+Safety:
+- This is a read-only verification report.
+- No Music.app or file changes were made.
+
+Issues:
+- BLOCKER [global]: duplicate removal is not implemented
+- BLOCKER [global]: backup has not been verified
+- WARNING [global]: source scan had 16 track warnings/location errors
+- WARNING [global]: Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+- BLOCKER [high-1]: duplicate removal is not implemented
+- BLOCKER [high-3]: duplicate removal is not implemented
+- BLOCKER [high-6]: duplicate removal is not implemented
+- BLOCKER [high-8]: duplicate removal is not implemented
+- BLOCKER [high-10]: duplicate removal is not implemented
+- BLOCKER [high-12]: duplicate removal is not implemented
+- BLOCKER [high-14]: duplicate removal is not implemented
+- BLOCKER [high-16]: duplicate removal is not implemented
+- BLOCKER [high-18]: duplicate removal is not implemented
+- BLOCKER [high-20]: duplicate removal is not implemented
+- BLOCKER [high-22]: duplicate removal is not implemented
+- BLOCKER [high-26]: duplicate removal is not implemented
+- BLOCKER [high-28]: duplicate removal is not implemented
+- BLOCKER [high-30]: duplicate removal is not implemented
+- BLOCKER [high-33]: duplicate removal is not implemented
+- BLOCKER [high-35]: duplicate removal is not implemented
+- BLOCKER [high-37]: duplicate removal is not implemented
+- WARNING [high-37]: one or more tracks has scan warnings
+- BLOCKER [high-37]: 17AFA65C5D81B1D7: copy has no readable local file path
+- BLOCKER [high-37]: 17AFA65C5D81B1D7: copy has scan warnings
+- BLOCKER [high-40]: duplicate removal is not implemented
+- WARNING [high-40]: one or more local file tracks has no readable file path
+- WARNING [high-40]: one or more tracks has scan warnings
+- WARNING [high-40]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-40]: D70CAF41ED6BD196: copy has no readable local file path
+- BLOCKER [high-40]: D70CAF41ED6BD196: copy has scan warnings
+- BLOCKER [high-40]: C95B7AD72C6279F5: copy has no readable local file path
+- BLOCKER [high-40]: C95B7AD72C6279F5: copy has scan warnings
+- BLOCKER [high-46]: duplicate removal is not implemented
+- WARNING [high-46]: one or more tracks has scan warnings
+- BLOCKER [high-46]: C07D526835295AB8: copy has no readable local file path
+- BLOCKER [high-46]: C07D526835295AB8: copy has scan warnings
+- BLOCKER [high-52]: duplicate removal is not implemented
+- WARNING [high-52]: one or more tracks has scan warnings
+- BLOCKER [high-52]: 086039B51ED06868: copy has no readable local file path
+- BLOCKER [high-52]: 086039B51ED06868: copy has scan warnings
+- BLOCKER [high-56]: duplicate removal is not implemented
+- BLOCKER [high-58]: duplicate removal is not implemented
+- BLOCKER [high-60]: duplicate removal is not implemented
+- BLOCKER [high-63]: duplicate removal is not implemented
+- BLOCKER [high-65]: duplicate removal is not implemented
+- WARNING [high-65]: one or more tracks has scan warnings
+- BLOCKER [high-65]: D14296CCB5322EB8: copy has no readable local file path
+- BLOCKER [high-65]: D14296CCB5322EB8: copy has scan warnings
+- BLOCKER [high-69]: duplicate removal is not implemented
+- WARNING [high-69]: one or more tracks has scan warnings
+- BLOCKER [high-69]: CB195B9A7E0CF584: copy has no readable local file path
+- BLOCKER [high-69]: CB195B9A7E0CF584: copy has scan warnings
+- BLOCKER [high-72]: duplicate removal is not implemented
+- BLOCKER [high-75]: duplicate removal is not implemented
+- BLOCKER [high-77]: duplicate removal is not implemented
+- BLOCKER [high-79]: duplicate removal is not implemented
+- BLOCKER [high-81]: duplicate removal is not implemented
+- BLOCKER [high-83]: duplicate removal is not implemented
+- BLOCKER [high-84]: duplicate removal is not implemented
+- BLOCKER [high-86]: duplicate removal is not implemented
+- BLOCKER [high-88]: duplicate removal is not implemented
+- BLOCKER [high-90]: duplicate removal is not implemented
+- BLOCKER [high-94]: duplicate removal is not implemented
+- WARNING [high-94]: one or more tracks has scan warnings
+- BLOCKER [high-94]: 14C4657BFA989D82: copy has no readable local file path
+- BLOCKER [high-94]: 14C4657BFA989D82: copy has scan warnings
+- BLOCKER [high-96]: duplicate removal is not implemented
+- BLOCKER [high-98]: duplicate removal is not implemented
+- BLOCKER [high-99]: duplicate removal is not implemented
+- BLOCKER [high-103]: duplicate removal is not implemented
+- BLOCKER [high-107]: duplicate removal is not implemented
+- BLOCKER [high-109]: duplicate removal is not implemented
+- BLOCKER [high-112]: duplicate removal is not implemented
+- BLOCKER [high-114]: duplicate removal is not implemented
+- BLOCKER [high-116]: duplicate removal is not implemented
+- BLOCKER [high-118]: duplicate removal is not implemented
+- BLOCKER [high-120]: duplicate removal is not implemented
+- BLOCKER [high-122]: duplicate removal is not implemented
+- BLOCKER [high-126]: duplicate removal is not implemented
+- BLOCKER [high-130]: duplicate removal is not implemented
+- BLOCKER [high-134]: duplicate removal is not implemented
+- BLOCKER [high-138]: duplicate removal is not implemented
+- BLOCKER [high-142]: duplicate removal is not implemented
+- BLOCKER [high-146]: duplicate removal is not implemented
+- BLOCKER [high-150]: duplicate removal is not implemented
+- BLOCKER [high-154]: duplicate removal is not implemented
+- BLOCKER [high-158]: duplicate removal is not implemented
+- BLOCKER [high-162]: duplicate removal is not implemented
+- BLOCKER [high-165]: duplicate removal is not implemented
+- BLOCKER [high-169]: duplicate removal is not implemented
+- BLOCKER [high-173]: duplicate removal is not implemented
+- BLOCKER [high-177]: duplicate removal is not implemented
+- BLOCKER [high-181]: duplicate removal is not implemented
+- BLOCKER [high-183]: duplicate removal is not implemented
+- BLOCKER [high-187]: duplicate removal is not implemented
+- BLOCKER [high-191]: duplicate removal is not implemented
+- BLOCKER [high-196]: duplicate removal is not implemented
+- WARNING [high-196]: one or more tracks has scan warnings
+- BLOCKER [high-196]: 60E250812F6D4909: copy has no readable local file path
+- BLOCKER [high-196]: 60E250812F6D4909: copy has scan warnings
+- BLOCKER [high-199]: duplicate removal is not implemented
+- BLOCKER [high-201]: duplicate removal is not implemented
+- BLOCKER [high-204]: duplicate removal is not implemented
+- BLOCKER [high-206]: duplicate removal is not implemented
+- BLOCKER [high-210]: duplicate removal is not implemented
+- BLOCKER [high-213]: duplicate removal is not implemented
+- BLOCKER [high-217]: duplicate removal is not implemented
+- BLOCKER [high-218]: duplicate removal is not implemented
+- BLOCKER [high-220]: duplicate removal is not implemented
+- BLOCKER [high-224]: duplicate removal is not implemented
+- BLOCKER [high-226]: duplicate removal is not implemented
+- WARNING [high-226]: one or more tracks has scan warnings
+- BLOCKER [high-226]: 81E35FA925913EAD: copy has no readable local file path
+- BLOCKER [high-226]: 81E35FA925913EAD: copy has scan warnings

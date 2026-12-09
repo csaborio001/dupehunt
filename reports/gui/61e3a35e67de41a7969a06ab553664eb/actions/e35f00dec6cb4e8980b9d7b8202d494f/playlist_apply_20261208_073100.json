@@ -1,0 +1,448 @@
+{
+  "generated_at": "2026-12-08T07:31:00.217285+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/61e3a35e67de41a7969a06ab553664eb/cleanup_plan_20261208_072246.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "high-43",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "FFE98DDCCFA22ADA",
+      "source_copy_persistent_id": "D68E099BDB676E26",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-84",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "C28139B9871840B0",
+      "source_copy_persistent_id": "25C949322AC21C3E",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-94",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "4D364F458D6927A8",
+      "source_copy_persistent_id": "EA08A6638324F2BF",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-213",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "9B01CF716B4F6D59",
+      "source_copy_persistent_id": "DFB57224B804464F",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-226",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "0F116BC7F08A8082",
+      "source_copy_persistent_id": "D46C7CA2E86A4ADA",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-226",
+      "playlist_name": "Jeanny",
+      "playlist_id": null,
+      "playlist_persistent_id": "F676AE8D0B272623",
+      "master_track_persistent_id": "0F116BC7F08A8082",
+      "source_copy_persistent_id": "D46C7CA2E86A4ADA",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-227",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "E029C995129489A6",
+      "source_copy_persistent_id": "C87687C37B858D52",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-229",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "394728C9F386388A",
+      "source_copy_persistent_id": "9DB523E425FA534E",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-283",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "CC4AC7C78EA520BE",
+      "source_copy_persistent_id": "9A38E85C2E05D93C",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-284",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "2F5FCA1DEDB3B526",
+      "source_copy_persistent_id": "C7AD2EF5A59ECFF6",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-337",
+      "playlist_name": "Came Back Haunted",
+      "playlist_id": null,
+      "playlist_persistent_id": "82D24595FF35457A",
+      "master_track_persistent_id": "928BB5B9BD2821E0",
+      "source_copy_persistent_id": "2E89AAD6EB4CCD65",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-338",
+      "playlist_name": "Blow Shit Up",
+      "playlist_id": null,
+      "playlist_persistent_id": "830CC0902BBC2388",
+      "master_track_persistent_id": "39CE3FD6F443F656",
+      "source_copy_persistent_id": "195E496980A16EC3",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-23",
+      "playlist_name": "French Songs",
+      "playlist_id": null,
+      "playlist_persistent_id": "E8A17DDB85511E4C",
+      "master_track_persistent_id": "6A84F350A4D6BDEA",
+      "source_copy_persistent_id": "5D862E7DEC873748",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-28",
+      "playlist_name": "Gringa Party",
+      "playlist_id": null,
+      "playlist_persistent_id": "30F2C511220D3102",
+      "master_track_persistent_id": "51D66EF1F5D54252",
+      "source_copy_persistent_id": "061360DC4E83FDFB",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-47",
+      "playlist_name": "70s",
+      "playlist_id": null,
+      "playlist_persistent_id": "C5E7DC5023415662",
+      "master_track_persistent_id": "79157F9AE44514FF",
+      "source_copy_persistent_id": "92F6192E6B6F0B35",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-49",
+      "playlist_name": "Covers from 70s",
+      "playlist_id": null,
+      "playlist_persistent_id": "841C872D424741D2",
+      "master_track_persistent_id": "9FD4B23313363142",
+      "source_copy_persistent_id": "AFF3C87EA2D16A3A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-49",
+      "playlist_name": "Sunday Morning",
+      "playlist_id": null,
+      "playlist_persistent_id": "BC979BA012A92B4D",
+      "master_track_persistent_id": "9FD4B23313363142",
+      "source_copy_persistent_id": "3797CABD7CD91BD9",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-54",
+      "playlist_name": "French Songs",
+      "playlist_id": null,
+      "playlist_persistent_id": "E8A17DDB85511E4C",
+      "master_track_persistent_id": "7D8120EADA3AF7A7",
+      "source_copy_persistent_id": "B38C3F3FCE2E0772",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-56",
+      "playlist_name": "90s Alternative",
+      "playlist_id": null,
+      "playlist_persistent_id": "2169F8B023FBC1E2",
+      "master_track_persistent_id": "9F9199A2D6FD884C",
+      "source_copy_persistent_id": "901932EE28E9B392",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-65",
+      "playlist_name": "AD01*",
+      "playlist_id": null,
+      "playlist_persistent_id": "3693AB8AF594545D",
+      "master_track_persistent_id": "5CEB3F34C85265E5",
+      "source_copy_persistent_id": "EEF028529130BFBA",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-73",
+      "playlist_name": "Disco",
+      "playlist_id": null,
+      "playlist_persistent_id": "210325F829E86F99",
+      "master_track_persistent_id": "D6D7EFB031FA0C43",
+      "source_copy_persistent_id": "DC1983F8B3B54533",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-78",
+      "playlist_name": "Female 80s",
+      "playlist_id": null,
+      "playlist_persistent_id": "B33BF16DF66575D9",
+      "master_track_persistent_id": "7A1AD88472930B49",
+      "source_copy_persistent_id": "ED64CA8A53CFE10C",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-86",
+      "playlist_name": "90s Alternative",
+      "playlist_id": null,
+      "playlist_persistent_id": "2169F8B023FBC1E2",
+      "master_track_persistent_id": "71F71273A70A772F",
+      "source_copy_persistent_id": "FA83C7CB7F7A9127",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-86",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "71F71273A70A772F",
+      "source_copy_persistent_id": "FA83C7CB7F7A9127",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-87",
+      "playlist_name": "College Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "08B090C3E3CC7ABC",
+      "master_track_persistent_id": "636CAE84F2269900",
+      "source_copy_persistent_id": "13D4360C63B9B1B4",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-87",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "636CAE84F2269900",
+      "source_copy_persistent_id": "967928F75CE1BF46",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-92",
+      "playlist_name": "CheesePop",
+      "playlist_id": null,
+      "playlist_persistent_id": "8AB68597A852F5D6",
+      "master_track_persistent_id": "4E9A137CCBBEFB2D",
+      "source_copy_persistent_id": "E1400D8F3EA187A3",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-98",
+      "playlist_name": "Naco Rock",
+      "playlist_id": null,
+      "playlist_persistent_id": "60E00887C89F0576",
+      "master_track_persistent_id": "8CDDA8C4548112DF",
+      "source_copy_persistent_id": "80B679E9BB5CA108",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-104",
+      "playlist_name": "Old Linner",
+      "playlist_id": null,
+      "playlist_persistent_id": "9B368F50ADA61866",
+      "master_track_persistent_id": "8327D0893E7D1890",
+      "source_copy_persistent_id": "6DBE3E77BE0339C7",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-104",
+      "playlist_name": "Dinner",
+      "playlist_id": null,
+      "playlist_persistent_id": "BB7DC242D8DECB25",
+      "master_track_persistent_id": "8327D0893E7D1890",
+      "source_copy_persistent_id": "6DBE3E77BE0339C7",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-132",
+      "playlist_name": "French Songs",
+      "playlist_id": null,
+      "playlist_persistent_id": "E8A17DDB85511E4C",
+      "master_track_persistent_id": "0B118AB89832ED70",
+      "source_copy_persistent_id": "FCA5E2749F8C3D55",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-141",
+      "playlist_name": "latinopte",
+      "playlist_id": null,
+      "playlist_persistent_id": "7E8255DC7165F5B9",
+      "master_track_persistent_id": "BF7B67B6F7E9FD78",
+      "source_copy_persistent_id": "C6797E0FBC93018D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-148",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "37C3CF781D3A16DD",
+      "source_copy_persistent_id": "68B3C3A0DED41DA7",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-151",
+      "playlist_name": "French Songs",
+      "playlist_id": null,
+      "playlist_persistent_id": "E8A17DDB85511E4C",
+      "master_track_persistent_id": "ADA708F77D6E8F6E",
+      "source_copy_persistent_id": "0B114C350F6A1079",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-164",
+      "playlist_name": "Spotify Daily Mix",
+      "playlist_id": null,
+      "playlist_persistent_id": "3E8B41CC3571A2CF",
+      "master_track_persistent_id": "CF7CCB29C6A394EE",
+      "source_copy_persistent_id": "8782B79737A35D68",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-201",
+      "playlist_name": "TecnoPop",
+      "playlist_id": null,
+      "playlist_persistent_id": "88FBF1D92A4CE27C",
+      "master_track_persistent_id": "65263E691ED59A9B",
+      "source_copy_persistent_id": "7EC27D7E11E14A50",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-208",
+      "playlist_name": "Blow Shit Up",
+      "playlist_id": null,
+      "playlist_persistent_id": "830CC0902BBC2388",
+      "master_track_persistent_id": "C65B458A754ED006",
+      "source_copy_persistent_id": "9CE9152319D7D6AC",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-233",
+      "playlist_name": "Everyone",
+      "playlist_id": null,
+      "playlist_persistent_id": "11AB197D95CBFB9F",
+      "master_track_persistent_id": "005A3AF380CAFBA5",
+      "source_copy_persistent_id": "772466140C3B8C07",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-245",
+      "playlist_name": "Familia",
+      "playlist_id": null,
+      "playlist_persistent_id": "4F373B2F3A934E03",
+      "master_track_persistent_id": "FAD32E3F1F9AB18D",
+      "source_copy_persistent_id": "912E20CE24060447",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-263",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "408F5CB95B3FD5A5",
+      "source_copy_persistent_id": "98AE332C061CC2C0",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-271",
+      "playlist_name": "Familia",
+      "playlist_id": null,
+      "playlist_persistent_id": "4F373B2F3A934E03",
+      "master_track_persistent_id": "B2973D116B239F5B",
+      "source_copy_persistent_id": "4663F37EEDC20BB6",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-276",
+      "playlist_name": "Familia",
+      "playlist_id": null,
+      "playlist_persistent_id": "4F373B2F3A934E03",
+      "master_track_persistent_id": "78D2446EE41F3388",
+      "source_copy_persistent_id": "8875161D85D06C09",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-313",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "85190F461508A6B4",
+      "source_copy_persistent_id": "F079A12F50208CC1",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-332",
+      "playlist_name": "French Songs",
+      "playlist_id": null,
+      "playlist_persistent_id": "E8A17DDB85511E4C",
+      "master_track_persistent_id": "676F3B1699654EFB",
+      "source_copy_persistent_id": "FAEB7D135A4F611B",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

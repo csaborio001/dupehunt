@@ -1,0 +1,40 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-02T12:42:14.758265+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/138acef0cf35445185cd66456add6a87/duplicate_candidates_20261202_124214.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/138acef0cf35445185cd66456add6a87/duplicate_decisions_20261202_124214.json
+Dry run: yes
+Duplicate groups planned: 1
+Copies considered for later removal: 1
+Playlist migrations needed: 0
+Metadata preservation items: 0
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 1
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 9 track warnings/location errors
+
+[high-6] high
+Master: Mirala, Miralo [DD21C98066A96AD0]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Mirala, Miralo [93FBBE86AC53C5C7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

@@ -1,0 +1,25 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T06:07:44.497654+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/3c50d82482f44bbf80fcca38505be563/cleanup_plan_20261207_060717.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 6
+Applied: 6
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Avril 14th [33ADCAEC142E151A] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Bbydhyonchord [5391342FEF1A81EB] from group high-2 -> DupeHunt Review (track added to review playlist)
+- applied: Flim [8281DF7251764B6D] from group high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Iz - Us [6E8F00215AB855B0] from group high-4 -> DupeHunt Review (track added to review playlist)
+- applied: Pulsewidth [535D39A9398DE442] from group high-5 -> DupeHunt Review (track added to review playlist)
+- applied: Xtal [5481A7CFC6AC2D7F] from group high-6 -> DupeHunt Review (track added to review playlist)

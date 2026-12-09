@@ -1,0 +1,24 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-12-07T06:29:19.389390+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/0217fe22ce13400d9b467121044ef657/cleanup_plan_20261207_062730.json
+Dry run: no
+Actions: 8
+Applied: 8
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Music.app playlist additions were attempted because --apply was used.
+
+Actions:
+- applied: add master 118704D0F774FADC to Techno Alternative Progressive Music for group high-10 before removing copy 6912A2A53F1593E6 (track added to playlist; membership verified)
+- applied: add master AA83AA565A256D12 to Familia for group high-13 before removing copy 09CC121E891D575C (track added to playlist; membership verified)
+- applied: add master AFBF9A9F6D502E1C to Familia for group high-31 before removing copy 04154870ABB38041 (track added to playlist; membership verified)
+- applied: add master 3536FFDF6FCB5D5F to Enigmatic Encounter for group high-45 before removing copy 5C98AB5B27FADEC8 (track added to playlist; membership verified)
+- applied: add master D1AF46BE0A3737AD to 90s Dance for group high-99 before removing copy 5C1AA404174795F6 (track added to playlist; membership verified)
+- applied: add master 7B3A99F874089E99 to Techno Alternative Progressive Music for group high-140 before removing copy DB38558A3BB5A0AF (track added to playlist; membership verified)
+- applied: add master 0C25B6F4CBFDE141 to Techno Alternative Progressive Music for group high-150 before removing copy E0CB52AD98CA04DB (track added to playlist; membership verified)
+- applied: add master E21FCD5F3C87625D to AD05* for group high-179 before removing copy 2F9A78F887E5E628 (track added to playlist; membership verified)

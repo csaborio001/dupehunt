@@ -1,0 +1,21 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-10-26T22:05:51.994590+00:00
+Source cleanup plan: /Users/csaborio/Library/CloudStorage/OneDrive-Personal/ScorpioTek/DupeHunt/reports/gui/9dd54332b6d74627964b38f1da2b1e97/cleanup_plan_20261026_220551.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: yes
+Actions: 2
+Applied: 0
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- No Music.app changes were made because --apply was not used.
+
+Actions:
+- dry_run: Baby, I Love You [0E9FCDD8DA3BB5F6] from group high-1 -> DupeHunt Review (would add duplicate copy to review playlist)
+- dry_run: I Wanna Be Sedated [3316192D3F0ECD8A] from group cross-album-high-2 -> DupeHunt Review (would add duplicate copy to review playlist)

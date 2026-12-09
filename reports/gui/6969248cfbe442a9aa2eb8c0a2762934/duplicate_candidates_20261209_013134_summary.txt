@@ -1,0 +1,241 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-09T01:31:34.761279+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/6969248cfbe442a9aa2eb8c0a2762934/music_scan_20261209_013131.json
+Scan generated at: 2026-12-09T01:31:31.000326+00:00
+Artist filter: none
+Playlist filter: Mellow Drama
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 11
+Tracks in duplicate groups: 23
+Extra copies beyond one per group: 12
+Timing: matching_and_master_selection: 0.007s
+Timing: candidate_memberships: 3.707s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 1 top-level warnings
+- source scan had 269 track warnings/location errors
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'bound together', 'artist': 'kate york', 'album': 'bound together feat vanyo  single', 'albums': ['Bound Together (feat. VANYO) - Single'], 'duration_seconds': '213'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Bound Together (feat. VANYO)
+  persistent ID: 27422DF016E3CD0A
+  album: Bound Together (feat. VANYO) - Single
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: 2022_03, All Mixed Tapes Static, Mellow Drama, Mellow Morning
+  location: <missing>
+- copy: Bound Together (feat. VANYO)
+  persistent ID: 521F99C6F5C7ABE8
+  album: Bound Together (feat. VANYO) - Single
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Bound Together (feat. VANYO)
+  persistent ID: 5A99C373B1E6500D
+  album: Bound Together (feat. VANYO) - Single
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-3] HIGH - same name, artist, album, and duration
+Key: {'name': 'corduroy', 'artist': 'jaymay', 'album': 'sea green sea blue ep', 'albums': ['Sea Green, Sea Blue EP'], 'duration_seconds': '207-210'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Corduroy
+  persistent ID: 3EB518FD1A38E32E
+  album: Sea Green, Sea Blue EP
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67567; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Corduroy
+  persistent ID: 4A8E3C07D249E7EE
+  album: Sea Green, Sea Blue EP
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56925; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Mellow Drama
+  location: <missing>
+
+[high-5] HIGH - same name, artist, album, and duration
+Key: {'name': 'everythingll be alright', 'artist': 'joshua radin', 'album': 'we were here', 'albums': ['We Were Here'], 'duration_seconds': '160-164'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Everything'll Be Alright
+  persistent ID: 0EBCF80235950D1D
+  album: We Were Here
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67565; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Everything'll Be Alright
+  persistent ID: 335EE3BF61351761
+  album: We Were Here
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56923; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Mellow Drama
+  location: <missing>
+
+[high-6] HIGH - same name, artist, album, and duration
+Key: {'name': 'get caught', 'artist': 'jon mckiel', 'album': 'the nature of things', 'albums': ['The Nature Of Things'], 'duration_seconds': '254'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Get Caught
+  persistent ID: 07D0392E8311852E
+  album: The Nature Of Things
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67568; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Get Caught
+  persistent ID: 24F951649D16C32A
+  album: The Nature Of Things
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56926; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Mellow Drama
+  location: <missing>
+
+[high-9] HIGH - same name, artist, album, and duration
+Key: {'name': 'lady folly', 'artist': 'ilya', 'album': 'poise is a greater architect', 'albums': ['Poise Is A Greater Architect'], 'duration_seconds': '361'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Lady Folly
+  persistent ID: 123E784A10D8B1B6
+  album: Poise Is A Greater Architect
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67572; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Lady Folly
+  persistent ID: 0A21336B15DBD7D8
+  album: Poise Is A Greater Architect
+  kind: MPEG audio file; bit rate: 160; sample rate: <missing>
+  quality score: 56607; reasons: MP3/MPEG lossy format, 160 kbps, missing file path
+  editable playlists: Mellow Drama
+  location: <missing>
+
+[high-10] HIGH - same name, artist, album, and duration
+Key: {'name': 'lets dance', 'artist': 'm ward', 'album': 'transfiguration of vincent', 'albums': ['Transfiguration of Vincent'], 'duration_seconds': '300'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Let’s Dance
+  persistent ID: 0847A3F1CF825401
+  album: Transfiguration of Vincent
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67570; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Let’s Dance
+  persistent ID: 3EC6E42AF91C2136
+  album: Transfiguration of Vincent
+  kind: MPEG audio file; bit rate: 172; sample rate: <missing>
+  quality score: 56826; reasons: MP3/MPEG lossy format, 172 kbps, missing file path, rating 100
+  editable playlists: Mellow Drama
+  location: <missing>
+
+[high-11] HIGH - same name, artist, album, and duration
+Key: {'name': 'motherland', 'artist': 'natalie merchant', 'album': 'retrospective 19952005 limited edition disc 1 of 2', 'albums': ['Retrospective 1995-2005 [Limited Edition, Disc 1 of 2]'], 'duration_seconds': '282-286'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Motherland
+  persistent ID: 000243E9DBF1FC89
+  album: Retrospective 1995-2005 [Limited Edition, Disc 1 of 2]
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67569; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Motherland
+  persistent ID: 37F51A23133C1BAE
+  album: Retrospective 1995-2005 [Limited Edition, Disc 1 of 2]
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56926; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Mellow Drama
+  location: <missing>
+
+[high-12] HIGH - same name, artist, album, and duration
+Key: {'name': 'on your wings', 'artist': 'iron  wine', 'album': 'our endless numbered days', 'albums': ['Our Endless Numbered Days'], 'duration_seconds': '233'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: On Your Wings
+  persistent ID: 3BEDC3FA65D893BA
+  album: Our Endless Numbered Days
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67568; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: On Your Wings
+  persistent ID: 2C2AEE094D563B7C
+  album: Our Endless Numbered Days
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56925; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Mellow Drama
+  location: <missing>
+
+[high-13] HIGH - same name, artist, album, and duration
+Key: {'name': 'rest easy', 'artist': 'natalie walker', 'album': 'urban angel', 'albums': ['Urban Angel'], 'duration_seconds': '180'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Rest Easy
+  persistent ID: 1419FCF6C420440A
+  album: Urban Angel
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67566; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Rest Easy
+  persistent ID: 5A959F63B3FC56D7
+  album: Urban Angel
+  kind: MPEG audio file; bit rate: 223; sample rate: <missing>
+  quality score: 57235; reasons: MP3/MPEG lossy format, 223 kbps, missing file path
+  editable playlists: Mellow Drama
+  location: <missing>
+
+[high-14] HIGH - same name, artist, album, and duration
+Key: {'name': 'take everything', 'artist': 'mazzy star', 'album': 'among my swan', 'albums': ['Among My Swan'], 'duration_seconds': '294'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Take Everything
+  persistent ID: 4C1D158C916D08C4
+  album: Among My Swan
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67570; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Take Everything
+  persistent ID: 3467BF593B90A965
+  album: Among My Swan
+  kind: MPEG audio file; bit rate: 160; sample rate: <missing>
+  quality score: 56605; reasons: MP3/MPEG lossy format, 160 kbps, missing file path
+  editable playlists: Mellow Drama, Wow
+  location: <missing>
+
+[high-15] HIGH - same name, artist, album, and duration
+Key: {'name': 'the cure for pain', 'artist': 'jon foreman', 'album': 'fall and winter', 'albums': ['Fall And Winter'], 'duration_seconds': '285'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: The Cure For Pain
+  persistent ID: 4A331D4C5AC50A9F
+  album: Fall And Winter
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67569; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: The Cure For Pain
+  persistent ID: 45A5648E8E2DF5D5
+  album: Fall And Winter
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56926; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Mellow Drama
+  location: <missing>

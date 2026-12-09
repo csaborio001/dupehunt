@@ -1,0 +1,238 @@
+{
+  "generated_at": "2026-12-07T05:39:05.563379+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/c80e9133ab264bafa85571d5d3399d5d/cleanup_plan_20261207_053905.json",
+  "cleanup_plan_generated_at": "2026-12-07T05:39:05.561398+00:00",
+  "status": "blocked",
+  "dry_run": true,
+  "group_count": 23,
+  "issue_count": 45,
+  "blocker_count": 29,
+  "warning_count": 16,
+  "issues": [
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "backup has not been verified"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "source scan had 3 track warnings/location errors"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data."
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-3",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-5",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-6",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-7",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-11",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-13",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-17",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-18",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-20",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-20",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-20",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-20",
+      "message": "627A6097C55167F1: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-20",
+      "message": "627A6097C55167F1: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-23",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-23",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-23",
+      "message": "6E19C1132D402FDE: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-23",
+      "message": "6E19C1132D402FDE: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-24",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-25",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-1",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-1",
+      "message": "tracks are from different albums"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-4",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-4",
+      "message": "tracks are from different albums"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-8",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-8",
+      "message": "tracks are from different albums"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-9",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-9",
+      "message": "tracks are from different albums"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-10",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-10",
+      "message": "tracks are from different albums"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-12",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-12",
+      "message": "tracks are from different albums"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-14",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-14",
+      "message": "tracks are from different albums"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-15",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-15",
+      "message": "tracks are from different albums"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-19",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-19",
+      "message": "tracks are from different albums"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-22",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-22",
+      "message": "tracks are from different albums"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-26",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-26",
+      "message": "tracks are from different albums"
+    }
+  ]
+}

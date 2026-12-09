@@ -1,0 +1,28 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-03T02:41:25.211420+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/97c16fd9ea2d4eabba4f8c67a30f3d38/cleanup_plan_20261203_023108.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 9
+Applied: 9
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Don't Follow [60A48F9B31D54157] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: nutshell (unplugged version) [A94412F964F54E8B] from group high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Nutshell (Alternate Version) (live) [0CD3796BB2577DD6] from group high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Nutshell (Live) [6252D3ABE7D75DF7] from group high-2 -> DupeHunt Review (track added to review playlist)
+- applied: Over Now [3C25A4DD93023B79] from group high-5 -> DupeHunt Review (track added to review playlist)
+- applied: Over Now (Live) [D9019721A1A64918] from group high-6 -> DupeHunt Review (track added to review playlist)
+- applied: rain when i die [91BB763D3633793B] from group high-7 -> DupeHunt Review (track added to review playlist)
+- applied: rooster [B42D0544A5156685] from group high-8 -> DupeHunt Review (track added to review playlist)
+- applied: Would? (Live) [20C3D0E1EA88D33C] from group high-9 -> DupeHunt Review (track added to review playlist)

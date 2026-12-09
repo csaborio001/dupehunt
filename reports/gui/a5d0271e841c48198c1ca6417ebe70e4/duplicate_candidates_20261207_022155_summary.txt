@@ -1,0 +1,41 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T02:21:55.270482+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/a5d0271e841c48198c1ca6417ebe70e4/music_scan_20261207_022152.json
+Scan generated at: 2026-12-07T02:21:52.210628+00:00
+Artist filter: Alvaro Torres
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 1
+Tracks in duplicate groups: 2
+Extra copies beyond one per group: 1
+Timing: matching_and_master_selection: 0.003s
+Timing: candidate_memberships: 3.052s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 2 track warnings/location errors
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'te dejo libre', 'artist': 'alvaro torres', 'album': 'solo lo mejor vol 2', 'albums': ['Solo Lo Mejor, Vol. 2'], 'duration_seconds': '280'}
+- MASTER: Te Dejo Libre
+  persistent ID: 0B396A04073A20FD
+  album: Solo Lo Mejor, Vol. 2
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alvaro Torres/Solo Lo Mejor, Vol. 2/Te Dejo Libre.mp3
+- copy: Te Dejo Libre
+  persistent ID: D3493F296BE24177
+  album: Solo Lo Mejor, Vol. 2
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alvaro Torres/Solo Lo Mejor, Vol. 2/Te Dejo Libre.mp3

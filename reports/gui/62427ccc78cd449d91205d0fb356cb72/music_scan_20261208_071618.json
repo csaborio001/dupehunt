@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-12-08T07:16:18.631584+00:00",
+  "music_app_version": "1.7.2",
+  "track_count_reported": 55419,
+  "local_track_count_reported": 33704,
+  "playlist_count_reported": 458,
+  "include_non_local": true,
+  "artist_filter": null,
+  "tracks": [],
+  "playlists": [],
+  "playlist_filter": "Enigma",
+  "playlist_seed_persistent_ids": [],
+  "playlist_seed_database_ids": [],
+  "playlist_cache_source": null,
+  "warnings": [
+    {
+      "scope": "playlist_search",
+      "message": "multiple playlists have this name; refusing ambiguous playlist scan",
+      "item_id": "Enigma",
+      "field": null
+    }
+  ],
+  "timings_seconds": {
+    "library_overview": 0.3524353329848964,
+    "track_metadata": 0.24691175000043586,
+    "playlist_metadata": 1.6600824892520905e-07,
+    "membership_attachment": 1.1458003427833319e-05,
+    "scan_total": 0.5993785409955308
+  }
+}

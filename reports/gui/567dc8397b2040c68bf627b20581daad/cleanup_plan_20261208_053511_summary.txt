@@ -1,0 +1,741 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-08T05:35:11.923086+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/567dc8397b2040c68bf627b20581daad/duplicate_candidates_20261208_053511.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/567dc8397b2040c68bf627b20581daad/duplicate_decisions_20261208_053511.json
+Dry run: yes
+Duplicate groups planned: 49
+Copies considered for later removal: 87
+Playlist migrations needed: 48
+Metadata preservation items: 43
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 49
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 29 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-41] high
+Master: Les Nuits (Chillout Mix Version) [4874BB483E0239C2]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Les Nuits (Chillout Mix Version) [B4874ECE489B9DD7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-54] high
+Master: Peaceful Night [F9D69DBE2B7B3854]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Peaceful Night [AB1A07781966343A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-57] high
+Master: Roads Must Roll [68858C875056C673]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Roads Must Roll [220EEC45C8F204C4]
+- Roads Must Roll [2676B902B6128753]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-1] cross-album-high
+Master: After dawn [695DC43146047F45]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- After Dawn [009CA1A5D652C81F]
+- After dawn [C2710E7DB38BEA48]
+Required editable playlist memberships before any future removal:
+- add master 695DC43146047F45 to Find Dupes before removing copy 009CA1A5D652C81F
+Metadata preservation:
+- none
+
+[cross-album-high-3] cross-album-high
+Master: Blue [9342E89814C09CDC]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Blue [34FB339E25E21592]
+- Blue [5192170AE88ACE17]
+- Blue [90A8801E14547262]
+Required editable playlist memberships before any future removal:
+- add master 9342E89814C09CDC to Find Dupes before removing copy 5192170AE88ACE17
+Metadata preservation:
+- none
+
+[cross-album-high-6] cross-album-high
+Master: Blueshift [31AD43AB7CDFB1B4]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Blueshift [BB33F3A86B39D9A0]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from BB33F3A86B39D9A0)
+
+[cross-album-high-7] cross-album-high
+Master: Body Language (Interpretation) [BE0C4BE90BA3AABD]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Body Language (Interpretation) [962FF4A354BA1318]
+Required editable playlist memberships before any future removal:
+- add master BE0C4BE90BA3AABD to Find Dupes before removing copy 962FF4A354BA1318
+Metadata preservation:
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from 962FF4A354BA1318)
+
+[cross-album-high-10] cross-album-high
+Master: Breathe [DE19660FB87AC63D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Breathe [1B00B0CCA195542C]
+- Breathe [EE68EE32C1EC6422]
+Required editable playlist memberships before any future removal:
+- add master DE19660FB87AC63D to Relaxing before removing copy EE68EE32C1EC6422
+Metadata preservation:
+- played_count: copy has higher play count (5 from 1B00B0CCA195542C)
+- skipped_count: copy has higher skip count (1 from 1B00B0CCA195542C)
+- played_count: copy has higher play count (8 from EE68EE32C1EC6422)
+- skipped_count: copy has higher skip count (1 from EE68EE32C1EC6422)
+- rating: copy has higher rating (40 from EE68EE32C1EC6422)
+
+[cross-album-high-12] cross-album-high
+Master: Cleaning Apartment [D9E03582E2746F0E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Cleaning Apartment [CB83046945A6F1B7]
+Required editable playlist memberships before any future removal:
+- add master D9E03582E2746F0E to Find Dupes before removing copy CB83046945A6F1B7
+Metadata preservation:
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from CB83046945A6F1B7)
+
+[cross-album-high-13] cross-album-high
+Master: Clutter [80A2D56ADD4651BB]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Clutter [D5549B548A1954B4]
+Required editable playlist memberships before any future removal:
+- add master 80A2D56ADD4651BB to Find Dupes before removing copy D5549B548A1954B4
+Metadata preservation:
+- none
+
+[cross-album-high-16] cross-album-high
+Master: Division (Ambient Mix) [F83AF5DCD83EE87F]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Division (Ambient Mix) [66D053F9AB7F9EE0]
+Required editable playlist memberships before any future removal:
+- add master F83AF5DCD83EE87F to Find Dupes before removing copy 66D053F9AB7F9EE0
+Metadata preservation:
+- none
+
+[cross-album-high-17] cross-album-high
+Master: Dunk [0D54F522C02D02B1]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Dunk [2D275323FDFBED8D]
+- Dunk [8AC22CC9FD317EAE]
+Required editable playlist memberships before any future removal:
+- add master 0D54F522C02D02B1 to Find Dupes before removing copy 8AC22CC9FD317EAE
+Metadata preservation:
+- comment: copy has a distinct comment ('Master' from 2D275323FDFBED8D)
+
+[cross-album-high-19] cross-album-high
+Master: Enigmatic Encounter [3536FFDF6FCB5D5F]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Enigmatic Encounter (Atb And Enigma) [E8F1B853DB41C130]
+Required editable playlist memberships before any future removal:
+- add master 3536FFDF6FCB5D5F to Find Dupes before removing copy E8F1B853DB41C130
+Metadata preservation:
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from E8F1B853DB41C130)
+
+[cross-album-high-20] cross-album-high
+Master: Everloving [08FDA22EC0BAABA8]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Everloving [6465A31F38EBED6B]
+Required editable playlist memberships before any future removal:
+- add master 08FDA22EC0BAABA8 to AD01* before removing copy 6465A31F38EBED6B
+Metadata preservation:
+- played_count: copy has higher play count (12 from 6465A31F38EBED6B)
+- rating: copy has higher rating (100 from 6465A31F38EBED6B)
+- comment: copy has a distinct comment ('Master' from 6465A31F38EBED6B)
+
+[cross-album-high-21] cross-album-high
+Master: Four Three [507B38B6F8441C75]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Four Three [5B82A0336BE9713B]
+Required editable playlist memberships before any future removal:
+- add master 507B38B6F8441C75 to Find Dupes before removing copy 5B82A0336BE9713B
+Metadata preservation:
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from 5B82A0336BE9713B)
+
+[cross-album-high-22] cross-album-high
+Master: How Many, for How Long (Morphodic Bliss mix) [FB71903AE53FED58]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- How Many, For How Long (Morphodic Bliss Mix) [114641A697F889F1]
+- How Many, For How Long (Morphodic Bliss Mix) [FAFB9E872B51BE7E]
+Required editable playlist memberships before any future removal:
+- add master FB71903AE53FED58 to Find Dupes before removing copy 114641A697F889F1
+Metadata preservation:
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from 114641A697F889F1)
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from FAFB9E872B51BE7E)
+
+[cross-album-high-24] cross-album-high
+Master: I Remember (Instrumental) [6BCCFB5AC04F6F48]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- I Remember (Instrumental) [0F77F876A5D4B222]
+- I Remember (Instrumental) [6DD328A824985996]
+Required editable playlist memberships before any future removal:
+- add master 6BCCFB5AC04F6F48 to Find Dupes before removing copy 0F77F876A5D4B222
+Metadata preservation:
+- none
+
+[cross-album-high-27] cross-album-high
+Master: In The Waiting Line [553F8599F106C620]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- In the Waiting Line [89CFF48113F50CEC]
+- In The Waiting Line [B8EE6F63368F3E5D]
+- In the Waiting Line [582EDD78083141EB]
+Required editable playlist memberships before any future removal:
+- add master 553F8599F106C620 to Old Linner before removing copy 89CFF48113F50CEC
+- add master 553F8599F106C620 to Mellow Drama before removing copy B8EE6F63368F3E5D
+- add master 553F8599F106C620 to Relaxing before removing copy B8EE6F63368F3E5D
+Metadata preservation:
+- played_count: copy has higher play count (9 from 89CFF48113F50CEC)
+- skipped_count: copy has higher skip count (4 from 89CFF48113F50CEC)
+- played_count: copy has higher play count (45 from B8EE6F63368F3E5D)
+- skipped_count: copy has higher skip count (5 from B8EE6F63368F3E5D)
+- comment: copy has a distinct comment ('Master' from B8EE6F63368F3E5D)
+- played_count: copy has higher play count (5 from 582EDD78083141EB)
+- skipped_count: copy has higher skip count (2 from 582EDD78083141EB)
+- comment: copy has a distinct comment ('ÜberStandard - UberNet.orgCompilation' from 582EDD78083141EB)
+
+[cross-album-high-30] cross-album-high
+Master: In This World [DFE8B8253FE71968]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- In This World [C6430994CB845E6F]
+- In This World [E2F06C66A71706AB]
+- In This World [6445B1965E717D6C]
+Required editable playlist memberships before any future removal:
+- add master DFE8B8253FE71968 to Find Dupes before removing copy 6445B1965E717D6C
+Metadata preservation:
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from 6445B1965E717D6C)
+
+[cross-album-high-33] cross-album-high
+Master: Inside My Mind (Blue Skies) [E99619E08A3E5051]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Inside My Mind (Blue Skies) [E3B88F1073863D99]
+- Inside My Mind (Blue Skies) [0BBD9EB20856AFAB]
+- Inside My Mind (Blue Skies) [61B8D7C0374AAED8]
+- Inside My Mind (Blue Skies) [A6DDF4BD4F13A507]
+Required editable playlist memberships before any future removal:
+- add master E99619E08A3E5051 to Electrochill before removing copy E3B88F1073863D99
+Metadata preservation:
+- none
+
+[cross-album-high-37] cross-album-high
+Master: Into The Dawn [44664C28AB1A9C3C]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Into The Dawn [707D5D0C1A917A56]
+Required editable playlist memberships before any future removal:
+- add master 44664C28AB1A9C3C to Find Dupes before removing copy 707D5D0C1A917A56
+Metadata preservation:
+- none
+
+[cross-album-high-38] cross-album-high
+Master: Kafez [A5D3FE21CB4FE9DD]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Kafez [303BD3A16E4687D4]
+- Kafez [C502EE43B60FCD36]
+Required editable playlist memberships before any future removal:
+- add master A5D3FE21CB4FE9DD to Relaxing before removing copy C502EE43B60FCD36
+Metadata preservation:
+- comment: copy has a distinct comment ('Recorded with PandoraJam Compilation' from 303BD3A16E4687D4)
+- played_count: copy has higher play count (19 from C502EE43B60FCD36)
+- skipped_count: copy has higher skip count (1 from C502EE43B60FCD36)
+- comment: copy has a distinct comment ('Keeper' from C502EE43B60FCD36)
+
+[cross-album-high-40] cross-album-high
+Master: Last Walk Around Mirror Lake (Boards of Canada Remix) [F2522ED048574100]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Last Walk Around Mirror Lake (Boards Of Canada Remix) [93A4FD9A8D336F90]
+Required editable playlist memberships before any future removal:
+- add master F2522ED048574100 to Find Dupes before removing copy 93A4FD9A8D336F90
+Metadata preservation:
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from 93A4FD9A8D336F90)
+
+[cross-album-high-42] cross-album-high
+Master: Living [81037E11BC85A350]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Living [AC8960CD2D68C523]
+- Living [5EE0C242B58199A9]
+Required editable playlist memberships before any future removal:
+- add master 81037E11BC85A350 to Relaxing before removing copy 5EE0C242B58199A9
+Metadata preservation:
+- played_count: copy has higher play count (9 from 5EE0C242B58199A9)
+
+[cross-album-high-44] cross-album-high
+Master: Mad World [65F71999F96CE59E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Mad World [B00AED9DDC38FCAA]
+- Mad World [5C3558587ED4AAEC]
+Required editable playlist memberships before any future removal:
+- add master 65F71999F96CE59E to Find Dupes before removing copy B00AED9DDC38FCAA
+Metadata preservation:
+- comment: copy has a distinct comment ('Compilation' from 5C3558587ED4AAEC)
+
+[cross-album-high-46] cross-album-high
+Master: Monday - Paracetamol [66087DE054F4AE89]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Monday - Paracetamol [01ABD988C562ECDA]
+- Monday - Paracetamol [0CDCFA50D5A46766]
+Required editable playlist memberships before any future removal:
+- add master 66087DE054F4AE89 to Find Dupes before removing copy 0CDCFA50D5A46766
+Metadata preservation:
+- none
+
+[cross-album-high-48] cross-album-high
+Master: Monday - Paracetemol [E3546BD932E80F29]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Monday - Paracetemol [12624B68D4C50471]
+Required editable playlist memberships before any future removal:
+- add master E3546BD932E80F29 to Relaxing before removing copy 12624B68D4C50471
+Metadata preservation:
+- played_count: copy has higher play count (10 from 12624B68D4C50471)
+- comment: copy has a distinct comment ('Keeper' from 12624B68D4C50471)
+
+[cross-album-high-49] cross-album-high
+Master: New Cross [5068ABA1F0DF2890]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- New Cross [A94821F2891B069A]
+Required editable playlist memberships before any future removal:
+- add master 5068ABA1F0DF2890 to Find Dupes before removing copy A94821F2891B069A
+Metadata preservation:
+- none
+
+[cross-album-high-50] cross-album-high
+Master: Nothing At All [6EED6D6C39A7D646]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Nothing At All (Instrumental) [2A9AD8EAC1067F0E]
+- Nothing At All (Instrumental) [385EFD738708CBE7]
+- Nothing At All (Instrumental) [B17523C3A3A88C2F]
+Required editable playlist memberships before any future removal:
+- add master 6EED6D6C39A7D646 to Find Dupes before removing copy 385EFD738708CBE7
+Metadata preservation:
+- none
+
+[cross-album-high-53] cross-album-high
+Master: One Of These Mornings [A0710A3B36388690]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- One Of These Mornings [3F782232EC0959C0]
+Required editable playlist memberships before any future removal:
+- add master A0710A3B36388690 to Find Dupes before removing copy 3F782232EC0959C0
+Metadata preservation:
+- none
+
+[cross-album-high-55] cross-album-high
+Master: Remembrance [785579A7A45DFE64]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Remembrance [290A9750045C0C63]
+- Remembrance [5421095A0D68FFD3]
+Required editable playlist memberships before any future removal:
+- add master 785579A7A45DFE64 to Find Dupes before removing copy 290A9750045C0C63
+Metadata preservation:
+- none
+
+[cross-album-high-59] cross-album-high
+Master: Röyksopp Forever [D18C323823410CE7]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Royksopp Forever [2048F9C725D3D361]
+- Royksopp Forever [E67AB79F97CB6580]
+Required editable playlist memberships before any future removal:
+- add master D18C323823410CE7 to Find Dupes before removing copy E67AB79F97CB6580
+Metadata preservation:
+- none
+
+[cross-album-high-61] cross-album-high
+Master: Saladin [694C5F60FFE08706]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Saladin [From Kingdom Of Heaven] [1BDB54BC21AB4C61]
+- Saladin [From Kingdom Of Heaven] [2C1DAAF3F472D911]
+- Saladin [From Kingdom Of Heaven] [715937FF1FA3F8A9]
+Required editable playlist memberships before any future removal:
+- add master 694C5F60FFE08706 to Find Dupes before removing copy 715937FF1FA3F8A9
+Metadata preservation:
+- none
+
+[cross-album-high-64] cross-album-high
+Master: Satellite (Floris De Haan Mix) [18E7810026992888]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Satellite (Floris De Haan Mix) [4B62FEE208040107]
+Required editable playlist memberships before any future removal:
+- add master 18E7810026992888 to Find Dupes before removing copy 4B62FEE208040107
+Metadata preservation:
+- none
+
+[cross-album-high-65] cross-album-high
+Master: Seduction [5C74FB2C06C426F4]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Seduction [2FF1AF92BC48A178]
+Required editable playlist memberships before any future removal:
+- add master 5C74FB2C06C426F4 to Find Dupes before removing copy 2FF1AF92BC48A178
+Metadata preservation:
+- none
+
+[cross-album-high-66] cross-album-high
+Master: Siesta Del Sol (Laid Back Summer Cut) [33B203E34C35C24A]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Siesta Del Sol [E975E540BBFB4500]
+Required editable playlist memberships before any future removal:
+- add master 33B203E34C35C24A to Find Dupes before removing copy E975E540BBFB4500
+Metadata preservation:
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from E975E540BBFB4500)
+
+[cross-album-high-67] cross-album-high
+Master: Silence (Album Version Edit) [6934FB67F53946E6]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Silence [10324CDC79BCB06E]
+- Silence [237BC34D05586A6B]
+Required editable playlist memberships before any future removal:
+- add master 6934FB67F53946E6 to Find Dupes before removing copy 237BC34D05586A6B
+Metadata preservation:
+- comment: copy has a distinct comment ('www.torrentazos.com' from 10324CDC79BCB06E)
+
+[cross-album-high-70] cross-album-high
+Master: Terrapin [88CCC253BE4E2CBB]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Terrapin [50E3F06043321319]
+- Terrapin [B4F50BD4497B2065]
+- Terrapin [DBECF03E1F622D69]
+Required editable playlist memberships before any future removal:
+- add master 88CCC253BE4E2CBB to Find Dupes before removing copy 50E3F06043321319
+Metadata preservation:
+- none
+
+[cross-album-high-73] cross-album-high
+Master: The Noose [A15B8D318501F8CA]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- The Noose [9AA7265EAC03DFD2]
+Required editable playlist memberships before any future removal:
+- add master A15B8D318501F8CA to Find Dupes before removing copy 9AA7265EAC03DFD2
+Metadata preservation:
+- none
+
+[cross-album-high-74] cross-album-high
+Master: The Orbiting Suns [179030FA0B8EF1B3]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- The Orbiting Suns [B45EA6E33E370E28]
+- The Orbiting Suns [D86342AF3A527A4A]
+Required editable playlist memberships before any future removal:
+- add master 179030FA0B8EF1B3 to Find Dupes before removing copy D86342AF3A527A4A
+Metadata preservation:
+- comment: copy has a distinct comment ('Recorded with PandoraJam Compilation' from B45EA6E33E370E28)
+
+[cross-album-high-76] cross-album-high
+Master: The Phonograph [F4AE479FCC992D07]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- The Phonograph [332D538789E1DED5]
+- The Phonograph [A78480FB86685CE2]
+- The Phonograph [AB94F78012A75D9E]
+Required editable playlist memberships before any future removal:
+- add master F4AE479FCC992D07 to Find Dupes before removing copy AB94F78012A75D9E
+Metadata preservation:
+- none
+
+[cross-album-high-79] cross-album-high
+Master: Time Is The Enemy [B18A1CAD2BB72912]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Time Is The Enemy [C37C235DA6068BA8]
+- Time Is the Enemy [8F8402A47BB83270]
+- Time Is the Enemy [AF0BE579705E76C0]
+Required editable playlist memberships before any future removal:
+- add master B18A1CAD2BB72912 to Find Dupes before removing copy C37C235DA6068BA8
+- add master B18A1CAD2BB72912 to chill.out.brain before removing copy AF0BE579705E76C0
+Metadata preservation:
+- none
+
+[cross-album-high-82] cross-album-high
+Master: Time Of Our Lives [704410B82ABFB83D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Time Of Our Lives [98398F27A7315C90]
+- Time Of Our Lives [9B750BB5E3CB259F]
+Required editable playlist memberships before any future removal:
+- add master 704410B82ABFB83D to Find Dupes before removing copy 98398F27A7315C90
+Metadata preservation:
+- none
+
+[cross-album-high-84] cross-album-high
+Master: Travelers (Instrumental) [E843D402725807E6]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Travelers (Instrumental) [6310F3FE53D4DD93]
+Required editable playlist memberships before any future removal:
+- add master E843D402725807E6 to Find Dupes before removing copy 6310F3FE53D4DD93
+Metadata preservation:
+- none
+
+[cross-album-high-85] cross-album-high
+Master: Walk In The Sky (Instrumental) [9287E808EDA65B4D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Walk In The Sky (Instrumental) [B735688B71097E97]
+Required editable playlist memberships before any future removal:
+- add master 9287E808EDA65B4D to Find Dupes before removing copy B735688B71097E97
+Metadata preservation:
+- none
+
+[cross-album-high-86] cross-album-high
+Master: When I Was Your Age [E644E976C01C6DB8]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- When I Was Your Age [C3AE94E9EC99EB7E]
+Required editable playlist memberships before any future removal:
+- add master E644E976C01C6DB8 to Find Dupes before removing copy C3AE94E9EC99EB7E
+Metadata preservation:
+- none
+
+[cross-album-high-87] cross-album-high
+Master: You Are The Light [B58E644F04650FA3]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- You Are The Light [654AA8452A266C3D]
+Required editable playlist memberships before any future removal:
+- add master B58E644F04650FA3 to Relaxing before removing copy 654AA8452A266C3D
+Metadata preservation:
+- played_count: copy has higher play count (12 from 654AA8452A266C3D)
+
+[cross-album-high-88] cross-album-high
+Master: You Wish [DF32797D20735336]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- You Wish [08FB4ACF8814352B]
+- You Wish [44A8F91B528D43FF]
+- You Wish [D2BAF637957D2668]
+Required editable playlist memberships before any future removal:
+- add master DF32797D20735336 to Relaxing before removing copy 44A8F91B528D43FF
+Metadata preservation:
+- comment: copy has a distinct comment ('Duplicate' from 08FB4ACF8814352B)
+- played_count: copy has higher play count (23 from 44A8F91B528D43FF)
+- comment: copy has a distinct comment ('Master' from 44A8F91B528D43FF)
+- comment: copy has a distinct comment ('Duplicate' from D2BAF637957D2668)
+
+[cross-album-trailing-number-1] cross-album-trailing-number
+Master: Concept 1 [A6AF3F815107A9AE]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Concept 10 [407B63A7E0E1DF59]
+- Concept 10 [6A8C753E2CC2D6A3]
+- Concept 1 [F68FDEFC536018B2]
+Required editable playlist memberships before any future removal:
+- add master A6AF3F815107A9AE to Find Dupes before removing copy F68FDEFC536018B2
+Metadata preservation:
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from F68FDEFC536018B2)

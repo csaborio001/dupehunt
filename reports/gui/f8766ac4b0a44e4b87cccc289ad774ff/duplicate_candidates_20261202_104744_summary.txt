@@ -1,0 +1,134 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-02T10:47:44.831135+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/f8766ac4b0a44e4b87cccc289ad774ff/music_scan_20261202_104744.json
+Scan generated at: 2026-12-02T10:47:44.693581+00:00
+Artist filter: Air
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: cloud
+Duplicate groups: 5
+Tracks in duplicate groups: 12
+Extra copies beyond one per group: 7
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 1 top-level warnings
+- source scan had 11 playlist warnings
+- source scan had 39 track warnings/location errors
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'all i need', 'artist': 'air', 'album': 'all i need', 'albums': ['All I Need'], 'duration_seconds': '268'}
+- MASTER: All I Need
+  persistent ID: 7F0055DAABFF5BBA
+  album: All I Need
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 74010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path
+  editable playlists: Classic Oldies
+  location: /Volumes/Musique/iTunes/Music/Air/All I Need/01 All I Need.m4a
+- copy: All I Need
+  persistent ID: EBEA015F2B298615
+  album: All I Need
+  kind: MPEG audio file; bit rate: 205; sample rate: 44100
+  quality score: 63498; reasons: MP3/MPEG lossy format, 205 kbps, 44100 Hz, has local file path
+  editable playlists: Mellow Drama
+  location: /Volumes/Musique/iTunes/Music/Air/All I Need/01 All I Need.mp3
+
+[high-2] HIGH - same name, artist, album, and duration
+Key: {'name': 'alone in kyoto', 'artist': 'air', 'album': 'talkie walkie', 'albums': ['Talkie Walkie'], 'duration_seconds': '288-291'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Alone In Kyoto
+  persistent ID: D5C9D90E2DEEFDEC
+  album: Talkie Walkie
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 63367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path
+  editable playlists: Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/Talkie Walkie/10 Alone In Kyoto.mp3
+- copy: Alone In Kyoto
+  persistent ID: 69857D352693C6F3
+  album: Talkie Walkie
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 118011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path, preferred cloud/non-local track
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-3] HIGH - same name, artist, album, and duration
+Key: {'name': 'alpha beta gaga', 'artist': 'air', 'album': 'talkie walkie', 'albums': ['Talkie Walkie'], 'duration_seconds': '280'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+Warning: no master selected because no candidate file could be verified on disk
+- copy: Alpha Beta Gaga
+  persistent ID: 40118E187C04EE26
+  album: Talkie Walkie
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 118011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path, preferred cloud/non-local track
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Alpha Beta Gaga
+  persistent ID: E9E99C6578D9A9DB
+  album: Talkie Walkie
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 118011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path, preferred cloud/non-local track
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-4] HIGH - same name, artist, album, and duration
+Key: {'name': 'kelly watch the stars', 'artist': 'air', 'album': 'kelly watch the stars', 'albums': ['Kelly Watch The Stars'], 'duration_seconds': '223-226'}
+- MASTER: Kelly, Watch The Stars! (album version)
+  persistent ID: F4663883B2B84A93
+  album: Kelly Watch The Stars
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 64008; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Air/Kelly Watch The Stars/03 Kelly, Watch The Stars! (album version) 1.mp3
+- copy: Kelly Watch The Stars (edit)
+  persistent ID: 618E2F3E8171C27D
+  album: Kelly Watch The Stars
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 64008; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Air/Kelly Watch The Stars/01 Kelly Watch The Stars (edit).mp3
+- copy: Kelly, Watch The Stars! (album version)
+  persistent ID: 0BE57449E273656D
+  album: Kelly Watch The Stars
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 64008; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Air/Kelly Watch The Stars/03 Kelly, Watch The Stars! (album version).mp3
+- copy: Kelly, Watch The Stars! (album version)
+  persistent ID: 6401B9AB20F4E5E1
+  album: Kelly Watch The Stars
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 64008; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Air/Kelly Watch The Stars/03 Kelly, Watch The Stars! (album version) 2.mp3
+
+[high-7] HIGH - same name, artist, album, and duration
+Key: {'name': 'sexy boy', 'artist': 'air', 'album': 'moon safari', 'albums': ['Moon Safari'], 'duration_seconds': '298'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+Warning: no master selected because no candidate file could be verified on disk
+- copy: Sexy Boy
+  persistent ID: 12D20F4F9A96D403
+  album: Moon Safari
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 118011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path, preferred cloud/non-local track
+  editable playlists: Véngase pa'cá
+  location: <missing>
+- copy: Sexy Boy
+  persistent ID: 872FE6B089F0CC14
+  album: Moon Safari
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 118011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path, preferred cloud/non-local track
+  editable playlists: Enigmatic Encounter
+  location: <missing>

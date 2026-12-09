@@ -1,0 +1,1823 @@
+{
+  "generated_at": "2026-12-08T12:22:03.896421+00:00",
+  "source_incident": "/Users/csaborio/code/dupe-hunt/reports/membership_incident_20261208_122045.json",
+  "playlist_id": "659AE5273238F4E1",
+  "playlist_name": "DupeHunt Review",
+  "requested_ids": [
+    "012CA993EF9A1690",
+    "0323C7EE87057DA5",
+    "03B7B04B2406CDA2",
+    "050DE18757409D89",
+    "05AAE53511A8131F",
+    "062AD710297E8252",
+    "07C702533C86D50A",
+    "08B3C66BAA49F11A",
+    "0A7262D2E8B2871E",
+    "0EADC562F70D81B9",
+    "0F5CBC4932C585B5",
+    "0FA84D793AD6C16A",
+    "1172305AF47F9828",
+    "11FB635E26386F95",
+    "1249F2EB9F79351F",
+    "12EB968508F6FA3A",
+    "152B10AF46F29418",
+    "163C21D6910510F7",
+    "1777E14662CF3ED0",
+    "17B2FD741F23743B",
+    "18FD82C780516527",
+    "1AC49BD1BFECE3B4",
+    "1D8FF19F887AD87F",
+    "208EDEE0420F0AAF",
+    "228B2460484BDE5F",
+    "2307F9184162C6F0",
+    "244C2A2311CA7180",
+    "24EC0A3549DDA10A",
+    "262A021C6E2B453A",
+    "2729C79E33552479",
+    "274D6C61FB839BD1",
+    "28A06A523C8A79A3",
+    "28F95AC58CD5E7FE",
+    "2964136AF55612E9",
+    "29D9B65144A7E7D0",
+    "2A66E74CFDEF3B92",
+    "2BC15B988844BC98",
+    "2D73F7A5A82357A3",
+    "2F0D725899213173",
+    "305B49F6BF5DE9B5",
+    "31F8A924FE5F52F0",
+    "3580910A8595E967",
+    "367544FFDD94FA61",
+    "37A93630CC690B60",
+    "3A9A0D27B605EDB2",
+    "3BCEF0CE6803AFD6",
+    "3C74BEE0F682A135",
+    "3CCC576B74B6FE09",
+    "3D766A39CD7B65D0",
+    "3E364DB81DDADF05",
+    "3E557F8E4E34522C",
+    "4092FA74B391781B",
+    "4231CED220766178",
+    "44D5347015FF3190",
+    "484B06E143E04611",
+    "489096CC33B6FD7B",
+    "4BABE502F1C54F24",
+    "4BE51342DFAD4495",
+    "4E0A881B260173C8",
+    "4E5D6819087DFBE2",
+    "503ABE13FB38FA4B",
+    "50DAD5B376DC93F4",
+    "51B0FB78FDA281D3",
+    "54BC8DFBF1703623",
+    "54D39FD87A8214A1",
+    "55B926C2FD8D6E09",
+    "55F24DDCAF2767F9",
+    "565EFA65DBB6DA7A",
+    "575D9177D447584D",
+    "58F85B8939ADBE00",
+    "59B158025EC9A0BB",
+    "5B8110DB38CEB336",
+    "5C3878E60498784A",
+    "5D30584E5B8DB7A2",
+    "5F1AAB4A4DA8FE1B",
+    "5FDC46884FAFB806",
+    "601D41BC7A7BC146",
+    "60792DF758CE4419",
+    "618A3D90EC283247",
+    "64D52DD51AADACA3",
+    "665F014457984B70",
+    "683616279ED35D7C",
+    "69AE6FCE618703BD",
+    "6B861F0918821174",
+    "6D54C031804608AA",
+    "7365C835A0D73C17",
+    "7496FC4690AE9F45",
+    "7551EDFB3599BD4F",
+    "7850DCDB18FD73CE",
+    "7861888FA0FB20AD",
+    "7A450A5C0974E2ED",
+    "7CE6A95E287D2843",
+    "7D031B102860FD29",
+    "7D28232E13D72FF0",
+    "7E2E1514C5CD51B1",
+    "7FE304A6DCF5CDBE",
+    "8275AEAA8F0D27A1",
+    "83F3273C0B052083",
+    "8410CDCC791D83EE",
+    "849A131CD7DDC2C4",
+    "84AB794852EDAF6A",
+    "84C5A46EEB9D525A",
+    "869207921EC7BDFE",
+    "870FCE75D7C13CA3",
+    "87532635953C5305",
+    "876CF83CDA88CAB9",
+    "8BF4F67E8DD85ED8",
+    "8DA749AA2B169DB4",
+    "8DC4C3EA4731D229",
+    "8E08E3AF90AB541D",
+    "8F18B057685064B5",
+    "90C745E74033A193",
+    "9157C6AE4E75E8BA",
+    "91C7A32E3CC00C34",
+    "94BE2515E4AF110F",
+    "9544C94CA2286446",
+    "97A78301FAB9E4C2",
+    "98DB544766CF433D",
+    "992C0A0571BEEF4C"
+  ],
+  "baseline_ids": [
+    "04ED7527A0982E3C",
+    "0644604E9BBC3333",
+    "1146DE56DD91F819",
+    "35F6DB73D3DADA69",
+    "5E63BBDCF288668E",
+    "68FBF2F3D52A65CC",
+    "6DC88DC15311396A",
+    "83AE459477DF4EF2",
+    "992BF2A60A3E2BAE"
+  ],
+  "actions": [
+    {
+      "track_id": "7FE304A6DCF5CDBE",
+      "name": "Easy On The Eye",
+      "observed_at": "2026-12-08T12:22:04.493671+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "7FE304A6DCF5CDBE",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "55B926C2FD8D6E09",
+      "name": "Lovely Cup",
+      "observed_at": "2026-12-08T12:22:05.105929+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "55B926C2FD8D6E09",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "4E5D6819087DFBE2",
+      "name": "19-2000",
+      "observed_at": "2026-12-08T12:22:07.475909+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "4E5D6819087DFBE2",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "876CF83CDA88CAB9",
+      "name": "4 AM (Adam K & Soha Mix)",
+      "observed_at": "2026-12-08T12:22:08.046546+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "876CF83CDA88CAB9",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "7850DCDB18FD73CE",
+      "name": "6 Underground (Nellee Hooper Edit)",
+      "observed_at": "2026-12-08T12:22:08.547694+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "7850DCDB18FD73CE",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "7496FC4690AE9F45",
+      "name": "Alec Eiffel",
+      "observed_at": "2026-12-08T12:22:09.123151+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "7496FC4690AE9F45",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "60792DF758CE4419",
+      "name": "All Over You",
+      "observed_at": "2026-12-08T12:22:09.667621+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "60792DF758CE4419",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "97A78301FAB9E4C2",
+      "name": "Androgyny",
+      "observed_at": "2026-12-08T12:22:10.095347+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "97A78301FAB9E4C2",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "062AD710297E8252",
+      "name": "Are You Gonna Go My Way",
+      "observed_at": "2026-12-08T12:22:10.501428+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "062AD710297E8252",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "5FDC46884FAFB806",
+      "name": "Are You That Somebody (Live)",
+      "observed_at": "2026-12-08T12:22:10.935091+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "5FDC46884FAFB806",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "152B10AF46F29418",
+      "name": "Asche Zu Asche (Live)",
+      "observed_at": "2026-12-08T12:22:11.414140+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "152B10AF46F29418",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "4231CED220766178",
+      "name": "Banquet (Live)",
+      "observed_at": "2026-12-08T12:22:11.841955+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "4231CED220766178",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "17B2FD741F23743B",
+      "name": "Believe",
+      "observed_at": "2026-12-08T12:22:12.370802+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "17B2FD741F23743B",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "90C745E74033A193",
+      "name": "Billie Jean",
+      "observed_at": "2026-12-08T12:22:12.804150+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "90C745E74033A193",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "28A06A523C8A79A3",
+      "name": "Bleed Like Me",
+      "observed_at": "2026-12-08T12:22:13.363777+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "28A06A523C8A79A3",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "1AC49BD1BFECE3B4",
+      "name": "Blitz (Original Mix)",
+      "observed_at": "2026-12-08T12:22:13.757712+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "1AC49BD1BFECE3B4",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "55F24DDCAF2767F9",
+      "name": "Bound For The Floor",
+      "observed_at": "2026-12-08T12:22:14.181496+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "55F24DDCAF2767F9",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "050DE18757409D89",
+      "name": "Breaking the Girl",
+      "observed_at": "2026-12-08T12:22:14.616804+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "050DE18757409D89",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "03B7B04B2406CDA2",
+      "name": "Breathe Me",
+      "observed_at": "2026-12-08T12:22:15.030209+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "03B7B04B2406CDA2",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "1172305AF47F9828",
+      "name": "Breathe Me",
+      "observed_at": "2026-12-08T12:22:15.430737+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "1172305AF47F9828",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "2BC15B988844BC98",
+      "name": "Broken Wings",
+      "observed_at": "2026-12-08T12:22:15.822725+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "2BC15B988844BC98",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "2A66E74CFDEF3B92",
+      "name": "Brothers In Arms (Remastered 1996)",
+      "observed_at": "2026-12-08T12:22:16.258283+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "2A66E74CFDEF3B92",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "4BE51342DFAD4495",
+      "name": "Catch",
+      "observed_at": "2026-12-08T12:22:16.636456+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "4BE51342DFAD4495",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "51B0FB78FDA281D3",
+      "name": "Clocks",
+      "observed_at": "2026-12-08T12:22:17.426472+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "51B0FB78FDA281D3",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "849A131CD7DDC2C4",
+      "name": "Clocks",
+      "observed_at": "2026-12-08T12:22:18.109762+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "849A131CD7DDC2C4",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "992C0A0571BEEF4C",
+      "name": "Close To Me",
+      "observed_at": "2026-12-08T12:22:18.513912+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "992C0A0571BEEF4C",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "7551EDFB3599BD4F",
+      "name": "Close To Me",
+      "observed_at": "2026-12-08T12:22:18.925504+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "7551EDFB3599BD4F",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "3A9A0D27B605EDB2",
+      "name": "Contestant #8",
+      "observed_at": "2026-12-08T12:22:19.366199+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "3A9A0D27B605EDB2",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "208EDEE0420F0AAF",
+      "name": "Contestant #8",
+      "observed_at": "2026-12-08T12:22:19.754797+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "208EDEE0420F0AAF",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "05AAE53511A8131F",
+      "name": "Da Funk",
+      "observed_at": "2026-12-08T12:22:20.179306+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "05AAE53511A8131F",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "91C7A32E3CC00C34",
+      "name": "Days Go On",
+      "observed_at": "2026-12-08T12:22:20.582707+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "91C7A32E3CC00C34",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "54D39FD87A8214A1",
+      "name": "Desperately Wanting",
+      "observed_at": "2026-12-08T12:22:20.953194+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "54D39FD87A8214A1",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "59B158025EC9A0BB",
+      "name": "Doin' Time",
+      "observed_at": "2026-12-08T12:22:21.380183+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "59B158025EC9A0BB",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "4BABE502F1C54F24",
+      "name": "Don't Look Back In Anger",
+      "observed_at": "2026-12-08T12:22:21.766507+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "4BABE502F1C54F24",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "2D73F7A5A82357A3",
+      "name": "Don't Wait That Long",
+      "observed_at": "2026-12-08T12:22:22.179581+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "2D73F7A5A82357A3",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "0A7262D2E8B2871E",
+      "name": "Du Riechst So Gut",
+      "observed_at": "2026-12-08T12:22:22.568103+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "0A7262D2E8B2871E",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "163C21D6910510F7",
+      "name": "Du riechst so gut",
+      "observed_at": "2026-12-08T12:22:23.172019+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "163C21D6910510F7",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "7A450A5C0974E2ED",
+      "name": "Dyslexic Heart",
+      "observed_at": "2026-12-08T12:22:23.593190+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "7A450A5C0974E2ED",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "11FB635E26386F95",
+      "name": "Edge Hill",
+      "observed_at": "2026-12-08T12:22:24.020309+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "11FB635E26386F95",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "7D031B102860FD29",
+      "name": "English Summer Rain (single version)",
+      "observed_at": "2026-12-08T12:22:24.515753+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "7D031B102860FD29",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "3CCC576B74B6FE09",
+      "name": "Every Day Is Exactly The Same (Sam Fog, Carlos D)",
+      "observed_at": "2026-12-08T12:22:24.914777+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "3CCC576B74B6FE09",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "683616279ED35D7C",
+      "name": "Fall On Me",
+      "observed_at": "2026-12-08T12:22:25.352135+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "683616279ED35D7C",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "7861888FA0FB20AD",
+      "name": "Feel It Still",
+      "observed_at": "2026-12-08T12:22:25.742220+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "7861888FA0FB20AD",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "0EADC562F70D81B9",
+      "name": "Feel the Pain",
+      "observed_at": "2026-12-08T12:22:26.165945+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "0EADC562F70D81B9",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "0323C7EE87057DA5",
+      "name": "Fernando Pando",
+      "observed_at": "2026-12-08T12:22:26.553061+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "0323C7EE87057DA5",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "869207921EC7BDFE",
+      "name": "06 - Found Out About You",
+      "observed_at": "2026-12-08T12:22:27.157860+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "869207921EC7BDFE",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "0F5CBC4932C585B5",
+      "name": "Good Riddance (Time of Your Life)",
+      "observed_at": "2026-12-08T12:22:27.678832+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "0F5CBC4932C585B5",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "54BC8DFBF1703623",
+      "name": "Hanging By a Moment",
+      "observed_at": "2026-12-08T12:22:28.316271+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "54BC8DFBF1703623",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "94BE2515E4AF110F",
+      "name": "Hello Stranger",
+      "observed_at": "2026-12-08T12:22:28.730615+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "94BE2515E4AF110F",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "2F0D725899213173",
+      "name": "Here",
+      "observed_at": "2026-12-08T12:22:29.276865+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "2F0D725899213173",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "274D6C61FB839BD1",
+      "name": "I Got ID",
+      "observed_at": "2026-12-08T12:22:29.948469+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "274D6C61FB839BD1",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "575D9177D447584D",
+      "name": "I'm Free",
+      "observed_at": "2026-12-08T12:22:30.544784+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "575D9177D447584D",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "601D41BC7A7BC146",
+      "name": "In Between Days",
+      "observed_at": "2026-12-08T12:22:31.129659+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "601D41BC7A7BC146",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "1249F2EB9F79351F",
+      "name": "In Between Days",
+      "observed_at": "2026-12-08T12:22:31.586246+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "1249F2EB9F79351F",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "58F85B8939ADBE00",
+      "name": "In Between Days",
+      "observed_at": "2026-12-08T12:22:31.998833+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "58F85B8939ADBE00",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "0FA84D793AD6C16A",
+      "name": "Iris",
+      "observed_at": "2026-12-08T12:22:32.452417+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "0FA84D793AD6C16A",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "84AB794852EDAF6A",
+      "name": "It's A Shame",
+      "observed_at": "2026-12-08T12:22:33.184297+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "84AB794852EDAF6A",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "012CA993EF9A1690",
+      "name": "Keine Lust",
+      "observed_at": "2026-12-08T12:22:33.612322+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "012CA993EF9A1690",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "12EB968508F6FA3A",
+      "name": "Kick My Ass",
+      "observed_at": "2026-12-08T12:22:34.185271+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "12EB968508F6FA3A",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "8DC4C3EA4731D229",
+      "name": "Kinda I Want To",
+      "observed_at": "2026-12-08T12:22:34.625993+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "8DC4C3EA4731D229",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "8DA749AA2B169DB4",
+      "name": "King of the Mountain (2011 Remaster)",
+      "observed_at": "2026-12-08T12:22:35.065102+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "8DA749AA2B169DB4",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "5F1AAB4A4DA8FE1B",
+      "name": "Kiss Off",
+      "observed_at": "2026-12-08T12:22:35.492912+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "5F1AAB4A4DA8FE1B",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "28F95AC58CD5E7FE",
+      "name": "Laid",
+      "observed_at": "2026-12-08T12:22:35.932641+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "28F95AC58CD5E7FE",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "6B861F0918821174",
+      "name": "Lightning Crashes",
+      "observed_at": "2026-12-08T12:22:36.415257+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "6B861F0918821174",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "4092FA74B391781B",
+      "name": "Makambo",
+      "observed_at": "2026-12-08T12:22:36.852266+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "4092FA74B391781B",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "18FD82C780516527",
+      "name": "Milk & Wine",
+      "observed_at": "2026-12-08T12:22:37.411531+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "18FD82C780516527",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "3BCEF0CE6803AFD6",
+      "name": "Momma Sed",
+      "observed_at": "2026-12-08T12:22:37.835332+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "3BCEF0CE6803AFD6",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "9544C94CA2286446",
+      "name": "Morning After",
+      "observed_at": "2026-12-08T12:22:38.307767+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "9544C94CA2286446",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "489096CC33B6FD7B",
+      "name": "Movie Klip",
+      "observed_at": "2026-12-08T12:22:38.762134+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "489096CC33B6FD7B",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "4E0A881B260173C8",
+      "name": "Mrs. Potter's Lullaby",
+      "observed_at": "2026-12-08T12:22:39.233497+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "4E0A881B260173C8",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "07C702533C86D50A",
+      "name": "Never Gonna Stop (The Red Red Kroovy)",
+      "observed_at": "2026-12-08T12:22:39.707595+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "07C702533C86D50A",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "2964136AF55612E9",
+      "name": "Only Happy When It Rains (Early Demo Mix)",
+      "observed_at": "2026-12-08T12:22:40.285733+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "2964136AF55612E9",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "44D5347015FF3190",
+      "name": "Ooh La La",
+      "observed_at": "2026-12-08T12:22:40.748423+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "44D5347015FF3190",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "37A93630CC690B60",
+      "name": "Other Side Of The World",
+      "observed_at": "2026-12-08T12:22:41.223359+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "37A93630CC690B60",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "8F18B057685064B5",
+      "name": "Plug In Baby",
+      "observed_at": "2026-12-08T12:22:41.614867+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "8F18B057685064B5",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "2307F9184162C6F0",
+      "name": "Plug In Baby",
+      "observed_at": "2026-12-08T12:22:42.228988+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "2307F9184162C6F0",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "1777E14662CF3ED0",
+      "name": "Put Down That Weapon",
+      "observed_at": "2026-12-08T12:22:42.642510+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "1777E14662CF3ED0",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "5C3878E60498784A",
+      "name": "Redemption Song",
+      "observed_at": "2026-12-08T12:22:43.083006+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "5C3878E60498784A",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "8E08E3AF90AB541D",
+      "name": "River of Deceit",
+      "observed_at": "2026-12-08T12:22:43.494187+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "8E08E3AF90AB541D",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "8410CDCC791D83EE",
+      "name": "Robbers",
+      "observed_at": "2026-12-08T12:22:43.922554+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "8410CDCC791D83EE",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "3D766A39CD7B65D0",
+      "name": "Rosenrot",
+      "observed_at": "2026-12-08T12:22:44.439795+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "3D766A39CD7B65D0",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "69AE6FCE618703BD",
+      "name": "Rosenrot",
+      "observed_at": "2026-12-08T12:22:44.908058+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "69AE6FCE618703BD",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "618A3D90EC283247",
+      "name": "Run Like Hell",
+      "observed_at": "2026-12-08T12:22:45.364405+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "618A3D90EC283247",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "2729C79E33552479",
+      "name": "Say Hello 2 Heaven (Outtake)",
+      "observed_at": "2026-12-08T12:22:45.775960+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "2729C79E33552479",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "6D54C031804608AA",
+      "name": "Say Something",
+      "observed_at": "2026-12-08T12:22:46.189999+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "6D54C031804608AA",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "84C5A46EEB9D525A",
+      "name": "Scar Tissue",
+      "observed_at": "2026-12-08T12:22:46.618295+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "84C5A46EEB9D525A",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "665F014457984B70",
+      "name": "04-Scared As you",
+      "observed_at": "2026-12-08T12:22:47.056138+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "665F014457984B70",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "24EC0A3549DDA10A",
+      "name": "Scared As You",
+      "observed_at": "2026-12-08T12:22:47.604703+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "24EC0A3549DDA10A",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "7E2E1514C5CD51B1",
+      "name": "Self Esteem",
+      "observed_at": "2026-12-08T12:22:48.070262+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "7E2E1514C5CD51B1",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "87532635953C5305",
+      "name": "Sex Type Thing",
+      "observed_at": "2026-12-08T12:22:48.546767+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "87532635953C5305",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "29D9B65144A7E7D0",
+      "name": "Smack My Bitch Up",
+      "observed_at": "2026-12-08T12:22:49.048013+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "29D9B65144A7E7D0",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "3E557F8E4E34522C",
+      "name": "Somebody to Shove (2022 Remaster)",
+      "observed_at": "2026-12-08T12:22:49.523965+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "3E557F8E4E34522C",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "3E364DB81DDADF05",
+      "name": "Somebody to Shove",
+      "observed_at": "2026-12-08T12:22:49.963391+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "3E364DB81DDADF05",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "50DAD5B376DC93F4",
+      "name": "Something to Remember Me By (Radio Edit)",
+      "observed_at": "2026-12-08T12:22:50.406397+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "50DAD5B376DC93F4",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "7365C835A0D73C17",
+      "name": "Special Needs (edit)",
+      "observed_at": "2026-12-08T12:22:50.903506+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "7365C835A0D73C17",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "1D8FF19F887AD87F",
+      "name": "Starlight",
+      "observed_at": "2026-12-08T12:22:51.353938+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "1D8FF19F887AD87F",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "228B2460484BDE5F",
+      "name": "Supermassive Black Hole",
+      "observed_at": "2026-12-08T12:22:51.805580+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "228B2460484BDE5F",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "08B3C66BAA49F11A",
+      "name": "Supermassive Black Hole",
+      "observed_at": "2026-12-08T12:22:52.581498+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "08B3C66BAA49F11A",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "7D28232E13D72FF0",
+      "name": "Synchronicity II (Remastered 2003)",
+      "observed_at": "2026-12-08T12:22:52.991341+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "7D28232E13D72FF0",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "484B06E143E04611",
+      "name": "Taxi Ride",
+      "observed_at": "2026-12-08T12:22:53.417868+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "484B06E143E04611",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "7CE6A95E287D2843",
+      "name": "Tell Me Where It Hurts",
+      "observed_at": "2026-12-08T12:22:53.833069+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "7CE6A95E287D2843",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "3C74BEE0F682A135",
+      "name": "The Day We Woke Up Without Mouths",
+      "observed_at": "2026-12-08T12:22:54.272881+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "3C74BEE0F682A135",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "305B49F6BF5DE9B5",
+      "name": "The Next Step You'll Take",
+      "observed_at": "2026-12-08T12:22:54.713495+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "305B49F6BF5DE9B5",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "83F3273C0B052083",
+      "name": "The Next Step You'll Take",
+      "observed_at": "2026-12-08T12:22:55.155400+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "83F3273C0B052083",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "8BF4F67E8DD85ED8",
+      "name": "The Science Of Selling Yourself Short",
+      "observed_at": "2026-12-08T12:22:55.595920+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "8BF4F67E8DD85ED8",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "5D30584E5B8DB7A2",
+      "name": "The Story",
+      "observed_at": "2026-12-08T12:22:56.034473+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "5D30584E5B8DB7A2",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "262A021C6E2B453A",
+      "name": "The World Has Turned and Left Me Here",
+      "observed_at": "2026-12-08T12:22:56.447513+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "262A021C6E2B453A",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "8275AEAA8F0D27A1",
+      "name": "They",
+      "observed_at": "2026-12-08T12:22:56.901396+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "8275AEAA8F0D27A1",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "31F8A924FE5F52F0",
+      "name": "Ultraviolet (Light My Way)",
+      "observed_at": "2026-12-08T12:22:57.614274+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "31F8A924FE5F52F0",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "9157C6AE4E75E8BA",
+      "name": "Under the Bridge",
+      "observed_at": "2026-12-08T12:22:58.173254+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "9157C6AE4E75E8BA",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "64D52DD51AADACA3",
+      "name": "Uninvited (Live)",
+      "observed_at": "2026-12-08T12:22:58.580511+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "64D52DD51AADACA3",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "367544FFDD94FA61",
+      "name": "Vasoline",
+      "observed_at": "2026-12-08T12:22:58.979989+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "367544FFDD94FA61",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "565EFA65DBB6DA7A",
+      "name": "Whatever",
+      "observed_at": "2026-12-08T12:22:59.412845+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "565EFA65DBB6DA7A",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "244C2A2311CA7180",
+      "name": "Worked Up So Sexual",
+      "observed_at": "2026-12-08T12:22:59.821410+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "244C2A2311CA7180",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "503ABE13FB38FA4B",
+      "name": "Writing On The Wall",
+      "observed_at": "2026-12-08T12:23:00.249054+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "503ABE13FB38FA4B",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "5B8110DB38CEB336",
+      "name": "Xpander Edit",
+      "observed_at": "2026-12-08T12:23:00.678669+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "5B8110DB38CEB336",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "3580910A8595E967",
+      "name": "Y Control",
+      "observed_at": "2026-12-08T12:23:01.088617+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "3580910A8595E967",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "98DB544766CF433D",
+      "name": "Yellow Ledbetter",
+      "observed_at": "2026-12-08T12:23:01.475772+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "98DB544766CF433D",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    },
+    {
+      "track_id": "870FCE75D7C13CA3",
+      "name": "Zero",
+      "observed_at": "2026-12-08T12:23:01.903819+00:00",
+      "result": {
+        "ok": true,
+        "verified": true,
+        "already_present": false,
+        "message": "track added to review playlist",
+        "track_persistent_id": "870FCE75D7C13CA3",
+        "playlist_name": "DupeHunt Review",
+        "playlist_persistent_id": "659AE5273238F4E1"
+      }
+    }
+  ],
+  "status": "verified_at_completion",
+  "final_checks": [
+    {
+      "observed_at": "2026-12-08T12:23:02.279022+00:00",
+      "member_count": 128,
+      "requested_present": 119,
+      "requested_missing_ids": [],
+      "baseline_missing_ids": []
+    },
+    {
+      "observed_at": "2026-12-08T12:23:04.481898+00:00",
+      "member_count": 128,
+      "requested_present": 119,
+      "requested_missing_ids": [],
+      "baseline_missing_ids": []
+    }
+  ]
+}

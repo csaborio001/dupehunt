@@ -1,0 +1,39 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-02T02:18:46.982940+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/15b4368efe404e2384b9746fc314b916/music_scan_20261202_021846.json
+Scan generated at: 2026-12-02T02:18:46.843310+00:00
+Artist filter: Adam Levy
+Playlist filter: none
+Non-local/cloud tracks included: no
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 1
+Tracks in duplicate groups: 2
+Extra copies beyond one per group: 1
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 11 playlist warnings
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'love me tender', 'artist': 'adam levy', 'album': 'get your glow on', 'albums': ['Get Your Glow On'], 'duration_seconds': '176-177'}
+- MASTER: Love Me Tender
+  persistent ID: D852395CC3275C16
+  album: Get Your Glow On
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Adult Alternative
+  location: /Volumes/Musique/iTunes/Music/Adam Levy/Get Your Glow On/Love Me Tender.m4a
+- copy: Love Me Tender
+  persistent ID: 363E44387797B0E2
+  album: Get Your Glow On
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adam Levy/Get Your Glow On/Love Me Tender.mp3

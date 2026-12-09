@@ -1,0 +1,3366 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-08T07:22:46.786373+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/61e3a35e67de41a7969a06ab553664eb/duplicate_candidates_20261208_072246.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/61e3a35e67de41a7969a06ab553664eb/duplicate_decisions_20261208_072246.json
+Dry run: yes
+Duplicate groups planned: 257
+Copies considered for later removal: 359
+Playlist migrations needed: 47
+Metadata preservation items: 104
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 257
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 564 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-1] high
+Master: 12 (Secret Track) [78C23DD2D65FB63A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- 12 (Secret Track) [0B694FB8B2041F2E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-2] high
+Master: 2 Trees [080CEC3279BCA899]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- 2 Trees [08046BE2303116B8]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-3] high
+Master: A Song for Our Grandfathers [ABE4C891058B7CA8]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- A Song for Our Grandfathers [27FA9E24CF659318]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-4] high
+Master: Accidently Kelly Street [33860A38D0ED6166]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Accidently Kelly Street [DBBAE54E4D08BE9D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-6] high
+Master: All Alone [8A834A7AA6F9C216]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- All Alone [837C90688DF25931]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-7] high
+Master: All Those People [93B511CAF76AAC10]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- All Those People [CF0BAAF012A68544]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-9] high
+Master: American Cliché [4C029DC833D490EF]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- American Cliché [924C0827DC5370F2]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-10] high
+Master: And Then Patterns [A91E7ECF82F41DB5]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- And Then Patterns [01D50939C7F61594]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-11] high
+Master: Anyone [B2E8880F3E44C75A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Anyone [BC31AC0DF08CEADF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-12] high
+Master: As Serious As Your Life [31DC758254981541]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- As Serious As Your Life [24DA60427EB91881]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-15] high
+Master: Bailando [0B90A219B95F9EC8]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Bailando [E87A1516B002B3FA]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-22] high
+Master: Cardiac Arrest [155582C36FB0BBEA]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Cardiac Arrest [6FBB147C983B2D9F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-27] high
+Master: City to City [1D4EAF94D2FDE0C3]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- City to City [CEE5D51B47A52943]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-29] high
+Master: Columind [903615213E43DE27]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Columind [D690632199CD4C68]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-30] high
+Master: Conmigo [8DBCDB94015DFCE1]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Conmigo [31F8515EB78F689A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (6 from 31F8515EB78F689A)
+
+[high-31] high
+Master: Consider This [EB6817EFE6CD03E7]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Consider This [45265F8D80604A52]
+- Consider This [C5375D8B78A025FA]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (11 from 45265F8D80604A52)
+- skipped_count: copy has higher skip count (20 from 45265F8D80604A52)
+
+[high-36] high
+Master: Cracks (Flux Pavillion Remix) [D98DF89085D68870]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Cracks (Flux Pavillion Remix) [6A4EE1B343F5045A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-37] high
+Master: Crave You (Adventure Club Dubstep Remix) [D569405EF06E1AAA]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Crave You (Adventure Club Dubstep Remix) [52E2D0AD8D0F92B6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (9 from 52E2D0AD8D0F92B6)
+- comment: copy has a distinct comment ('Non-Keeper' from 52E2D0AD8D0F92B6)
+
+[high-40] high
+Master: Distortion [01D9B07676F0DBE3]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Distortion [4AF150E0E16CD03F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-41] high
+Master: Do the Astral Plane [A24DB4B0F4435F65]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Do the Astral Plane [630B8B7838059835]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-42] high
+Master: DOA [244435EE9B9C7EDF]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- DOA [69632B77959F00AC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-43] high
+Master: Don't Stop (Color On the Walls) [FFE98DDCCFA22ADA]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Don't Stop (Color On the Walls) [D68E099BDB676E26]
+Required editable playlist memberships before any future removal:
+- add master FFE98DDCCFA22ADA to Techno Alternative Progressive Music before removing copy D68E099BDB676E26
+Metadata preservation:
+- played_count: copy has higher play count (4 from D68E099BDB676E26)
+
+[high-44] high
+Master: Dose [3BE7FCADE2566F18]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Dose [3B0A8AAD7F27D49C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-48] high
+Master: Drifting Way (Paradiso Mix) [642332F79CDEA3A0]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Drifting Way (Paradiso Mix) [988282C95C86A767]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-51] high
+Master: El Ojo Que Me Mira [B516E12261F3D4B9]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- El Ojo Que Me Mira [066AAC840F9B1593]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-55] high
+Master: Evening Side (Oneohtrix Point Never Edit) [F10C7CFDD7A1470F]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Evening Side (Oneohtrix Point Never Edit) [2F5679991406CFF3]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-66] high
+Master: Fly Me To The Moon (In Other Words) [832CB881E7775CB4]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Fly Me To The Moon (In Other Words) [6B1EEDB421DD0627]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (22 from 6B1EEDB421DD0627)
+- skipped_count: copy has higher skip count (6 from 6B1EEDB421DD0627)
+
+[high-67] high
+Master: Fly Me To The Moon (In Other Words) [1D6D0FDE68452FA6]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Fly Me To The Moon (In Other Words) [809C56E77804AAAE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-70] high
+Master: Gatekeeper (One Room One Hour Mix) [6A765399155A37FA]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Gatekeeper (One Room One Hour Mix) [D706983A3705A640]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-71] high
+Master: Gatekeeper (Do Right Remix) [F4F4630CBBB49F83]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Gatekeeper (Do Right Remix) [63D0299D2CC8A700]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-72] high
+Master: Gerbil [4B0344113B8FF948]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Gerbil [DA2D83AE7D854DFB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-74] high
+Master: Girasol [ADBA241507ADAD27]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Girasol [A2510826475EE1FD]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-77] high
+Master: God Damn Me [283DFCABCDC59C01]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- God Damn Me [BE292D0AE2ACD344]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-79] high
+Master: Habibi [64DBBEE5815A9670]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Habibi [BA6F845AB2B0F2E1]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-83] high
+Master: Hayling [C538A9338F91D6CE]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Hayling [142EFD2ECF8A2319]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-84] high
+Master: Helena Beat [C28139B9871840B0]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Helena Beat [25C949322AC21C3E]
+Required editable playlist memberships before any future removal:
+- add master C28139B9871840B0 to Techno Alternative Progressive Music before removing copy 25C949322AC21C3E
+Metadata preservation:
+- played_count: copy has higher play count (5 from 25C949322AC21C3E)
+- skipped_count: copy has higher skip count (1 from 25C949322AC21C3E)
+
+[high-85] high
+Master: Hemmorage (In my Hands) [A06B0B0C3FB09122]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Hemmorage (In my Hands) [3F613C210E67F52C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('TAPM' from 3F613C210E67F52C)
+
+[high-91] high
+Master: Hip Love (Jamie xx Remix) [F4447BD0AEA62D56]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Hip Love (Jamie xx Remix) [C8B49CB878B1E52A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-93] high
+Master: Honey's In Love [0ED4C71EBB318255]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Honey's In Love [B202A4D573B51406]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-94] high
+Master: Houdini [4D364F458D6927A8]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Houdini [EA08A6638324F2BF]
+Required editable playlist memberships before any future removal:
+- add master 4D364F458D6927A8 to Techno Alternative Progressive Music before removing copy EA08A6638324F2BF
+Metadata preservation:
+- played_count: copy has higher play count (15 from EA08A6638324F2BF)
+
+[high-101] high
+Master: Hummer [2766A9FAFF4F7A9B]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Hummer [CBFCC8FFB0438E14]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-102] high
+Master: I Believe In You [D244604DD6D024D1]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- I Believe In You [277637328B586C95]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-103] high
+Master: I Can't Stop Loving You [2B77A14C5950F728]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- I Can't Stop Loving You [D63A6834333C66F6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-109] high
+Master: I Love Music [2968143DE6B305A0]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- I Love Music [7AE03F439C0979C6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-112] high
+Master: I Wish You Love [4E581D68C3386FE2]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- I Wish You Love [A878898EA8D17685]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (8 from A878898EA8D17685)
+
+[high-113] high
+Master: I Won't Dance [620D7206A07843A7]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- I Won't Dance [3C84FD0B1C7C7C77]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-114] high
+Master: In the Corners [744D09B911DC5484]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- In the Corners [5DDB96A2F5C728D1]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-115] high
+Master: Indian Rope Trick [D570BD1704E34CF7]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Indian Rope Trick [F65AFC43E1A4F5B3]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-116] high
+Master: Infinitum (Exile Remix) [475A51A6A85BCB85]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Infinitum (Exile Remix) [04A8B7BECFA97F5D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-117] high
+Master: Inside + Out (Apostle Of Hustle UnMix) [Live] [1208BB0DFE9D9812]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Inside + Out (Apostle Of Hustle UnMix) [Live] [2E9A90E3D43FFA45]
+- Inside + Out (Apostle Of Hustle UnMix) [Live] [436E6572B000DC54]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-119] high
+Master: Inside And Out [29E48EBAC5ACB5FB]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Inside And Out [F6FBDC523D22ADD6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-120] high
+Master: It Can Never Be The Same [F56DE365B5023BF7]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- It Can Never Be The Same [3CADA6450C2140C8]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-121] high
+Master: It Started All Over Again [A4B69146EE559F27]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- It Started All Over Again [19E2EC90BD7A094E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (11 from 19E2EC90BD7A094E)
+- skipped_count: copy has higher skip count (1 from 19E2EC90BD7A094E)
+
+[high-122] high
+Master: It Will Come To Us [4B115EA35884E672]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- It Will Come To Us [4852FF13FAD9F463]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-123] high
+Master: It's Over [3D383A077DEF47CE]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- It's Over [898ED7F10C57B851]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-133] high
+Master: Juke Box [F4BF52FF78CF47FF]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Juke Box [175B56F3E491A5B1]
+- Juke Box [49191992E3061B0B]
+- Juke Box [BF4B09AF4ADCC927]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-136] high
+Master: Jurrassito ( The Drum & Bass Remix ) [4A4D15545B97B40D]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Jurrassito ( The Drum & Bass Remix ) [E331D8FCB984FCB6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-137] high
+Master: Just One Of Those Things [0A117881C3158936]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Just One Of Those Things [485ECF460239504B]
+- Just One Of Those Things [E8BAB1378D3E0C78]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (10 from 485ECF460239504B)
+
+[high-139] high
+Master: Kebab Shop 3 AM [443ECE922D2E4E9A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Kebab Shop 3 AM [FC8064E3C0B50FE0]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-140] high
+Master: La Canción Que Nunca Me Cantaste [7395D290DA6E7F6C]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- La Canción Que Nunca Me Cantaste [1F9677F0A55A0287]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-147] high
+Master: L'Amour Ne Dure Pas Toujours [1E770A16A0E45EF7]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- L'Amour Ne Dure Pas Toujours [4070BEB67D177085]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-150] high
+Master: Las Mil Y Una Noches [16AD2C75AF29B923]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Las Mil y una Noches [0BB01391DF6FF004]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-156] high
+Master: Leisure Suite [AEC3200125C9ED71]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Leisure Suite [3740A3BFD732C579]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-158] high
+Master: Let It Die [D069130406A83BC7]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Let It Die [B1AD2D751C0DEB55]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-159] high
+Master: Let Them Know It's Christmastime [AEB0C584C9E9564F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Let Them Know It's Christmastime [DB01AD639067A194]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-165] high
+Master: Lonely Lonely [53AAC67211CB5FEE]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Lonely Lonely [B71FD00EFE804608]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-166] high
+Master: Lonely Lonely (Frisbee'd Mix) [C59A6715A61F7AA3]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Lonely Lonely (Frisbee'd Mix) [E56A305BCD63DF4B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-167] high
+Master: Love On My Mind [386D27E1FED7B3D0]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Love On My Mind [E94B2FEE485EF502]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (7 from E94B2FEE485EF502)
+
+[high-168] high
+Master: Love to Run [384F342B7CA56833]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Love to Run [48B25691A4A43892]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-169] high
+Master: Lovertits [0B81C176A6B049E3]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Lovertits [F133B0976EA74EE7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-173] high
+Master: Madame, Madame! [B18C85E2FF234DF7]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Madame, Madame! [336CC31D2ED553EB]
+- Madame, Madame! [6459745752F9AC56]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-175] high
+Master: Magic Potion [0145B60371E557CA]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Magic Potion [90DD379677E450D0]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-176] high
+Master: Me He Enamorado De Un Fan [AE00CC9BB0D6971A]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Me He Enamorado De Un Fan [F35423EB344E86E6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-179] high
+Master: Miss Blue [252DD277DEAB889C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Miss Blue [D415F68766A10E65]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-180] high
+Master: Miss World [14C907D0C3E78B08]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Miss World [E658F11FD53F6037]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-181] high
+Master: Monika's Summer [A2B6F36DDCBAA81E]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Monika's Summer [5F8C0A1ED06FDBD6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-182] high
+Master: Moon [596F1339D5B94058]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Moon [4091B7E5CD2BF5D2]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-183] high
+Master: More (Theme From Mondo Cane) [3E1861784F3F0A03]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- More (Theme From Mondo Cane) [61599019148C0E2E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from 61599019148C0E2E)
+
+[high-185] high
+Master: Mushaboom (Postal Service Mix) [B82129D3191000E1]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Mushaboom (K-Os Mix) [0108B33D576C1739]
+- Mushaboom (Postal Service Mix) [7CAB4E73611E7064]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-187] high
+Master: Mushaboom [EA6E833CEB4DC6E6]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Mushaboom [F863DF3AD8CEF97D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-188] high
+Master: Mushaboom (Mocky Remix) [4EAF5F2657273E14]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Mushaboom (Mocky Remix) [2A47458109DBCC32]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-189] high
+Master: Mushaboom (VV Mix) [82A142FDE5D2D42D]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Mushaboom (VV Mix) [B4A2A08B4276169E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-193] high
+Master: My Long Walk To Jail [2908B952A201E999]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- My Long Walk To Jail [F126EB2223693CBC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-194] high
+Master: My Movie Is Like Life [FC95EFEA94DF1BA9]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- My Movie Is Like Life [5F5338B686AB9355]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-195] high
+Master: My Number [B009FF2A72946E71]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- My Number [A1D6EBB6B3E495C5]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (4 from A1D6EBB6B3E495C5)
+- skipped_count: copy has higher skip count (1 from A1D6EBB6B3E495C5)
+
+[high-202] high
+Master: No Woman, No Cry [Bob Marley & The Wailers] [19E18C2D1704B7AA]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- No Woman, No Cry [Bob Marley & The Wailers] [27A56BA3D08FDB3A]
+- No Woman, No Cry [Bob Marley & The Wailers] [AECDA1529983C7F9]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-204] high
+Master: Nocturne No.5, For Piano In B Flat Major, H. 37 [7B5E0C175906CF46]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Nocturne No.5, For Piano In B Flat Major, H. 37 [584987FB0E24D809]
+- Nocturne No.5, For Piano In B Flat Major, H. 37 [8A360E801776EAB3]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-206] high
+Master: Now At Last [7578B0A52F827772]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Now At Last [49EEC977D117015B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- skipped_count: copy has higher skip count (1 from 49EEC977D117015B)
+
+[high-207] high
+Master: Ohhh Baby [D39CB90306139EA3]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Ohhh Baby [C6EB4A0F62EDD137]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-210] high
+Master: One Evening [Gonzalez Solo Piano] [0B0170F927101663]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- One Evening [Gonzalez Solo Piano] [47782D8DE4F66627]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-212] high
+Master: One Evening (VV Mix) [E0BE8DD272AFCF69]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- One Evening (VV Mix) [7D790E4F767C90B3]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-213] high
+Master: Out Of My League [9B01CF716B4F6D59]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Out Of My League [DFB57224B804464F]
+Required editable playlist memberships before any future removal:
+- add master 9B01CF716B4F6D59 to Techno Alternative Progressive Music before removing copy DFB57224B804464F
+Metadata preservation:
+- played_count: copy has higher play count (11 from DFB57224B804464F)
+
+[high-217] high
+Master: Pelléas Et Mélisande, Incidental Music And Suite For Orchestra, Op. 80 [694D19CFDA83D9DC]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Pelléas Et Mélisande, Incidental Music And Suite For Orchestra, Op. 80 [B9199713C83BC951]
+- Pelléas Et Mélisande, Incidental Music And Suite For Orchestra, Op. 80 [E3FEEBC6B2140F45]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-223] high
+Master: Pink Matter (feat. André 3000) [BAA0BB7392BB7AD7]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Pink Matter (feat. André 3000) [A9478208C8D02803]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-226] high
+Master: Pumped Up Kicks [0F116BC7F08A8082]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Pumped Up Kicks [D46C7CA2E86A4ADA]
+Required editable playlist memberships before any future removal:
+- add master 0F116BC7F08A8082 to Techno Alternative Progressive Music before removing copy D46C7CA2E86A4ADA
+- add master 0F116BC7F08A8082 to Jeanny before removing copy D46C7CA2E86A4ADA
+Metadata preservation:
+- played_count: copy has higher play count (33 from D46C7CA2E86A4ADA)
+- skipped_count: copy has higher skip count (5 from D46C7CA2E86A4ADA)
+- rating: copy has higher rating (100 from D46C7CA2E86A4ADA)
+
+[high-227] high
+Master: Reeferendrum [E029C995129489A6]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Reeferendrum [C87687C37B858D52]
+Required editable playlist memberships before any future removal:
+- add master E029C995129489A6 to Techno Alternative Progressive Music before removing copy C87687C37B858D52
+Metadata preservation:
+- played_count: copy has higher play count (8 from C87687C37B858D52)
+- skipped_count: copy has higher skip count (4 from C87687C37B858D52)
+
+[high-229] high
+Master: Right Here Right Now (Redanka Mix) [394728C9F386388A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Right Here Right Now (Redanka Mix) [9DB523E425FA534E]
+Required editable playlist memberships before any future removal:
+- add master 394728C9F386388A to Techno Alternative Progressive Music before removing copy 9DB523E425FA534E
+Metadata preservation:
+- played_count: copy has higher play count (10 from 9DB523E425FA534E)
+- skipped_count: copy has higher skip count (1 from 9DB523E425FA534E)
+
+[high-231] high
+Master: Runner (Ansible Remix) [3C1994A547985267]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Runner (Ansible Remix) [A35D2AF7D9102FCB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- rating: copy has higher rating (100 from A35D2AF7D9102FCB)
+- favorited: copy is favorited and master is not (True from A35D2AF7D9102FCB)
+
+[high-232] high
+Master: Sara [BF4F7A2A88E3D8F3]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sara [495F05C6DC001C92]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-234] high
+Master: Sculptures [3F6AE7AF73EAA403]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Sculptures [3C8867F079424FD4]
+- Sculptures [3E347FDFFC49DBB7]
+- Sculptures [4EA66345E1663E97]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-237] high
+Master: See Through You [18A551839E038B48]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- See Through You [274178A01A6593B6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-240] high
+Master: She Drives Me Crazy [5D9ADBF0B9C9DB51]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- She Drives Me Crazy [430CFB0CB2716631]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-241] high
+Master: She Moves She [FB2D9DD96DC2D7CD]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- She Moves She [469780C161C5531D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-242] high
+Master: Si La Ves [DE1A2C22CF9D9B0C]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Si la Ves (feat. Sin Bandera) [AE3034A9A9158DD0]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-246] high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- Silurian Blue [0A2C4E821A40582B]
+- Silurian Blue [FECF222A2B2363CC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-247] high
+Master: Slow Jam [7FF0ED5C216EDED3]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Slow Jam [BA90BD84FE945159]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-248] high
+Master: Snow Lion [6B55709D46B92310]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Snow Lion [64160B9AE296D264]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-249] high
+Master: So Cool [0DCBC4D76DA33155]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- So Cool [531505906BDAB0D6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-250] high
+Master: So I Quit [D171B58C62A3954A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- So I Quit [2D96A1EE4F28261B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-251] high
+Master: Songs without words, book V, op. 62 Nr. 25 in G major "May Breezes" [82C8951C71EF1B4E]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Songs without words, book V, op. 62 Nr. 25 in G major "May Breezes" [7DA06F1ADA94E4ED]
+- Songs without words, book V, op. 62 Nr. 25 in G major "May Breezes" [9E6F2730458C063F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-253] high
+Master: Spent [97FEAB42FDC07202]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Spent [3D2E92BB0173BC80]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-254] high
+Master: Star Dust [7238268ED8815FA1]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Star Dust [EBAC75BCC9E5BBEC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-255] high
+Master: Stuck In Here [0031B3C772447C85]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Stuck In Here [93F205288A336C13]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-258] high
+Master: Sunday, Bloody Sunday (U2) [06E8E842BE65972B]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sunday, Bloody Sunday (U2) [80245E82331889B8]
+- Sunday, Bloody Sunday (U2) [B261CC67743DF6B5]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-260] high
+Master: Sunday People (Don't Bang The Drum) [B350471D73BF4D4C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sunday People (Don't Bang The Drum) [AC4CBEFB6C824C37]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-261] high
+Master: Superman (It's Not Easy) [FA6D9EC9C85B95A5]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Superman (It's Not Easy) [2C45D4F81692130F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 2C45D4F81692130F)
+
+[high-264] high
+Master: Sweet Life [7E79965A34B0363E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Sweet Life [07845B44AE7414E9]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-269] high
+Master: Syrupsniph [632EFCDA16E9151C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Syrupsniph [67A8D2200E0D546C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-270] high
+Master: Take Another [AE027705B2539464]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Take Another [1144744D72CA1872]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-275] high
+Master: Tango Idishe [9977F7D076F99C45]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Tango Idishe [B7E388DFFA4D4459]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (11 from B7E388DFFA4D4459)
+
+[high-277] high
+Master: Tea Leaf Dancers [D1DCA41013B1C5E7]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Tea Leaf Dancers [6932EC8F66B8A247]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-278] high
+Master: That's What I Say, It's Not What I Mean [A53266A150672FB8]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- That's What I Say, It's Not What I Mean [7479CCC3803B9E07]
+- That's What I Say, It's Not What I Mean [B50C7D0D4845C485]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-280] high
+Master: The 4th [AE1DFF923106B670]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The 4th [F330A7FF8C7728FD]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-282] high
+Master: The Draft [FE34891659C1BE74]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Draft [4F719995DDFD20DF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-283] high
+Master: The Fallen [CC4AC7C78EA520BE]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Fallen [9A38E85C2E05D93C]
+Required editable playlist memberships before any future removal:
+- add master CC4AC7C78EA520BE to Techno Alternative Progressive Music before removing copy 9A38E85C2E05D93C
+Metadata preservation:
+- played_count: copy has higher play count (3 from 9A38E85C2E05D93C)
+
+[high-284] high
+Master: The First Taste [2F5FCA1DEDB3B526]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- The First Taste [C7AD2EF5A59ECFF6]
+Required editable playlist memberships before any future removal:
+- add master 2F5FCA1DEDB3B526 to Mellow Drama before removing copy C7AD2EF5A59ECFF6
+Metadata preservation:
+- none
+
+[high-285] high
+Master: The Lady Is A Tramp [3D2A78F1A5D189B1]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Lady Is A Tramp [8A74C84CA329D5ED]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (6 from 8A74C84CA329D5ED)
+
+[high-286] high
+Master: The Missing [B6581EA3AF97E76E]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Missing [45B9B267EAADD0CF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-289] high
+Master: The Only Way (Is The Wrong Way) [A8E57F7FDB03657B]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Only Way (Is The Wrong Way) [D56871F5931C560D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-290] high
+Master: The Protest [C7F20596F43673D8]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- The Protest [1548651B896D7D03]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-291] high
+Master: The Shadow Of Your Smile [8950B4309B4831B1]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Shadow Of Your Smile [4471AAD37E6D54BE]
+- The Shadow Of Your Smile [F8097759B8AA90B5]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from 4471AAD37E6D54BE)
+
+[high-293] high
+Master: The Simple Story [E572DA64F732D440]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Simple Story [0CA1810B21956FBD]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-297] high
+Master: The Way You Look Tonight [37044EF89E6A9F75]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Way You Look Tonight [ED81A7F2C0E33A8E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (8 from ED81A7F2C0E33A8E)
+
+[high-308] high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- Thinkin Bout You [4B29F62934EDC205]
+- Thinkin Bout You [C778117D83B1B7BD]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-309] high
+Master: Tocas Miracle (Inpetto Remix) [73BFE70D1DE7E1E0]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Tocas Miracle (Inpetto Remix) [3B785CE81645EF82]
+- Tocas Miracle (Inpetto Remix) [5A03DE4C02EE0A77]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 5A03DE4C02EE0A77)
+
+[high-311] high
+Master: Tout Doucement [EBE9E7A4D138E676]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Tout Doucement [C18E390C34BA8190]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-312] high
+Master: Towards the Wind [E9AA1363E2BB01CF]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Towards the Wind [43369DADB6988E9A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-326] high
+Master: Unfamiliar Feelings [C1706430B61DFCEE]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Unfamiliar Feelings [CE9725F8DD67ED3E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-327] high
+Master: Unfamiliar Feelings [572605C722BA4ABB]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Unfamiliar Feelings [4ED810D0B0CBEFD1]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-328] high
+Master: Uninvited [75E7D0D0C55B6356]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Uninvited [11D147BC0F95C51F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-329] high
+Master: Unspoken [6DEB076C21C8366F]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Unspoken [049C251903E16D98]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-330] high
+Master: Va' Pensiero From Nabucco [7DE944EBCE787B58]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Va' Pensiero From Nabucco [FC36966B53511AFF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-334] high
+Master: Waiting For The Sun [764B595220BC12A2]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Waiting For The Sun [C54D7B791D8AAB90]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-335] high
+Master: Waltz in D flat, Op.64 No.1 "The Minute Waltz" [726DA49502F41DBB]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Waltz in D flat, Op.64 No.1 "The Minute Waltz" [ABFB3873F2BED15C]
+- Waltz in D flat, Op.64 No.1 "The Minute Waltz" [EEB07B4F4CDF006F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-337] high
+Master: We Only Attack Ourselves [928BB5B9BD2821E0]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- We Only Attack Ourselves [2E89AAD6EB4CCD65]
+Required editable playlist memberships before any future removal:
+- add master 928BB5B9BD2821E0 to Came Back Haunted before removing copy 2E89AAD6EB4CCD65
+Metadata preservation:
+- played_count: copy has higher play count (6 from 2E89AAD6EB4CCD65)
+
+[high-338] high
+Master: Welcome to the Fold [39CE3FD6F443F656]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Welcome to the Fold [195E496980A16EC3]
+Required editable playlist memberships before any future removal:
+- add master 39CE3FD6F443F656 to Blow Shit Up before removing copy 195E496980A16EC3
+Metadata preservation:
+- played_count: copy has higher play count (14 from 195E496980A16EC3)
+- skipped_count: copy has higher skip count (11 from 195E496980A16EC3)
+
+[high-339] high
+Master: What's That Sound [D92C872A118C4019]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- What's That Sound [004089F4EF4E089F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-340] high
+Master: When I Was A Young Girl [B9628066D11708D1]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- When I Was A Young Girl [A9C9A44AA9760FCA]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-341] high
+Master: When I Was A Young Girl (VV Mix) [885D2D9AA48BE4B4]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- When I Was A Young Girl (VV Mix) [5D671DBA041C5E79]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-342] high
+Master: Where Do We Go From Here [EE6813F4037873B7]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Where Do We Go From Here [E817D2039BFE6B90]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-343] high
+Master: White (feat. John Mayer) [7E907455FB0E3AB1]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- White (feat. John Mayer) [544D7214DD1A1284]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-344] high
+Master: White Like That [E014090D61B35B8D]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- White Like That [D5983D6734ADA1A0]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-345] high
+Master: Who Can Act [0ACE643E5DBF10BC]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Who Can Act [196BFBA353525FF1]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-348] high
+Master: World Today [EBC39F38D05B2ACB]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- World Today [AA5842A5D36B5F2D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-349] high
+Master: Yes, I Would [E5239BC795C11BC3]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Yes, I Would [10B02BE1769FB703]
+- Yes, I Would [84666D85CA06BEF7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-351] high
+Master: You Are The One (Sotto Le Stelle)  [105AA09EB42D89BF]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- You Are The One (Sotto Le Stelle)  [6275AAF2F26EBCDA]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-352] high
+Master: You Fly Me [8DEE3D4DE600A841]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- You Fly Me [83269B17D9FAD764]
+- You Fly Me [67473ECA8F16FC80]
+- You Fly Me [E42C43B415BB1BA9]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-357] high
+Master: You Walk Away [6EF2B93CB784EA78]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- You Walk Away [18A79887A6ECD4DF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-358] high
+Master: Your Koolest Smile [B766B330DE50ADF9]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Your Koolest Smile [8BB47DD608D02F9C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-359] high
+Master: Zodiac [820BFCAA9BDA4423]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Zodiac [CA45A8367C1B0803]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-5] cross-album-high
+Master: Albatross [4C95E788B2476271]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Albatross [3A886A4B3CB4E4A1]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-8] cross-album-high
+Master: Alma Gemela [DFC4096791D5DC72]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Alma Gemela [9CF885BCAD600CF9]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-13] cross-album-high
+Master: Ay Dios [77DC0B6802411295]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Ay Dios (Live) [D9ACC75AEB6F8751]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-14] cross-album-high
+Master: Azucar Amargo [524C761E47861C86]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Azúcar Amargo [9AECB837DCEE2A4B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-16] cross-album-high
+Master: Best Of You [4292BEA9E93AD72E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Best of You [CBB55624BAE44ED3]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-17] cross-album-high
+Master: Bizarre Love Triangle [F40D59BB0EA0CD85]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Bizarre Love Triangle [2E79794004D329A7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-18] cross-album-high
+Master: Blue Monday [3505BEA20BA40FC3]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Blue Monday [744242967AB0613F]
+- Blue Monday [8306FCAEC2964008]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Compilation' from 744242967AB0613F)
+
+[cross-album-high-20] cross-album-high
+Master: Blue Monday [C123739208D53F4B]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Blue Monday [888BAC11BCF1792A]
+- Blue Monday [A1160405BF48E287]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('TAPM-Duplicate\n\nCleaned by TuneUp!' from A1160405BF48E287)
+
+[cross-album-high-23] cross-album-high
+Master: Ce soir (remasterisé en 2016) [6A84F350A4D6BDEA]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Ce Soir [5D862E7DEC873748]
+Required editable playlist memberships before any future removal:
+- add master 6A84F350A4D6BDEA to French Songs before removing copy 5D862E7DEC873748
+Metadata preservation:
+- played_count: copy has higher play count (24 from 5D862E7DEC873748)
+
+[cross-album-high-24] cross-album-high
+Master: Cheek To Cheek [549BA70AFAA87615]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Cheek To Cheek [72A3B17E281C2754]
+- Cheek To Cheek [A669015406670276]
+- Cheek To Cheek [FBDAA030546E75E4]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-28] cross-album-high
+Master: Club Can't Handle Me [51D66EF1F5D54252]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Club Can't Handle Me (feat. David Guetta) [061360DC4E83FDFB]
+Required editable playlist memberships before any future removal:
+- add master 51D66EF1F5D54252 to Gringa Party before removing copy 061360DC4E83FDFB
+Metadata preservation:
+- played_count: copy has higher play count (1 from 061360DC4E83FDFB)
+
+[cross-album-high-33] cross-album-high
+Master: Contigo [94D000D4E690D040]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Contigo [058BA33BA8BA0029]
+- Contigo [36F8FA343ACA9880]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from 36F8FA343ACA9880)
+
+[cross-album-high-35] cross-album-high
+Master: Cracks (Flux Pavilion Remix) [D4DD1A6A728A1627]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Cracks (Flux Pavillion Remix) [8CEB3020FE0CC78F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (6 from 8CEB3020FE0CC78F)
+- skipped_count: copy has higher skip count (3 from 8CEB3020FE0CC78F)
+
+[cross-album-high-38] cross-album-high
+Master: Diario De Viaje [CBEAE2352BDC4413]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Diario De Viaje [3AAB5FB251DA7DB9]
+- Diario De Viaje [9C5ED267A0B20014]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Master' from 3AAB5FB251DA7DB9)
+
+[cross-album-high-45] cross-album-high
+Master: Dose [Triple-Sect Mescaline Mix] [48C10C20405CF926]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Dose (Triple-sect Mescaline Mix ) [79D0892A58F0F149]
+- Dose (Triple-sect Mescaline Mix ) [DAD862A01AF137EC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-47] cross-album-high
+Master: Dreams [79157F9AE44514FF]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Dreams [92F6192E6B6F0B35]
+Required editable playlist memberships before any future removal:
+- add master 79157F9AE44514FF to 70s before removing copy 92F6192E6B6F0B35
+Metadata preservation:
+- none
+
+[cross-album-high-49] cross-album-high
+Master: Easy [9FD4B23313363142]
+Blockers:
+- duplicate removal is not implemented
+- playlist preservation blocked: master missing from subscription playlist 'Heavy Covers'; Music.app may deny additions
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Easy [AFF3C87EA2D16A3A]
+- Easy [3797CABD7CD91BD9]
+Required editable playlist memberships before any future removal:
+- add master 9FD4B23313363142 to Covers from 70s before removing copy AFF3C87EA2D16A3A
+- add master 9FD4B23313363142 to Sunday Morning before removing copy 3797CABD7CD91BD9
+Metadata preservation:
+- none
+
+[cross-album-high-52] cross-album-high
+Master: En la ciudad de la furia [AF49E098622615C1]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- En La Ciudad De La Furia [38EC777C216682CD]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-53] cross-album-high
+Master: Epic [50DC98CFC125AFCA]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Epic [CCC48D4D255A6BF3]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-54] cross-album-high
+Master: Et voilà (remasterisé en 2016) [7D8120EADA3AF7A7]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Et Voilà [B38C3F3FCE2E0772]
+Required editable playlist memberships before any future removal:
+- add master 7D8120EADA3AF7A7 to French Songs before removing copy B38C3F3FCE2E0772
+Metadata preservation:
+- played_count: copy has higher play count (27 from B38C3F3FCE2E0772)
+- skipped_count: copy has higher skip count (2 from B38C3F3FCE2E0772)
+
+[cross-album-high-56] cross-album-high
+Master: Everlong [9F9199A2D6FD884C]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Everlong [13620DBDE208A91F]
+- Everlong [901932EE28E9B392]
+- Everlong (Acoustic Version) [1A7EDCECA5FA46ED]
+Required editable playlist memberships before any future removal:
+- add master 9F9199A2D6FD884C to 90s Alternative before removing copy 901932EE28E9B392
+Metadata preservation:
+- none
+
+[cross-album-high-59] cross-album-high
+Master: Everybody Wants To Rule The World [B0A9199C64CE7E34]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Everybody Wants to Rule the World [B89FFA22EAB2CF0D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- skipped_count: copy has higher skip count (1 from B89FFA22EAB2CF0D)
+
+[cross-album-high-60] cross-album-high
+Master: Everything Is Alright [473C904C05EF4AB8]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Everything Is Alright [CCE76B5FB19F20A8]
+- Everything Is Alright [3DBE15E1BF5D06E6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from CCE76B5FB19F20A8)
+
+[cross-album-high-62] cross-album-high
+Master: Everywhere [B60A97BCA6014ABD]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Everywhere [F1B115FA40474B09]
+- Everywhere (2017 Remaster) [B646E4092EA2B4A5]
+Required editable playlist memberships before any future removal:
+- add master B60A97BCA6014ABD to Best of 80s before removing copy B646E4092EA2B4A5
+- add master B60A97BCA6014ABD to Everyone before removing copy B646E4092EA2B4A5
+Metadata preservation:
+- played_count: copy has higher play count (2 from F1B115FA40474B09)
+- comment: copy has a distinct comment ('Master' from F1B115FA40474B09)
+- played_count: copy has higher play count (9 from B646E4092EA2B4A5)
+- skipped_count: copy has higher skip count (1 from B646E4092EA2B4A5)
+
+[cross-album-high-64] cross-album-high
+Master: Falls On Me [242727161ADFB9B2]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Falls On Me [2F0A4B82E65B5AA5]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-65] cross-album-high
+Master: Fly Me To The Moon [5CEB3F34C85265E5]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Fly Me To the Moon [EEF028529130BFBA]
+Required editable playlist memberships before any future removal:
+- add master 5CEB3F34C85265E5 to AD01* before removing copy EEF028529130BFBA
+Metadata preservation:
+- played_count: copy has higher play count (7 from EEF028529130BFBA)
+
+[cross-album-high-68] cross-album-high
+Master: Gatekeeper [1D4E576024403E83]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Gatekeeper [63F3E39F39B91617]
+- Gatekeeper [70791A7F7426725F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Recorded with PandoraJam Compilation' from 70791A7F7426725F)
+
+[cross-album-high-73] cross-album-high
+Master: Get Off [D6D7EFB031FA0C43]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Get Off [DC1983F8B3B54533]
+Required editable playlist memberships before any future removal:
+- add master D6D7EFB031FA0C43 to Disco before removing copy DC1983F8B3B54533
+Metadata preservation:
+- none
+
+[cross-album-high-75] cross-album-high
+Master: Glad To Be Unhappy [923FFB39AAA425FA]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Glad To Be Unhappy [9755862907DEF73E]
+- Glad To Be Unhappy [C5D373CD1639FD5B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-78] cross-album-high
+Master: Gypsy [7A1AD88472930B49]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Gypsy [ED64CA8A53CFE10C]
+Required editable playlist memberships before any future removal:
+- add master 7A1AD88472930B49 to Female 80s before removing copy ED64CA8A53CFE10C
+Metadata preservation:
+- none
+
+[cross-album-high-80] cross-album-high
+Master: Hayling [B6F18940D8246D12]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Hayling (feat. Hafdis Huld) [0C6429103D7918F4]
+- Hayling (feat. Hafdis Huld) [E31592BDBE99ADB0]
+- Hayling [66C37DDE1C32FF7B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-86] cross-album-high
+Master: Hemorrhage (In My Hands) [71F71273A70A772F]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Hemorrhage (In My Hands) [FA83C7CB7F7A9127]
+Required editable playlist memberships before any future removal:
+- add master 71F71273A70A772F to 90s Alternative before removing copy FA83C7CB7F7A9127
+- add master 71F71273A70A772F to Techno Alternative Progressive Music before removing copy FA83C7CB7F7A9127
+Metadata preservation:
+- played_count: copy has higher play count (1 from FA83C7CB7F7A9127)
+- favorited: copy is favorited and master is not (True from FA83C7CB7F7A9127)
+
+[cross-album-high-87] cross-album-high
+Master: Hey Man Nice Shot (Sober) [636CAE84F2269900]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Hey Man Nice Shot [13D4360C63B9B1B4]
+- Hey Man Nice Shot [1A1FF3FD4F603F1E]
+- Hey Man Nice Shot [312E1436A980936F]
+- Hey Man Nice Shot (Sober) [967928F75CE1BF46]
+Required editable playlist memberships before any future removal:
+- add master 636CAE84F2269900 to College Music before removing copy 13D4360C63B9B1B4
+- add master 636CAE84F2269900 to Techno Alternative Progressive Music before removing copy 967928F75CE1BF46
+Metadata preservation:
+- played_count: copy has higher play count (3 from 967928F75CE1BF46)
+
+[cross-album-high-92] cross-album-high
+Master: Hit Mix [4E9A137CCBBEFB2D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Hit Mix (Radio Version) [E1400D8F3EA187A3]
+Required editable playlist memberships before any future removal:
+- add master 4E9A137CCBBEFB2D to CheesePop before removing copy E1400D8F3EA187A3
+Metadata preservation:
+- none
+
+[cross-album-high-95] cross-album-high
+Master: How About You [90B407163368E58A]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- How About You? [ACEB88202CFDC992]
+- How About You [B2B72E0E1E774BE3]
+- How About You? [CDC3B0D9C5D68017]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-98] cross-album-high
+Master: Hoy Tengo Miedo [8CDDA8C4548112DF]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Hoy Tengo Miedo [80B679E9BB5CA108]
+- Hoy Tengo Miedo [BABA45DF19BED8BA]
+- Hoy Tengo Miedo [9023C9CC5EAFDA3C]
+Required editable playlist memberships before any future removal:
+- add master 8CDDA8C4548112DF to Naco Rock before removing copy 80B679E9BB5CA108
+Metadata preservation:
+- none
+
+[cross-album-high-104] cross-album-high
+Master: I Get A Kick Out Of You [8327D0893E7D1890]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- I Get a Kick Out of You [07F8912165B958F9]
+- I Get a Kick Out of You (1998 Remastered) [6DBE3E77BE0339C7]
+- I Get A Kick Out Of You [0BA460BC05D657C0]
+Required editable playlist memberships before any future removal:
+- add master 8327D0893E7D1890 to Old Linner before removing copy 6DBE3E77BE0339C7
+- add master 8327D0893E7D1890 to Dinner before removing copy 6DBE3E77BE0339C7
+Metadata preservation:
+- played_count: copy has higher play count (29 from 6DBE3E77BE0339C7)
+- played_count: copy has higher play count (13 from 0BA460BC05D657C0)
+
+[cross-album-high-107] cross-album-high
+Master: I Get A Kick Out Of You [0FCB186EA1E0CDED]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- I Get A Kick Out Of You [E1521F0143DCECA8]
+- I Get A Kick Out Of You [F869D88B6ED051D0]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-110] cross-album-high
+Master: I See Your Face Before Me [69478801A2DBCF67]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- I See Your Face Before Me [B353AA0C569C25D4]
+- I See Your Face Before Me [BCA8F0F4A24E61E2]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-124] cross-album-high
+Master: I've Got The World On A String [BDA0B10911FB8D20]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- I've Got The World On A String [1D011D5CE4EDE5A0]
+- I've Got The World On A String [F5C992D8FB9A63EA]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (4 from 1D011D5CE4EDE5A0)
+
+[cross-album-high-126] cross-album-high
+Master: I've Got You Under My Skin [20721A9E0EE950CB]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- I've Got You Under My Skin [497FC3B0C064DF94]
+- I've Got You Under My Skin [12DCFA71C4991AC4]
+- I've Got You Under My Skin [194CC9B9D476D5D2]
+- I've Got You Under My Skin [2192ADC7EC2E5FFC]
+- I've Got You Under My Skin [57F46086F4AFD788]
+- I've Got You Under My Skin [B035DAEE3A2B4264]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Recorded with PandoraJam Compilation' from 497FC3B0C064DF94)
+- played_count: copy has higher play count (5 from 12DCFA71C4991AC4)
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from 12DCFA71C4991AC4)
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from 194CC9B9D476D5D2)
+- comment: copy has a distinct comment ('Recorded with PandoraJam Compilation' from 2192ADC7EC2E5FFC)
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from 57F46086F4AFD788)
+
+[cross-album-high-132] cross-album-high
+Master: Je n'aime pas ce qu'il dit (remasterisé en 2016) [0B118AB89832ED70]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Je N'aime Pas Ce Qu'il Dit [FCA5E2749F8C3D55]
+Required editable playlist memberships before any future removal:
+- add master 0B118AB89832ED70 to French Songs before removing copy FCA5E2749F8C3D55
+Metadata preservation:
+- played_count: copy has higher play count (16 from FCA5E2749F8C3D55)
+
+[cross-album-high-141] cross-album-high
+Master: La Cura [BF7B67B6F7E9FD78]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- La Cura [D355A53C8316A507]
+- La Cura [C6797E0FBC93018D]
+- La Cura [1A63F90435ED3BDC]
+- La Cura [39F07DC32F43CCB1]
+- La Cura [16C66721285ABDB8]
+Required editable playlist memberships before any future removal:
+- add master BF7B67B6F7E9FD78 to latinopte before removing copy C6797E0FBC93018D
+Metadata preservation:
+- none
+
+[cross-album-high-146] cross-album-high
+Master: Labour Of Love [ECCBC1DE83E73C67]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Labour Of Love [46CE5C6810017CEC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-148] cross-album-high
+Master: Landslide [37C3CF781D3A16DD]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Landslide [01E47D5114B1799B]
+- Landslide [68B3C3A0DED41DA7]
+Required editable playlist memberships before any future removal:
+- add master 37C3CF781D3A16DD to Mellow Drama before removing copy 68B3C3A0DED41DA7
+Metadata preservation:
+- none
+
+[cross-album-high-151] cross-album-high
+Master: Le Ravin [ADA708F77D6E8F6E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Le Ravin [0B114C350F6A1079]
+- Le Ravin [516A71130EEC54D5]
+- Le Ravin [51F6EB550C32735A]
+Required editable playlist memberships before any future removal:
+- add master ADA708F77D6E8F6E to French Songs before removing copy 0B114C350F6A1079
+Metadata preservation:
+- played_count: copy has higher play count (9 from 0B114C350F6A1079)
+
+[cross-album-high-154] cross-album-high
+Master: Learnin' The Blues [69163B14C72AFA21]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Learnin' The Blues [12AAD555ABDC818C]
+- Learnin' The Blues [E2C5B1299FE4FE05]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (9 from E2C5B1299FE4FE05)
+
+[cross-album-high-157] cross-album-high
+Master: Let Go [3FFA00117F625279]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Let Go [0D559E8EB3FDC1B5]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 0D559E8EB3FDC1B5)
+- comment: copy has a distinct comment ('ÜberStandard - UberNet.orgCompilation' from 0D559E8EB3FDC1B5)
+
+[cross-album-high-160] cross-album-high
+Master: Let's Call The Whole Thing Off [40F2DC2796D67883]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Let's Call The Whole Thing Off [12CB8E1166D712AD]
+- Let's Call The Whole Thing Off [74186AA72909F3DD]
+- Let's Call The Whole Thing Off [91792E35BACE351A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-163] cross-album-high
+Master: Let's Fall In Love [EE3F956483F64229]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Let's Fall In Love [A837DA473615896E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-164] cross-album-high
+Master: Limp [CF7CCB29C6A394EE]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Limp [8782B79737A35D68]
+Required editable playlist memberships before any future removal:
+- add master CF7CCB29C6A394EE to Spotify Daily Mix before removing copy 8782B79737A35D68
+Metadata preservation:
+- none
+
+[cross-album-high-170] cross-album-high
+Master: Luck Be A Lady [2F5F3E7FFDEE1472]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Luck Be A Lady [284C277BD22846F2]
+- Luck Be A Lady [7641F465057B0812]
+- Luck Be A Lady [6F5969FB75CE9F50]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-177] cross-album-high
+Master: Mi Libertad [2A867688642AC560]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Mi Libertad [F0BB1F6D6F07DC90]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-178] cross-album-high
+Master: Mi Sueno [D788F4F9EB83ABE5]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Mi Sueño [85DE8F48E6580D45]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-190] cross-album-high
+Master: My Hero [B28F2E063B0DFC0A]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- My Hero [878E59958D7A63D5]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-191] cross-album-high
+Master: My Kind Of Girl [90D09E4D21C1171B]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- My Kind of Girl [2155D77E3920049D]
+- My Kind Of Girl [81825C0115F757D1]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-196] cross-album-high
+Master: Nice 'n' Easy [50787487CBDE2E9E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Nice 'N' Easy [88344B1084E68F1A]
+- Nice 'n' Easy [586380346E596F27]
+- Nice 'n' Easy [587A3634458A239A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (7 from 586380346E596F27)
+
+[cross-album-high-199] cross-album-high
+Master: No Basta [D1B794AD4A10E995]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- No Basta [3744AC6B10BDE042]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-200] cross-album-high
+Master: No Soy Tan Fuerte [B6A381D4AE2D38A6]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- No Soy Tan Fuerte [2D5AF856D83FC034]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-201] cross-album-high
+Master: No Stars [65263E691ED59A9B]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- No Stars [7EC27D7E11E14A50]
+Required editable playlist memberships before any future removal:
+- add master 65263E691ED59A9B to TecnoPop before removing copy 7EC27D7E11E14A50
+Metadata preservation:
+- none
+
+[cross-album-high-208] cross-album-high
+Master: One (Is The Loneliest Number) [Edit] [C65B458A754ED006]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- One (Is the loneliest Number) ( edit ) [F5E7061C5190B394]
+- One (Is the loneliest Number) ( edit ) [9CE9152319D7D6AC]
+Required editable playlist memberships before any future removal:
+- add master C65B458A754ED006 to Blow Shit Up before removing copy 9CE9152319D7D6AC
+Metadata preservation:
+- played_count: copy has higher play count (10 from 9CE9152319D7D6AC)
+- skipped_count: copy has higher skip count (15 from 9CE9152319D7D6AC)
+
+[cross-album-high-211] cross-album-high
+Master: One Evening [7CEBD9DDE8E4428D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- One Evening [B4E0B6743272C196]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Recorded with SweetFM Compilation' from B4E0B6743272C196)
+
+[cross-album-high-214] cross-album-high
+Master: Paper, Bullets, Walls [30ADBDFC273884BD]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Paper, Bullets, Walls [4E5D3B48032D7FC1]
+- Paper, Bullets, Walls [8F0755E84696EA94]
+- Paper, Bullets, Walls [DE7D3D91C567B1E6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-219] cross-album-high
+Master: Pena [B74604DD1E2412C6]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Pena [F2BA30FC110FDE49]
+- Pena [EE347BE3EC3E0D2B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (5 from F2BA30FC110FDE49)
+- played_count: copy has higher play count (10 from EE347BE3EC3E0D2B)
+
+[cross-album-high-221] cross-album-high
+Master: Pick Yourself Up [FFB3FBE29C830808]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Pick Yourself Up [2F8FB401B4A1EB7A]
+- Pick Yourself Up [E9F7EE958675BA2E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-224] cross-album-high
+Master: Place I've Found [41FDD21EC7793B95]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Place I've Found [782727BE73AA8C8E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-225] cross-album-high
+Master: Play [068E64857B80A3C8]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Play [41EDC10CD1C048E3]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Compilation' from 41EDC10CD1C048E3)
+
+[cross-album-high-228] cross-album-high
+Master: Regrésame a Júpiter [70A7C2E0AA54BA8B]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Regrésame A Júpiter [B9C16D2CA3650FB3]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- skipped_count: copy has higher skip count (1 from B9C16D2CA3650FB3)
+
+[cross-album-high-230] cross-album-high
+Master: Rock Paper Scissors (Original Mix) [2EA7692C27F2915F]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Rock Paper Scissors [D0FADC5395F12F6B]
+Required editable playlist memberships before any future removal:
+- add master 2EA7692C27F2915F to Techno Alternative Progressive Music before removing copy D0FADC5395F12F6B
+Metadata preservation:
+- played_count: copy has higher play count (19 from D0FADC5395F12F6B)
+- skipped_count: copy has higher skip count (1 from D0FADC5395F12F6B)
+
+[cross-album-high-233] cross-album-high
+Master: Say You Love Me [005A3AF380CAFBA5]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Say You Love Me (Remastered) [772466140C3B8C07]
+Required editable playlist memberships before any future removal:
+- add master 005A3AF380CAFBA5 to Everyone before removing copy 772466140C3B8C07
+Metadata preservation:
+- none
+
+[cross-album-high-238] cross-album-high
+Master: Sera (Live) [D145AFCD55F8BECB]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Sera [54D6B2B6004F7345]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Master' from 54D6B2B6004F7345)
+
+[cross-album-high-239] cross-album-high
+Master: She Drives Me Crazy [David Z 12" Version] [3509EE94C7933F23]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- She Drives Me Crazy [EA2A096DAF607689]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-243] cross-album-high
+Master: Si La Ves (Version En Vivo) [B42F1A918C33941B]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Si la Ves (feat. Noel Schajris & Leonel García) [Live] [21ED24F2CD116FC4]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (9 from 21ED24F2CD116FC4)
+- skipped_count: copy has higher skip count (1 from 21ED24F2CD116FC4)
+
+[cross-album-high-244] cross-album-high
+Master: Si La Ves [246EB355DCF0474E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Si La Ves (Live) [ADACEB20B6B3B875]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-245] cross-album-high
+Master: Si Quieres Decir Adios [FAD32E3F1F9AB18D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Si Quieres Decir Adiós (feat. Debi Nova) [Live] [912E20CE24060447]
+Required editable playlist memberships before any future removal:
+- add master FAD32E3F1F9AB18D to Familia before removing copy 912E20CE24060447
+Metadata preservation:
+- played_count: copy has higher play count (17 from 912E20CE24060447)
+
+[cross-album-high-256] cross-album-high
+Master: Summer Wind [7A39952D3A825152]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Summer Wind [D52017204A5AFA72]
+- Summer Wind [F305F97B6AA1DB6A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-263] cross-album-high
+Master: Surprise [408F5CB95B3FD5A5]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Surprise [98AE332C061CC2C0]
+Required editable playlist memberships before any future removal:
+- add master 408F5CB95B3FD5A5 to Techno Alternative Progressive Music before removing copy 98AE332C061CC2C0
+Metadata preservation:
+- none
+
+[cross-album-high-265] cross-album-high
+Master: Sympathy For The Devil [956510FD98843D14]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Sympathy For The Devil [2696E80A3CF94876]
+- Sympathy for the Devil [6C4758BCE3620024]
+- Sympathy for the Devil [C2D4C5BF62D96CA0]
+- Sympathy For The Devil [AB8B1E2AA51B3097]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- skipped_count: copy has higher skip count (1 from 2696E80A3CF94876)
+- comment: copy has a distinct comment ('TAPM-Duplicate\n\nCleaned by TuneUp!' from 2696E80A3CF94876)
+
+[cross-album-high-271] cross-album-high
+Master: Tan Solo Tu [B2973D116B239F5B]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Tan Sólo Tú (feat. Natalia Jiménez) [Live] [889E0FB1DB5D0660]
+- Tan Sólo Tú (feat. Natalia Jiménez) [4663F37EEDC20BB6]
+- Tan Sólo Tú (feat. Alejandra Guzmán) [Live] [970BFAE0D3526ADF]
+Required editable playlist memberships before any future removal:
+- add master B2973D116B239F5B to Familia before removing copy 4663F37EEDC20BB6
+Metadata preservation:
+- played_count: copy has higher play count (13 from 889E0FB1DB5D0660)
+- played_count: copy has higher play count (9 from 4663F37EEDC20BB6)
+- played_count: copy has higher play count (14 from 970BFAE0D3526ADF)
+
+[cross-album-high-274] cross-album-high
+Master: Tan Solo Tu [CD25DDE4ECC9B33F]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Tan Solo Tu [4DF4DFE71CA25AF2]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-276] cross-album-high
+Master: Te Veo Venir Soledad (feat. Gilberto Santa Rosa) [Live] [78D2446EE41F3388]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Te Veo Venir Solédad (feat. Gilberto Santa Rosa) [Live] [8875161D85D06C09]
+Required editable playlist memberships before any future removal:
+- add master 78D2446EE41F3388 to Familia before removing copy 8875161D85D06C09
+Metadata preservation:
+- played_count: copy has higher play count (10 from 8875161D85D06C09)
+
+[cross-album-high-281] cross-album-high
+Master: The Best Things [D6F3473B97358A57]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- The Best Things [B5A11501F34A7935]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-287] cross-album-high
+Master: The One I Love Belongs To Somebody Else [4C7A26DD634D26EE]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- The One I Love Belongs To Somebody Else [7FE8C06167EF3D4F]
+- The One I Love Belongs To Somebody Else [907CF64ABFF7A784]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-294] cross-album-high
+Master: The Way You Look Tonight [3FB3E01EF63F4FC7]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- The Way You Look Tonight [424F1B7ABC4DBE86]
+- The Way You Look Tonight [9F5BDE3387660A9F]
+- The Way You Look Tonight [C55A5C78E69C56AF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from 9F5BDE3387660A9F)
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from C55A5C78E69C56AF)
+
+[cross-album-high-298] cross-album-high
+Master: Theme From New York, New York [6AEBA40C88AF75CF]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Theme From New York, New York [FA15A389CDFF337B]
+- Theme From New York, New York [63A7308516BC85E5]
+- Theme From New York, New York [9EDD597CDA10ED0B]
+- Theme From New York, New York [D164FAB35D7B87A7]
+- Theme From New York, New York [E5199F5075CD1D45]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (8 from 63A7308516BC85E5)
+
+[cross-album-high-303] cross-album-high
+Master: They All Laughed [71C509874FBFC532]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- They All Laughed [420B861CCA859F8F]
+- They All Laughed [44D09B9752AF50B9]
+- They All Laughed [7EE095510607C925]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (8 from 420B861CCA859F8F)
+- skipped_count: copy has higher skip count (1 from 420B861CCA859F8F)
+
+[cross-album-high-306] cross-album-high
+Master: They Can't Take That Away From Me [B3C6C4D8051422F1]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- They Can't Take That Away From Me [89CA1B9706B14646]
+- They Can't Take That Away From Me [CDEDBB8CFFF15FE3]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-313] cross-album-high
+Master: (Can't You) Trip Like I Do (Album Version) [85190F461508A6B4]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- (Can`t You) Trip like i do ( Album version ) [CFF23F53EAC54D23]
+- (Can`t You) Trip like i do ( Album version ) [5558FF9F0A17A462]
+- (Can't You) Trip Like I Do [Album Version] [7AF4F1474DE47361]
+- (Can't You) Trip Like I Do [F079A12F50208CC1]
+- (Can't You) Trip Like I Do [C12E11AC77F24E4B]
+- (Can't You) Trip Like I Do [D9EEAD0054F8A250]
+Required editable playlist memberships before any future removal:
+- add master 85190F461508A6B4 to Techno Alternative Progressive Music before removing copy F079A12F50208CC1
+Metadata preservation:
+- none
+
+[cross-album-high-319] cross-album-high
+Master: Tu De Que Vas (Live) [69107E905D2A790A]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Tú De Que Vas [7D3427470427B9CA]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-320] cross-album-high
+Master: Tu de que vas [25471B7CD3276D59]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Tú de Qué Vas [723E4A28D794D0EE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-321] cross-album-high
+Master: Tu Me Vuelves Loco [FE499108A242763D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Tu Me Vuelves Loco [34420DE377236019]
+- Tu Me Vuelves Loco [6F9BA333F25C7F4F]
+- Tu Me Vuelves Loco [908E78F97474BFA2]
+- Tu Me Vuelves Loco [D1691A88E75A1ADD]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Cleaned by TuneUp!' from 908E78F97474BFA2)
+
+[cross-album-high-325] cross-album-high
+Master: Un Buen Perdedor [A34B7BAC132AC161]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Un Buen Perdedor [56ACAA5AAED45DA6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-331] cross-album-high
+Master: Veinte Millas [D322D1F159F24932]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Veinte Millas [D2A0352EF9ED848F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-332] cross-album-high
+Master: Voilà (remasterisé en 2016) [676F3B1699654EFB]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Voilà [FAEB7D135A4F611B]
+Required editable playlist memberships before any future removal:
+- add master 676F3B1699654EFB to French Songs before removing copy FAEB7D135A4F611B
+Metadata preservation:
+- played_count: copy has higher play count (5 from FAEB7D135A4F611B)
+- skipped_count: copy has higher skip count (1 from FAEB7D135A4F611B)
+
+[cross-album-high-333] cross-album-high
+Master: Vue Sur La Mer [BB0F0B557CAB909E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Vue Sur La Mer [1F8EB3C028503EDA]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-346] cross-album-high
+Master: Wild Ones [9FC3378AE5DDB2B2]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Wild Ones (feat. Sia) [4B2F2394AC436F27]
+- Wild Ones [937B2A3406DFCF1F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-355] cross-album-high
+Master: You Make Me Feel So Young [51E9C35D0962B011]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- You Make Me Feel So Young [103748F317F475E9]
+- You Make Me Feel So Young [5815E6867BF1C203]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

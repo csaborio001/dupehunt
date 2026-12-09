@@ -1,0 +1,23 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T01:07:01.434286+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/f24c2151c2ca4e86b6d3d04ae6e468f6/cleanup_plan_20261207_010625.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 4
+Applied: 4
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Ave Maria [7362DEA460926A10] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Somos Novios (It's Impossible) [4BBE291F8FC0E65E] from group high-2 -> DupeHunt Review (track added to review playlist)
+- applied: Somos Novios (It's Impossible) [0F7669C7B8E421A8] from group high-2 -> DupeHunt Review (track added to review playlist)
+- applied: Somos Novios [60AF4CEFE85AC933] from group high-2 -> DupeHunt Review (track added to review playlist)

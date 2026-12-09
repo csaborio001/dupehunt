@@ -1,0 +1,203 @@
+{
+  "generated_at": "2026-12-07T02:05:42.413312+00:00",
+  "source_scan": "/Users/csaborio/code/dupe-hunt/reports/gui/fec521f9b80f4e598da97d47ab3a6420/music_scan_20261207_020538.json",
+  "scan_generated_at": "2026-12-07T02:05:38.751813+00:00",
+  "artist_filter": "Heroes del silencio",
+  "include_non_local": true,
+  "allow_trailing_number_duplicates": true,
+  "allow_different_albums": false,
+  "master_preference": "local",
+  "groups": [
+    {
+      "group_id": "high-1",
+      "confidence": "high",
+      "reason": "same name, artist, album, and duration",
+      "key": {
+        "name": "entre dos tierras",
+        "artist": "heroes del silencio",
+        "album": "the platinum collection",
+        "albums": [
+          "The Platinum Collection"
+        ],
+        "duration_seconds": "365-368"
+      },
+      "tracks": [
+        {
+          "track": {
+            "persistent_id": "0FF85BF51ECDDF59",
+            "database_id": 115076,
+            "object_id": 206613,
+            "index": 20095,
+            "track_class": "fileTrack",
+            "name": "Entre dos tierras",
+            "artist": "Héroes del Silencio",
+            "album": "The Platinum Collection",
+            "album_artist": "Héroes del Silencio",
+            "composer": "",
+            "genre": "Latin",
+            "year": 2006,
+            "track_number": 1,
+            "track_count": 15,
+            "disc_number": 1,
+            "disc_count": 3,
+            "duration": 365.4259948730469,
+            "time": "6:05",
+            "bit_rate": 247,
+            "sample_rate": 44100,
+            "size": 11333140,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "matched",
+            "location": "/Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-01 Entre dos tierras.mp3",
+            "date_added": "2016-06-12T10:28:16.000Z",
+            "modification_date": "2026-12-07T00:19:30.000Z",
+            "release_date": null,
+            "played_count": 14,
+            "played_date": "2013-08-10T21:33:03.000Z",
+            "skipped_count": 1,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "Héroes del Silencio",
+            "sort_album": "Platinum Collection",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": "Christian Saborio",
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": []
+          },
+          "quality": {
+            "score": 113922,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "247 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": true
+        },
+        {
+          "track": {
+            "persistent_id": "7A0929DA9F279318",
+            "database_id": 807166,
+            "object_id": 807168,
+            "index": 20096,
+            "track_class": "fileTrack",
+            "name": "Entre dos tierras",
+            "artist": "Héroes del Silencio",
+            "album": "The Platinum Collection",
+            "album_artist": "Héroes del Silencio",
+            "composer": "",
+            "genre": "Latin",
+            "year": 2006,
+            "track_number": 1,
+            "track_count": 15,
+            "disc_number": 1,
+            "disc_count": 3,
+            "duration": 368.32000732421875,
+            "time": "6:08",
+            "bit_rate": 256,
+            "sample_rate": 44100,
+            "size": 13632904,
+            "media_kind": "song",
+            "kind": "Matched AAC audio file",
+            "cloud_status": "duplicate",
+            "location": null,
+            "date_added": "2026-12-07T00:17:43.000Z",
+            "modification_date": "2018-10-11T13:30:50.000Z",
+            "release_date": null,
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "Héroes del Silencio",
+            "sort_album": "Platinum Collection",
+            "sort_album_artist": "Héroes del Silencio",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": "Christian Saborio",
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": []
+          },
+          "quality": {
+            "score": 118014,
+            "format_family": "aac",
+            "lossless": false,
+            "reasons": [
+              "AAC/M4A lossy format",
+              "256 kbps",
+              "44100 Hz",
+              "missing file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": false
+        }
+      ],
+      "warnings": [
+        "one or more local file tracks has no readable file path",
+        "one or more candidates were not eligible as master because the local file was not verified on disk"
+      ]
+    }
+  ],
+  "playlist_filter": null,
+  "loose_title_matching": true,
+  "warnings": [
+    "source scan had 42 track warnings/location errors"
+  ],
+  "timings_seconds": {
+    "matching_and_master_selection": 0.003021917014848441,
+    "candidate_memberships": 3.6434888749790844
+  },
+  "memberships_verified": true
+}

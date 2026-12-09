@@ -1,0 +1,23 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T01:10:09.141630+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/49c4ee6f864e480f9154b62c0c4dc676/cleanup_plan_20261207_010917.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 4
+Applied: 4
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: sogno [BEDB36938EFE1695] from group high-4 -> DupeHunt Review (track added to review playlist)
+- applied: Besame Mucho (Live) [31DC8BA8097D79DB] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Besame Mucho [1DFB87BD1961E56D] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Bésame Mucho [5CF43106D138E08C] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)

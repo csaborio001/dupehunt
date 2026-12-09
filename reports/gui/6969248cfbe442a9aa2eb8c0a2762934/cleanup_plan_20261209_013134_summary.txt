@@ -1,0 +1,194 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-09T01:31:34.763369+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/6969248cfbe442a9aa2eb8c0a2762934/duplicate_candidates_20261209_013134.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/6969248cfbe442a9aa2eb8c0a2762934/duplicate_decisions_20261209_013134.json
+Dry run: yes
+Duplicate groups planned: 11
+Copies considered for later removal: 12
+Playlist migrations needed: 11
+Metadata preservation items: 18
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 11
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 1 top-level warnings
+- source scan had 269 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-1] high
+Master: Bound Together (feat. VANYO) [27422DF016E3CD0A]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Bound Together (feat. VANYO) [521F99C6F5C7ABE8]
+- Bound Together (feat. VANYO) [5A99C373B1E6500D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-3] high
+Master: Corduroy [3EB518FD1A38E32E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Corduroy [4A8E3C07D249E7EE]
+Required editable playlist memberships before any future removal:
+- add master 3EB518FD1A38E32E to Mellow Drama before removing copy 4A8E3C07D249E7EE
+Metadata preservation:
+- played_count: copy has higher play count (28 from 4A8E3C07D249E7EE)
+- skipped_count: copy has higher skip count (2 from 4A8E3C07D249E7EE)
+
+[high-5] high
+Master: Everything'll Be Alright [0EBCF80235950D1D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Everything'll Be Alright [335EE3BF61351761]
+Required editable playlist memberships before any future removal:
+- add master 0EBCF80235950D1D to Mellow Drama before removing copy 335EE3BF61351761
+Metadata preservation:
+- played_count: copy has higher play count (22 from 335EE3BF61351761)
+- skipped_count: copy has higher skip count (1 from 335EE3BF61351761)
+
+[high-6] high
+Master: Get Caught [07D0392E8311852E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Get Caught [24F951649D16C32A]
+Required editable playlist memberships before any future removal:
+- add master 07D0392E8311852E to Mellow Drama before removing copy 24F951649D16C32A
+Metadata preservation:
+- played_count: copy has higher play count (34 from 24F951649D16C32A)
+
+[high-9] high
+Master: Lady Folly [123E784A10D8B1B6]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Lady Folly [0A21336B15DBD7D8]
+Required editable playlist memberships before any future removal:
+- add master 123E784A10D8B1B6 to Mellow Drama before removing copy 0A21336B15DBD7D8
+Metadata preservation:
+- played_count: copy has higher play count (7 from 0A21336B15DBD7D8)
+
+[high-10] high
+Master: Let’s Dance [0847A3F1CF825401]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Let’s Dance [3EC6E42AF91C2136]
+Required editable playlist memberships before any future removal:
+- add master 0847A3F1CF825401 to Mellow Drama before removing copy 3EC6E42AF91C2136
+Metadata preservation:
+- played_count: copy has higher play count (28 from 3EC6E42AF91C2136)
+- skipped_count: copy has higher skip count (4 from 3EC6E42AF91C2136)
+- rating: copy has higher rating (100 from 3EC6E42AF91C2136)
+
+[high-11] high
+Master: Motherland [000243E9DBF1FC89]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Motherland [37F51A23133C1BAE]
+Required editable playlist memberships before any future removal:
+- add master 000243E9DBF1FC89 to Mellow Drama before removing copy 37F51A23133C1BAE
+Metadata preservation:
+- played_count: copy has higher play count (28 from 37F51A23133C1BAE)
+- skipped_count: copy has higher skip count (1 from 37F51A23133C1BAE)
+
+[high-12] high
+Master: On Your Wings [3BEDC3FA65D893BA]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- On Your Wings [2C2AEE094D563B7C]
+Required editable playlist memberships before any future removal:
+- add master 3BEDC3FA65D893BA to Mellow Drama before removing copy 2C2AEE094D563B7C
+Metadata preservation:
+- played_count: copy has higher play count (19 from 2C2AEE094D563B7C)
+- skipped_count: copy has higher skip count (1 from 2C2AEE094D563B7C)
+
+[high-13] high
+Master: Rest Easy [1419FCF6C420440A]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Rest Easy [5A959F63B3FC56D7]
+Required editable playlist memberships before any future removal:
+- add master 1419FCF6C420440A to Mellow Drama before removing copy 5A959F63B3FC56D7
+Metadata preservation:
+- played_count: copy has higher play count (22 from 5A959F63B3FC56D7)
+- comment: copy has a distinct comment ('Master' from 5A959F63B3FC56D7)
+
+[high-14] high
+Master: Take Everything [4C1D158C916D08C4]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Take Everything [3467BF593B90A965]
+Required editable playlist memberships before any future removal:
+- add master 4C1D158C916D08C4 to Mellow Drama before removing copy 3467BF593B90A965
+- add master 4C1D158C916D08C4 to Wow before removing copy 3467BF593B90A965
+Metadata preservation:
+- played_count: copy has higher play count (20 from 3467BF593B90A965)
+- skipped_count: copy has higher skip count (1 from 3467BF593B90A965)
+
+[high-15] high
+Master: The Cure For Pain [4A331D4C5AC50A9F]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- The Cure For Pain [45A5648E8E2DF5D5]
+Required editable playlist memberships before any future removal:
+- add master 4A331D4C5AC50A9F to Mellow Drama before removing copy 45A5648E8E2DF5D5
+Metadata preservation:
+- played_count: copy has higher play count (30 from 45A5648E8E2DF5D5)

@@ -1,0 +1,186 @@
+{
+  "generated_at": "2026-12-01T13:05:35.872930+00:00",
+  "source_duplicate_report": "/Users/csaborio/code/dupe-hunt/reports/gui/44b3e56913c54acfa9e4a7f088f4cb0e/duplicate_candidates_20261201_130535.json",
+  "duplicate_report_generated_at": "2026-12-01T13:05:35.856728+00:00",
+  "dry_run": true,
+  "decisions": [
+    {
+      "group_id": "high-1",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-10",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-12",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-13",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-14",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-15",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-17",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-18",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-19",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-2",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-20",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-21",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-24",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-3",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-4",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-5",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-6",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-7",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-8",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-9",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    }
+  ],
+  "unresolved_group_ids": [
+    "high-25",
+    "high-27",
+    "high-28",
+    "high-29",
+    "high-30",
+    "high-31",
+    "high-32",
+    "high-33",
+    "high-34",
+    "high-35",
+    "high-36",
+    "high-37",
+    "high-38",
+    "high-39",
+    "high-40",
+    "high-42",
+    "high-43",
+    "high-44",
+    "high-45",
+    "high-46",
+    "high-47",
+    "high-48",
+    "high-49",
+    "high-50",
+    "high-51",
+    "high-52",
+    "high-54",
+    "high-55",
+    "high-56",
+    "high-60",
+    "high-61",
+    "high-62",
+    "high-63",
+    "high-64",
+    "high-65",
+    "high-67",
+    "high-69",
+    "high-70",
+    "high-71",
+    "high-72",
+    "high-74",
+    "high-75",
+    "high-76",
+    "high-77",
+    "high-78",
+    "high-81",
+    "high-82",
+    "high-83",
+    "high-84",
+    "high-85",
+    "high-88",
+    "high-89",
+    "high-90",
+    "high-92",
+    "high-93",
+    "high-94",
+    "high-96",
+    "high-98",
+    "high-99",
+    "high-100",
+    "high-101",
+    "high-102",
+    "high-103",
+    "high-104",
+    "high-105",
+    "high-106",
+    "high-110",
+    "high-112",
+    "high-115",
+    "high-116",
+    "high-119",
+    "high-120",
+    "high-121",
+    "high-122"
+  ],
+  "invalid_group_ids": [],
+  "warnings": []
+}

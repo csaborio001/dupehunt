@@ -1,0 +1,43 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-08T12:16:09.695996+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/b6614667114c4e0f9f6faec903964e6d/music_scan_20261208_121606.json
+Scan generated at: 2026-12-08T12:16:06.488586+00:00
+Artist filter: Pati Yang
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 1
+Tracks in duplicate groups: 2
+Extra copies beyond one per group: 1
+Timing: matching_and_master_selection: 0.003s
+Timing: candidate_memberships: 3.197s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 2 track warnings/location errors
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': '1986', 'artist': 'pati yang', 'album': 'silent treatment', 'albums': ['Silent Treatment'], 'duration_seconds': '291-293'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: 1986
+  persistent ID: AAC1845929F14E6A
+  album: Silent Treatment
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67670; reasons: AAC/M4A lossy format, 256 kbps, missing file path, rating 100
+  editable playlists: <none captured>
+  location: <missing>
+- copy: 1986
+  persistent ID: 35F6DB73D3DADA69
+  album: Silent Treatment
+  kind: MPEG audio file; bit rate: 161; sample rate: <missing>
+  quality score: 56656; reasons: MP3/MPEG lossy format, 161 kbps, missing file path, rating 40
+  editable playlists: <none captured>
+  location: <missing>

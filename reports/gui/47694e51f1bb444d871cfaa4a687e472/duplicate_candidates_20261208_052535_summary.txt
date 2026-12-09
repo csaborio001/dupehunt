@@ -1,0 +1,101 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-08T05:25:35.149061+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/47694e51f1bb444d871cfaa4a687e472/music_scan_20261208_052531.json
+Scan generated at: 2026-12-08T05:25:31.936939+00:00
+Artist filter: Kidneythieves
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 3
+Tracks in duplicate groups: 10
+Extra copies beyond one per group: 7
+Timing: matching_and_master_selection: 0.006s
+Timing: candidate_memberships: 3.198s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+[high-3] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'pleasant', 'artist': 'kidneythieves', 'album': 'Trickstereprocess', 'albums': ['Trickstereprocess'], 'duration_seconds': '216-218'}
+- MASTER: Pleasant (Live)
+  persistent ID: 539B4425F9ACA31A
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/1-15 Pleasant (Live).mp3
+- copy: Pleasant
+  persistent ID: 7F16DFF35225556A
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/10 Pleasant.mp3
+- copy: Pleasant
+  persistent ID: 06DCC3C15C7C4760
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/1-10 Pleasant.mp3
+- copy: Pleasant (Live)
+  persistent ID: 2C4E6235162DA00D
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/15 Pleasant (Live).mp3
+
+[high-6] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'taxicab messiah', 'artist': 'kidneythieves', 'album': 'Trickstereprocess', 'albums': ['Trickstereprocess'], 'duration_seconds': '261-266'}
+- MASTER: Taxicab Messiah (Live)
+  persistent ID: CEDBA665B3FD15D3
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/1-14 Taxicab Messiah (Live).mp3
+- copy: Taxicab Messiah
+  persistent ID: E5AB4E852F5DEF7C
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/01 Taxicab Messiah.mp3
+- copy: Taxicab Messiah
+  persistent ID: EBBB6828D6473117
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/1-01 Taxicab Messiah.mp3
+
+[cross-album-high-1] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'arsenal', 'artist': 'kidneythieves', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Zerospace', 'Zerøspace'], 'duration_seconds': '314-315'}
+Warning: tracks are from different albums
+- MASTER: Arsenal
+  persistent ID: 5FF478FC8439FDB0
+  album: Zerospace
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114653; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Zerospace/03 Arsenal.mp3
+- copy: Arsenal
+  persistent ID: 32A3820D8DF158DD
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Arsenal.mp3
+- copy: Arsenal
+  persistent ID: 6494C4CCD05DF38B
+  album: Zerøspace
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Zerøspace/03 Arsenal 1.mp3

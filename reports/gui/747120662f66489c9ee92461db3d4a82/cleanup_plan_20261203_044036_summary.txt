@@ -1,0 +1,613 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-03T04:40:36.444168+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/747120662f66489c9ee92461db3d4a82/duplicate_candidates_20261203_044036.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/747120662f66489c9ee92461db3d4a82/duplicate_decisions_20261203_044036.json
+Dry run: yes
+Duplicate groups planned: 39
+Copies considered for later removal: 58
+Playlist migrations needed: 25
+Metadata preservation items: 54
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 39
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 113 track warnings/location errors
+
+[high-1] high
+Master: Asphixciate [83589EA30F48D9B8]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Asphixciate [27FE682F7C245D9B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (10 from 27FE682F7C245D9B)
+- skipped_count: copy has higher skip count (1 from 27FE682F7C245D9B)
+
+[high-4] high
+Master: Can You Hear The Sound (Chillwave Mix) (Bonus Track) [2DF6C68715B2BCCB]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Can You Hear the Sound [51AD91669071757E]
+Required editable playlist memberships before any future removal:
+- add master 2DF6C68715B2BCCB to C->P before removing copy 51AD91669071757E
+Metadata preservation:
+- skipped_count: copy has higher skip count (1 from 51AD91669071757E)
+- favorited: copy is favorited and master is not (True from 51AD91669071757E)
+
+[high-7] high
+Master: Endless Night [CD7C7A8ECEA2C45B]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Endless Night [20DEA3FD8991177B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (5 from 20DEA3FD8991177B)
+
+[high-11] high
+Master: Fall [B3036A063A4A11AC]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Fall [B2A54565C98C8AAB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-12] high
+Master: Far Away (radio edit) [548154697171F7C5]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Far Away (radio edit) [E5ACC246AE11FF9B]
+Required editable playlist memberships before any future removal:
+- add master 548154697171F7C5 to Relaxing before removing copy E5ACC246AE11FF9B
+Metadata preservation:
+- played_count: copy has higher play count (62 from E5ACC246AE11FF9B)
+
+[high-13] high
+Master: Far Away [902B329EC48A7E4B]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Far Away [E4E7D9272B869BEF]
+Required editable playlist memberships before any future removal:
+- add master 902B329EC48A7E4B to All India Radio before removing copy E4E7D9272B869BEF
+- add master 902B329EC48A7E4B to Mellow Drama before removing copy E4E7D9272B869BEF
+Metadata preservation:
+- played_count: copy has higher play count (76 from E4E7D9272B869BEF)
+- skipped_count: copy has higher skip count (5 from E4E7D9272B869BEF)
+- rating: copy has higher rating (100 from E4E7D9272B869BEF)
+- favorited: copy is favorited and master is not (True from E4E7D9272B869BEF)
+
+[high-19] high
+Master: Fuzzy [DDF0EDA9A6804F6B]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Fuzzy [5867DA8027E991DB]
+Required editable playlist memberships before any future removal:
+- add master DDF0EDA9A6804F6B to Relaxing before removing copy 5867DA8027E991DB
+Metadata preservation:
+- played_count: copy has higher play count (12 from 5867DA8027E991DB)
+
+[high-20] high
+Master: Ghost Song (Long Version) [4877E5FD7FF51DDF]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Ghost Song (Long Version) [5B26BD184EF2047D]
+Required editable playlist memberships before any future removal:
+- add master 4877E5FD7FF51DDF to Relaxing before removing copy 5B26BD184EF2047D
+Metadata preservation:
+- played_count: copy has higher play count (15 from 5B26BD184EF2047D)
+
+[high-27] high
+Master: Let Me Remain [E3E0FF968CC78CCB]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Let Me Remain [8710CA01ACBA1BFE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-30] high
+Master: Morning Drops [5B5F2CF59B8E0530]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Morning Drops [36944DDEA70434D7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (4 from 36944DDEA70434D7)
+
+[high-31] high
+Master: Morning Drops II [58950633FCDB724C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Morning Drops II [F935350C8B61B48D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (4 from F935350C8B61B48D)
+
+[high-32] high
+Master: Night [3D05564E1D1FCB49]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Night [F10F781CA8AF23DF]
+Required editable playlist memberships before any future removal:
+- add master 3D05564E1D1FCB49 to Relaxing before removing copy F10F781CA8AF23DF
+Metadata preservation:
+- played_count: copy has higher play count (17 from F10F781CA8AF23DF)
+
+[high-36] high
+Master: Persist [A7BD5D83DFFB42D0]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Persist [DA28DF057945B5FC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-41] high
+Master: Stage (2014 Mix) [AF8B84113A148EC5]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Stage (2014 Mix) [2A2C842E52F0BD46]
+Required editable playlist memberships before any future removal:
+- add master AF8B84113A148EC5 to Relaxing before removing copy 2A2C842E52F0BD46
+Metadata preservation:
+- played_count: copy has higher play count (17 from 2A2C842E52F0BD46)
+
+[high-42] high
+Master: The Bomb [1AF89E2B47F2DFA5]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- The Bomb [861B5F70BD34A6DA]
+- The Bomb [B867FDC9691C30DD]
+- The Bomb (feat Steve Kilbey) [2A29DB86DAA42209]
+- The Bomb (feat Steve Kilbey) [2DDC73B341872176]
+Required editable playlist memberships before any future removal:
+- add master 1AF89E2B47F2DFA5 to Relaxing before removing copy 861B5F70BD34A6DA
+Metadata preservation:
+- played_count: copy has higher play count (23 from 861B5F70BD34A6DA)
+
+[high-48] high
+Master: The End or Near [6E9D090E4ABBD6C4]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The End Or Near [8C42992C8B0F855A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (4 from 8C42992C8B0F855A)
+- comment: copy has a distinct comment ('                                                                                                                                                                                                                         all-for-relax.nnm.ru' from 8C42992C8B0F855A)
+
+[cross-album-high-2] cross-album-high
+Master: Bollywood Nights (echo beach version) [35C763C97C168F52]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Bollywood Nights (Remix) [0C44911F07C252D6]
+Required editable playlist memberships before any future removal:
+- add master 35C763C97C168F52 to All India Radio before removing copy 0C44911F07C252D6
+Metadata preservation:
+- played_count: copy has higher play count (15 from 0C44911F07C252D6)
+- favorited: copy is favorited and master is not (True from 0C44911F07C252D6)
+
+[cross-album-high-3] cross-album-high
+Master: Brave [59CC7B6E5949F029]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Brave [1AB6F552DBEA4B3F]
+Required editable playlist memberships before any future removal:
+- add master 59CC7B6E5949F029 to All India Radio before removing copy 1AB6F552DBEA4B3F
+Metadata preservation:
+- played_count: copy has higher play count (9 from 1AB6F552DBEA4B3F)
+
+[cross-album-high-5] cross-album-high
+Master: Chameleon [55431E35745AB27B]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Chameleon (2014 Remix) [A54E3C5EE69A4388]
+- Chameleon [BBE761AC2CAB319A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-8] cross-album-high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- Endless Night (2014 Remix) [E749311992686A67]
+- Endless Night (Early Mix) [A6AFD9F99DC5D050]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-10] cross-album-high
+Master: Evening Star [D61510A79C56B62D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Evening Star [CBF0DCE7F2F6CC6C]
+Required editable playlist memberships before any future removal:
+- add master D61510A79C56B62D to All India Radio before removing copy CBF0DCE7F2F6CC6C
+Metadata preservation:
+- played_count: copy has higher play count (10 from CBF0DCE7F2F6CC6C)
+- favorited: copy is favorited and master is not (True from CBF0DCE7F2F6CC6C)
+
+[cross-album-high-14] cross-album-high
+Master: Four Three [507B38B6F8441C75]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Four Three [96311902C722CCC8]
+- Four Three [33A821859FB1CAC7]
+- Four Three [59C47C9FC5D78E47]
+- Four Three [B89D539522CB034C]
+Required editable playlist memberships before any future removal:
+- add master 507B38B6F8441C75 to Old Linner before removing copy 96311902C722CCC8
+- add master 507B38B6F8441C75 to Dinner before removing copy 96311902C722CCC8
+- add master 507B38B6F8441C75 to All India Radio before removing copy 33A821859FB1CAC7
+- add master 507B38B6F8441C75 to Relaxing before removing copy 59C47C9FC5D78E47
+Metadata preservation:
+- played_count: copy has higher play count (63 from 96311902C722CCC8)
+- skipped_count: copy has higher skip count (1 from 96311902C722CCC8)
+- played_count: copy has higher play count (13 from 33A821859FB1CAC7)
+- played_count: copy has higher play count (13 from 59C47C9FC5D78E47)
+- comment: copy has a distinct comment ('Keeper' from B89D539522CB034C)
+
+[cross-album-high-18] cross-album-high
+Master: Fraudulent [E82C98C4750ACF1C]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Fraudulent [C7A00F61D02E5E43]
+Required editable playlist memberships before any future removal:
+- add master E82C98C4750ACF1C to All India Radio before removing copy C7A00F61D02E5E43
+Metadata preservation:
+- played_count: copy has higher play count (8 from C7A00F61D02E5E43)
+
+[cross-album-high-21] cross-album-high
+Master: Hotel Madras [E90204FFC6E99762]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Hotel Madras (Remix) [64ABD228440EAA8D]
+Required editable playlist memberships before any future removal:
+- add master E90204FFC6E99762 to All India Radio before removing copy 64ABD228440EAA8D
+Metadata preservation:
+- played_count: copy has higher play count (9 from 64ABD228440EAA8D)
+- favorited: copy is favorited and master is not (True from 64ABD228440EAA8D)
+
+[cross-album-high-22] cross-album-high
+Master: How Many, for How Long (Morphodic Bliss mix) [FB71903AE53FED58]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- How Many, for How Long (Morphodic Bliss mix) [4BFA064DE5733B2F]
+- How Many, for How Long (Morphodic Bliss mix) [52B4CE917B14E222]
+- How Many, for How Long (Morphodic Bliss mix) [BABC6113CEAB3E37]
+- How Many, for How Long (Morphodic Bliss mix) [498BE936CFA5CA76]
+- How Many, For How Long (Morphodic Bliss Mix) [DBCFF758998BAFB7]
+Required editable playlist memberships before any future removal:
+- add master FB71903AE53FED58 to Relaxing before removing copy BABC6113CEAB3E37
+Metadata preservation:
+- played_count: copy has higher play count (17 from BABC6113CEAB3E37)
+- skipped_count: copy has higher skip count (1 from BABC6113CEAB3E37)
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from DBCFF758998BAFB7)
+
+[cross-album-high-28] cross-album-high
+Master: Lo Fi Groovy [F70240741947195A]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Lo Fi Groovy [AB69ADC4B1C9F708]
+- Lo Fi Groovy [E6F077F847F78B32]
+Required editable playlist memberships before any future removal:
+- add master F70240741947195A to Relaxing before removing copy AB69ADC4B1C9F708
+Metadata preservation:
+- played_count: copy has higher play count (43 from AB69ADC4B1C9F708)
+- skipped_count: copy has higher skip count (2 from AB69ADC4B1C9F708)
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from E6F077F847F78B32)
+
+[cross-album-high-33] cross-album-high
+Master: Open Sky Experiment (St-244 Remix) [98B49312FB449480]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Open Sky Experiment (ST-244 remix) [01BF658DF9028D0C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- skipped_count: copy has higher skip count (1 from 01BF658DF9028D0C)
+- comment: copy has a distinct comment ('B2R 2005' from 01BF658DF9028D0C)
+
+[cross-album-high-34] cross-album-high
+Master: Open Sky Experiment [4809F25AEDD0F387]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Open Sky Experiment (LoFi HipHop Mix) [E7B3A1FC127050A8]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- skipped_count: copy has higher skip count (1 from E7B3A1FC127050A8)
+
+[cross-album-high-35] cross-album-high
+Master: Permanent Revolutions (2010 mix) [5CF77E2506B5917D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Permanent Revolutions (Don Meers remix) [3715C3621CF8A8A0]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('B2R 2005' from 3715C3621CF8A8A0)
+
+[cross-album-high-37] cross-album-high
+Master: Quiet Ambient (rough mix) [C7207AB0461318E1]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Quiet Ambient (Early Version feat Chloe Hall) [B38DEE2F8DDB69EE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-38] cross-album-high
+Master: Song In C [B72CDB8F8D20A5CC]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Song In C [9039A7883B8E1E38]
+- Song In C [0961957D88066DBD]
+Required editable playlist memberships before any future removal:
+- add master B72CDB8F8D20A5CC to Relaxing before removing copy 9039A7883B8E1E38
+Metadata preservation:
+- played_count: copy has higher play count (10 from 9039A7883B8E1E38)
+- played_count: copy has higher play count (2 from 0961957D88066DBD)
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from 0961957D88066DBD)
+
+[cross-album-high-40] cross-album-high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- Speed (Demo 12 April 2017) [C5C46560393B886B]
+- Speed [952BAFBEE975A9A0]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-46] cross-album-high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- The Edge of Infinity (Early Version) [0AF252902AA1FED1]
+- The Edge of Infinity [E75CCFB7D6C91D59]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-47] cross-album-high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- The End Or Near (2014 Remix) [7DC66619B17AA96F]
+- The End or Near (The Bomb Mix) [14D718EC94B9405F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-49] cross-album-high
+Master: The Final Frontier [DB734987BE4C5767]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- The Final Frontier [6A242EF03FD6EAEA]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('pokte4peace' from 6A242EF03FD6EAEA)
+
+[cross-album-high-50] cross-album-high
+Master: The Quiet Ambient [EB81B778787A18D8]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- The Quiet Ambient [176B2C0F68D4E172]
+- The Quiet Ambient [76BBD7AE896861CE]
+Required editable playlist memberships before any future removal:
+- add master EB81B778787A18D8 to Relaxing before removing copy 176B2C0F68D4E172
+Metadata preservation:
+- played_count: copy has higher play count (15 from 176B2C0F68D4E172)
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from 76BBD7AE896861CE)
+
+[cross-album-high-52] cross-album-high
+Master: Tijuana Dream [9E9FA74A94615FC8]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Tijuana Dream [531EB065727AC104]
+Required editable playlist memberships before any future removal:
+- add master 9E9FA74A94615FC8 to All India Radio before removing copy 531EB065727AC104
+Metadata preservation:
+- played_count: copy has higher play count (13 from 531EB065727AC104)
+- favorited: copy is favorited and master is not (True from 531EB065727AC104)
+
+[cross-album-high-53] cross-album-high
+Master: Waukaringa [C94390212C048DEB]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Waukaringa [FA5F2F3834CA679D]
+Required editable playlist memberships before any future removal:
+- add master C94390212C048DEB to All India Radio before removing copy FA5F2F3834CA679D
+Metadata preservation:
+- played_count: copy has higher play count (9 from FA5F2F3834CA679D)
+
+[cross-album-high-54] cross-album-high
+Master: Whistle [EFC8498EED02B999]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Whistle [BB45DA9716553C01]
+- Whistle [133E84A5263F6210]
+Required editable playlist memberships before any future removal:
+- add master EFC8498EED02B999 to Relaxing before removing copy BB45DA9716553C01
+Metadata preservation:
+- played_count: copy has higher play count (11 from BB45DA9716553C01)
+- skipped_count: copy has higher skip count (1 from 133E84A5263F6210)
+- comment: copy has a distinct comment ('Recorded with PandoraJam' from 133E84A5263F6210)

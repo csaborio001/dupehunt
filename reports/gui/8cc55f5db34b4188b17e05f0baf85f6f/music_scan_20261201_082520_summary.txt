@@ -1,0 +1,36 @@
+Dupe Hunt Phase 1 Scan Summary
+===================================
+Generated at: 2026-12-01T08:25:20.647045+00:00
+Music.app version: 1.7.2
+Tracks reported by Music.app: 55042
+Local file tracks reported by Music.app: 29171
+Non-local/cloud tracks included: no
+Artist filter: 10,000 Maniacs
+Playlist filter: none
+Playlist seed tracks: 0
+Tracks scanned: 28
+Playlists reported by Music.app: 453
+Playlists scanned: 453
+Playlist cache source: none
+Playlist memberships attached to scanned tracks: 127
+
+Safety:
+- Read-only scan only
+- No deletion, modification, moving, renaming, downloading, or audio decoding performed
+
+Track classes:
+- fileTrack: 28
+
+Media kinds:
+- song: 28
+
+Cloud statuses:
+- matched: 14
+- unknown: 13
+- uploaded: 1
+
+Tracks with file locations: 28
+Tracks without file locations: 0
+Top-level warnings: 1
+Track warnings/location errors: 0
+Playlist warnings: 10

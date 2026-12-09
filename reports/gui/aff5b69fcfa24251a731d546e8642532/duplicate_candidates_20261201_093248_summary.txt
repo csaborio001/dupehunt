@@ -1,0 +1,65 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-01T09:32:48.792662+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/aff5b69fcfa24251a731d546e8642532/music_scan_20261201_093248.json
+Scan generated at: 2026-12-01T09:32:48.656783+00:00
+Artist filter: 424
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 2
+Tracks in duplicate groups: 4
+Extra copies beyond one per group: 2
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 8 track warnings/location errors
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'atlantico', 'artist': '424', 'album': 'Siempre Mar', 'albums': ['Siempre Mar'], 'duration_seconds': '255'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+Warning: no master selected because no candidate file could be verified on disk
+- copy: Atlántico
+  persistent ID: 39C7A515AD50D24E
+  album: Siempre Mar
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Atlántico
+  persistent ID: 0C55F29B810DA8B4
+  album: Siempre Mar
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-2] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'gala', 'artist': '424', 'album': 'Oro', 'albums': ['Oro'], 'duration_seconds': '189'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+Warning: no master selected because no candidate file could be verified on disk
+- copy: Gala
+  persistent ID: B02A1224B9E608C0
+  album: Oro
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Gala
+  persistent ID: B00E5AE4FA65808A
+  album: Oro
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>

@@ -1,0 +1,62 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T01:09:17.714980+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/49c4ee6f864e480f9154b62c0c4dc676/duplicate_candidates_20261207_010917.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/49c4ee6f864e480f9154b62c0c4dc676/duplicate_decisions_20261207_010917.json
+Dry run: yes
+Duplicate groups planned: 2
+Copies considered for later removal: 4
+Playlist migrations needed: 0
+Metadata preservation items: 4
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 2
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 6 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-4] high
+Master: sogno [57B48AFABCEB2D41]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- sogno [BEDB36938EFE1695]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-1] cross-album-high
+Master: Besame Mucho (Live) [C4F4593D98BDF2EC]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Besame Mucho (Live) [31DC8BA8097D79DB]
+- Besame Mucho [1DFB87BD1961E56D]
+- Bésame Mucho [5CF43106D138E08C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Recorded with PandoraJam Compilation' from 31DC8BA8097D79DB)
+- played_count: copy has higher play count (15 from 1DFB87BD1961E56D)
+- skipped_count: copy has higher skip count (2 from 1DFB87BD1961E56D)
+- comment: copy has a distinct comment ('Recorded with PandoraJam Compilation' from 1DFB87BD1961E56D)

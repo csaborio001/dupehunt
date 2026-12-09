@@ -1,0 +1,72 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-01T22:43:30.107289+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/4af068530bdf44d090f10d0247e7ee5a/cleanup_plan_20261201_222225.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 25
+Dry run: no
+Actions: 50
+Applied: 49
+Already present: 1
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Warnings:
+- Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed.
+
+Actions:
+- already_present: Breсa (Live) [EC8726A4FCDF1D3E] from group high-1 -> DupeHunt Review - Shared File - Keep File (track already present in review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Judith - (renholder remix) [11087F892F9BFA86] from group high-2 -> DupeHunt Review (track added to review playlist)
+- applied: Magdalena (Live) [458F1303DFE29F91] from group high-3 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Magdalena (Live) [41E2E4D20554FEE6] from group high-4 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Magdalena [50C0299C54E319AA] from group high-5 -> DupeHunt Review (track added to review playlist)
+- applied: Magdalena [CA2C28AAB415F105] from group high-5 -> DupeHunt Review (track added to review playlist)
+- applied: Magdalena [09BAAC323E9455B6] from group high-5 -> DupeHunt Review (track added to review playlist)
+- applied: Orestes (Acoustic Demo) [8B671A13D7858F31] from group high-8 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Orestes (Live) [6CB673CD8ABBA145] from group high-9 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Outsider - (frosted yogurt remix) [501B8E5CECBF8E6E] from group high-10 -> DupeHunt Review (track added to review playlist)
+- applied: Outsider - (frosted yogurt remix) [29F075F03DEBAD80] from group high-10 -> DupeHunt Review (track added to review playlist)
+- applied: Outsider - (apocalypse remix) [F0F2A66CEBD60939] from group high-12 -> DupeHunt Review (track added to review playlist)
+- applied: Outsider - (apocalypse remix) [88E2AC74D9F3E99B] from group high-12 -> DupeHunt Review (track added to review playlist)
+- applied: Over (Alternate Vinyl Mix) [9596657414153888] from group high-14 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Passive [5235B017EDCBE9FF] from group high-15 -> DupeHunt Review (track added to review playlist)
+- applied: Peace Love and Understanding [5416F4CE9C20731B] from group high-16 -> DupeHunt Review (track added to review playlist)
+- applied: (What's So Funny 'Bout) Peace, Love, and Understanding [1F7E3C30160BAB16] from group high-17 -> DupeHunt Review (track added to review playlist)
+- applied: (What's So Funny 'Bout) Peace, Love, and Understanding [085EAAD4EC97B546] from group high-17 -> DupeHunt Review (track added to review playlist)
+- applied: Rose (Live) [D64C52056C94F4B9] from group high-19 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Sleeping Beauty (Live) [0694D8993E1434D4] from group high-20 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Sleeping Beauty (Extended Vinyl Intro Mix) [717A9592118CBCC4] from group high-21 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Sleeping Beauty (Live Acoustic) [AD13E8C409C84A90] from group high-21 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Sleeping Beauty (Live Acoustic) [25A332A6CAD6B216] from group high-21 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: The Hollow (The Bunk Mix) [EBF6BE5197CF7D97] from group high-24 -> DupeHunt Review (track added to review playlist)
+- applied: The Hollow (Constantly Consuming Mix) [B5B0290E668FDBC5] from group high-25 -> DupeHunt Review (track added to review playlist)
+- applied: The Hollow (The Bunk Mix) [4AB1798976C4A70D] from group high-26 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: The Hollow (2001 Mix) [32C2B9703A9DFAB8] from group high-27 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: The Hollow (Live) [1222BF0F8222F456] from group high-28 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: The Hollow (Constantly Consuming Mix) [A103C22B6C4EA8BC] from group high-28 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: The Hollow (Constantly Consuming Mix) [3D9BF05CE7CF2CFA] from group high-28 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: The Hollow (Live Acoustic) [849E4AA5E056A3D6] from group high-31 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: The Hollow [6109050ECCAE3071] from group high-32 -> DupeHunt Review (track added to review playlist)
+- applied: The Noose (Live) [9C280DB6149B4435] from group high-33 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: The Outsider (Frosted Yogurt Mix) [C4177D4DC36CBDA6] from group high-34 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: The Outsider (Frosted Yogurt Mix) [C05958E53462CEE5] from group high-34 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: The Outsider (Apocalypse Mix) [D6B27603470F15BA] from group high-36 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: The Outsider (Apocalypse Mix) [E7A27199C89F21B1] from group high-36 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Thinking Of You (Live) [74C7F082FCCD1EC7] from group high-38 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Thomas (Live) [186D280B41882D38] from group high-39 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Thomas [EE440CD46F822A99] from group high-40 -> DupeHunt Review (track added to review playlist)
+- applied: Thomas [178B147490C6769D] from group high-40 -> DupeHunt Review (track added to review playlist)
+- applied: Thomas [C0EB7387FF66C45B] from group high-40 -> DupeHunt Review (track added to review playlist)
+- applied: Vanishing [BA3605B40CFA8419] from group high-43 -> DupeHunt Review (track added to review playlist)
+- applied: Vanishing [A510C79963D6FF7E] from group high-43 -> DupeHunt Review (track added to review playlist)
+- applied: Weak and Powerless (Tilling My Grave Mix) [B6E1FFCEA8577136] from group high-45 -> DupeHunt Review (track added to review playlist)
+- applied: Weak and Powerless (Tilling My Grave Mix) [23B3F6383E56B42F] from group high-45 -> DupeHunt Review (track added to review playlist)
+- applied: Weak And Powerless (Tilling My Grave Mix) [6CA08FF9B3B168D6] from group high-47 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Weak and Powerless [329D7A435C4D6843] from group high-48 -> DupeHunt Review (track added to review playlist)
+- applied: Weak and Powerless [9107B796B4415CAF] from group high-48 -> DupeHunt Review (track added to review playlist)
+- applied: What's Going on [0E8009E137AB227D] from group high-50 -> DupeHunt Review (track added to review playlist)

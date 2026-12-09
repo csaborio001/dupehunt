@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-10-26T22:46:39.589016+00:00",
+  "source_duplicate_report": "/Users/csaborio/Library/CloudStorage/OneDrive-Personal/ScorpioTek/DupeHunt/reports/gui/aeaa2f33d7da492588cd3dd2b3046acd/duplicate_candidates_20261026_224639.json",
+  "source_decision_report": "/Users/csaborio/Library/CloudStorage/OneDrive-Personal/ScorpioTek/DupeHunt/reports/gui/aeaa2f33d7da492588cd3dd2b3046acd/duplicate_decisions_20261026_224639.json",
+  "duplicate_report_generated_at": "2026-10-26T22:46:39.588569+00:00",
+  "dry_run": true,
+  "groups": [],
+  "accepted_decision_count": 0,
+  "rejected_decision_count": 0,
+  "unresolved_decision_count": 0,
+  "global_blockers": [
+    "duplicate removal is not implemented",
+    "backup has not been verified"
+  ],
+  "warnings": [
+    "source scan had 1 top-level warnings",
+    "source scan had 8 playlist warnings",
+    "decision report accepted no duplicate groups; plan will contain no groups"
+  ]
+}

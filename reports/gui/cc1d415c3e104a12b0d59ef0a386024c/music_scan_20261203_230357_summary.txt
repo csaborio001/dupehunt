@@ -1,0 +1,39 @@
+Dupe Hunt Phase 1 Scan Summary
+===================================
+Generated at: 2026-12-03T23:03:57.307525+00:00
+Music.app version: 1.7.2
+Tracks reported by Music.app: 55191
+Local file tracks reported by Music.app: 29600
+Non-local/cloud tracks included: yes
+Artist filter: Amy Winehouse
+Playlist filter: none
+Playlist seed tracks: 0
+Tracks scanned: 38
+Playlists reported by Music.app: 454
+Playlists scanned: 454
+Playlist cache source: none
+Playlist memberships attached to scanned tracks: 170
+
+Safety:
+- Read-only scan only
+- No deletion, modification, moving, renaming, downloading, or audio decoding performed
+
+Track classes:
+- fileTrack: 26
+- sharedTrack: 12
+
+Media kinds:
+- song: 38
+
+Cloud statuses:
+- matched: 16
+- no longer available: 6
+- subscription: 6
+- uploaded: 5
+- duplicate: 5
+
+Tracks with file locations: 26
+Tracks without file locations: 12
+Top-level warnings: 0
+Track warnings/location errors: 12
+Playlist warnings: 11

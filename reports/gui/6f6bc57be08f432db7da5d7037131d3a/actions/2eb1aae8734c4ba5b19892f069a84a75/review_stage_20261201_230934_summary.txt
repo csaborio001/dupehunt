@@ -1,0 +1,28 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-01T23:09:34.910768+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/6f6bc57be08f432db7da5d7037131d3a/cleanup_plan_20261201_230501.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 9
+Applied: 8
+Already present: 0
+Skipped: 0
+Failed: 1
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: A Stranger [40AF0697F74DE53B] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Blue [5215EEF8CFA5D570] from group high-2 -> DupeHunt Review (track added to review playlist)
+- applied: Crimes [095CD7B25FEE7846] from group high-3 -> DupeHunt Review (track added to review playlist)
+- failed: The Noose [F922AC32F785630C] from group high-4 -> DupeHunt Review (execution error: Error: Error: expected exactly one track for persistent ID F922AC32F785630C (-2700))
+- applied: The Nurse Who Loved Me [1B85AC08E83A57D2] from group high-5 -> DupeHunt Review (track added to review playlist)
+- applied: The Outsider [3BBE1D5F2761B275] from group high-6 -> DupeHunt Review (track added to review playlist)
+- applied: The Package [D0841E5869B2B62F] from group high-7 -> DupeHunt Review (track added to review playlist)
+- applied: Vanishing [1BD08B71AAD6999A] from group high-8 -> DupeHunt Review (track added to review playlist)
+- applied: Weak And Powerless [1C5E325EC8C524CD] from group high-9 -> DupeHunt Review (track added to review playlist)

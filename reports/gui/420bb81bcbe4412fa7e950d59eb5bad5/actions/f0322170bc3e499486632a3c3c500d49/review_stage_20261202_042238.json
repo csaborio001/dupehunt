@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-02T04:22:38.086364+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/420bb81bcbe4412fa7e950d59eb5bad5/cleanup_plan_20261202_041906.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "55E6A7C71E24B48B",
+      "copy_track_persistent_id": "F0B83CC619257901",
+      "copy_track_name": "Skyclad (High Frequencies Version)",
+      "copy_track_album": "Fahrenheit Project Part One",
+      "copy_track_artist": "Aes Dana",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Aes Dana/Fahrenheit Project Part One/Skyclad (High Frequencies Version).mp3",
+      "master_track_persistent_id": "E8A7695A2555596A",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-2",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "55E6A7C71E24B48B",
+      "copy_track_persistent_id": "6A606969F667E41A",
+      "copy_track_name": "Snoflinga",
+      "copy_track_album": "Klassik Lounge Nightflight Volume 4",
+      "copy_track_artist": "Aes Dana",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Aes Dana/Klassik Lounge Nightflight Volume 4/Snoflinga.mp3",
+      "master_track_persistent_id": "D9264E2E4E087305",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

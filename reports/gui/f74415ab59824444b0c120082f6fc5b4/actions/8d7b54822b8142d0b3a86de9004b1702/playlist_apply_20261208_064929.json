@@ -1,0 +1,298 @@
+{
+  "generated_at": "2026-12-08T06:49:29.286144+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/f74415ab59824444b0c120082f6fc5b4/cleanup_plan_20261208_064552.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "high-27",
+      "playlist_name": "Came Back Haunted",
+      "playlist_id": null,
+      "playlist_persistent_id": "82D24595FF35457A",
+      "master_track_persistent_id": "036429867E872DD5",
+      "source_copy_persistent_id": "53D1B63755D0EF6A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-29",
+      "playlist_name": "TecnoPop",
+      "playlist_id": null,
+      "playlist_persistent_id": "88FBF1D92A4CE27C",
+      "master_track_persistent_id": "11F2347C3E268598",
+      "source_copy_persistent_id": "F4C0D22365607200",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-33",
+      "playlist_name": "Dinner",
+      "playlist_id": null,
+      "playlist_persistent_id": "BB7DC242D8DECB25",
+      "master_track_persistent_id": "C370B31AAA63DC3B",
+      "source_copy_persistent_id": "72CC786CB55B4852",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-44",
+      "playlist_name": "Relaxing",
+      "playlist_id": null,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "ACA0D9600D7F2507",
+      "source_copy_persistent_id": "EDB872E3F0BCF669",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-79",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "09C1B460F8A621EA",
+      "source_copy_persistent_id": "54AB83B8F7AA628F",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-83",
+      "playlist_name": "Blow Shit Up",
+      "playlist_id": null,
+      "playlist_persistent_id": "830CC0902BBC2388",
+      "master_track_persistent_id": "9915EBBD7D9EE9B7",
+      "source_copy_persistent_id": "4160F54E93A44184",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-83",
+      "playlist_name": "Cardio",
+      "playlist_id": null,
+      "playlist_persistent_id": "4536058A9182C4AA",
+      "master_track_persistent_id": "9915EBBD7D9EE9B7",
+      "source_copy_persistent_id": "4160F54E93A44184",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-88",
+      "playlist_name": "Enigmatic Encounter",
+      "playlist_id": null,
+      "playlist_persistent_id": "119967FFF8BE0E20",
+      "master_track_persistent_id": "6AC9D5B768B52B88",
+      "source_copy_persistent_id": "03F63184C4F82CF7",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-90",
+      "playlist_name": "Spotify Daily Mix",
+      "playlist_id": null,
+      "playlist_persistent_id": "3E8B41CC3571A2CF",
+      "master_track_persistent_id": "9322D4EE53A034F4",
+      "source_copy_persistent_id": "999AF38F5F7EB7E7",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-95",
+      "playlist_name": "Enigmatic Encounter",
+      "playlist_id": null,
+      "playlist_persistent_id": "119967FFF8BE0E20",
+      "master_track_persistent_id": "A49BE43C45A908B6",
+      "source_copy_persistent_id": "4A54FC221E18C6E5",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-106",
+      "playlist_name": "Favorite Artists Tops",
+      "playlist_id": null,
+      "playlist_persistent_id": "E93E0268E0D96969",
+      "master_track_persistent_id": "31AFABA7FFA5DF9A",
+      "source_copy_persistent_id": "AD0D1D5EAA0EB2A3",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-106",
+      "playlist_name": "Male 80s",
+      "playlist_id": null,
+      "playlist_persistent_id": "DCAF59E57057C149",
+      "master_track_persistent_id": "31AFABA7FFA5DF9A",
+      "source_copy_persistent_id": "AD0D1D5EAA0EB2A3",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-137",
+      "playlist_name": "Enigmatic Encounter",
+      "playlist_id": null,
+      "playlist_persistent_id": "119967FFF8BE0E20",
+      "master_track_persistent_id": "8182F67E78F2E028",
+      "source_copy_persistent_id": "AC1022EF65074D1D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-150",
+      "playlist_name": "Blow Shit Up",
+      "playlist_id": null,
+      "playlist_persistent_id": "830CC0902BBC2388",
+      "master_track_persistent_id": "C55D4B75B070A657",
+      "source_copy_persistent_id": "268C4D069ECB6593",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-156",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "C04F5EAAEB71086F",
+      "source_copy_persistent_id": "756D403133F6BDC5",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-157",
+      "playlist_name": "Familia",
+      "playlist_id": null,
+      "playlist_persistent_id": "4F373B2F3A934E03",
+      "master_track_persistent_id": "7CF97C21E255D9C3",
+      "source_copy_persistent_id": "1C408E86BD65BA04",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-172",
+      "playlist_name": "Enigmatic Encounter",
+      "playlist_id": null,
+      "playlist_persistent_id": "119967FFF8BE0E20",
+      "master_track_persistent_id": "80A629B72B5CEB47",
+      "source_copy_persistent_id": "14C855999782F41E",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-184",
+      "playlist_name": "Blow Shit Up",
+      "playlist_id": null,
+      "playlist_persistent_id": "830CC0902BBC2388",
+      "master_track_persistent_id": "D50811DBC833D913",
+      "source_copy_persistent_id": "38C53B84111C859D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-190",
+      "playlist_name": "Blow Shit Up",
+      "playlist_id": null,
+      "playlist_persistent_id": "830CC0902BBC2388",
+      "master_track_persistent_id": "51801F7B7C35C6F0",
+      "source_copy_persistent_id": "BF8626161E27FA1A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-209",
+      "playlist_name": "Coding",
+      "playlist_id": null,
+      "playlist_persistent_id": "ECAACA43CD5B37A2",
+      "master_track_persistent_id": "69FE0A25871C1202",
+      "source_copy_persistent_id": "88E5E210D64BB5D2",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-209",
+      "playlist_name": "Electrochill",
+      "playlist_id": null,
+      "playlist_persistent_id": "2E2058A6E7D1CA60",
+      "master_track_persistent_id": "69FE0A25871C1202",
+      "source_copy_persistent_id": "88E5E210D64BB5D2",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-247",
+      "playlist_name": "Popo Party",
+      "playlist_id": null,
+      "playlist_persistent_id": "10180023C2E14FA1",
+      "master_track_persistent_id": "BEB0CFDEEA5C10F3",
+      "source_copy_persistent_id": "D4AF38AC095712EA",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-257",
+      "playlist_name": "Relaxing",
+      "playlist_id": null,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "3431CB82E9AC5AEB",
+      "source_copy_persistent_id": "4FEDA2F93F9B61B3",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-261",
+      "playlist_name": "Enigma",
+      "playlist_id": null,
+      "playlist_persistent_id": "2D50A59CAE4D4D0E",
+      "master_track_persistent_id": "629FC1DC63A8EA6C",
+      "source_copy_persistent_id": "0D4EE07B49A91F80",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-267",
+      "playlist_name": "Véngase pa'cá",
+      "playlist_id": null,
+      "playlist_persistent_id": "8F2102E3EF8C9DE3",
+      "master_track_persistent_id": "07480D6F58CA0534",
+      "source_copy_persistent_id": "298367548E22BF74",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-269",
+      "playlist_name": "Enigma",
+      "playlist_id": null,
+      "playlist_persistent_id": "2D50A59CAE4D4D0E",
+      "master_track_persistent_id": "BDC013E4E22062F4",
+      "source_copy_persistent_id": "6636DF9CAB5128F1",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-278",
+      "playlist_name": "Oz Songs",
+      "playlist_id": null,
+      "playlist_persistent_id": "0014A39A9CD1A783",
+      "master_track_persistent_id": "16556AD1035384DC",
+      "source_copy_persistent_id": "BDADBDC96F0DEF15",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-286",
+      "playlist_name": "Enigmatic Encounter",
+      "playlist_id": null,
+      "playlist_persistent_id": "119967FFF8BE0E20",
+      "master_track_persistent_id": "BB4619720ED73CC8",
+      "source_copy_persistent_id": "861297EE91FCB3F0",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-286",
+      "playlist_name": "NBM",
+      "playlist_id": null,
+      "playlist_persistent_id": "958F29886046FB1E",
+      "master_track_persistent_id": "BB4619720ED73CC8",
+      "source_copy_persistent_id": "861297EE91FCB3F0",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

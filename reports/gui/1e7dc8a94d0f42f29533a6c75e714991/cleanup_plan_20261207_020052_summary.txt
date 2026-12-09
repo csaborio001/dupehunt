@@ -1,0 +1,46 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T02:00:52.347048+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/1e7dc8a94d0f42f29533a6c75e714991/duplicate_candidates_20261207_020052.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/1e7dc8a94d0f42f29533a6c75e714991/duplicate_decisions_20261207_020052.json
+Dry run: yes
+Duplicate groups planned: 1
+Copies considered for later removal: 4
+Playlist migrations needed: 0
+Metadata preservation items: 4
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 1
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 33 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-1] high
+Master: Nada Personal (a Dueto Con Ana Torroja) [0F586832506CFC5A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Nada Personal (a Dueto Con Ana Torroja) [7E39CBCB17DCF581]
+- Nada Personal (a Dueto Con Ana Torroja) [E26A5F9E91D28A81]
+- Nada Personal (a Dueto Con Ana Torroja) [457550BF5D0D4A7B]
+- Nada Personal (a Dueto Con Ana Torroja) [56736D2417B1C2CE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (5 from 7E39CBCB17DCF581)
+- skipped_count: copy has higher skip count (1 from 7E39CBCB17DCF581)
+- played_count: copy has higher play count (5 from E26A5F9E91D28A81)
+- skipped_count: copy has higher skip count (1 from E26A5F9E91D28A81)

@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-08T07:12:02.697230+00:00",
+  "source_scan": "/Users/csaborio/code/dupe-hunt/reports/gui/2f0879a47810473b87699d74c7c61942/music_scan_20261208_071202.json",
+  "scan_generated_at": "2026-12-08T07:12:02.669496+00:00",
+  "artist_filter": null,
+  "include_non_local": true,
+  "allow_trailing_number_duplicates": true,
+  "allow_different_albums": true,
+  "master_preference": "local",
+  "groups": [],
+  "playlist_filter": "Find Dupes",
+  "loose_title_matching": true,
+  "warnings": [
+    "source scan had 1 track warnings/location errors"
+  ],
+  "timings_seconds": {
+    "matching_and_master_selection": 0.0012738330115098506,
+    "candidate_memberships": 0.0001297919952776283
+  },
+  "memberships_verified": true
+}

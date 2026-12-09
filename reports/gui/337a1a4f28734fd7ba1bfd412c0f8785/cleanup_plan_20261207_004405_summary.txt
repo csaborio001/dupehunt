@@ -1,0 +1,759 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T00:44:05.129600+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/337a1a4f28734fd7ba1bfd412c0f8785/duplicate_candidates_20261207_004405.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/337a1a4f28734fd7ba1bfd412c0f8785/duplicate_decisions_20261207_004405.json
+Dry run: yes
+Duplicate groups planned: 57
+Copies considered for later removal: 86
+Playlist migrations needed: 0
+Metadata preservation items: 43
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 57
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 63 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-1] high
+Master: Agosto [8F5442180884332C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Agosto [3342491B9495A215]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from 3342491B9495A215)
+- skipped_count: copy has higher skip count (1 from 3342491B9495A215)
+
+[high-2] high
+Master: Apuesta por el Rock'n'Roll [5E5E944B4F089A81]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Apuesta por el Rock'n'Roll [332EEEFE20CF932F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 332EEEFE20CF932F)
+- skipped_count: copy has higher skip count (2 from 332EEEFE20CF932F)
+
+[high-3] high
+Master: Bendecida [42FA687D86B857BA]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Bendecida [4EAA4502162BDF4D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-7] high
+Master: Con nombre de guerra (versión acústica) [44CFF08CDE452EC5]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Con nombre de guerra [60CF2B1421664B36]
+- Con nombre de guerra [E0831F23432BB7D1]
+- Con nombre de guerra (versión acústica) [53C683DF20C70F92]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (4 from E0831F23432BB7D1)
+- skipped_count: copy has higher skip count (1 from E0831F23432BB7D1)
+
+[high-4] high
+Master: Con Nombre de Guerra [62D61D3AF72E1B42]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Con Nombre De Guerra [D709F3197AFE01EE]
+- Con Nombre De Guerra [A115571B16667DBB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (4 from A115571B16667DBB)
+
+[high-6] high
+Master: Con Nombre De Guerra (Nueva Mezcla) [2000 Remastered Version] [E1905C456D3458CD]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Con Nombre De Guerra [7B0C292F498B63B7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-10] high
+Master: Decadencia [CBC9454E11220181]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Decadencia [4E46B8F8721D6457]
+- Decadencia [D058E3C699898D7F]
+- Decadencia [FC3A6FDEE8235242]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Master' from D058E3C699898D7F)
+- skipped_count: copy has higher skip count (4 from FC3A6FDEE8235242)
+
+[high-13] high
+Master: Deshacer el mundo [D735691146E5D152]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Deshacer el mundo [A2CCD8A685F9BCCC]
+- Deshacer el mundo [DA4B9CAF7BB75B4E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-15] high
+Master: Deshacer el mundo (en directo) [113026119233EC4D]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Deshacer el mundo (en directo) [91CF165BC3FA6BAE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-16] high
+Master: Despertar [3B4D3386F0B4F66F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Despertar [6FE07DC0D8C29176]
+- Despertar [BBD6854AD5800B15]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (6 from 6FE07DC0D8C29176)
+- skipped_count: copy has higher skip count (3 from 6FE07DC0D8C29176)
+- rating: copy has higher rating (100 from 6FE07DC0D8C29176)
+
+[high-18] high
+Master: Despertar [BEAD910EBA4C501C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Despertar [2428ED4922BA3B30]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-19] high
+Master: El camino del exceso [7E1615CE184F0B77]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- El camino del exceso [515FADFC632DB82E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (12 from 515FADFC632DB82E)
+- skipped_count: copy has higher skip count (1 from 515FADFC632DB82E)
+
+[high-20] high
+Master: El camino del exceso (versión en directo Rock'am'Ring) [237A19DD12777A0F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- El camino del exceso (versión en directo Rock'am'Ring) [08A68D239CDBC775]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-21] high
+Master: El Cuadro II [FBA25E2C474D5712]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- El Cuadro II [3CAF44EB30017FB3]
+- El Cuadro II [667345191E134353]
+- El Cuadro II [45FC8EDBFEBCEC95]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-24] high
+Master: El estanque (en directo) [8F29411175B333E7]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- El estanque (en directo) [2CDF891E936826B7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-25] high
+Master: El mar no cesa (en directo) [9B73E04207335577]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- El mar no cesa (en directo) [22C24BCD4E373806]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from 22C24BCD4E373806)
+- skipped_count: copy has higher skip count (1 from 22C24BCD4E373806)
+
+[high-26] high
+Master: En Brazos de la Fiebre [35479FBA2F6AE523]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- en brazos de la fiebre [597B8F80ACCE05E0]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-27] high
+Master: En brazos de la fiebre [B2B015047ED74E4D]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- En brazos de la fiebre [5C7948CB76450AF9]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-29] high
+Master: Entre Dos Tierras [B72CDD700B68BB4A]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Entre Dos Tierras [9D1F5C785997C9CC]
+- Entre Dos Tierras [E14E50961662F86E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (7 from 9D1F5C785997C9CC)
+- skipped_count: copy has higher skip count (5 from 9D1F5C785997C9CC)
+- played_count: copy has higher play count (3 from E14E50961662F86E)
+- skipped_count: copy has higher skip count (1 from E14E50961662F86E)
+- rating: copy has higher rating (100 from E14E50961662F86E)
+
+[high-28] high
+Master: Entre Dos Tierras (live) [FE460C7CFE6652BF]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Entre dos tierras [A9660EE70AB8C6AD]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-31] high
+Master: Entre dos tierras [0FF85BF51ECDDF59]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Entre dos tierras [7A0929DA9F279318]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-32] high
+Master: Flor De Loto [96DBD88293BCDAD6]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Flor De Loto [D48F9AD9A2C022A9]
+- Flor De Loto [867CEB4C76E99800]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-34] high
+Master: Flor venenosa [943EF50A7D240406]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Flor venenosa [3940D98798690009]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-35] high
+Master: Fuente esperanza [80C829B1EEAF5FEE]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Fuente Esperanza [BF3EC2012A5DEA49]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-36] high
+Master: Fuente esperanza [CC257DB4467DB8EB]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Fuente esperanza [3E0BFAADA8F6887B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-37] high
+Master: Hace tiempo [912640A04D98A8F4]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Hace Tiempo [2029B18C89C6219A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-38] high
+Master: Hace Tiempo [F899C1FCBFE15207]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Hace Tiempo [222F8160319EC9BE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-39] high
+Master: Hechizo [B36CE3CC038C424F]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Hechizo [F03B2D46361812B0]
+- Hechizo [A7814A383589393E]
+- Hechizo [454EA86D54F564DE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (4 from A7814A383589393E)
+- rating: copy has higher rating (100 from A7814A383589393E)
+- played_count: copy has higher play count (4 from 454EA86D54F564DE)
+- skipped_count: copy has higher skip count (4 from 454EA86D54F564DE)
+- rating: copy has higher rating (100 from 454EA86D54F564DE)
+
+[high-42] high
+Master: Héroe De Leyenda [378A498C8DA560D3]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Héroe De Leyenda (Nueva Mezcla) [2000 Remastered Version] [387CC89D62A14C43]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-43] high
+Master: Héroe de leyenda [4CF95E286C522720]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Héroe de leyenda [17BBA76382BF02E8]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 17BBA76382BF02E8)
+- skipped_count: copy has higher skip count (3 from 17BBA76382BF02E8)
+
+[high-44] high
+Master: Héroe de leyenda (versión acústica) [971A248F6867329F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Héroe de leyenda (versión acústica) [6081FDD8068B1D4E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-45] high
+Master: Iberia sumergida [0F2F18F524363615]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Iberia sumergida (versión acústica) [8A14412C40B67D5B]
+- Iberia sumergida (versión acústica) [AC7BEB3D00BC510C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-47] high
+Master: Iberia sumergida (versión en directo Rock'am'Ring) [72F13989A16C0FA3]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Iberia sumergida (versión en directo Rock'am'Ring) [E0FEC827A9DC0186]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-48] high
+Master: La Carta [6669DF0508EFD77C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- La Carta [041F80E7A107C7F5]
+- La Carta [8F3194AF4A0E786E]
+- La Carta [F04BEBC679B78EE4]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Duplicate Variado Español' from F04BEBC679B78EE4)
+
+[high-51] high
+Master: La carta [B29FB7CD154BFB27]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- La carta [EB7BA53B2A58616B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-52] high
+Master: La carta (versión acústica) [02EE707AD3B57664]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- La carta (versión acústica) [71F6D07D77FD38CC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-53] high
+Master: La chispa adecuada (Bendecida 3) [3079627D8D5C2CD3]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- La chispa adecuada (Bendecida 3) [A69BDDBE52E759CB]
+- La chispa adecuada (Bendecida 3) [5D4B8EA2A942F7CB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-55] high
+Master: La Herida [A5EEC03334CEE1EB]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- La Herida [5D236BA1FE1CF740]
+- La Herida [5DE6DBF1080D970E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-57] high
+Master: La herida (versión acústica) [68CABDEA297C5C4E]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- La herida (versión acústica) [0D7B2D2AEDC0D5BF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-58] high
+Master: La herida [EC70D6A8DE6DD0EE]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- La herida [B7ED043F5E8C8C6C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (4 from B7ED043F5E8C8C6C)
+
+[high-59] high
+Master: La Sirena Varada [D771DC3BCB4BB158]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- La Sirena Varada [DB3CD640819071C0]
+- La Sirena Varada [5F37C1BC114C74D5]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (3 from DB3CD640819071C0)
+
+[high-61] high
+Master: La sirena varada (versión acústica 2) [AE831EA92EB88BA4]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- La sirena varada [751277649C90B15A]
+- La sirena varada (versión acústica 2) [95856D8EE23F33A4]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (13 from 751277649C90B15A)
+- comment: copy has a distinct comment ('Master' from 751277649C90B15A)
+
+[high-63] high
+Master: la sirena varada (versión acús [652115548AB90D25]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- la sirena varada (versión acús [26264380478E8514]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-64] high
+Master: Los placeres de la pobreza [4136BA8F28EE9478]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Los placeres de la pobreza [A1930F6F084407D6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-65] high
+Master: Malas Intenciones [CCE977447874740A]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Malas Intenciones [93E3E3CA6BB05B6D]
+- Malas Intenciones [C7D5CB5DF94D073C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 93E3E3CA6BB05B6D)
+- played_count: copy has higher play count (7 from C7D5CB5DF94D073C)
+- skipped_count: copy has higher skip count (1 from C7D5CB5DF94D073C)
+
+[high-67] high
+Master: Maldito Duende [B9B536A5EB6F0016]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Maldito Duende [44613AA8B951519D]
+- Maldito Duende [6F1BEAD6713AA479]
+- Maldito Duende [58CAC4D1A57275BC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Duplicate Variado Español' from 6F1BEAD6713AA479)
+
+[high-70] high
+Master: Maldito duende [192B0CAC3110D56A]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Maldito duende [A0D252C52251BAD7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (14 from A0D252C52251BAD7)
+- rating: copy has higher rating (5 from A0D252C52251BAD7)
+
+[high-71] high
+Master: Maradentro [BD36F7FD38D684B3]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Maradentro [C0FFA5667813D94E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-72] high
+Master: No más lágrimas [A02EB73C9A662DF4]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- No más lágrimas [0619DB0939D32792]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-73] high
+Master: Nuestros nombres [AC86FB7D3D8D6C56]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Nuestros nombres [DB763EC4E0B54618]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (12 from DB763EC4E0B54618)
+
+[high-74] high
+Master: Opio [B040D473DB2DCAD1]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Opio [53839919C4A2A4E8]
+- Opio [638193173EB6838C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-76] high
+Master: Oración [B015186FBA6D314E]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Oración [3D95E6DBD752120F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (11 from 3D95E6DBD752120F)
+- rating: copy has higher rating (100 from 3D95E6DBD752120F)
+
+[high-77] high
+Master: rueda, fortuna! [CB9A05714FE54898]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Rueda, Fortuna [4556A2B1F6E3837A]
+- Rueda, Fortuna [A0FF8FB3549BA623]
+- Rueda, Fortuna [CBE20CBACF551A3C]
+- rueda, fortuna! [BC5C8ABE1AA79264]
+- rueda, fortuna! [5348AF5DCDF324B4]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 4556A2B1F6E3837A)
+
+[high-82] high
+Master: Senda [FEEF347048946FD8]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Senda [B858D3DF1230A6D3]
+- Senda [EB513DCCE1788E7C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-84] high
+Master: Senda [B276DDA4FB0564EB]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Senda [61F520AD078EF161]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-85] high
+Master: Sirena Varada [8FB918545FEC29DF]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sirena varada [12F7F2820CF4463B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-86] high
+Master: Tesoro [F741976C31933B1E]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Tesoro [F5AC1ED897EBD125]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

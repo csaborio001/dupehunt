@@ -1,0 +1,98 @@
+{
+  "generated_at": "2026-12-03T04:03:15.111038+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/4a4790a469644b8d818fcc5c3c9de10f/cleanup_plan_20261203_040049.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "high-11",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": 351498,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "3E4A211C4A9D330A",
+      "source_copy_persistent_id": "B67A10EAB17F68F6",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-12",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": 351498,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "2949E71C0DA7080B",
+      "source_copy_persistent_id": "CAE0FD1EA7CB73D5",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-40",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": 351498,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "DFC08122F5BAED6B",
+      "source_copy_persistent_id": "5EF203142E6C1D5B",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-42",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": 351498,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "167ACDAFF359DFD9",
+      "source_copy_persistent_id": "D0C938D50FF60200",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-53",
+      "playlist_name": "Alkaline Trio Best Ones",
+      "playlist_id": 327807,
+      "playlist_persistent_id": "0C475EFC7BAB4B07",
+      "master_track_persistent_id": "A21ACEEFDA08C099",
+      "source_copy_persistent_id": "EFB0D6F3C6ABDD26",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-53",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": 351498,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "A21ACEEFDA08C099",
+      "source_copy_persistent_id": "EFB0D6F3C6ABDD26",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-3",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": 351498,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "67EA825645DC32B5",
+      "source_copy_persistent_id": "100E50DB66367D86",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-13",
+      "playlist_name": "Blow Shit Up",
+      "playlist_id": 346083,
+      "playlist_persistent_id": "830CC0902BBC2388",
+      "master_track_persistent_id": "0179FAFB554443F9",
+      "source_copy_persistent_id": "76E6080E904F6BAD",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-18",
+      "playlist_name": "Blow Shit Up",
+      "playlist_id": 346083,
+      "playlist_persistent_id": "830CC0902BBC2388",
+      "master_track_persistent_id": "3DC74C3050C68EDB",
+      "source_copy_persistent_id": "D0B21CFECDB1AF4F",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

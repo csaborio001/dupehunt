@@ -1,0 +1,526 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-04T10:36:42.885286+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/3b810a4179f7418f82712d17b727dff6/duplicate_candidates_20261204_103642.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/3b810a4179f7418f82712d17b727dff6/duplicate_decisions_20261204_103642.json
+Dry run: yes
+Duplicate groups planned: 37
+Copies considered for later removal: 80
+Playlist migrations needed: 5
+Metadata preservation items: 27
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 37
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 10 playlist warnings
+- source scan had 12 track warnings/location errors
+
+[high-6] high
+Master: Aire [9E972C7F4D9B1476]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Aire [512C44ACB7AFD1DC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-7] high
+Master: Ay Que Pesado [16BC4248A1A5BAB8]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Ay Que Pesado [9BD5B46A17E92080]
+- Ay Que Pesado [84DB80AD7122AA67]
+- Ay qué pesado [D1B961A38A57DEE7]
+- Ay qué pesado [EBE81E55F966A9FD]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-11] high
+Master: Barco a venus [2DEAB6ADB7FC4565]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Barco a venus [C448EDE9C15C0993]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-12] high
+Master: Busco algo barato [B209BEABD00CA5FC]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Busco algo barato [F64E293EE750C36D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-13] high
+Master: Cada historia (feat. Presuntos Implicados) [78EACF6889C33DEF]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Cada historia (feat. Presuntos Implicados) [68B05E0A73A9AB30]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-14] high
+Master: Cada Historia (con Presuntos Implicados) [B4ED280FE368D8C1]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Cada Historia (con Presuntos Implicados) [553141E60EB85BD7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-16] high
+Master: Como sueñan las sirenas (Pumpin Doll's radio edit) [724A6914DE60CEA2]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Como sueñan las sirenas [6145A9283CF0FC32]
+- Como sueñan las sirenas [6FB05E954CD59AB8]
+- Como sueñan las sirenas (Pumpin Doll's radio edit) [73714F2CECC38C38]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-19] high
+Master: Con sólo un beso [E1478D11F6F5186E]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Con Sólo un Beso (acústica) [C9CE889348852DCC]
+- Con sólo un beso [2C761258964900B3]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-21] high
+Master: Corazones (feat. Miguel Bosé) [9D19B8CC68A3B36A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Corazones (con Miguel Bosé) [0462C50983FF6706]
+- Corazones (feat. Miguel Bosé) [ABA617245C5CC57C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Latin DVD' from 0462C50983FF6706)
+
+[high-23] high
+Master: Cruz de navajas [8390EE658957CBF6]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Cruz de navajas [0CEEBEBB21F47B3A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-24] high
+Master: Cuatro dias [DD782167F696EC93]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Cuatro dias [037A584EE1B115EE]
+- Cuatro dias [CDD053A27A566F76]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-26] high
+Master: Disculpa (En Vivo) [CEF01200BFF59C56]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Disculpa (En Vivo) [E490D7F259B5886C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-27] high
+Master: Duele El Amor [B4B25EDBE96585D8]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Duele el amor (feat. Aleks Syntek) [FF75E42193CB99EC]
+- Duele el amor (feat. Aleks Syntek) [A51D9862A83A495A]
+- Duele El Amor [88D320E7961C51AA]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('rutracker.org' from FF75E42193CB99EC)
+- comment: copy has a distinct comment ('rutracker.org' from A51D9862A83A495A)
+
+[high-30] high
+Master: El mapa de tu corazón [058764E1F93FBAA6]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- El mapa de tu corazón [6CA05CBEA0E95CD8]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-31] high
+Master: Frágil [2D12EAA0703A66CF]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Frágil [92C4BD21F034D13A]
+- Frágil [08AC45A8B329DC13]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-33] high
+Master: Hijo de la Luna [B1E38F1975ADC945]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Hijo de la luna [43CCC808E5909312]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-37] high
+Master: La fuerza del destino [D52ABE3B92298ACB]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- La fuerza del destino [75EEE8EFE9A23157]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-41] high
+Master: Los Amantes [A162F079250264EB]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Los amantes [A5A28A3B9F06D40C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-42] high
+Master: Maquillaje [979CB4E504274177]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Maquillaje [B8C23C40F48E6E64]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-43] high
+Master: Me colé en una fiesta [18276E3A30E2E9D9]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Me colé en una fiesta [20E58A49F98A9465]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-44] high
+Master: Menos, más [E457A6BB96FEB29E]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Menos, más [CC17D90FCC3B47B3]
+- Menos, más [6DFC0F0FA7BDBFB2]
+- Menos, más [5A1089F33E62C2AB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-47] high
+Master: Mes Prières [049BE13413E9417A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Mes prieres [3968AC4CF2846082]
+- Mes prieres [A0E9C0D2CE469EDE]
+- Mes Prières [4B2BED7400D8EAE5]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('rutracker.org' from 3968AC4CF2846082)
+- comment: copy has a distinct comment ('rutracker.org' from A0E9C0D2CE469EDE)
+
+[high-56] high
+Master: No me canso (Inédito) [F53C680C0366FCAC]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- No me canso (Inédito) [FE60D5659170D8B1]
+- No Me Canso [2129A597C866ED46]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('www.torrentazos.com' from 2129A597C866ED46)
+
+[high-61] high
+Master: Qui a le droit (feat. Patrick Bruel) [CDF582A6050D1131]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Qui a le droit (feat. Patrick Bruel) [79E32475F827E3AD]
+- Qui A Le Droit [976282BF9C5E3420]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('www.torrentazos.com' from 976282BF9C5E3420)
+
+[high-74] high
+Master: Un año más [82F920F8EE041869]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Un año más [1F37B4E1BDC053B8]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-1] cross-album-high
+Master: A contratiempo [E3D41B08B5F561BC]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- A Contratiempo [E783DFF502D9A52F]
+- A Contratiempo [1CA84D540F571BC6]
+- A contratiempo (bottomless) [B82A60C8052733C1]
+- A contratiempo [B682E9D5EB314E2F]
+- A Contratiempo [65EE0B0A86DFD46B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Latin DVD' from 65EE0B0A86DFD46B)
+
+[cross-album-high-34] cross-album-high
+Master: Hoy igual que ayer (feat. Saúl Hernández) [4945DA8736EAB8FD]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Hoy igual que ayer (feat. Saúl Hernández) [F3CFF0823C36A4B7]
+- Hoy Igual Que Ayer (con Saul de Jaguares) [93EB4ECF81BBB145]
+- Hoy igual que ayer [82625560EC733A14]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('www.torrentazos.com' from 93EB4ECF81BBB145)
+
+[cross-album-high-38] cross-album-high
+Master: Libelula [2F2F12782F073269]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Libelula [D8DF83F5588610E2]
+- Libélula [100F3C05DB372216]
+- Libélula [EBACE9A7B786716C]
+Required editable playlist memberships before any future removal:
+- add master 2F2F12782F073269 to Latino Lento before removing copy 100F3C05DB372216
+Metadata preservation:
+- played_count: copy has higher play count (2 from 100F3C05DB372216)
+- comment: copy has a distinct comment ('Latin DVD' from EBACE9A7B786716C)
+
+[cross-album-high-50] cross-album-high
+Master: Mujer contra mujer [FE1B6E9BC6C513E6]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Mujer Contra Mujer (En Vivo) [0D48DE3F25E09DC8]
+- Mujer contra mujer [59D805632472C717]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-52] cross-album-high
+Master: Nada Personal [73D1210E258F8475]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Nada personal (Con Armando Manzanero) [FB18C8781921723E]
+- Nada Personal [81CB8F6AB7021D89]
+- Nada Personal (con Armando Manzanero) [1581C43FE359715A]
+- Nada Personal (con Armando Manzanero) [ED4FC1C30429B17F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Latin DVD' from 1581C43FE359715A)
+- played_count: copy has higher play count (34 from ED4FC1C30429B17F)
+- skipped_count: copy has higher skip count (4 from ED4FC1C30429B17F)
+- comment: copy has a distinct comment ('Latin DVD' from ED4FC1C30429B17F)
+
+[cross-album-high-58] cross-album-high
+Master: Partir [E9877A77B3B0605B]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Partir [BFAD045AEB4A0452]
+- Partir [1C6626823BC88D51]
+- Partir [22A89A7A458CD075]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- skipped_count: copy has higher skip count (1 from BFAD045AEB4A0452)
+- comment: copy has a distinct comment ('Latin DVD' from 22A89A7A458CD075)
+
+[cross-album-high-63] cross-album-high
+Master: Quién dice [677BDA4D013FB99D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Quién dice [0AB226198DD7E96D]
+- Quién Dice [E0DD7674E4DF5EFB]
+- Quien Dice [51A6462DC1543984]
+Required editable playlist memberships before any future removal:
+- add master 677BDA4D013FB99D to Familia before removing copy 51A6462DC1543984
+Metadata preservation:
+- comment: copy has a distinct comment ('Latin DVD' from E0DD7674E4DF5EFB)
+- played_count: copy has higher play count (9 from 51A6462DC1543984)
+- skipped_count: copy has higher skip count (1 from 51A6462DC1543984)
+
+[cross-album-high-66] cross-album-high
+Master: Solo por eso [17674C4802FD935B]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Solo por eso [F1C840E945D8E332]
+- Sólo por eso [D3D6F8D3623D5E06]
+- Sólo por eso [9EC516311FC31AEE]
+- Sólo por eso [BDA2C672945DB480]
+- Solo Por Eso [0B5814CCF290FDB8]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Master' from 0B5814CCF290FDB8)
+
+[cross-album-high-71] cross-album-high
+Master: Te he querido tanto [8BE1D6FCE40CD0EA]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Te he querido tanto [41498F1CD719D89E]
+- Te He Querido Tanto [D7CCC6CDACE8D097]
+- Te He Querido Tanto [7134F4FFF0707F6B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from D7CCC6CDACE8D097)
+- comment: copy has a distinct comment ('www.torrentazos.com' from 7134F4FFF0707F6B)
+
+[cross-album-high-75] cross-album-high
+Master: Veinte mariposas [2A3006D6795E77BF]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Veinte mariposas [43FAF6B1F1A5A869]
+- Veinte mariposas [87C68FCD596E99D2]
+- Veinte Mariposas [5C3064EA2DD96837]
+Required editable playlist memberships before any future removal:
+- add master 2A3006D6795E77BF to Familia before removing copy 87C68FCD596E99D2
+- add master 2A3006D6795E77BF to Latino Lento before removing copy 87C68FCD596E99D2
+Metadata preservation:
+- played_count: copy has higher play count (4 from 87C68FCD596E99D2)
+- comment: copy has a distinct comment ('Latin DVD' from 5C3064EA2DD96837)
+
+[cross-album-high-78] cross-album-high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- Ya Fue [3D7F94E2203932C3]
+- Ya Fue [2A4C5ED7ACE79F99]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-79] cross-album-high
+Master: Ya No Te Quiero [787AC89AAB053EC8]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Ya No Te Quiero [5C3052C4195BC6C2]
+- Ya No Te Quiero [F2382E809B809680]
+Required editable playlist memberships before any future removal:
+- add master 787AC89AAB053EC8 to Familia before removing copy F2382E809B809680
+Metadata preservation:
+- played_count: copy has higher play count (13 from F2382E809B809680)
+- comment: copy has a distinct comment ('comprimido por el Quetzal' from F2382E809B809680)

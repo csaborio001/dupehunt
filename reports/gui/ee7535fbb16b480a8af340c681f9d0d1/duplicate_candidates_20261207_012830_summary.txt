@@ -1,0 +1,89 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T01:28:30.671702+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/ee7535fbb16b480a8af340c681f9d0d1/music_scan_20261207_012827.json
+Scan generated at: 2026-12-07T01:28:27.545924+00:00
+Artist filter: Apparat
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 3
+Tracks in duplicate groups: 8
+Extra copies beyond one per group: 5
+Timing: matching_and_master_selection: 0.004s
+Timing: candidate_memberships: 3.115s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 1 track warnings/location errors
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'fractales part 1', 'artist': 'apparat', 'album': 'walls', 'albums': ['Walls'], 'duration_seconds': '214'}
+- MASTER: Fractales, Part 1
+  persistent ID: 3E071D9D9D987900
+  album: Walls
+  kind: MPEG audio file; bit rate: 215; sample rate: 44100
+  quality score: 113596; reasons: MP3/MPEG lossy format, 215 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Apparat/Walls/06 Fractales, Part 1.mp3
+- copy: Fractales, Part 1
+  persistent ID: A81855DEFE9E8412
+  album: Walls
+  kind: MPEG audio file; bit rate: 215; sample rate: 44100
+  quality score: 113596; reasons: MP3/MPEG lossy format, 215 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Apparat/Walls/06 Fractales, Part 1 2.mp3
+- copy: Fractales, Part 1
+  persistent ID: A0EA163CA4AEAB17
+  album: Walls
+  kind: MPEG audio file; bit rate: 215; sample rate: 44100
+  quality score: 113596; reasons: MP3/MPEG lossy format, 215 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Apparat/Walls/06 Fractales, Part 1 1.mp3
+
+[high-3] HIGH - same name, artist, album, and duration
+Key: {'name': 'fractales part 2', 'artist': 'apparat', 'album': 'walls', 'albums': ['Walls'], 'duration_seconds': '127'}
+- MASTER: Fractales, Part 2
+  persistent ID: C3845D091228D8ED
+  album: Walls
+  kind: MPEG audio file; bit rate: 223; sample rate: 44100
+  quality score: 113674; reasons: MP3/MPEG lossy format, 223 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Apparat/Walls/07 Fractales, Part 2 2.mp3
+- copy: Fractales, Part 2
+  persistent ID: A02C970E3F03F5CC
+  album: Walls
+  kind: MPEG audio file; bit rate: 223; sample rate: 44100
+  quality score: 113674; reasons: MP3/MPEG lossy format, 223 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Apparat/Walls/07 Fractales, Part 2.mp3
+- copy: Fractales, Part 2
+  persistent ID: 3DAD14EAB936A6CA
+  album: Walls
+  kind: MPEG audio file; bit rate: 223; sample rate: 44100
+  quality score: 113674; reasons: MP3/MPEG lossy format, 223 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Apparat/Walls/07 Fractales, Part 2 1.mp3
+
+[high-5] HIGH - same name, artist, album, and duration
+Key: {'name': 'not a number', 'artist': 'apparat', 'album': 'walls', 'albums': ['Walls'], 'duration_seconds': '240'}
+- MASTER: Not a Number
+  persistent ID: FC42DEC57E35B00E
+  album: Walls
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Apparat/Walls/01 Not a Number.m4a
+- copy: Not a Number
+  persistent ID: 9EB89C6C38182536
+  album: Walls
+  kind: MPEG audio file; bit rate: 185; sample rate: 44100
+  quality score: 113296; reasons: MP3/MPEG lossy format, 185 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Apparat/Walls/01 Not a Number.mp3

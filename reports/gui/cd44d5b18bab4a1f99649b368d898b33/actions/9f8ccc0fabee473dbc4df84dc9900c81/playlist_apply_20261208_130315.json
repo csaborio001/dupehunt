@@ -1,0 +1,568 @@
+{
+  "generated_at": "2026-12-08T13:03:15.005342+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/cd44d5b18bab4a1f99649b368d898b33/cleanup_plan_20261208_125507.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "high-59",
+      "playlist_name": "AD10*",
+      "playlist_id": null,
+      "playlist_persistent_id": "F68BF5098352183B",
+      "master_track_persistent_id": "6867D1F2AD197F0C",
+      "source_copy_persistent_id": "7F69D82AE12E9FDD",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-100",
+      "playlist_name": "Electrochill",
+      "playlist_id": null,
+      "playlist_persistent_id": "2E2058A6E7D1CA60",
+      "master_track_persistent_id": "D1250F6467BA4FCA",
+      "source_copy_persistent_id": "F3884CE641BCB661",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-110",
+      "playlist_name": "Cows",
+      "playlist_id": null,
+      "playlist_persistent_id": "0EFA166DF30852E9",
+      "master_track_persistent_id": "A1AD496749751371",
+      "source_copy_persistent_id": "F44856738414A5D1",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-136",
+      "playlist_name": "Relaxing",
+      "playlist_id": null,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "D56BCCABF1E3FE64",
+      "source_copy_persistent_id": "9F7D0F4B80A84D28",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-156",
+      "playlist_name": "90s Alternative",
+      "playlist_id": null,
+      "playlist_persistent_id": "2169F8B023FBC1E2",
+      "master_track_persistent_id": "6EAB9DF2D84AF8CD",
+      "source_copy_persistent_id": "FEBD50E10FB6C247",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-156",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "6EAB9DF2D84AF8CD",
+      "source_copy_persistent_id": "FEBD50E10FB6C247",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-177",
+      "playlist_name": "A Violent Fluid",
+      "playlist_id": null,
+      "playlist_persistent_id": "69E48776BC9E7DA4",
+      "master_track_persistent_id": "8228283BCA4AC6A0",
+      "source_copy_persistent_id": "9A01EC6756F2BE7D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-200",
+      "playlist_name": "Coding",
+      "playlist_id": null,
+      "playlist_persistent_id": "ECAACA43CD5B37A2",
+      "master_track_persistent_id": "ED52188D23DDD729",
+      "source_copy_persistent_id": "14646985E3F9A652",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-302",
+      "playlist_name": "Naco Rock",
+      "playlist_id": null,
+      "playlist_persistent_id": "60E00887C89F0576",
+      "master_track_persistent_id": "494577608AE0274A",
+      "source_copy_persistent_id": "B0591C27D569319C",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-316",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "7164A66BA6A69353",
+      "source_copy_persistent_id": "0DD0D5A07CD9F891",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-345",
+      "playlist_name": "Spotify Daily Mix",
+      "playlist_id": null,
+      "playlist_persistent_id": "3E8B41CC3571A2CF",
+      "master_track_persistent_id": "2955ADC5BE437933",
+      "source_copy_persistent_id": "C1089571E011031B",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-345",
+      "playlist_name": "Favorite Artists Tops",
+      "playlist_id": null,
+      "playlist_persistent_id": "E93E0268E0D96969",
+      "master_track_persistent_id": "2955ADC5BE437933",
+      "source_copy_persistent_id": "F4BEBC31374CB534",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-345",
+      "playlist_name": "R.E.M.",
+      "playlist_id": null,
+      "playlist_persistent_id": "5BCDB5D7ED9FDF64",
+      "master_track_persistent_id": "2955ADC5BE437933",
+      "source_copy_persistent_id": "F4BEBC31374CB534",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-361",
+      "playlist_name": "Relaxing",
+      "playlist_id": null,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "678025AB8B69EF98",
+      "source_copy_persistent_id": "177C3CE1F6EB0160",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-362",
+      "playlist_name": "C->P",
+      "playlist_id": null,
+      "playlist_persistent_id": "7C929900C034BD9A",
+      "master_track_persistent_id": "878BAB5867A4AB16",
+      "source_copy_persistent_id": "F635DEBDAAB5DDB9",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-370",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "E71D94AF3278B179",
+      "source_copy_persistent_id": "71CAF21306C0AAF1",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-395",
+      "playlist_name": "Coding",
+      "playlist_id": null,
+      "playlist_persistent_id": "ECAACA43CD5B37A2",
+      "master_track_persistent_id": "B8399002319DC785",
+      "source_copy_persistent_id": "FE1DD55FA0B661F5",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-395",
+      "playlist_name": "Electrochill Instrumental",
+      "playlist_id": null,
+      "playlist_persistent_id": "7FB380954331A08E",
+      "master_track_persistent_id": "B8399002319DC785",
+      "source_copy_persistent_id": "FE1DD55FA0B661F5",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-414",
+      "playlist_name": "R.E.M.",
+      "playlist_id": null,
+      "playlist_persistent_id": "5BCDB5D7ED9FDF64",
+      "master_track_persistent_id": "A95706E47997FD54",
+      "source_copy_persistent_id": "2A6AC5278721D152",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-414",
+      "playlist_name": "Spotify Daily Mix",
+      "playlist_id": null,
+      "playlist_persistent_id": "3E8B41CC3571A2CF",
+      "master_track_persistent_id": "A95706E47997FD54",
+      "source_copy_persistent_id": "2A6AC5278721D152",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-429",
+      "playlist_name": "90s Alternative",
+      "playlist_id": null,
+      "playlist_persistent_id": "2169F8B023FBC1E2",
+      "master_track_persistent_id": "B02CEE60C92A806D",
+      "source_copy_persistent_id": "90B9839AA0B55CE3",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-429",
+      "playlist_name": "College Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "08B090C3E3CC7ABC",
+      "master_track_persistent_id": "B02CEE60C92A806D",
+      "source_copy_persistent_id": "90B9839AA0B55CE3",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-429",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "B02CEE60C92A806D",
+      "source_copy_persistent_id": "90B9839AA0B55CE3",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-459",
+      "playlist_name": "90s Alternative",
+      "playlist_id": null,
+      "playlist_persistent_id": "2169F8B023FBC1E2",
+      "master_track_persistent_id": "3B7D2BD537C6C47D",
+      "source_copy_persistent_id": "E867E541DCD1BC36",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-462",
+      "playlist_name": "Trip Hop",
+      "playlist_id": null,
+      "playlist_persistent_id": "5B987124469558B9",
+      "master_track_persistent_id": "5EA9D03121B6D014",
+      "source_copy_persistent_id": "196D1632B2733445",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-468",
+      "playlist_name": "90s Alternative",
+      "playlist_id": null,
+      "playlist_persistent_id": "2169F8B023FBC1E2",
+      "master_track_persistent_id": "FCAB11311B4BA354",
+      "source_copy_persistent_id": "CF63D6E65EB18A5A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-478",
+      "playlist_name": "A Violent Fluid",
+      "playlist_id": null,
+      "playlist_persistent_id": "69E48776BC9E7DA4",
+      "master_track_persistent_id": "6C8C4AE1DA6E1A95",
+      "source_copy_persistent_id": "D834701C9B601841",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-478",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "6C8C4AE1DA6E1A95",
+      "source_copy_persistent_id": "D834701C9B601841",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-489",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "D548EC1BDB02177F",
+      "source_copy_persistent_id": "60360C5C6D43247E",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-563",
+      "playlist_name": "Heather Nova",
+      "playlist_id": null,
+      "playlist_persistent_id": "E452DF2C32CF4966",
+      "master_track_persistent_id": "02749DA4B48044D4",
+      "source_copy_persistent_id": "E2C6428C36EAC5B8",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-580",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "A8D1B3510861E9DE",
+      "source_copy_persistent_id": "36A33D3A5AF34B34",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-651",
+      "playlist_name": "French Songs",
+      "playlist_id": null,
+      "playlist_persistent_id": "E8A17DDB85511E4C",
+      "master_track_persistent_id": "C7036D4DE6D2DD52",
+      "source_copy_persistent_id": "5280B63B65BFC30A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-663",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "8864E4378FC026D5",
+      "source_copy_persistent_id": "CE6992AC7BA19EE6",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-698",
+      "playlist_name": "Kilates - Costa Rica",
+      "playlist_id": null,
+      "playlist_persistent_id": "0F3DD6987D14B463",
+      "master_track_persistent_id": "E658F4028B87B473",
+      "source_copy_persistent_id": "885A30B70BA576CF",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-713",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "C6C6F46B547BEA1D",
+      "source_copy_persistent_id": "3FA05FE2AAE170AF",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-807",
+      "playlist_name": "90s Alternative",
+      "playlist_id": null,
+      "playlist_persistent_id": "2169F8B023FBC1E2",
+      "master_track_persistent_id": "8758B78EAF064D10",
+      "source_copy_persistent_id": "952DB4A88C3EB16A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-813",
+      "playlist_name": "R.E.M.",
+      "playlist_id": null,
+      "playlist_persistent_id": "5BCDB5D7ED9FDF64",
+      "master_track_persistent_id": "75BB1A0C4E73C388",
+      "source_copy_persistent_id": "445807DC520858F0",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-813",
+      "playlist_name": "Spotify Daily Mix",
+      "playlist_id": null,
+      "playlist_persistent_id": "3E8B41CC3571A2CF",
+      "master_track_persistent_id": "75BB1A0C4E73C388",
+      "source_copy_persistent_id": "445807DC520858F0",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-813",
+      "playlist_name": "Véngase pa'cá",
+      "playlist_id": null,
+      "playlist_persistent_id": "8F2102E3EF8C9DE3",
+      "master_track_persistent_id": "75BB1A0C4E73C388",
+      "source_copy_persistent_id": "445807DC520858F0",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-836",
+      "playlist_name": "Oz Songs",
+      "playlist_id": null,
+      "playlist_persistent_id": "0014A39A9CD1A783",
+      "master_track_persistent_id": "AFB3B33EA56A58B7",
+      "source_copy_persistent_id": "81A32EB6FF2A8C63",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-843",
+      "playlist_name": "Relaxing",
+      "playlist_id": null,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "1B0A5B976791313E",
+      "source_copy_persistent_id": "513B5C94BE692F09",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-896",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "E38F749B90E6BF35",
+      "source_copy_persistent_id": "A34A860711902D7A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-919",
+      "playlist_name": "Naco Rock",
+      "playlist_id": null,
+      "playlist_persistent_id": "60E00887C89F0576",
+      "master_track_persistent_id": "E8C2186BBC02085D",
+      "source_copy_persistent_id": "FD9793B9E27A7A03",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-946",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "94E17354254C624B",
+      "source_copy_persistent_id": "DD51448DC3AFF4E0",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-956",
+      "playlist_name": "AD02*",
+      "playlist_id": null,
+      "playlist_persistent_id": "2B6FA96DE6F3A467",
+      "master_track_persistent_id": "4C5BF17FBBC4CEDA",
+      "source_copy_persistent_id": "1D44F6CC72E6101F",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-964",
+      "playlist_name": "Naco Rock",
+      "playlist_id": null,
+      "playlist_persistent_id": "60E00887C89F0576",
+      "master_track_persistent_id": "69D88516697B34FF",
+      "source_copy_persistent_id": "7B75DE6F16BFCDFC",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-1138",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "F98F0E0CD3882D02",
+      "source_copy_persistent_id": "C583CEB49559D00A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-1140",
+      "playlist_name": "Relaxing",
+      "playlist_id": null,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "F00D7A1A30BB241E",
+      "source_copy_persistent_id": "50EA55628D9FEAB4",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-1317",
+      "playlist_name": "AD06*",
+      "playlist_id": null,
+      "playlist_persistent_id": "D6ACA43B13E70FA0",
+      "master_track_persistent_id": "F407CE0362B02867",
+      "source_copy_persistent_id": "EF5EC216021B00AD",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-1317",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "F407CE0362B02867",
+      "source_copy_persistent_id": "EF5EC216021B00AD",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-1324",
+      "playlist_name": "90s Alternative",
+      "playlist_id": null,
+      "playlist_persistent_id": "2169F8B023FBC1E2",
+      "master_track_persistent_id": "E6D78BBD122DCF9D",
+      "source_copy_persistent_id": "6DC8811F837D3CFC",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-1324",
+      "playlist_name": "College Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "08B090C3E3CC7ABC",
+      "master_track_persistent_id": "E6D78BBD122DCF9D",
+      "source_copy_persistent_id": "6DC8811F837D3CFC",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-1324",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "E6D78BBD122DCF9D",
+      "source_copy_persistent_id": "6DC8811F837D3CFC",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-1328",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "3F6A2E1898314678",
+      "source_copy_persistent_id": "6BDC6278D5F1D6BA",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-1366",
+      "playlist_name": "Lollapalooza 1994 RARE Promo CD Sampler",
+      "playlist_id": null,
+      "playlist_persistent_id": "5B32EF42A137CEBD",
+      "master_track_persistent_id": "D25080049C6C2091",
+      "source_copy_persistent_id": "6957EA1CD86B2D38",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-1369",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "8C6FF681DB75BEDC",
+      "source_copy_persistent_id": "FED07DBDE2A0B40A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

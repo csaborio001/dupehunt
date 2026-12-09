@@ -1,0 +1,498 @@
+{
+  "generated_at": "2026-12-01T09:32:48.793551+00:00",
+  "source_duplicate_report": "/Users/csaborio/code/dupe-hunt/reports/gui/aff5b69fcfa24251a731d546e8642532/duplicate_candidates_20261201_093248.json",
+  "source_decision_report": "/Users/csaborio/code/dupe-hunt/reports/gui/aff5b69fcfa24251a731d546e8642532/duplicate_decisions_20261201_093248.json",
+  "duplicate_report_generated_at": "2026-12-01T09:32:48.792662+00:00",
+  "dry_run": true,
+  "groups": [
+    {
+      "group_id": "high-1",
+      "duplicate_confidence": "high",
+      "master": null,
+      "copies": [
+        {
+          "track": {
+            "persistent_id": "39C7A515AD50D24E",
+            "database_id": 144093,
+            "object_id": 220381,
+            "index": 54959,
+            "track_class": "sharedTrack",
+            "name": "Atlántico",
+            "artist": "424",
+            "album": "Siempre Mar",
+            "album_artist": "424",
+            "composer": "Felipe Pérez Biamonte, Juan Carlos Pardo Vargas, Eduardo Mena Altamirano & Leonardo Valverde Gonzales",
+            "genre": "Latin",
+            "year": 2016,
+            "track_number": 3,
+            "track_count": 11,
+            "disc_number": 1,
+            "disc_count": 1,
+            "duration": 254.781005859375,
+            "time": "4:14",
+            "bit_rate": 256,
+            "sample_rate": 44100,
+            "size": 9062247,
+            "media_kind": "song",
+            "kind": "Apple Music AAC audio file",
+            "cloud_status": "subscription",
+            "location": null,
+            "date_added": "2019-01-09T23:38:21.000Z",
+            "modification_date": "2019-01-09T23:38:21.000Z",
+            "release_date": "2016-02-01T12:00:00.000Z",
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "Atlántico",
+            "sort_artist": "424",
+            "sort_album": "Siempre Mar",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": "Error: Can't get object.",
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 263964,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 386056,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 427745,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "removal_eligible_later": false,
+          "blockers": [
+            "no recommended master was selected",
+            "copy has no readable local file path",
+            "copy has scan warnings"
+          ]
+        },
+        {
+          "track": {
+            "persistent_id": "0C55F29B810DA8B4",
+            "database_id": 144095,
+            "object_id": 220382,
+            "index": 54960,
+            "track_class": "sharedTrack",
+            "name": "Atlántico",
+            "artist": "424",
+            "album": "Siempre Mar",
+            "album_artist": "424",
+            "composer": "Felipe Pérez Biamonte, Juan Carlos Pardo Vargas, Eduardo Mena Altamirano & Leonardo Valverde Gonzales",
+            "genre": "Latin",
+            "year": 2016,
+            "track_number": 3,
+            "track_count": 11,
+            "disc_number": 1,
+            "disc_count": 1,
+            "duration": 254.781005859375,
+            "time": "4:14",
+            "bit_rate": 256,
+            "sample_rate": 44100,
+            "size": 9062247,
+            "media_kind": "song",
+            "kind": "Apple Music AAC audio file",
+            "cloud_status": "subscription",
+            "location": null,
+            "date_added": "2019-01-09T23:38:21.000Z",
+            "modification_date": "2019-01-09T23:38:21.000Z",
+            "release_date": "2016-02-01T12:00:00.000Z",
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "Atlántico",
+            "sort_artist": "424",
+            "sort_album": "Siempre Mar",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": "Error: Can't get object.",
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 263964,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 386056,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 427745,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "removal_eligible_later": false,
+          "blockers": [
+            "no recommended master was selected",
+            "copy has no readable local file path",
+            "copy has scan warnings"
+          ]
+        }
+      ],
+      "playlist_migrations": [],
+      "metadata_preservation": [],
+      "blockers": [
+        "no recommended master was selected",
+        "duplicate removal is not implemented"
+      ],
+      "warnings": [
+        "one or more local file tracks has no readable file path",
+        "one or more tracks has scan warnings",
+        "one or more candidates were not eligible as master because the local file was not verified on disk",
+        "no master selected because no candidate file could be verified on disk"
+      ]
+    },
+    {
+      "group_id": "high-2",
+      "duplicate_confidence": "high",
+      "master": null,
+      "copies": [
+        {
+          "track": {
+            "persistent_id": "B02A1224B9E608C0",
+            "database_id": 144025,
+            "object_id": 220347,
+            "index": 54957,
+            "track_class": "sharedTrack",
+            "name": "Gala",
+            "artist": "424",
+            "album": "Oro",
+            "album_artist": "424",
+            "composer": "Juan Carlos Pardo Vargas, Eduardo Mena Altamirano & Felipe Pérez Biamonte",
+            "genre": "Alternative",
+            "year": 2012,
+            "track_number": 8,
+            "track_count": 10,
+            "disc_number": 1,
+            "disc_count": 1,
+            "duration": 189.177001953125,
+            "time": "3:09",
+            "bit_rate": 256,
+            "sample_rate": 44100,
+            "size": 6697659,
+            "media_kind": "song",
+            "kind": "Apple Music AAC audio file",
+            "cloud_status": "subscription",
+            "location": null,
+            "date_added": "2019-01-09T23:37:41.000Z",
+            "modification_date": "2019-01-09T23:37:41.000Z",
+            "release_date": "2012-12-10T12:00:00.000Z",
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "Gala",
+            "sort_artist": "424",
+            "sort_album": "Oro",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": "Error: Can't get object.",
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 263964,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 386056,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 427745,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "removal_eligible_later": false,
+          "blockers": [
+            "no recommended master was selected",
+            "copy has no readable local file path",
+            "copy has scan warnings"
+          ]
+        },
+        {
+          "track": {
+            "persistent_id": "B00E5AE4FA65808A",
+            "database_id": 144027,
+            "object_id": 220348,
+            "index": 54958,
+            "track_class": "sharedTrack",
+            "name": "Gala",
+            "artist": "424",
+            "album": "Oro",
+            "album_artist": "424",
+            "composer": "Juan Carlos Pardo Vargas, Eduardo Mena Altamirano & Felipe Pérez Biamonte",
+            "genre": "Alternative",
+            "year": 2012,
+            "track_number": 8,
+            "track_count": 10,
+            "disc_number": 1,
+            "disc_count": 1,
+            "duration": 189.177001953125,
+            "time": "3:09",
+            "bit_rate": 256,
+            "sample_rate": 44100,
+            "size": 6697659,
+            "media_kind": "song",
+            "kind": "Apple Music AAC audio file",
+            "cloud_status": "subscription",
+            "location": null,
+            "date_added": "2019-01-09T23:37:41.000Z",
+            "modification_date": "2019-01-09T23:37:41.000Z",
+            "release_date": "2012-12-10T12:00:00.000Z",
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "Gala",
+            "sort_artist": "424",
+            "sort_album": "Oro",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": "Error: Can't get object.",
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 263964,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 386056,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 427745,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "removal_eligible_later": false,
+          "blockers": [
+            "no recommended master was selected",
+            "copy has no readable local file path",
+            "copy has scan warnings"
+          ]
+        }
+      ],
+      "playlist_migrations": [],
+      "metadata_preservation": [],
+      "blockers": [
+        "no recommended master was selected",
+        "duplicate removal is not implemented"
+      ],
+      "warnings": [
+        "one or more local file tracks has no readable file path",
+        "one or more tracks has scan warnings",
+        "one or more candidates were not eligible as master because the local file was not verified on disk",
+        "no master selected because no candidate file could be verified on disk"
+      ]
+    }
+  ],
+  "accepted_decision_count": 2,
+  "rejected_decision_count": 0,
+  "unresolved_decision_count": 0,
+  "global_blockers": [
+    "duplicate removal is not implemented",
+    "backup has not been verified"
+  ],
+  "warnings": [
+    "source scan had 11 playlist warnings",
+    "source scan had 8 track warnings/location errors"
+  ]
+}

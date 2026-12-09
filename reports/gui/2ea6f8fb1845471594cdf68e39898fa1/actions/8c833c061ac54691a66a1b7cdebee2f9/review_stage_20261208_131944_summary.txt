@@ -1,0 +1,21 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-08T13:19:44.265412+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/2ea6f8fb1845471594cdf68e39898fa1/cleanup_plan_20261208_131923.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 2
+Applied: 2
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Girls Just Want to Have Fun [40206BDBD32F3168] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Girls Just Want to Have Fun [D299BD2354570D65] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)

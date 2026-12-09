@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-12-03T02:38:46.977873+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/97c16fd9ea2d4eabba4f8c67a30f3d38/cleanup_plan_20261203_023108.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "Grunge Goes Mellow",
+      "playlist_id": 348840,
+      "playlist_persistent_id": "9788C146AE99A4D6",
+      "master_track_persistent_id": "F0881581BEAFF4C4",
+      "source_copy_persistent_id": "60A48F9B31D54157",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-1",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": 351498,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "F0881581BEAFF4C4",
+      "source_copy_persistent_id": "60A48F9B31D54157",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

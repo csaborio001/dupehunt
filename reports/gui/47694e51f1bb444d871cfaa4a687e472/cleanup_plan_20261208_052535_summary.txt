@@ -1,0 +1,68 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-08T05:25:35.150206+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/47694e51f1bb444d871cfaa4a687e472/duplicate_candidates_20261208_052535.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/47694e51f1bb444d871cfaa4a687e472/duplicate_decisions_20261208_052535.json
+Dry run: yes
+Duplicate groups planned: 3
+Copies considered for later removal: 7
+Playlist migrations needed: 1
+Metadata preservation items: 4
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 3
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-3] high
+Master: Pleasant (Live) [539B4425F9ACA31A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Pleasant [7F16DFF35225556A]
+- Pleasant [06DCC3C15C7C4760]
+- Pleasant (Live) [2C4E6235162DA00D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (3 from 7F16DFF35225556A)
+- played_count: copy has higher play count (3 from 2C4E6235162DA00D)
+
+[high-6] high
+Master: Taxicab Messiah (Live) [CEDBA665B3FD15D3]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Taxicab Messiah [E5AB4E852F5DEF7C]
+- Taxicab Messiah [EBBB6828D6473117]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (3 from E5AB4E852F5DEF7C)
+
+[cross-album-high-1] cross-album-high
+Master: Arsenal [5FF478FC8439FDB0]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Arsenal [32A3820D8DF158DD]
+- Arsenal [6494C4CCD05DF38B]
+Required editable playlist memberships before any future removal:
+- add master 5FF478FC8439FDB0 to Techno Alternative Progressive Music before removing copy 6494C4CCD05DF38B
+Metadata preservation:
+- played_count: copy has higher play count (6 from 6494C4CCD05DF38B)

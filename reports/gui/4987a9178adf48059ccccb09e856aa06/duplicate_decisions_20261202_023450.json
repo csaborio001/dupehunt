@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-12-02T02:34:50.998826+00:00",
+  "source_duplicate_report": "/Users/csaborio/code/dupe-hunt/reports/gui/4987a9178adf48059ccccb09e856aa06/duplicate_candidates_20261202_023450.json",
+  "duplicate_report_generated_at": "2026-12-02T02:34:50.997665+00:00",
+  "dry_run": true,
+  "decisions": [
+    {
+      "group_id": "cross-album-high-2",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-1",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-3",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    }
+  ],
+  "unresolved_group_ids": [],
+  "invalid_group_ids": [],
+  "warnings": []
+}

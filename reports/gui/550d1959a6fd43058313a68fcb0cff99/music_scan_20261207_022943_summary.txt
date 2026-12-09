@@ -1,0 +1,46 @@
+Dupe Hunt Phase 1 Scan Summary
+===================================
+Generated at: 2026-12-07T02:29:43.742117+00:00
+Music.app version: 1.7.2
+Tracks reported by Music.app: 54339
+Local file tracks reported by Music.app: 29078
+Non-local/cloud tracks included: yes
+Artist filter: Ana Torroja
+Playlist filter: none
+Playlist seed tracks: 0
+Tracks scanned: 122
+Playlists reported by Music.app: 456
+Playlists scanned: 0
+Playlist cache source: none
+Playlist memberships attached to scanned tracks: 0
+
+Safety:
+- Read-only scan only
+- No deletion, modification, moving, renaming, downloading, or audio decoding performed
+
+Track classes:
+- fileTrack: 114
+- sharedTrack: 8
+
+Media kinds:
+- song: 122
+
+Cloud statuses:
+- matched: 81
+- uploaded: 17
+- removed: 9
+- subscription: 8
+- duplicate: 7
+
+Tracks with file locations: 113
+Tracks without file locations: 9
+Top-level warnings: 0
+Track warnings/location errors: 8
+Playlist warnings: 0
+
+Stage timings (seconds; scan total includes the scan stages):
+- library_overview: 0.380
+- track_metadata: 4.448
+- playlist_metadata: 0.000
+- membership_attachment: 0.000
+- scan_total: 4.828

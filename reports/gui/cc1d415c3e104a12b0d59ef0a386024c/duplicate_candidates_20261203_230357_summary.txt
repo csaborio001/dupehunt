@@ -1,0 +1,175 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-03T23:03:57.455593+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/cc1d415c3e104a12b0d59ef0a386024c/music_scan_20261203_230357.json
+Scan generated at: 2026-12-03T23:03:57.307525+00:00
+Artist filter: Amy Winehouse
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 7
+Tracks in duplicate groups: 17
+Extra copies beyond one per group: 10
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 15 track warnings/location errors
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'addicted', 'artist': 'amy winehouse', 'album': 'Back To Black', 'albums': ['Back To Black'], 'duration_seconds': '165'}
+- MASTER: Addicted
+  persistent ID: 0355B41F5E870C4F
+  album: Back To Black
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Back To Black/11 Addicted.m4a
+- copy: Addicted
+  persistent ID: 3300EA7056DD86A6
+  album: Back To Black
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114647; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amy Winehouse/Back To Black/11 Addicted.mp3
+
+[high-6] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'me  mr jones', 'artist': 'amy winehouse', 'album': '<multiple>', 'albums': ['Back To Black', 'Back to Black'], 'duration_seconds': '153'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Me & Mr. Jones
+  persistent ID: 16CFBA044E6D57A8
+  album: Back To Black
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114647; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Back To Black/03 Me & Mr. Jones.mp3
+- copy: Me & Mr Jones
+  persistent ID: 83BD4C8F17C2F7AC
+  album: Back to Black
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-8] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'wake up alone', 'artist': 'amy winehouse', 'album': 'Back To Black', 'albums': ['Back To Black'], 'duration_seconds': '222'}
+- MASTER: Wake Up Alone
+  persistent ID: F8EFD75756D1D55F
+  album: Back To Black
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amy Winehouse/Back To Black/08 Wake Up Alone.m4a
+- copy: Wake Up Alone
+  persistent ID: 6DE3C795DB6EF282
+  album: Back To Black
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Back To Black/08 Wake Up Alone.mp3
+- copy: Wake Up Alone
+  persistent ID: D0AC4D3F6D6FF43C
+  album: Back To Black
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amy Winehouse/Back To Black/08 Wake Up Alone.mp3
+
+[high-10] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'you know im no good', 'artist': 'amy winehouse', 'album': 'Back To Black', 'albums': ['Back To Black'], 'duration_seconds': '257'}
+- MASTER: You Know I'm No Good
+  persistent ID: 2DDC92E2BD1B7515
+  album: Back To Black
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Back To Black/02 You Know I'm No Good.m4a
+- copy: 02 You Know I'm No Good
+  persistent ID: 6AD8026F79CEEE1F
+  album: Back To Black
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114751; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Back To Black/02 You Know I'm No Good.mp3
+
+[cross-album-high-2] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'back to black', 'artist': 'amy winehouse', 'album': '<multiple>', 'albums': ['Back To Black', 'Back to Black (Deluxe Edition)'], 'duration_seconds': '241'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Back To Black
+  persistent ID: 9F24FB70E908BFA2
+  album: Back To Black
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114750; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track, favorited
+  editable playlists: C->P
+  location: /Volumes/Musique/iTunes/Music/Compilations/Back To Black/05 Back To Black.mp3
+- copy: Back To Black
+  persistent ID: 935A17CC2FDF490F
+  album: Back to Black (Deluxe Edition)
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-3] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'just friends', 'artist': 'amy winehouse', 'album': '<multiple>', 'albums': ['Back To Black', 'Party Mix'], 'duration_seconds': '192-193'}
+Warning: tracks are from different albums
+- MASTER: Just Friends
+  persistent ID: CB19C7A3D44AA036
+  album: Back To Black
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amy Winehouse/Back To Black/04 Just Friends.m4a
+- copy: Just Friends
+  persistent ID: F0DD8F6A49F22503
+  album: Party Mix
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Party Mix/Just Friends.mp3
+- copy: Just Friends
+  persistent ID: FCC07241BF49247D
+  album: Back To Black
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Back To Black/04 Just Friends.mp3
+- copy: Just Friends
+  persistent ID: 31EB4FBA9A53C04E
+  album: Back To Black
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amy Winehouse/Back To Black/04 Just Friends.mp3
+
+[cross-album-high-7] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'valerie', 'artist': 'amy winehouse', 'album': '<multiple>', 'albums': ['Back To Black', 'Back to Black: B-Sides'], 'duration_seconds': '234'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Valerie
+  persistent ID: 5BA0AC0DB0AB5E68
+  album: Back To Black
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Back To Black/12 Valerie.mp3
+- copy: Valerie
+  persistent ID: FE5F006465C59F19
+  album: Back to Black: B-Sides
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: Old Linner
+  location: <missing>

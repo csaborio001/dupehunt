@@ -1,0 +1,28 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-02T06:18:40.807409+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/eae8bf1221db4b3fb40657256ca3becf/cleanup_plan_20261202_061413.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 9
+Applied: 5
+Already present: 0
+Skipped: 4
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: All I Need [EBEA015F2B298615] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Alone In Kyoto [69857D352693C6F3] from group high-2 -> DupeHunt Review (track added to review playlist)
+- skipped: Alpha Beta Gaga [40118E187C04EE26] from group high-3 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- skipped: Alpha Beta Gaga [E9E99C6578D9A9DB] from group high-3 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- applied: Kelly Watch The Stars (edit) [618E2F3E8171C27D] from group high-4 -> DupeHunt Review (track added to review playlist)
+- applied: Kelly, Watch The Stars! (album version) [0BE57449E273656D] from group high-4 -> DupeHunt Review (track added to review playlist)
+- applied: Kelly, Watch The Stars! (album version) [6401B9AB20F4E5E1] from group high-4 -> DupeHunt Review (track added to review playlist)
+- skipped: Sexy Boy [12D20F4F9A96D403] from group high-7 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- skipped: Sexy Boy [872FE6B089F0CC14] from group high-7 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)

@@ -1,0 +1,892 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-03T04:00:49.558561+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/4a4790a469644b8d818fcc5c3c9de10f/music_scan_20261203_040049.json
+Scan generated at: 2026-12-03T04:00:49.408423+00:00
+Artist filter: Alkaline Trio
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 42
+Tracks in duplicate groups: 99
+Extra copies beyond one per group: 57
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 52 track warnings/location errors
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'back to hell', 'artist': 'alkaline trio', 'album': 'Crimson', 'albums': ['Crimson'], 'duration_seconds': '174'}
+- MASTER: Back to Hell
+  persistent ID: 360940AEE696A45F
+  album: Crimson
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/11 Back to Hell.m4a
+- copy: Back to Hell
+  persistent ID: D059A24427C81F0A
+  album: Crimson
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/11 Back to Hell.mp3
+
+[high-5] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'clavicle', 'artist': 'alkaline trio', 'album': '<multiple>', 'albums': ['Goddamnit', 'Goddamnit!'], 'duration_seconds': '149'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Clavicle
+  persistent ID: E7D526916C047F19
+  album: Goddamnit
+  kind: MPEG audio file; bit rate: 229; sample rate: 44100
+  quality score: 113735; reasons: MP3/MPEG lossy format, 229 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Goddamnit/07 Clavicle.mp3
+- copy: Clavicle
+  persistent ID: 5D664DC483781F7A
+  album: Goddamnit!
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-6] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'continental', 'artist': 'alkaline trio', 'album': 'Good Mourning [Japan Bonus Tracks]', 'albums': ['Good Mourning [Japan Bonus Tracks]'], 'duration_seconds': '208'}
+- MASTER: Continental
+  persistent ID: 4B3BB85ADE2BB21F
+  album: Good Mourning [Japan Bonus Tracks]
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Good Mourning [Japan Bonus Tracks]/04 Continental.m4a
+- copy: Continental
+  persistent ID: 2259F60AB14AFD2C
+  album: Good Mourning [Japan Bonus Tracks]
+  kind: MPEG audio file; bit rate: 223; sample rate: 44100
+  quality score: 113676; reasons: MP3/MPEG lossy format, 223 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Good Mourning [Japan Bonus Tracks]/04 Continental.mp3
+
+[high-7] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'dethbed', 'artist': 'alkaline trio', 'album': 'Crimson', 'albums': ['Crimson'], 'duration_seconds': '184'}
+- MASTER: Dethbed
+  persistent ID: B96037C17F21AD80
+  album: Crimson
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124108; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/05 Dethbed.m4a
+- copy: Dethbed
+  persistent ID: 90D91C3F39755E31
+  album: Crimson
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/05 Dethbed.mp3
+
+[high-8] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'dethbed', 'artist': 'alkaline trio', 'album': 'Remains', 'albums': ['Remains'], 'duration_seconds': '192'}
+- MASTER: Dethbed [ live ]
+  persistent ID: D8BE0EA6B893A90A
+  album: Remains
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Remains/20 Dethbed [ live ].mp3
+- copy: Dethbed [Live]
+  persistent ID: 331B9C2A813D58E3
+  album: Remains
+  kind: MPEG audio file; bit rate: 188; sample rate: 44100
+  quality score: 113325; reasons: MP3/MPEG lossy format, 188 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Remains/20 Dethbed [Live].mp3
+
+[high-9] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'dine dine my darling', 'artist': 'alkaline trio', 'album': 'This Addiction', 'albums': ['This Addiction'], 'duration_seconds': '178'}
+- MASTER: Dine, Dine My Darling
+  persistent ID: 9CAEE3AA4B6F0C99
+  album: This Addiction
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113465; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/This Addiction/02 Dine, Dine My Darling.mp3
+- copy: Dine, Dine My Darling
+  persistent ID: 4C91B96B62DDA2B0
+  album: This Addiction
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113465; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/This Addiction/02 Dine, Dine My Darling 2.mp3
+- copy: Dine, Dine My Darling
+  persistent ID: 172227E3C8B4F76B
+  album: This Addiction
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113465; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/This Addiction/02 Dine, Dine My Darling 1.mp3
+
+[high-11] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'do you wanna know', 'artist': 'alkaline trio', 'album': 'Agony And Irony', 'albums': ['Agony And Irony'], 'duration_seconds': '217'}
+- MASTER: Do You Wanna Know?
+  persistent ID: 3E4A211C4A9D330A
+  album: Agony And Irony
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Agony And Irony/06 Do You Wanna Know_.m4a
+- copy: Do You Wanna Know?
+  persistent ID: B67A10EAB17F68F6
+  album: Agony And Irony
+  kind: MPEG audio file; bit rate: 239; sample rate: 44100
+  quality score: 113837; reasons: MP3/MPEG lossy format, 239 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Agony And Irony/06 Do You Wanna Know_.mp3
+
+[high-12] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'eating me alive', 'artist': 'alkaline trio', 'album': 'This Addiction', 'albums': ['This Addiction'], 'duration_seconds': '173'}
+- MASTER: Eating Me Alive
+  persistent ID: 2949E71C0DA7080B
+  album: This Addiction
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124107; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/This Addiction/08 Eating Me Alive.m4a
+- copy: Eating Me Alive
+  persistent ID: CAE0FD1EA7CB73D5
+  album: This Addiction
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113465; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/This Addiction/08 Eating Me Alive.mp3
+
+[high-22] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'i pessimist', 'artist': 'alkaline trio', 'album': 'My Shame Is True', 'albums': ['My Shame Is True'], 'duration_seconds': '131'}
+- MASTER: I, Pessimist
+  persistent ID: 481D3CB23F259774
+  album: My Shame Is True
+  kind: MPEG audio file; bit rate: 238; sample rate: 44100
+  quality score: 113824; reasons: MP3/MPEG lossy format, 238 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/My Shame Is True/06 I, Pessimist.mp3
+- copy: I, Pessimist
+  persistent ID: E0D50464ACA42CDC
+  album: My Shame Is True
+  kind: MPEG audio file; bit rate: 238; sample rate: 44100
+  quality score: 113824; reasons: MP3/MPEG lossy format, 238 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/My Shame Is True/06 I, Pessimist 2.mp3
+- copy: I, Pessimist
+  persistent ID: E085AA7FD8C70DC8
+  album: My Shame Is True
+  kind: MPEG audio file; bit rate: 238; sample rate: 44100
+  quality score: 113824; reasons: MP3/MPEG lossy format, 238 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/My Shame Is True/06 I, Pessimist 1.mp3
+
+[high-26] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'i was a prayer', 'artist': 'alkaline trio', 'album': 'Crimson', 'albums': ['Crimson'], 'duration_seconds': '157'}
+- MASTER: I Was A Prayer
+  persistent ID: 1146F24243127D94
+  album: Crimson
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/09 I Was A Prayer.m4a
+- copy: I Was A Prayer
+  persistent ID: 347532D7E63B615A
+  album: Crimson
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114647; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/09 I Was A Prayer.mp3
+
+[high-27] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'im dying tomorrow', 'artist': 'alkaline trio', 'album': 'Remains', 'albums': ['Remains'], 'duration_seconds': '152'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: I'm Dying Tomorrow [ live ]
+  persistent ID: 062E41E46FCF3BC7
+  album: Remains
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Remains/22 I'm Dying Tomorrow [ live ].mp3
+- copy: I'm Dying Tomorrow [Live]
+  persistent ID: BB1A758ACD6E1905
+  album: Remains
+  kind: MPEG audio file; bit rate: 180; sample rate: <missing>
+  quality score: 56803; reasons: MP3/MPEG lossy format, 180 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: I'm Dying Tomorrow [Live]
+  persistent ID: 3675D0A1BEF914B7
+  album: Remains
+  kind: MPEG audio file; bit rate: 180; sample rate: 44100
+  quality score: 113244; reasons: MP3/MPEG lossy format, 180 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Remains/22 I'm Dying Tomorrow [Live].mp3
+
+[high-29] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'live young die fast', 'artist': 'alkaline trio', 'album': 'Agony And Irony', 'albums': ['Agony And Irony'], 'duration_seconds': '254'}
+- MASTER: Live Young, Die Fast
+  persistent ID: 3F22016F2482B3E4
+  album: Agony And Irony
+  kind: MPEG audio file; bit rate: 227; sample rate: 44100
+  quality score: 113718; reasons: MP3/MPEG lossy format, 227 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Agony And Irony/07 Live Young, Die Fast.mp3
+- copy: Live Young, Die Fast
+  persistent ID: 223E7D8C7E9A3886
+  album: Agony And Irony
+  kind: MPEG audio file; bit rate: 227; sample rate: 44100
+  quality score: 113718; reasons: MP3/MPEG lossy format, 227 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Agony And Irony/07 Live Young, Die Fast 1.mp3
+- copy: Live Young, Die Fast
+  persistent ID: 79F828EA89EE193D
+  album: Agony And Irony
+  kind: MPEG audio file; bit rate: 227; sample rate: 44100
+  quality score: 113718; reasons: MP3/MPEG lossy format, 227 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Agony And Irony/07 Live Young, Die Fast 2.mp3
+
+[high-34] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'metro', 'artist': 'alkaline trio', 'album': 'Remains', 'albums': ['Remains'], 'duration_seconds': '222'}
+- MASTER: Metro
+  persistent ID: A6917F0C1FC01FCE
+  album: Remains
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Remains/04 Metro.m4a
+- copy: Metro
+  persistent ID: 7EFCDB8AA82CE402
+  album: Remains
+  kind: MPEG audio file; bit rate: 238; sample rate: 44100
+  quality score: 113927; reasons: MP3/MPEG lossy format, 238 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Remains/04 Metro.mp3
+
+[high-35] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'my standard break from life l', 'artist': 'alkaline trio', 'album': 'Remains', 'albums': ['Remains'], 'duration_seconds': '163'}
+- MASTER: My Standard Break from Life [L
+  persistent ID: 4948DBFCD7253AA6
+  album: Remains
+  kind: MPEG audio file; bit rate: 171; sample rate: 44100
+  quality score: 113154; reasons: MP3/MPEG lossy format, 171 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Remains/21 My Standard Break from Life [L.mp3
+- copy: My Standard Break from Life [L
+  persistent ID: 0348890F662FDC33
+  album: Remains
+  kind: MPEG audio file; bit rate: 171; sample rate: 44100
+  quality score: 113152; reasons: MP3/MPEG lossy format, 171 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Remains/21 My Standard Break from Life [L 1.mp3
+- copy: My Standard Break from Life [L
+  persistent ID: 8BA18017DFDFE12C
+  album: Remains
+  kind: MPEG audio file; bit rate: 171; sample rate: 44100
+  quality score: 113154; reasons: MP3/MPEG lossy format, 171 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Remains/21 My Standard Break from Life [L 2.mp3
+
+[high-37] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'naked on green beers', 'artist': 'alkaline trio', 'album': 'Remains', 'albums': ['Remains'], 'duration_seconds': '207'}
+- MASTER: Naked On Green Beers
+  persistent ID: 998375EFD7FDEE17
+  album: Remains
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Remains/05 Naked On Green Beers 1.mp3
+- copy: Naked On Green Beers
+  persistent ID: 420160E0931CC674
+  album: Remains
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Remains/05 Naked On Green Beers.mp3
+
+[high-40] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'piss and vinegar', 'artist': 'alkaline trio', 'album': 'This Addiction', 'albums': ['This Addiction'], 'duration_seconds': '148'}
+- MASTER: Piss And Vinegar
+  persistent ID: DFC08122F5BAED6B
+  album: This Addiction
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124106; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/This Addiction/09 Piss And Vinegar.m4a
+- copy: Piss And Vinegar
+  persistent ID: 5EF203142E6C1D5B
+  album: This Addiction
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113464; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/This Addiction/09 Piss And Vinegar.mp3
+
+[high-41] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'prevent this tragedy', 'artist': 'alkaline trio', 'album': 'Crimson', 'albums': ['Crimson'], 'duration_seconds': '187'}
+- MASTER: Prevent this Tragedy
+  persistent ID: FB87635D8D7A9C54
+  album: Crimson
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/10 Prevent this Tragedy.m4a
+- copy: Prevent this Tragedy
+  persistent ID: FA74CF2A08D94CB7
+  album: Crimson
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/10 Prevent this Tragedy.mp3
+
+[high-42] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'private eye', 'artist': 'alkaline trio', 'album': 'Damnesia', 'albums': ['Damnesia'], 'duration_seconds': '227'}
+- MASTER: Private Eye
+  persistent ID: 167ACDAFF359DFD9
+  album: Damnesia
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Damnesia/13 Private Eye.m4a
+- copy: Private Eye
+  persistent ID: D0C938D50FF60200
+  album: Damnesia
+  kind: MPEG audio file; bit rate: 270; sample rate: 44100
+  quality score: 114148; reasons: MP3/MPEG lossy format, 270 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Damnesia/13 Private Eye.mp3
+
+[high-46] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'settle for satin', 'artist': 'alkaline trio', 'album': 'Crimson', 'albums': ['Crimson'], 'duration_seconds': '229'}
+- MASTER: Settle for Satin
+  persistent ID: 0506CFFF7D6C18AF
+  album: Crimson
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/06 Settle for Satin.m4a
+- copy: Settle for Satin
+  persistent ID: 3E859B563AB0CDC0
+  album: Crimson
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/06 Settle for Satin.mp3
+
+[high-47] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'she lied to the fbi', 'artist': 'alkaline trio', 'album': 'My Shame Is True', 'albums': ['My Shame Is True'], 'duration_seconds': '169'}
+- MASTER: She Lied To The FBI
+  persistent ID: 47F675514A6FACD0
+  album: My Shame Is True
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/My Shame Is True/01 She Lied To The FBI.m4a
+- copy: She Lied To The FBI
+  persistent ID: F5045B7E574DC065
+  album: My Shame Is True
+  kind: MPEG audio file; bit rate: 248; sample rate: 44100
+  quality score: 114026; reasons: MP3/MPEG lossy format, 248 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/My Shame Is True/01 She Lied To The FBI.mp3
+
+[high-48] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'smoke', 'artist': 'alkaline trio', 'album': 'Crimson', 'albums': ['Crimson'], 'duration_seconds': '179'}
+- MASTER: Smoke
+  persistent ID: A464A48D02F5A8C0
+  album: Crimson
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/13 Smoke.m4a
+- copy: Smoke
+  persistent ID: 409D9898CF251974
+  album: Crimson
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/13 Smoke.mp3
+
+[high-50] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'the poison', 'artist': 'alkaline trio', 'album': 'Crimson', 'albums': ['Crimson'], 'duration_seconds': '125'}
+- MASTER: The Poison
+  persistent ID: 3CF84183ADBF25DE
+  album: Crimson
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124105; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/02 The Poison.m4a
+- copy: The Poison
+  persistent ID: 66AEC83B4C9C22E3
+  album: Crimson
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114646; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/02 The Poison.mp3
+
+[high-53] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'this could be love', 'artist': 'alkaline trio', 'album': 'Damnesia', 'albums': ['Damnesia'], 'duration_seconds': '266'}
+- MASTER: This Could Be Love
+  persistent ID: A21ACEEFDA08C099
+  album: Damnesia
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Damnesia/03 This Could Be Love.m4a
+- copy: This Could Be Love
+  persistent ID: EFB0D6F3C6ABDD26
+  album: Damnesia
+  kind: MPEG audio file; bit rate: 268; sample rate: 44100
+  quality score: 114129; reasons: MP3/MPEG lossy format, 268 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Alkaline Trio Best Ones, Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Damnesia/03 This Could Be Love.mp3
+
+[high-54] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'time to waste', 'artist': 'alkaline trio', 'album': 'Crimson', 'albums': ['Crimson'], 'duration_seconds': '252'}
+- MASTER: Time to Waste
+  persistent ID: C72BA2856060E3CC
+  album: Crimson
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124110; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: Favorite Artists Tops
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/01 Time to Waste.m4a
+- copy: Time to Waste
+  persistent ID: 651DFDCBC47BF870
+  album: Crimson
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/01 Time to Waste.mp3
+
+[high-58] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'your neck', 'artist': 'alkaline trio', 'album': 'Crimson', 'albums': ['Crimson'], 'duration_seconds': '196'}
+- MASTER: Your Neck
+  persistent ID: E7165542D2535FAD
+  album: Crimson
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/12 Your Neck.m4a
+- copy: Your Neck
+  persistent ID: 444D92F9AC9EE7E2
+  album: Crimson
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/12 Your Neck.mp3
+
+[cross-album-high-3] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'burn', 'artist': 'alkaline trio', 'album': '<multiple>', 'albums': ['Crimson', 'Underworld Evolution'], 'duration_seconds': '242-245'}
+Warning: tracks are from different albums
+- MASTER: Burn
+  persistent ID: 67EA825645DC32B5
+  album: Crimson
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124110; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/03 Burn.m4a
+- copy: Burn (Alleged Remix)
+  persistent ID: 100E50DB66367D86
+  album: Underworld Evolution
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Underworld Evolution/06 Burn (Alleged Remix).m4a
+- copy: Burn
+  persistent ID: 224749552B3DA423
+  album: Crimson
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/03 Burn.mp3
+
+[cross-album-high-13] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'goodbye forever', 'artist': 'alkaline trio', 'album': '<multiple>', 'albums': ['Alkaline Trio', 'I Lied My Face Off - EP', 'The Alkaline Trio'], 'duration_seconds': '170-171'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Goodbye Forever
+  persistent ID: 0179FAFB554443F9
+  album: Alkaline Trio
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Alkaline Trio/01 Goodbye Forever.m4a
+- copy: Goodbye Forever
+  persistent ID: 4BB1691876E848E1
+  album: The Alkaline Trio
+  kind: MPEG audio file; bit rate: 224; sample rate: <missing>
+  quality score: 57246; reasons: MP3/MPEG lossy format, 224 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Goodbye Forever
+  persistent ID: E01F924C3DC453A4
+  album: I Lied My Face Off - EP
+  kind: Internet audio stream; bit rate: 256; sample rate: 44100
+  quality score: 88007; reasons: unknown format family, 256 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Goodbye Forever
+  persistent ID: 031860AF988C807F
+  album: I Lied My Face Off - EP
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Goodbye Forever
+  persistent ID: 76E6080E904F6BAD
+  album: Alkaline Trio
+  kind: MPEG audio file; bit rate: 224; sample rate: 44100
+  quality score: 113685; reasons: MP3/MPEG lossy format, 224 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Blow Shit Up
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Alkaline Trio/01 Goodbye Forever.mp3
+
+[cross-album-high-17] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'hell yes', 'artist': 'alkaline trio', 'album': '<multiple>', 'albums': ['From Here to Infirmary', 'Remains'], 'duration_seconds': '230-233'}
+Warning: tracks are from different albums
+- MASTER: Hell Yes
+  persistent ID: 48E854C2FD5E35D0
+  album: From Here to Infirmary
+  kind: MPEG audio file; bit rate: 237; sample rate: 44100
+  quality score: 113817; reasons: MP3/MPEG lossy format, 237 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/From Here to Infirmary/14 Hell Yes.mp3
+- copy: Hell Yes
+  persistent ID: 581A0D8E9225E573
+  album: Remains
+  kind: MPEG audio file; bit rate: 231; sample rate: 44100
+  quality score: 113757; reasons: MP3/MPEG lossy format, 231 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Remains/01 Hell Yes.mp3
+
+[cross-album-high-18] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'help me', 'artist': 'alkaline trio', 'album': '<multiple>', 'albums': ['Agony & Irony', 'Agony And Irony'], 'duration_seconds': '225'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Help Me
+  persistent ID: 3DC74C3050C68EDB
+  album: Agony And Irony
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Agony And Irony/02 Help Me.m4a
+- copy: Help Me
+  persistent ID: D0B21CFECDB1AF4F
+  album: Agony And Irony
+  kind: MPEG audio file; bit rate: 223; sample rate: 44100
+  quality score: 113677; reasons: MP3/MPEG lossy format, 223 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Blow Shit Up
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Agony And Irony/02 Help Me.mp3
+- copy: Help Me
+  persistent ID: 5A4872830430E7A5
+  album: Agony & Irony
+  kind: Internet audio stream; bit rate: 256; sample rate: 44100
+  quality score: 88009; reasons: unknown format family, 256 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Help Me
+  persistent ID: 64FF24D82EA69C83
+  album: Agony & Irony
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-21] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'i lied my face off', 'artist': 'alkaline trio', 'album': '<multiple>', 'albums': ['Alkaline Trio', 'I Lied My Face Off - EP'], 'duration_seconds': '247-250'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: I Lied My Face Off
+  persistent ID: EF851701194FEA84
+  album: Alkaline Trio
+  kind: MPEG audio file; bit rate: 221; sample rate: 44100
+  quality score: 113657; reasons: MP3/MPEG lossy format, 221 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Alkaline Trio/04 I Lied My Face Off.mp3
+- copy: I Lied My Face Off
+  persistent ID: E50414DBCBA0E308
+  album: I Lied My Face Off - EP
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-24] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'i wanna be a warhol', 'artist': 'alkaline trio', 'album': '<multiple>', 'albums': ['My Shame Is True', 'My Shame Is True (Deluxe Edition)'], 'duration_seconds': '187-188'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: I Wanna Be A Warhol
+  persistent ID: 95A6B173466C603C
+  album: My Shame Is True
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/My Shame Is True/02 I Wanna Be A Warhol.m4a
+- copy: I Wanna Be a Warhol
+  persistent ID: 71E979954AB5F850
+  album: My Shame Is True (Deluxe Edition)
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: I Wanna Be A Warhol
+  persistent ID: 4AED6D5F15A3CBA9
+  album: My Shame Is True
+  kind: MPEG audio file; bit rate: 233; sample rate: 44100
+  quality score: 113776; reasons: MP3/MPEG lossy format, 233 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/My Shame Is True/02 I Wanna Be A Warhol.mp3
+
+[cross-album-high-31] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'love love kiss kiss', 'artist': 'alkaline trio', 'album': '<multiple>', 'albums': ['Agony & Irony', 'Agony And Irony'], 'duration_seconds': '205'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Love Love, Kiss Kiss
+  persistent ID: E02331EA55ED640D
+  album: Agony And Irony
+  kind: MPEG audio file; bit rate: 230; sample rate: 44100
+  quality score: 113747; reasons: MP3/MPEG lossy format, 230 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Agony And Irony/08 Love Love, Kiss Kiss.mp3
+- copy: Love Love, Kiss Kiss
+  persistent ID: A0EB0ECB8A9CDE09
+  album: Agony & Irony
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Love Love, Kiss Kiss
+  persistent ID: BC12DE1C682491CF
+  album: Agony And Irony
+  kind: MPEG audio file; bit rate: 230; sample rate: 44100
+  quality score: 113747; reasons: MP3/MPEG lossy format, 230 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Agony And Irony/08 Love Love, Kiss Kiss 2.mp3
+- copy: Love Love, Kiss Kiss
+  persistent ID: 0140E3207DBABB35
+  album: Agony And Irony
+  kind: MPEG audio file; bit rate: 230; sample rate: 44100
+  quality score: 113747; reasons: MP3/MPEG lossy format, 230 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Agony And Irony/08 Love Love, Kiss Kiss 1.mp3
+
+[cross-album-high-38] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'nose over tail', 'artist': 'alkaline trio', 'album': '<multiple>', 'albums': ['Alkaline Trio', 'Goddamnit'], 'duration_seconds': '155-158'}
+Warning: tracks are from different albums
+- MASTER: Nose Over Tail
+  persistent ID: 8982C27C4E22BFA1
+  album: Goddamnit
+  kind: MPEG audio file; bit rate: 239; sample rate: 44100
+  quality score: 113835; reasons: MP3/MPEG lossy format, 239 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Goddamnit/04 Nose Over Tail.mp3
+- copy: Nose Over Tail
+  persistent ID: 1AFBBF0C3A1E9DDD
+  album: Alkaline Trio
+  kind: MPEG audio file; bit rate: 224; sample rate: 44100
+  quality score: 113685; reasons: MP3/MPEG lossy format, 224 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Alkaline Trio/12 Nose Over Tail.mp3
+
+[cross-album-high-43] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'queen of pain', 'artist': 'alkaline trio', 'album': '<multiple>', 'albums': ['Remains', 'Split'], 'duration_seconds': '236-238'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Queen of Pain
+  persistent ID: 1EE349E223F06D33
+  album: Remains
+  kind: MPEG audio file; bit rate: 221; sample rate: 44100
+  quality score: 113657; reasons: MP3/MPEG lossy format, 221 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Remains/06 Queen of Pain.mp3
+- copy: Queen of Pain
+  persistent ID: ADE3264BB50F368B
+  album: Split
+  kind: <missing>; bit rate: 227; sample rate: <missing>
+  quality score: 37270; reasons: unknown format family, 227 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-44] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'rooftops', 'artist': 'alkaline trio', 'album': '<multiple>', 'albums': ['Remains', 'Split'], 'duration_seconds': '135-136'}
+Warning: tracks are from different albums
+- MASTER: Rooftops
+  persistent ID: C78044A4584BEF78
+  album: Split
+  kind: MPEG audio file; bit rate: 227; sample rate: 44100
+  quality score: 113714; reasons: MP3/MPEG lossy format, 227 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Split/03 Rooftops.mp3
+- copy: Rooftops
+  persistent ID: C6C5D09C86B7B7D3
+  album: Remains
+  kind: MPEG audio file; bit rate: 220; sample rate: 44100
+  quality score: 113644; reasons: MP3/MPEG lossy format, 220 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Remains/08 Rooftops.mp3
+
+[cross-album-high-45] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'sadie', 'artist': 'alkaline trio', 'album': '<multiple>', 'albums': ['Crimson', 'Remains'], 'duration_seconds': '279-280'}
+Warning: tracks are from different albums
+- MASTER: Sadie
+  persistent ID: FFDDBEF4498C508A
+  album: Crimson
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124111; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Crimson/07 Sadie.m4a
+- copy: Sadie
+  persistent ID: DB50AF6AABD1B0FC
+  album: Remains
+  kind: MPEG audio file; bit rate: 237; sample rate: 44100
+  quality score: 113819; reasons: MP3/MPEG lossy format, 237 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Remains/14 Sadie.mp3
+
+[cross-album-high-49] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'southern rock', 'artist': 'alkaline trio', 'album': '<multiple>', 'albums': ['Alkaline Trio', 'Goddamnit'], 'duration_seconds': '185'}
+Warning: tracks are from different albums
+- MASTER: Southern Rock
+  persistent ID: 2969984860441A4F
+  album: Goddamnit
+  kind: MPEG audio file; bit rate: 234; sample rate: 44100
+  quality score: 113786; reasons: MP3/MPEG lossy format, 234 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Goddamnit/09 Southern Rock.mp3
+- copy: Southern Rock
+  persistent ID: 311E54DA7FA97E70
+  album: Alkaline Trio
+  kind: MPEG audio file; bit rate: 224; sample rate: 44100
+  quality score: 113686; reasons: MP3/MPEG lossy format, 224 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Alkaline Trio/07 Southern Rock.mp3
+
+[cross-album-high-51] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'this addiction', 'artist': 'alkaline trio', 'album': '<multiple>', 'albums': ['This Addiction', 'This Addiction (Deluxe Edition) [Bonus Track Version]'], 'duration_seconds': '155'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: This Addiction
+  persistent ID: 8B3CDB5571FF2A34
+  album: This Addiction
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124106; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/This Addiction/01 This Addiction.m4a
+- copy: This Addiction
+  persistent ID: 68CB8467550CDE7F
+  album: This Addiction (Deluxe Edition) [Bonus Track Version]
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37760; reasons: unknown format family, 256 kbps, missing file path, favorited, rating 100
+  editable playlists: <none captured>
+  location: <missing>
+- copy: This Addiction
+  persistent ID: 492E4C8C953108E1
+  album: This Addiction
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113464; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/This Addiction/01 This Addiction.mp3
+
+[cross-album-high-55] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'we can never break up', 'artist': 'alkaline trio', 'album': '<multiple>', 'albums': ['Remains', 'Time to Waste - Single'], 'duration_seconds': '191'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: We Can Never Break Up
+  persistent ID: 2922C8E643209940
+  album: Remains
+  kind: MPEG audio file; bit rate: 183; sample rate: 44100
+  quality score: 113275; reasons: MP3/MPEG lossy format, 183 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Remains/17 We Can Never Break Up.mp3
+- copy: We Can Never Break Up
+  persistent ID: 321DADC82BB91AA4
+  album: Time to Waste - Single
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68107; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path, favorited
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-56] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'weve had enough', 'artist': 'alkaline trio', 'album': '<multiple>', 'albums': ['Damnesia', 'Good Mourning'], 'duration_seconds': '169-171'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: We've Had Enough
+  persistent ID: 465EF0030826397E
+  album: Damnesia
+  kind: MPEG audio file; bit rate: 267; sample rate: 44100
+  quality score: 114116; reasons: MP3/MPEG lossy format, 267 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Damnesia/08 We've Had Enough.mp3
+- copy: We've Had Enough
+  persistent ID: 885B77480AAF8800
+  album: Good Mourning
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-57] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'while youre waiting', 'artist': 'alkaline trio', 'album': '<multiple>', 'albums': ['Remains', 'Split'], 'duration_seconds': '246-248'}
+Warning: tracks are from different albums
+- MASTER: While You're Waiting
+  persistent ID: 1E29A36114C51142
+  album: Split
+  kind: MPEG audio file; bit rate: 226; sample rate: 44100
+  quality score: 113708; reasons: MP3/MPEG lossy format, 226 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Split/02 While You're Waiting.mp3
+- copy: While You're Waiting
+  persistent ID: 517311F576949232
+  album: Remains
+  kind: MPEG audio file; bit rate: 213; sample rate: 44100
+  quality score: 113577; reasons: MP3/MPEG lossy format, 213 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Remains/07 While You're Waiting.mp3
+
+[cross-album-high-59] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'youve got so far to go', 'artist': 'alkaline trio', 'album': '<multiple>', 'albums': ['Damnesia', "Maybe I'll Catch Fire"], 'duration_seconds': '192-195'}
+Warning: tracks are from different albums
+- MASTER: You've Got So Far To Go
+  persistent ID: 3680895D091E0643
+  album: Damnesia
+  kind: MPEG audio file; bit rate: 261; sample rate: 44100
+  quality score: 114057; reasons: MP3/MPEG lossy format, 261 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Damnesia/14 You've Got So Far To Go.mp3
+- copy: You've Got So Far to Go
+  persistent ID: ED80E6A6A0A7C65B
+  album: Maybe I'll Catch Fire
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alkaline Trio/Maybe I'll Catch Fire/03 You've Got So Far to Go.mp3

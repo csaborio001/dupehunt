@@ -1,0 +1,56 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-04T11:03:12.366877+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/8f61d13d65ba401c9dcddd22a4401bc7/music_scan_20261204_110312.json
+Scan generated at: 2026-12-04T11:03:12.189472+00:00
+Artist filter: Pet Shop Boys
+Playlist filter: none
+Non-local/cloud tracks included: no
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 2
+Tracks in duplicate groups: 4
+Extra copies beyond one per group: 2
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 9 playlist warnings
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'domino dancing', 'artist': 'pet shop boys', 'album': '1988  introspective further listening 19881989', 'albums': ['1988 - Introspective (Further Listening 1988-1989)'], 'duration_seconds': '288-293'}
+- MASTER: 03 - Domino dancing (demo version)
+  persistent ID: A279DEAE0FC93924
+  album: 1988 - Introspective (Further Listening 1988-1989)
+  kind: MPEG audio file; bit rate: 131; sample rate: 32000
+  quality score: 112634; reasons: MP3/MPEG lossy format, 131 kbps, 32000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/1988 - Introspective (Further Listening 1988-1989)/03 - Domino dancing (demo version).mp3
+- copy: 04 - Domino dancing (alternative version)
+  persistent ID: 47B7405508F40156
+  album: 1988 - Introspective (Further Listening 1988-1989)
+  kind: MPEG audio file; bit rate: 99; sample rate: 32000
+  quality score: 112313; reasons: MP3/MPEG lossy format, 99 kbps, 32000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/1988 - Introspective (Further Listening 1988-1989)/04 - Domino dancing (alternative version).mp3
+
+[high-2] HIGH - same name, artist, album, and duration
+Key: {'name': 'here', 'artist': 'pet shop boys', 'album': 'disco 3 2 x 12 vinyl', 'albums': ["Disco 3 (2 x 12'' Vinyl)"], 'duration_seconds': '373'}
+- MASTER: Here (PSB New Extended Mix)
+  persistent ID: 60726C11524B2A09
+  album: Disco 3 (2 x 12'' Vinyl)
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Disco 3 (2 x 12'' Vinyl)/04 Here (PSB New Extended Mix).mp3
+- copy: Here (PSB New Extended Dub)
+  persistent ID: 08AE7B039760615E
+  album: Disco 3 (2 x 12'' Vinyl)
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Disco 3 (2 x 12'' Vinyl)/05 Here (PSB New Extended Dub).mp3

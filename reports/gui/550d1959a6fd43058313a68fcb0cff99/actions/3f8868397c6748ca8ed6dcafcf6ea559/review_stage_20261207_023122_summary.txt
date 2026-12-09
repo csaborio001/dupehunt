@@ -1,0 +1,62 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T02:31:22.218129+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/550d1959a6fd43058313a68fcb0cff99/cleanup_plan_20261207_022946.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 14
+Dry run: no
+Actions: 40
+Applied: 39
+Already present: 0
+Skipped: 0
+Failed: 1
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Warnings:
+- Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed.
+
+Actions:
+- applied: Qui a le droit (feat. Patrick Bruel) [79E32475F827E3AD] from group high-21 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Qui A Le Droit [976282BF9C5E3420] from group high-21 -> DupeHunt Review (track added to review playlist)
+- applied: Un año más [1F37B4E1BDC053B8] from group high-34 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: A Contratiempo [E783DFF502D9A52F] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)
+- applied: A Contratiempo [1CA84D540F571BC6] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)
+- applied: A contratiempo (bottomless) [B82A60C8052733C1] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)
+- applied: A contratiempo [B682E9D5EB314E2F] from group cross-album-high-1 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: A Contratiempo [65EE0B0A86DFD46B] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Hoy igual que ayer (feat. Saúl Hernández) [F3CFF0823C36A4B7] from group cross-album-high-6 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Hoy Igual Que Ayer (con Saul de Jaguares) [93EB4ECF81BBB145] from group cross-album-high-6 -> DupeHunt Review (track added to review playlist)
+- applied: Hoy igual que ayer [82625560EC733A14] from group cross-album-high-6 -> DupeHunt Review (track added to review playlist)
+- applied: Libelula [D8DF83F5588610E2] from group cross-album-high-9 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Libélula [100F3C05DB372216] from group cross-album-high-9 -> DupeHunt Review (track added to review playlist)
+- applied: Libélula [EBACE9A7B786716C] from group cross-album-high-9 -> DupeHunt Review (track added to review playlist)
+- applied: Mujer Contra Mujer (En Vivo) [0D48DE3F25E09DC8] from group cross-album-high-12 -> DupeHunt Review (track added to review playlist)
+- applied: Mujer contra mujer [59D805632472C717] from group cross-album-high-12 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Nada personal (Con Armando Manzanero) [FB18C8781921723E] from group cross-album-high-14 -> DupeHunt Review (track added to review playlist)
+- applied: Nada Personal [81CB8F6AB7021D89] from group cross-album-high-14 -> DupeHunt Review (track added to review playlist)
+- applied: Nada Personal (con Armando Manzanero) [1581C43FE359715A] from group cross-album-high-14 -> DupeHunt Review (track added to review playlist)
+- failed: Nada Personal (con Armando Manzanero) [ED4FC1C30429B17F] from group cross-album-high-14 -> DupeHunt Review (Error: Message not understood.)
+- applied: Partir [BFAD045AEB4A0452] from group cross-album-high-18 -> DupeHunt Review (track added to review playlist)
+- applied: Partir [1C6626823BC88D51] from group cross-album-high-18 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Partir [22A89A7A458CD075] from group cross-album-high-18 -> DupeHunt Review (track added to review playlist)
+- applied: Quién dice [0AB226198DD7E96D] from group cross-album-high-23 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Quién Dice [E0DD7674E4DF5EFB] from group cross-album-high-23 -> DupeHunt Review (track added to review playlist)
+- applied: Quien Dice [51A6462DC1543984] from group cross-album-high-23 -> DupeHunt Review (track added to review playlist)
+- applied: Solo por eso [F1C840E945D8E332] from group cross-album-high-26 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Sólo por eso [D3D6F8D3623D5E06] from group cross-album-high-26 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Sólo por eso [9EC516311FC31AEE] from group cross-album-high-26 -> DupeHunt Review (track added to review playlist)
+- applied: Sólo por eso [BDA2C672945DB480] from group cross-album-high-26 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Solo Por Eso [0B5814CCF290FDB8] from group cross-album-high-26 -> DupeHunt Review (track added to review playlist)
+- applied: Te he querido tanto [41498F1CD719D89E] from group cross-album-high-31 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Te He Querido Tanto [D7CCC6CDACE8D097] from group cross-album-high-31 -> DupeHunt Review (track added to review playlist)
+- applied: Te He Querido Tanto [7134F4FFF0707F6B] from group cross-album-high-31 -> DupeHunt Review (track added to review playlist)
+- applied: Veinte mariposas [43FAF6B1F1A5A869] from group cross-album-high-35 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Veinte mariposas [87C68FCD596E99D2] from group cross-album-high-35 -> DupeHunt Review (track added to review playlist)
+- applied: Veinte Mariposas [5C3064EA2DD96837] from group cross-album-high-35 -> DupeHunt Review (track added to review playlist)
+- applied: Ya Fue [2A4C5ED7ACE79F99] from group cross-album-high-38 -> DupeHunt Review (track added to review playlist)
+- applied: Ya No Te Quiero [5C3052C4195BC6C2] from group cross-album-high-39 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Ya No Te Quiero [F2382E809B809680] from group cross-album-high-39 -> DupeHunt Review (track added to review playlist)

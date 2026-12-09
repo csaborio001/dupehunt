@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-12-07T01:10:09.141630+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/49c4ee6f864e480f9154b62c0c4dc676/cleanup_plan_20261207_010917.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-4",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "BEDB36938EFE1695",
+      "copy_track_name": "sogno",
+      "copy_track_album": "Classical Compilation",
+      "copy_track_artist": "Andrea Bocelli",
+      "copy_track_location": null,
+      "master_track_persistent_id": "57B48AFABCEB2D41",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "31DC8BA8097D79DB",
+      "copy_track_name": "Besame Mucho (Live)",
+      "copy_track_album": "Pink Martini Radio",
+      "copy_track_artist": "Andrea Bocelli",
+      "copy_track_location": null,
+      "master_track_persistent_id": "C4F4593D98BDF2EC",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "1DFB87BD1961E56D",
+      "copy_track_name": "Besame Mucho",
+      "copy_track_album": "Under The Desert Sky (Live)",
+      "copy_track_artist": "Andrea Bocelli",
+      "copy_track_location": null,
+      "master_track_persistent_id": "C4F4593D98BDF2EC",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "5CF43106D138E08C",
+      "copy_track_name": "Bésame Mucho",
+      "copy_track_album": "Amor (Spanish Edition)",
+      "copy_track_artist": "Andrea Bocelli",
+      "copy_track_location": null,
+      "master_track_persistent_id": "C4F4593D98BDF2EC",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

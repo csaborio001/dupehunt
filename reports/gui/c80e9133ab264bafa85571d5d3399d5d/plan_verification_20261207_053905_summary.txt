@@ -1,0 +1,62 @@
+Dupe Hunt Plan Verification Summary
+===================================
+Generated at: 2026-12-07T05:39:05.563379+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/c80e9133ab264bafa85571d5d3399d5d/cleanup_plan_20261207_053905.json
+Cleanup plan generated at: 2026-12-07T05:39:05.561398+00:00
+Status: blocked
+Dry run: yes
+Groups checked: 23
+Issues: 45
+Blockers: 29
+Warnings: 16
+
+Safety:
+- This is a read-only verification report.
+- No Music.app or file changes were made.
+
+Issues:
+- BLOCKER [global]: duplicate removal is not implemented
+- BLOCKER [global]: backup has not been verified
+- WARNING [global]: source scan had 3 track warnings/location errors
+- WARNING [global]: Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+- BLOCKER [high-3]: duplicate removal is not implemented
+- BLOCKER [high-5]: duplicate removal is not implemented
+- BLOCKER [high-6]: duplicate removal is not implemented
+- BLOCKER [high-7]: duplicate removal is not implemented
+- BLOCKER [high-11]: duplicate removal is not implemented
+- BLOCKER [high-13]: duplicate removal is not implemented
+- BLOCKER [high-17]: duplicate removal is not implemented
+- BLOCKER [high-18]: duplicate removal is not implemented
+- BLOCKER [high-20]: duplicate removal is not implemented
+- WARNING [high-20]: one or more tracks has scan warnings
+- WARNING [high-20]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-20]: 627A6097C55167F1: copy has no readable local file path
+- BLOCKER [high-20]: 627A6097C55167F1: copy has scan warnings
+- BLOCKER [high-23]: duplicate removal is not implemented
+- WARNING [high-23]: one or more tracks has scan warnings
+- BLOCKER [high-23]: 6E19C1132D402FDE: copy has no readable local file path
+- BLOCKER [high-23]: 6E19C1132D402FDE: copy has scan warnings
+- BLOCKER [high-24]: duplicate removal is not implemented
+- BLOCKER [high-25]: duplicate removal is not implemented
+- BLOCKER [cross-album-high-1]: duplicate removal is not implemented
+- WARNING [cross-album-high-1]: tracks are from different albums
+- BLOCKER [cross-album-high-4]: duplicate removal is not implemented
+- WARNING [cross-album-high-4]: tracks are from different albums
+- BLOCKER [cross-album-high-8]: duplicate removal is not implemented
+- WARNING [cross-album-high-8]: tracks are from different albums
+- BLOCKER [cross-album-high-9]: duplicate removal is not implemented
+- WARNING [cross-album-high-9]: tracks are from different albums
+- BLOCKER [cross-album-high-10]: duplicate removal is not implemented
+- WARNING [cross-album-high-10]: tracks are from different albums
+- BLOCKER [cross-album-high-12]: duplicate removal is not implemented
+- WARNING [cross-album-high-12]: tracks are from different albums
+- BLOCKER [cross-album-high-14]: duplicate removal is not implemented
+- WARNING [cross-album-high-14]: tracks are from different albums
+- BLOCKER [cross-album-high-15]: duplicate removal is not implemented
+- WARNING [cross-album-high-15]: tracks are from different albums
+- BLOCKER [cross-album-high-19]: duplicate removal is not implemented
+- WARNING [cross-album-high-19]: tracks are from different albums
+- BLOCKER [cross-album-high-22]: duplicate removal is not implemented
+- WARNING [cross-album-high-22]: tracks are from different albums
+- BLOCKER [cross-album-high-26]: duplicate removal is not implemented
+- WARNING [cross-album-high-26]: tracks are from different albums

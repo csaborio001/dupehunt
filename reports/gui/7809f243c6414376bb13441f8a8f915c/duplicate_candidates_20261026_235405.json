@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-10-26T23:54:05.024433+00:00",
+  "source_scan": "/Users/csaborio/Library/CloudStorage/OneDrive-Personal/ScorpioTek/DupeHunt/reports/gui/7809f243c6414376bb13441f8a8f915c/music_scan_20261026_235404.json",
+  "scan_generated_at": "2026-10-26T23:54:04.896181+00:00",
+  "artist_filter": "Julieta Venegas",
+  "include_non_local": true,
+  "allow_trailing_number_duplicates": true,
+  "allow_different_albums": true,
+  "master_preference": "local",
+  "groups": [],
+  "playlist_filter": null,
+  "loose_title_matching": true,
+  "warnings": [
+    "source scan had 1 top-level warnings",
+    "source scan had 9 playlist warnings",
+    "source scan had 7 track warnings/location errors"
+  ]
+}

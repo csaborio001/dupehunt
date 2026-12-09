@@ -1,0 +1,76 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-03T04:18:07.505905+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/4a4790a469644b8d818fcc5c3c9de10f/cleanup_plan_20261203_040049.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 57
+Applied: 55
+Already present: 0
+Skipped: 0
+Failed: 2
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Back to Hell [D059A24427C81F0A] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Clavicle [5D664DC483781F7A] from group high-5 -> DupeHunt Review (track added to review playlist)
+- applied: Continental [2259F60AB14AFD2C] from group high-6 -> DupeHunt Review (track added to review playlist)
+- applied: Dethbed [90D91C3F39755E31] from group high-7 -> DupeHunt Review (track added to review playlist)
+- applied: Dethbed [Live] [331B9C2A813D58E3] from group high-8 -> DupeHunt Review (track added to review playlist)
+- applied: Dine, Dine My Darling [4C91B96B62DDA2B0] from group high-9 -> DupeHunt Review (track added to review playlist)
+- applied: Dine, Dine My Darling [172227E3C8B4F76B] from group high-9 -> DupeHunt Review (track added to review playlist)
+- applied: Do You Wanna Know? [B67A10EAB17F68F6] from group high-11 -> DupeHunt Review (track added to review playlist)
+- applied: Eating Me Alive [CAE0FD1EA7CB73D5] from group high-12 -> DupeHunt Review (track added to review playlist)
+- applied: I, Pessimist [E0D50464ACA42CDC] from group high-22 -> DupeHunt Review (track added to review playlist)
+- applied: I, Pessimist [E085AA7FD8C70DC8] from group high-22 -> DupeHunt Review (track added to review playlist)
+- applied: I Was A Prayer [347532D7E63B615A] from group high-26 -> DupeHunt Review (track added to review playlist)
+- applied: I'm Dying Tomorrow [Live] [BB1A758ACD6E1905] from group high-27 -> DupeHunt Review (track added to review playlist)
+- applied: I'm Dying Tomorrow [Live] [3675D0A1BEF914B7] from group high-27 -> DupeHunt Review (track added to review playlist)
+- applied: Live Young, Die Fast [223E7D8C7E9A3886] from group high-29 -> DupeHunt Review (track added to review playlist)
+- applied: Live Young, Die Fast [79F828EA89EE193D] from group high-29 -> DupeHunt Review (track added to review playlist)
+- applied: Metro [7EFCDB8AA82CE402] from group high-34 -> DupeHunt Review (track added to review playlist)
+- applied: My Standard Break from Life [L [0348890F662FDC33] from group high-35 -> DupeHunt Review (track added to review playlist)
+- applied: My Standard Break from Life [L [8BA18017DFDFE12C] from group high-35 -> DupeHunt Review (track added to review playlist)
+- applied: Naked On Green Beers [420160E0931CC674] from group high-37 -> DupeHunt Review (track added to review playlist)
+- applied: Piss And Vinegar [5EF203142E6C1D5B] from group high-40 -> DupeHunt Review (track added to review playlist)
+- applied: Prevent this Tragedy [FA74CF2A08D94CB7] from group high-41 -> DupeHunt Review (track added to review playlist)
+- applied: Private Eye [D0C938D50FF60200] from group high-42 -> DupeHunt Review (track added to review playlist)
+- applied: Settle for Satin [3E859B563AB0CDC0] from group high-46 -> DupeHunt Review (track added to review playlist)
+- applied: She Lied To The FBI [F5045B7E574DC065] from group high-47 -> DupeHunt Review (track added to review playlist)
+- applied: Smoke [409D9898CF251974] from group high-48 -> DupeHunt Review (track added to review playlist)
+- applied: The Poison [66AEC83B4C9C22E3] from group high-50 -> DupeHunt Review (track added to review playlist)
+- applied: This Could Be Love [EFB0D6F3C6ABDD26] from group high-53 -> DupeHunt Review (track added to review playlist)
+- applied: Time to Waste [651DFDCBC47BF870] from group high-54 -> DupeHunt Review (track added to review playlist)
+- applied: Your Neck [444D92F9AC9EE7E2] from group high-58 -> DupeHunt Review (track added to review playlist)
+- applied: Burn (Alleged Remix) [100E50DB66367D86] from group cross-album-high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Burn [224749552B3DA423] from group cross-album-high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Goodbye Forever [4BB1691876E848E1] from group cross-album-high-13 -> DupeHunt Review (track added to review playlist)
+- failed: Goodbye Forever [E01F924C3DC453A4] from group cross-album-high-13 -> DupeHunt Review (Error: Message not understood.)
+- applied: Goodbye Forever [031860AF988C807F] from group cross-album-high-13 -> DupeHunt Review (track added to review playlist)
+- applied: Goodbye Forever [76E6080E904F6BAD] from group cross-album-high-13 -> DupeHunt Review (track added to review playlist)
+- applied: Hell Yes [581A0D8E9225E573] from group cross-album-high-17 -> DupeHunt Review (track added to review playlist)
+- applied: Help Me [D0B21CFECDB1AF4F] from group cross-album-high-18 -> DupeHunt Review (track added to review playlist)
+- failed: Help Me [5A4872830430E7A5] from group cross-album-high-18 -> DupeHunt Review (Error: Message not understood.)
+- applied: Help Me [64FF24D82EA69C83] from group cross-album-high-18 -> DupeHunt Review (track added to review playlist)
+- applied: I Lied My Face Off [E50414DBCBA0E308] from group cross-album-high-21 -> DupeHunt Review (track added to review playlist)
+- applied: I Wanna Be a Warhol [71E979954AB5F850] from group cross-album-high-24 -> DupeHunt Review (track added to review playlist)
+- applied: I Wanna Be A Warhol [4AED6D5F15A3CBA9] from group cross-album-high-24 -> DupeHunt Review (track added to review playlist)
+- applied: Love Love, Kiss Kiss [A0EB0ECB8A9CDE09] from group cross-album-high-31 -> DupeHunt Review (track added to review playlist)
+- applied: Love Love, Kiss Kiss [BC12DE1C682491CF] from group cross-album-high-31 -> DupeHunt Review (track added to review playlist)
+- applied: Love Love, Kiss Kiss [0140E3207DBABB35] from group cross-album-high-31 -> DupeHunt Review (track added to review playlist)
+- applied: Nose Over Tail [1AFBBF0C3A1E9DDD] from group cross-album-high-38 -> DupeHunt Review (track added to review playlist)
+- applied: Queen of Pain [ADE3264BB50F368B] from group cross-album-high-43 -> DupeHunt Review (track added to review playlist)
+- applied: Rooftops [C6C5D09C86B7B7D3] from group cross-album-high-44 -> DupeHunt Review (track added to review playlist)
+- applied: Sadie [DB50AF6AABD1B0FC] from group cross-album-high-45 -> DupeHunt Review (track added to review playlist)
+- applied: Southern Rock [311E54DA7FA97E70] from group cross-album-high-49 -> DupeHunt Review (track added to review playlist)
+- applied: This Addiction [68CB8467550CDE7F] from group cross-album-high-51 -> DupeHunt Review (track added to review playlist)
+- applied: This Addiction [492E4C8C953108E1] from group cross-album-high-51 -> DupeHunt Review (track added to review playlist)
+- applied: We Can Never Break Up [321DADC82BB91AA4] from group cross-album-high-55 -> DupeHunt Review (track added to review playlist)
+- applied: We've Had Enough [885B77480AAF8800] from group cross-album-high-56 -> DupeHunt Review (track added to review playlist)
+- applied: While You're Waiting [517311F576949232] from group cross-album-high-57 -> DupeHunt Review (track added to review playlist)
+- applied: You've Got So Far to Go [ED80E6A6A0A7C65B] from group cross-album-high-59 -> DupeHunt Review (track added to review playlist)

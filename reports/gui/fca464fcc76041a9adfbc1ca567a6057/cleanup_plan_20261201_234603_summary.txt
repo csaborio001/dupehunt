@@ -1,0 +1,63 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-01T23:46:03.582590+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/fca464fcc76041a9adfbc1ca567a6057/duplicate_candidates_20261201_234603.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/fca464fcc76041a9adfbc1ca567a6057/duplicate_decisions_20261201_234603.json
+Dry run: yes
+Duplicate groups planned: 3
+Copies considered for later removal: 3
+Playlist migrations needed: 0
+Metadata preservation items: 3
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 3
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 10 playlist warnings
+
+[high-1] high
+Master: Easy Undercover [49071D48B74EA102]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Easy Undercover [EEE2BE890FCD3F51]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-2] high
+Master: Revolving [C945EB76BBBDB687]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Revolving [557E4D593BC00476]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (14 from 557E4D593BC00476)
+- skipped_count: copy has higher skip count (7 from 557E4D593BC00476)
+- rating: copy has higher rating (100 from 557E4D593BC00476)
+
+[high-3] high
+Master: You're Early (Instrumental) [D5A15D2AB77BE30B]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- You're Early (Album Version) [A8D5443B7FCCCDB5]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

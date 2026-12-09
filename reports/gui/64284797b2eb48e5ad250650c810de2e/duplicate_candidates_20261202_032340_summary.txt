@@ -1,0 +1,176 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-02T03:23:40.937561+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/64284797b2eb48e5ad250650c810de2e/music_scan_20261202_032340.json
+Scan generated at: 2026-12-02T03:23:40.788144+00:00
+Artist filter: Adiemus
+Playlist filter: none
+Non-local/cloud tracks included: no
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 9
+Tracks in duplicate groups: 18
+Extra copies beyond one per group: 9
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 1 top-level warnings
+- source scan had 11 playlist warnings
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'adiemus', 'artist': 'adiemus', 'album': 'Songs of Sanctuary', 'albums': ['Songs of Sanctuary'], 'duration_seconds': '240'}
+- MASTER: Adiemus
+  persistent ID: CE6F2DEA09024760
+  album: Songs of Sanctuary
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114008; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adiemus/Songs of Sanctuary/01 Adiemus.mp3
+- copy: Adiemus
+  persistent ID: 2F08C51272E7F3C2
+  album: Songs of Sanctuary
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114008; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adiemus/Songs of Sanctuary/01 Adiemus.mp3
+
+[high-2] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'amate adea', 'artist': 'adiemus', 'album': 'Songs Of Sanctuary', 'albums': ['Songs Of Sanctuary'], 'duration_seconds': '321'}
+- MASTER: Amate Adea
+  persistent ID: E95DD86A83B0EB7A
+  album: Songs Of Sanctuary
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114011; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adiemus/Songs of Sanctuary/07 Amate Adea.mp3
+- copy: Amate Adea
+  persistent ID: B6AF4DA6CBFDEE91
+  album: Songs Of Sanctuary
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114011; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adiemus/Songs of Sanctuary/07 Amate Adea.mp3
+
+[high-3] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'cantus inaequalis', 'artist': 'adiemus', 'album': '<multiple>', 'albums': ['Songs Of Sanctuary', 'Songs of Sanctuary'], 'duration_seconds': '196'}
+- MASTER: Cantus Inaequalis
+  persistent ID: CC0E45F981F6DA59
+  album: Songs Of Sanctuary
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114007; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adiemus/Songs of Sanctuary/03 Cantus Inaequalis.mp3
+- copy: Cantus Inaequalis
+  persistent ID: 663CC2160A21B844
+  album: Songs of Sanctuary
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114007; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adiemus/Songs of Sanctuary/03 Cantus Inaequalis.mp3
+
+[high-4] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'cantus insolitus', 'artist': 'adiemus', 'album': 'Songs Of Sanctuary', 'albums': ['Songs Of Sanctuary'], 'duration_seconds': '337'}
+- MASTER: Cantus Insolitus
+  persistent ID: 9745CB5CF3179B76
+  album: Songs Of Sanctuary
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114011; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adiemus/Songs of Sanctuary/04 Cantus Insolitus.mp3
+- copy: Cantus Insolitus
+  persistent ID: 4C5A9A81B84B2052
+  album: Songs Of Sanctuary
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114011; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adiemus/Songs of Sanctuary/04 Cantus Insolitus.mp3
+
+[high-5] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'cantus iteratus', 'artist': 'adiemus', 'album': 'Songs of Sanctuary', 'albums': ['Songs of Sanctuary'], 'duration_seconds': '400'}
+- MASTER: Cantus Iteratus
+  persistent ID: 5C7D60BB6C8720F1
+  album: Songs of Sanctuary
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114013; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adiemus/Songs of Sanctuary/06 Cantus Iteratus.mp3
+- copy: Cantus Iteratus
+  persistent ID: 325054B804FEE46F
+  album: Songs of Sanctuary
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114013; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adiemus/Songs of Sanctuary/06 Cantus Iteratus.mp3
+
+[high-6] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'hymn', 'artist': 'adiemus', 'album': 'Songs of Sanctuary', 'albums': ['Songs of Sanctuary'], 'duration_seconds': '158'}
+- MASTER: Hymn
+  persistent ID: EFE5239773B8781E
+  album: Songs of Sanctuary
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114006; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adiemus/Songs of Sanctuary/09 Hymn.mp3
+- copy: Hymn
+  persistent ID: F5C9095933EFE5CF
+  album: Songs of Sanctuary
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114006; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adiemus/Songs of Sanctuary/09 Hymn.mp3
+
+[high-7] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'in caelum fero', 'artist': 'adiemus', 'album': '<multiple>', 'albums': ['Songs Of Sanctuary', 'Songs of Sanctuary'], 'duration_seconds': '467'}
+- MASTER: In Caelum Fero
+  persistent ID: 3B03738E38842F35
+  album: Songs Of Sanctuary
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114015; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adiemus/Songs of Sanctuary/05 In Caelum Fero.mp3
+- copy: In Caelum Fero
+  persistent ID: 16C4D8A8A3F9279D
+  album: Songs of Sanctuary
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114015; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adiemus/Songs of Sanctuary/05 In Caelum Fero.mp3
+
+[high-8] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'kayama', 'artist': 'adiemus', 'album': '<multiple>', 'albums': ['Songs Of Sanctuary', 'Songs of Sanctuary'], 'duration_seconds': '476'}
+- MASTER: Kayama
+  persistent ID: C79DEA28B1D62B2D
+  album: Songs Of Sanctuary
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114016; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adiemus/Songs of Sanctuary/08 Kayama.mp3
+- copy: Kayama
+  persistent ID: 409202A2E6C8FDF9
+  album: Songs of Sanctuary
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114016; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adiemus/Songs of Sanctuary/08 Kayama.mp3
+
+[high-9] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'tintinnabulum', 'artist': 'adiemus', 'album': 'Songs Of Sanctuary', 'albums': ['Songs Of Sanctuary'], 'duration_seconds': '660'}
+- MASTER: Tintinnabulum
+  persistent ID: DD4E2F8CE5535B6D
+  album: Songs Of Sanctuary
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114022; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adiemus/Songs of Sanctuary/02 Tintinnabulum.mp3
+- copy: Tintinnabulum
+  persistent ID: 619FC4FFC106968E
+  album: Songs Of Sanctuary
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114022; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adiemus/Songs of Sanctuary/02 Tintinnabulum.mp3

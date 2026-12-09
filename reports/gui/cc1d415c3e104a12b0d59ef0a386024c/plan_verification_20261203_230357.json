@@ -1,0 +1,158 @@
+{
+  "generated_at": "2026-12-03T23:03:57.459103+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/cc1d415c3e104a12b0d59ef0a386024c/cleanup_plan_20261203_230357.json",
+  "cleanup_plan_generated_at": "2026-12-03T23:03:57.457698+00:00",
+  "status": "blocked",
+  "dry_run": true,
+  "group_count": 7,
+  "issue_count": 29,
+  "blocker_count": 15,
+  "warning_count": 14,
+  "issues": [
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "backup has not been verified"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "source scan had 11 playlist warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "source scan had 15 track warnings/location errors"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-1",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-6",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-6",
+      "message": "one or more local file tracks has no readable file path"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-6",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-6",
+      "message": "one or more candidates were not eligible as master because the local file was not verified on disk"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-6",
+      "message": "83BD4C8F17C2F7AC: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-6",
+      "message": "83BD4C8F17C2F7AC: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-8",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-10",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-2",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-2",
+      "message": "one or more local file tracks has no readable file path"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-2",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-2",
+      "message": "tracks are from different albums"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-2",
+      "message": "one or more candidates were not eligible as master because the local file was not verified on disk"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-2",
+      "message": "935A17CC2FDF490F: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-2",
+      "message": "935A17CC2FDF490F: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-3",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-3",
+      "message": "tracks are from different albums"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-7",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-7",
+      "message": "one or more local file tracks has no readable file path"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-7",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-7",
+      "message": "tracks are from different albums"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-7",
+      "message": "one or more candidates were not eligible as master because the local file was not verified on disk"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-7",
+      "message": "FE5F006465C59F19: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-7",
+      "message": "FE5F006465C59F19: copy has scan warnings"
+    }
+  ]
+}

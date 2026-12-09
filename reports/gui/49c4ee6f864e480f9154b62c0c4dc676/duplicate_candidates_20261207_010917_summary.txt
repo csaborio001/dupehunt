@@ -1,0 +1,76 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T01:09:17.712950+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/49c4ee6f864e480f9154b62c0c4dc676/music_scan_20261207_010914.json
+Scan generated at: 2026-12-07T01:09:14.697195+00:00
+Artist filter: Andrea Bocelli
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 2
+Tracks in duplicate groups: 6
+Extra copies beyond one per group: 4
+Timing: matching_and_master_selection: 0.002s
+Timing: candidate_memberships: 3.011s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 6 track warnings/location errors
+
+[high-4] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'sogno', 'artist': 'andrea bocelli', 'album': 'Classical Compilation', 'albums': ['Classical Compilation'], 'duration_seconds': '239-243'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: sogno
+  persistent ID: 57B48AFABCEB2D41
+  album: Classical Compilation
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67568; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: sogno
+  persistent ID: BEDB36938EFE1695
+  album: Classical Compilation
+  kind: MPEG audio file; bit rate: 128; sample rate: <missing>
+  quality score: 56283; reasons: MP3/MPEG lossy format, 128 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-1] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'besame mucho', 'artist': 'andrea bocelli', 'album': '<multiple>', 'albums': ['Amor (Spanish Edition)', 'Pink Martini Radio', 'Under The Desert Sky', 'Under The Desert Sky (Live)'], 'duration_seconds': '239-241'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Besame Mucho (Live)
+  persistent ID: C4F4593D98BDF2EC
+  album: Under The Desert Sky
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Andrea Bocelli/Under The Desert Sky/Besame Mucho (Live).mp3
+- copy: Besame Mucho (Live)
+  persistent ID: 31DC8BA8097D79DB
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56925; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Besame Mucho
+  persistent ID: 1DFB87BD1961E56D
+  album: Under The Desert Sky (Live)
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56925; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Bésame Mucho
+  persistent ID: 5CF43106D138E08C
+  album: Amor (Spanish Edition)
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>

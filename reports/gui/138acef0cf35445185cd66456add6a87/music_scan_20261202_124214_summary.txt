@@ -1,0 +1,37 @@
+Dupe Hunt Phase 1 Scan Summary
+===================================
+Generated at: 2026-12-02T12:42:14.611007+00:00
+Music.app version: 1.7.2
+Tracks reported by Music.app: 55333
+Local file tracks reported by Music.app: 29706
+Non-local/cloud tracks included: yes
+Artist filter: Alejandra Guzman
+Playlist filter: none
+Playlist seed tracks: 0
+Tracks scanned: 14
+Playlists reported by Music.app: 454
+Playlists scanned: 454
+Playlist cache source: none
+Playlist memberships attached to scanned tracks: 59
+
+Safety:
+- Read-only scan only
+- No deletion, modification, moving, renaming, downloading, or audio decoding performed
+
+Track classes:
+- sharedTrack: 9
+- fileTrack: 5
+
+Media kinds:
+- song: 14
+
+Cloud statuses:
+- subscription: 8
+- duplicate: 4
+- matched: 2
+
+Tracks with file locations: 5
+Tracks without file locations: 9
+Top-level warnings: 0
+Track warnings/location errors: 9
+Playlist warnings: 11

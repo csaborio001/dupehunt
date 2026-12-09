@@ -1,0 +1,111 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T02:07:40.299368+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/3d4f75c58d654c379e5e60eef4eda304/duplicate_candidates_20261207_020740.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/3d4f75c58d654c379e5e60eef4eda304/duplicate_decisions_20261207_020740.json
+Dry run: yes
+Duplicate groups planned: 7
+Copies considered for later removal: 7
+Playlist migrations needed: 1
+Metadata preservation items: 1
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 7
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 3 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-1] high
+Master: Fitzpleasure (bretonLABS Remix) [A5AE183B0EE9AF92]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Fitzpleasure (Jim James 'Apple C' Remix) [554D2D4E832EA007]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-2] high
+Master: Matilda [1E273762F1A438AB]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Matilda (Ghostpoet 'Gang Panang Adlit' Remix) [44B2E0A8034EFD54]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-3] high
+Master: Matilda [C0F26FB23C05A261]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Matilda [4E6630FACC35478C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-4] high
+Master: Nara [1D06AF1C6BE3C7FC]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Nara [A12E85E5D739664F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-5] high
+Master: Something Good [EBD04E631FA9FE97]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Something Good [75E004880DFE25DE]
+Required editable playlist memberships before any future removal:
+- add master EBD04E631FA9FE97 to Techno Alternative Progressive Music before removing copy 75E004880DFE25DE
+Metadata preservation:
+- played_count: copy has higher play count (3 from 75E004880DFE25DE)
+
+[high-6] high
+Master: Something Good [5C593F980889BAA0]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Something Good (SARM Acoustic Version) [251E4E0D897D740E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-7] high
+Master: Tessellate [E35D8F69041BDEDF]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Tessellate (SARM Acoustic Version) [6F8479AF1B4A6FAA]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

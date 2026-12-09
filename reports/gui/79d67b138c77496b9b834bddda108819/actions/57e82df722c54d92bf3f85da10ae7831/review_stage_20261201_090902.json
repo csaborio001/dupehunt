@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-01T09:09:02.145115+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/79d67b138c77496b9b834bddda108819/cleanup_plan_20261201_090827.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "55E6A7C71E24B48B",
+      "copy_track_persistent_id": "0E09F2D39EF3941E",
+      "copy_track_name": "Trouble Me",
+      "copy_track_album": "Trouble Me / The Lion's Share [Digital 45] - Single",
+      "copy_track_artist": "10,000 Maniacs",
+      "copy_track_location": null,
+      "master_track_persistent_id": "992EF2DC5F34C7EC",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,138 @@
+{
+  "generated_at": "2026-12-08T13:49:11.996805+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/ff7ddcfc29a946818a497566bbff0377/cleanup_plan_20261208_133607.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "Naco Rock",
+      "playlist_id": null,
+      "playlist_persistent_id": "60E00887C89F0576",
+      "master_track_persistent_id": "8C1895B980103044",
+      "source_copy_persistent_id": "9E73EF14588EE556",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-6",
+      "playlist_name": "Naco Rock",
+      "playlist_id": null,
+      "playlist_persistent_id": "60E00887C89F0576",
+      "master_track_persistent_id": "11A0BA71875B33F4",
+      "source_copy_persistent_id": "2855CB867C22D069",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-11",
+      "playlist_name": "latinopte",
+      "playlist_id": null,
+      "playlist_persistent_id": "7E8255DC7165F5B9",
+      "master_track_persistent_id": "F79C36E961B226F2",
+      "source_copy_persistent_id": "CED6C3750A777BB7",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-14",
+      "playlist_name": "Reggae Roots",
+      "playlist_id": null,
+      "playlist_persistent_id": "EE4CF4BFA8B00D70",
+      "master_track_persistent_id": "547F6D38D288CE17",
+      "source_copy_persistent_id": "DD25D6493631CFEB",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-16",
+      "playlist_name": "Old Linner",
+      "playlist_id": null,
+      "playlist_persistent_id": "9B368F50ADA61866",
+      "master_track_persistent_id": "6C5BFBC1F2FAAA01",
+      "source_copy_persistent_id": "47AF6AC2BEA63592",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-16",
+      "playlist_name": "Dinner",
+      "playlist_id": null,
+      "playlist_persistent_id": "BB7DC242D8DECB25",
+      "master_track_persistent_id": "6C5BFBC1F2FAAA01",
+      "source_copy_persistent_id": "47AF6AC2BEA63592",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-18",
+      "playlist_name": "Naco Rock",
+      "playlist_id": null,
+      "playlist_persistent_id": "60E00887C89F0576",
+      "master_track_persistent_id": "546EAA7644D15A87",
+      "source_copy_persistent_id": "A7804120D0206750",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-20",
+      "playlist_name": "Véngase pa'cá",
+      "playlist_id": null,
+      "playlist_persistent_id": "8F2102E3EF8C9DE3",
+      "master_track_persistent_id": "A589F05C40301C05",
+      "source_copy_persistent_id": "2C4B2C62E728A0C1",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-33",
+      "playlist_name": "latinopte",
+      "playlist_id": null,
+      "playlist_persistent_id": "7E8255DC7165F5B9",
+      "master_track_persistent_id": "F2005A65707D0505",
+      "source_copy_persistent_id": "2B5636CCC7095109",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-58",
+      "playlist_name": "Old Linner",
+      "playlist_id": null,
+      "playlist_persistent_id": "9B368F50ADA61866",
+      "master_track_persistent_id": "D1FA752D0F53CE25",
+      "source_copy_persistent_id": "62C343775B01ABF9",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-58",
+      "playlist_name": "Dinner",
+      "playlist_id": null,
+      "playlist_persistent_id": "BB7DC242D8DECB25",
+      "master_track_persistent_id": "D1FA752D0F53CE25",
+      "source_copy_persistent_id": "62C343775B01ABF9",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-69",
+      "playlist_name": "Best Albums",
+      "playlist_id": null,
+      "playlist_persistent_id": "D67F94E4290786BB",
+      "master_track_persistent_id": "6D346CDE06F7F7E8",
+      "source_copy_persistent_id": "BA7BF25F2E12C57D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-69",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "6D346CDE06F7F7E8",
+      "source_copy_persistent_id": "BA7BF25F2E12C57D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,1049 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T02:05:03.474487+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/87cd474a73e849cc8aca528b3a3fe78d/music_scan_20261207_020500.json
+Scan generated at: 2026-12-07T02:05:00.563416+00:00
+Artist filter: Heroes del silencio
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 42
+Tracks in duplicate groups: 119
+Extra copies beyond one per group: 77
+Timing: matching_and_master_selection: 0.010s
+Timing: candidate_memberships: 2.890s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 42 track warnings/location errors
+
+[cross-album-high-1] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'agosto', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['El mar no cesa', 'The Platinum Collection'], 'duration_seconds': '260-261'}
+Warning: tracks are from different albums
+- MASTER: Agosto
+  persistent ID: 8F5442180884332C
+  album: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/2-12 Agosto.m4a
+- copy: Agosto
+  persistent ID: 89F4488A5BA8A85B
+  album: El mar no cesa
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Héroes <> Bunbury
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/El mar no cesa/08 Agosto.mp3
+
+[cross-album-high-2] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'avalancha', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Avalancha', 'The Platinum Collection'], 'duration_seconds': '356-358'}
+Warning: tracks are from different albums
+- MASTER: Avalancha
+  persistent ID: 3A3962007D96F301
+  album: The Platinum Collection
+  kind: MPEG audio file; bit rate: 230; sample rate: 44100
+  quality score: 113751; reasons: MP3/MPEG lossy format, 230 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-12 Avalancha.mp3
+- copy: avalancha
+  persistent ID: 27638C0907020EDD
+  album: Avalancha
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Avalancha/05 avalancha.mp3
+
+[cross-album-high-3] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'con nombre de guerra', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Con nombre de guerra / Héroe de leyenda - Single', 'Senderos De Traición - Edición Especial', 'Senderos de Traición', 'The Platinum Collection'], 'duration_seconds': '256-259'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Con Nombre de Guerra
+  persistent ID: 62D61D3AF72E1B42
+  album: Senderos de Traición
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124110; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/Senderos De Traición/11 Con Nombre de Guerra.m4a
+- copy: Con Nombre De Guerra (Nueva Mezcla) [2000 Remastered Version]
+  persistent ID: E1905C456D3458CD
+  album: Senderos De Traición - Edición Especial
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Héroes <> Bunbury
+  location: <missing>
+- copy: Con nombre de guerra (versión acústica)
+  persistent ID: 44CFF08CDE452EC5
+  album: The Platinum Collection
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/3-02 Con nombre de guerra (versión acústica).m4a
+- copy: Con nombre de guerra (Versión acústica)
+  persistent ID: 9F5567F0FCD3A2DC
+  album: Con nombre de guerra / Héroe de leyenda - Single
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Héroes <> Bunbury
+  location: <missing>
+
+[cross-album-high-6] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'decadencia', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Senderos De Traición - Edición Especial', 'Senderos de Traicion'], 'duration_seconds': '256'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Decadencia
+  persistent ID: CBC9454E11220181
+  album: Senderos de Traicion
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124109; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/Senderos de Traicion/10 Decadencia.m4a
+- copy: Decadencia
+  persistent ID: 42F051941422EEBB
+  album: Senderos De Traición - Edición Especial
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Héroes <> Bunbury
+  location: <missing>
+
+[cross-album-high-7] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'decadencia', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ["Heroes del Silencio/Senda '91", 'Senderos De Traición - Edición Especial'], 'duration_seconds': '511-512'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Decadencia
+  persistent ID: 8A6BEE462607E4E1
+  album: Heroes del Silencio/Senda '91
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113051; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Heroes del Silencio_Senda '91/03 Decadencia.mp3
+- copy: Decadencia (Live)
+  persistent ID: FBDC0D5D8BBCAE1D
+  album: Senderos De Traición - Edición Especial
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68019; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Naco Rock
+  location: <missing>
+
+[cross-album-high-8] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'deshacer el mundo', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Avalancha', 'Avalancha - Edición Especial', 'Héroes del Silencio: The Platinum Collection', 'The Platinum Collection'], 'duration_seconds': '288'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Deshacer el mundo
+  persistent ID: D735691146E5D152
+  album: The Platinum Collection
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-07 Deshacer el mundo.m4a
+- copy: Deshacer El Mundo
+  persistent ID: E636372426FED442
+  album: Avalancha - Edición Especial
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Deshacer el Mundo
+  persistent ID: 42AA617BD37D2464
+  album: Héroes del Silencio: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Héroes del Silencio_ The Platinum Collection/1-07 Deshacer el Mundo 2.m4a
+- copy: deshacer el mundo
+  persistent ID: A82D57368C361764
+  album: Avalancha
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Avalancha/03 deshacer el mundo.mp3
+
+[cross-album-high-11] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'despertar', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Senderos De Traición - Edición Especial', 'Senderos de Traicion', 'The Platinum Collection'], 'duration_seconds': '170-172'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Despertar
+  persistent ID: BEAD910EBA4C501C
+  album: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-11 Despertar.m4a
+- copy: Despertar
+  persistent ID: 3B4D3386F0B4F66F
+  album: Senderos de Traicion
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113375; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 10
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Senderos de Traicion/09 Despertar.mp3
+- copy: Despertar
+  persistent ID: BAD9098DC9D49886
+  album: Senderos De Traición - Edición Especial
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Héroes <> Bunbury
+  location: <missing>
+
+[cross-album-high-13] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'el camino del exceso', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['El Espiritu del Vino', 'Héroes del Silencio: The Platinum Collection', 'The Platinum Collection'], 'duration_seconds': '336-338'}
+Warning: tracks are from different albums
+- MASTER: El Camino del Exceso
+  persistent ID: 57C95F3F0D3DB271
+  album: Héroes del Silencio: The Platinum Collection
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Naco Rock
+  location: /Volumes/Musique/iTunes/Music/Compilations/Héroes del Silencio_ The Platinum Collection/2-11 El Camino del Exceso.m4a
+- copy: El Camino del Exceso
+  persistent ID: 35B7EC6BF42B020A
+  album: El Espiritu del Vino
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/El espiritu del vino/09 El Camino del Exceso.mp3
+- copy: El camino del exceso
+  persistent ID: 7E1615CE184F0B77
+  album: The Platinum Collection
+  kind: MPEG audio file; bit rate: 264; sample rate: 44100
+  quality score: 114092; reasons: MP3/MPEG lossy format, 264 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/2-11 El camino del exceso.mp3
+
+[cross-album-high-15] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'el camino del exceso', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Parasiempre', 'The Platinum Collection'], 'duration_seconds': '350-355'}
+Warning: tracks are from different albums
+- MASTER: El camino del exceso (versión en directo Rock'am'Ring)
+  persistent ID: 237A19DD12777A0F
+  album: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/3-12 El camino del exceso (versión en directo Rock'am'Ring).m4a
+- copy: El camino del exceso
+  persistent ID: 1B587C579F028649
+  album: Parasiempre
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/Parasiempre/1-05 El camino del exceso.mp3
+
+[cross-album-high-16] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'el mar no cesa', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ["Heroes del Silencio/Senda '91", 'The Platinum Collection'], 'duration_seconds': '199-201'}
+Warning: tracks are from different albums
+- MASTER: El mar no cesa (en directo)
+  persistent ID: 9B73E04207335577
+  album: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/3-06 El mar no cesa (en directo).m4a
+- copy: El Mar No Cesa
+  persistent ID: 182D91AF29B1C874
+  album: Heroes del Silencio/Senda '91
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Heroes del Silencio_Senda '91/06 El Mar No Cesa.mp3
+
+[cross-album-high-17] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'en brazos de la fiebre', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Avalancha', 'The Platinum Collection'], 'duration_seconds': '286'}
+Warning: tracks are from different albums
+- MASTER: En brazos de la fiebre
+  persistent ID: B2B015047ED74E4D
+  album: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/2-04 En brazos de la fiebre.m4a
+- copy: En Brazos de la Fiebre
+  persistent ID: 35479FBA2F6AE523
+  album: Avalancha
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/Avalancha/06 En Brazos de la Fiebre.m4a
+
+[cross-album-high-18] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'entre dos tierras', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Héroes del Silencio: The Platinum Collection', 'Senderos De Traición - Edición Especial', 'Senderos de Traicion', 'The Platinum Collection'], 'duration_seconds': '365-368'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Entre Dos Tierras
+  persistent ID: 85DF7FC5C23D3FB7
+  album: Héroes del Silencio: The Platinum Collection
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124014; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Naco Rock
+  location: /Volumes/Musique/iTunes/Music/Compilations/Héroes del Silencio_ The Platinum Collection/1-01 Entre Dos Tierras.m4a
+- copy: Entre dos tierras
+  persistent ID: 0FF85BF51ECDDF59
+  album: The Platinum Collection
+  kind: MPEG audio file; bit rate: 247; sample rate: 44100
+  quality score: 113922; reasons: MP3/MPEG lossy format, 247 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-01 Entre dos tierras.mp3
+- copy: Entre Dos Tierras
+  persistent ID: B72CDD700B68BB4A
+  album: Senderos de Traicion
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113058; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track, rating 10
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Senderos de Traicion/01 Entre Dos Tierras.mp3
+- copy: Entre dos tierras
+  persistent ID: 7A0929DA9F279318
+  album: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 118014; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Entre Dos Tierras
+  persistent ID: EF47DE83B891548B
+  album: Senderos De Traición - Edición Especial
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68014; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-22] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'flor de loto', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['El espiritu del vino', 'Parasiempre', 'The Platinum Collection'], 'duration_seconds': '375-378'}
+Warning: tracks are from different albums
+- MASTER: Flor de loto
+  persistent ID: D6A27C4E86AEB8F4
+  album: The Platinum Collection
+  kind: MPEG audio file; bit rate: 236; sample rate: 44100
+  quality score: 113812; reasons: MP3/MPEG lossy format, 236 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/2-06 Flor de loto.mp3
+- copy: Flor De Loto
+  persistent ID: 96DBD88293BCDAD6
+  album: El espiritu del vino
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/El Espiritu del Vino/10 Flor De Loto.mp3
+- copy: Flor de loto
+  persistent ID: 905C5EEF6E3C89AF
+  album: Parasiempre
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112727; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/Parasiempre/2-04 Flor de loto.mp3
+
+[cross-album-high-24] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'flor venenosa', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ["Canciones '84-'86", 'El Mar No Cesa - Edición Especial', 'The Platinum Collection'], 'duration_seconds': '247-249'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Flor venenosa
+  persistent ID: 943EF50A7D240406
+  album: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-09 Flor venenosa.m4a
+- copy: Flor Venenosa
+  persistent ID: B472CC1CF0446E49
+  album: Canciones '84-'86
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Canciones '84-'86/Flor Venenosa.m4a
+- copy: Flor Venenosa (2000 Remastered Version)
+  persistent ID: 186C53E627CAFBA9
+  album: El Mar No Cesa - Edición Especial
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Héroes <> Bunbury
+  location: <missing>
+
+[cross-album-high-27] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'fuente esperanza', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['El Mar No Cesa - Edición Especial', 'El mar no cesa', 'The Platinum Collection'], 'duration_seconds': '279-282'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Fuente esperanza
+  persistent ID: CC257DB4467DB8EB
+  album: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/2-05 Fuente esperanza.m4a
+- copy: Fuente Esperanza (Nueva Mezcla) [2000 Remastered Version]
+  persistent ID: 73B88E0A3C093422
+  album: El Mar No Cesa - Edición Especial
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Héroes <> Bunbury
+  location: <missing>
+- copy: Fuente esperanza
+  persistent ID: 80C829B1EEAF5FEE
+  album: El mar no cesa
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Héroes <> Bunbury
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/El mar no cesa/03 Fuente esperanza.mp3
+
+[cross-album-high-29] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'hace tiempo', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['El mar no cesa', 'Héroes del Silencio: The Platinum Collection', 'The Platinum Collection'], 'duration_seconds': '269-271'}
+Warning: tracks are from different albums
+- MASTER: Hace Tiempo
+  persistent ID: F899C1FCBFE15207
+  album: Héroes del Silencio: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Naco Rock
+  location: /Volumes/Musique/iTunes/Music/Compilations/Héroes del Silencio_ The Platinum Collection/2-13 Hace Tiempo 1.m4a
+- copy: Hace tiempo
+  persistent ID: 5442B8D7B1E421F7
+  album: The Platinum Collection
+  kind: MPEG audio file; bit rate: 234; sample rate: 44100
+  quality score: 113788; reasons: MP3/MPEG lossy format, 234 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/2-13 Hace tiempo.mp3
+- copy: Hace tiempo
+  persistent ID: 912640A04D98A8F4
+  album: El mar no cesa
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Héroes <> Bunbury
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/El mar no cesa/02 Hace tiempo.mp3
+
+[cross-album-high-31] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'hechizo', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Senderos De Traición - Edición Especial', 'Senderos de Traicion'], 'duration_seconds': '277-278'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Hechizo
+  persistent ID: B36CE3CC038C424F
+  album: Senderos de Traicion
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113377; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 10
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Senderos de Traicion/07 Hechizo.mp3
+- copy: Hechizo
+  persistent ID: 1D40C2DCCEC213C8
+  album: Senderos De Traición - Edición Especial
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-32] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'heroe de leyenda', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['El Mar No Cesa - Edición Especial', 'El mar no cesa', 'Heroes Del Silencio', 'Héroe De Leyenda - EP', 'The Platinum Collection'], 'duration_seconds': '249-251'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Héroe de leyenda
+  persistent ID: 4CF95E286C522720
+  album: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/2-02 Héroe de leyenda.m4a
+- copy: Héroe De Leyenda
+  persistent ID: 378A498C8DA560D3
+  album: El Mar No Cesa - Edición Especial
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Héroes <> Bunbury, Naco Rock
+  location: <missing>
+- copy: Heroe de leyenda
+  persistent ID: 97F51D8820E320B5
+  album: El mar no cesa
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/El mar no cesa/13 Heroe de leyenda.mp3
+- copy: Héroe de leyenda
+  persistent ID: F6A0CC23E3878570
+  album: Héroe De Leyenda - EP
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Heroe De Leyenda
+  persistent ID: 7792A0255049C656
+  album: Heroes Del Silencio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Heroes Del Silencio/Heroe De Leyenda.mp3
+
+[cross-album-high-36] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'heroe de leyenda', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Con nombre de guerra / Héroe de leyenda - Single', 'The Platinum Collection'], 'duration_seconds': '315'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Héroe de leyenda (versión acústica)
+  persistent ID: 971A248F6867329F
+  album: The Platinum Collection
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/3-01 Héroe de leyenda (versión acústica).m4a
+- copy: Héroe de leyenda (Versión acústica)
+  persistent ID: 47CDDC7AFE4B43EB
+  album: Con nombre de guerra / Héroe de leyenda - Single
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Héroes <> Bunbury
+  location: <missing>
+
+[cross-album-high-37] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'iberia sumergida', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Parasiempre', 'Parasiempre (Live)', 'The Platinum Collection'], 'duration_seconds': '308'}
+Warning: tracks are from different albums
+- MASTER: Iberia sumergida
+  persistent ID: 0F2F18F524363615
+  album: The Platinum Collection
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-04 Iberia sumergida.m4a
+- copy: Iberia sumergida
+  persistent ID: F4FE41373DAACE33
+  album: Parasiempre
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/Parasiempre/1-02 Iberia sumergida.mp3
+- copy: Iberia Sumergida (Live)
+  persistent ID: 8E3747012D0E906E
+  album: Parasiempre (Live)
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Naco Rock
+  location: /Volumes/Musique/iTunes/Music/Compilations/Parasiempre (Live)/02 Iberia Sumergida (Live).m4a
+
+[cross-album-high-39] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'iberia sumergida', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Avalancha', 'The Platinum Collection'], 'duration_seconds': '318-319'}
+Warning: tracks are from different albums
+- MASTER: Iberia sumergida
+  persistent ID: C687CB4EB149AAA1
+  album: The Platinum Collection
+  kind: MPEG audio file; bit rate: 209; sample rate: 44100
+  quality score: 113539; reasons: MP3/MPEG lossy format, 209 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-04 Iberia sumergida.mp3
+- copy: iberia sumergida
+  persistent ID: 03BB686F5FF974A1
+  album: Avalancha
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Avalancha/04 iberia sumergida.mp3
+
+[cross-album-high-40] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'la apariencia no es sincera', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['El Espiritu del Vino', 'El Espíritu del Vino - 20th Anniversary Edition (Remastered)'], 'duration_seconds': '422-423'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: La Apariencia No Es Sincera
+  persistent ID: C457E0EA54C8D721
+  album: El Espiritu del Vino
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/El Espiritu del Vino/06 La Apariencia No Es Sincera.mp3
+- copy: La Apariencia No Es Sincera
+  persistent ID: 49ECEAD2F2C7F307
+  album: El Espíritu del Vino - 20th Anniversary Edition (Remastered)
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68015; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Naco Rock
+  location: <missing>
+
+[cross-album-high-41] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'la carta', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Senderos De Traición - Edición Especial', 'Senderos de Traicion', 'The Platinum Collection'], 'duration_seconds': '186-188'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: La Carta
+  persistent ID: 6669DF0508EFD77C
+  album: Senderos de Traicion
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124107; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: NBM
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/Senderos De Traición/03 La Carta.m4a
+- copy: La carta
+  persistent ID: B29FB7CD154BFB27
+  album: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 5
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/2-09 La carta.m4a
+- copy: La Carta
+  persistent ID: 126EB09BA506406D
+  album: Senderos De Traición - Edición Especial
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-43] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'la chispa adecuada', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Avalancha', 'Avalancha - Edición Especial', 'Héroes del Silencio - Canciones 84-96', 'Héroes del Silencio: The Platinum Collection', 'The Platinum Collection'], 'duration_seconds': '327-328'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: La chispa adecuada (Bendecida 3)
+  persistent ID: 3079627D8D5C2CD3
+  album: The Platinum Collection
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-10 La chispa adecuada (Bendecida 3).m4a
+- copy: La Chispa Adecuada (Bendecida 3)
+  persistent ID: 02AF7FA09E761070
+  album: Héroes del Silencio: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Héroes del Silencio_ The Platinum Collection/1-10 La Chispa Adecuada (Bendecida 3) 2.m4a
+- copy: La Chispa Adecuada (Bendecida 3)
+  persistent ID: C0ABE7C539ACAC64
+  album: Avalancha - Edición Especial
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: La Chispa Adecuada (Bendecida 3)
+  persistent ID: C6F6712A470C2B5D
+  album: Héroes del Silencio - Canciones 84-96
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: la chispa adecuada
+  persistent ID: D12788208FC2F42D
+  album: Avalancha
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Avalancha/08 la chispa adecuada.mp3
+
+[cross-album-high-49] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'la herida', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['El espiritu del vino', 'Héroes del Silencio: The Platinum Collection', 'The Platinum Collection'], 'duration_seconds': '415-417'}
+Warning: tracks are from different albums
+- MASTER: La Herida
+  persistent ID: DF9E05AE13D86D09
+  album: Héroes del Silencio: The Platinum Collection
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124015; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Naco Rock
+  location: /Volumes/Musique/iTunes/Music/Compilations/Héroes del Silencio_ The Platinum Collection/1-08 La Herida.m4a
+- copy: La Herida
+  persistent ID: A5EEC03334CEE1EB
+  album: El espiritu del vino
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/El espiritu del vino/04 La Herida.mp3
+- copy: La herida
+  persistent ID: EC70D6A8DE6DD0EE
+  album: The Platinum Collection
+  kind: MPEG audio file; bit rate: 241; sample rate: 44100
+  quality score: 113863; reasons: MP3/MPEG lossy format, 241 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-08 La herida.mp3
+
+[cross-album-high-47] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'la herida', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Parasiempre', 'Senderos De Traicion / El Espiritu Del Vino'], 'duration_seconds': '280-284'}
+Warning: tracks are from different albums
+- MASTER: La Herida
+  persistent ID: E6B899CB7A53A22C
+  album: Senderos De Traicion / El Espiritu Del Vino
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Senderos De Traicion _ El Espiritu Del Vino/La Herida.m4a
+- copy: La herida
+  persistent ID: 4508D74EEEDD0EE3
+  album: Parasiempre
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/Parasiempre/2-06 La herida.mp3
+
+[cross-album-high-51] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'la sirena varada', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['El Espiritu del Vino', 'Héroes del Silencio: The Platinum Collection', 'Senderos De Traicion / El Espiritu Del Vino'], 'duration_seconds': '256-257'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: La Sirena Varada
+  persistent ID: D771DC3BCB4BB158
+  album: Senderos De Traicion / El Espiritu Del Vino
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Senderos De Traicion _ El Espiritu Del Vino/La Sirena Varada.m4a
+- copy: La Sirena Varada
+  persistent ID: E01CBBB0C8BE66F7
+  album: El Espiritu del Vino
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/El Espiritu del Vino/05 La Sirena Varada.mp3
+- copy: La Sirena Varada
+  persistent ID: 2814A53F50354160
+  album: Héroes del Silencio: The Platinum Collection
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Naco Rock
+  location: <missing>
+
+[cross-album-high-54] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'los placeres de la pobreza', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['El espiritu del vino', 'The Platinum Collection'], 'duration_seconds': '300'}
+Warning: tracks are from different albums
+- MASTER: Los placeres de la pobreza
+  persistent ID: 4136BA8F28EE9478
+  album: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-15 Los placeres de la pobreza.m4a
+- copy: Los Placeres De La Pobreza
+  persistent ID: 726D71714C19588A
+  album: El espiritu del vino
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/El Espiritu del Vino/03 Los Placeres De La Pobreza.mp3
+
+[cross-album-high-55] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'malas intenciones', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Senderos De Traicion / El Espiritu Del Vino', 'Senderos de Traicion', 'The platinum collection'], 'duration_seconds': '226-227'}
+Warning: tracks are from different albums
+- MASTER: Malas Intenciones
+  persistent ID: CD3B089DD73A2B05
+  album: Senderos De Traicion / El Espiritu Del Vino
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Héroes <> Bunbury
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Senderos De Traicion _ El Espiritu Del Vino/Malas Intenciones.m4a
+- copy: malas intenciones
+  persistent ID: BE264116032A3359
+  album: The platinum collection
+  kind: MPEG audio file; bit rate: 236; sample rate: 44100
+  quality score: 113807; reasons: MP3/MPEG lossy format, 236 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/The platinum collection/malas intenciones.mp3
+- copy: Malas Intenciones
+  persistent ID: CCE977447874740A
+  album: Senderos de Traicion
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113466; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/Senderos de Traicion/04 Malas Intenciones.mp3
+
+[cross-album-high-57] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'maldito duende', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Héroes del Silencio: The Platinum Collection', 'Senderos De Traición - Edición Especial', 'Senderos de Traicion', 'The Platinum Collection'], 'duration_seconds': '253-256'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Maldito Duende
+  persistent ID: B9B536A5EB6F0016
+  album: Senderos de Traicion
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124109; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/Senderos De Traición/02 Maldito Duende.m4a
+- copy: Maldito Duende
+  persistent ID: 4AF06615924AE262
+  album: Héroes del Silencio: The Platinum Collection
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Naco Rock
+  location: /Volumes/Musique/iTunes/Music/Compilations/Héroes del Silencio_ The Platinum Collection/1-03 Maldito Duende.m4a
+- copy: Maldito Duende
+  persistent ID: 23D03AE00F7EA146
+  album: Senderos De Traición - Edición Especial
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Maldito duende
+  persistent ID: 192B0CAC3110D56A
+  album: The Platinum Collection
+  kind: MPEG audio file; bit rate: 234; sample rate: 44100
+  quality score: 113788; reasons: MP3/MPEG lossy format, 234 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-03 Maldito duende.mp3
+
+[cross-album-high-60] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'maldito duende', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ["Heroes del Silencio/Senda '91", 'Parasiempre'], 'duration_seconds': '320-325'}
+Warning: tracks are from different albums
+- MASTER: Maldito Duende
+  persistent ID: 3ADED5C746D4EFD9
+  album: Heroes del Silencio/Senda '91
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113047; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Heroes del Silencio_Senda '91/02 Maldito Duende.mp3
+- copy: Maldito duende
+  persistent ID: 84366A43E4508CED
+  album: Parasiempre
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/Parasiempre/1-07 Maldito duende.mp3
+
+[cross-album-high-62] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'maldito duende', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['El Ruido Y La Furia', 'Senderos De Traicion / El Espiritu Del Vino'], 'duration_seconds': '342-343'}
+Warning: tracks are from different albums
+- MASTER: Maldito Duende
+  persistent ID: 4886305D96CA9A6D
+  album: Senderos De Traicion / El Espiritu Del Vino
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Senderos De Traicion _ El Espiritu Del Vino/Maldito Duende.m4a
+- copy: Maldito Duende
+  persistent ID: BD072635BD8FE4B6
+  album: El Ruido Y La Furia
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/El Ruido Y La Furia/Maldito Duende.mp3
+
+[cross-album-high-63] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'mar adentro', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ["Canciones '84-'86", 'El Mar No Cesa', 'The platinum collection'], 'duration_seconds': '239-241'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Mar Adentro
+  persistent ID: 6C68F365D18617EB
+  album: Canciones '84-'86
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Canciones '84-'86/Mar Adentro.m4a
+- copy: mar adentro
+  persistent ID: 7B96465595125E94
+  album: The platinum collection
+  kind: MPEG audio file; bit rate: 222; sample rate: 44100
+  quality score: 113667; reasons: MP3/MPEG lossy format, 222 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/The platinum collection/mar adentro.mp3
+- copy: Mar Adentro
+  persistent ID: 85610909B1FF31D1
+  album: El Mar No Cesa
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Héroes <> Bunbury
+  location: <missing>
+
+[cross-album-high-65] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'no mas lagrimas', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['El mar no cesa', 'The Platinum Collection'], 'duration_seconds': '212-213'}
+Warning: tracks are from different albums
+- MASTER: No más lágrimas
+  persistent ID: A02EB73C9A662DF4
+  album: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/2-08 No más lágrimas.m4a
+- copy: No mas lagrimas
+  persistent ID: 0499D0EE17B82F17
+  album: El mar no cesa
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Héroes <> Bunbury
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/El mar no cesa/04 No mas lagrimas.mp3
+
+[cross-album-high-66] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'nuestros nombres', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['El Espiritu del Vino', 'Héroes del Silencio: The Platinum Collection', 'The Platinum Collection'], 'duration_seconds': '357-359'}
+Warning: tracks are from different albums
+- MASTER: Nuestros Nombres
+  persistent ID: F0430C8BFCC2377D
+  album: Héroes del Silencio: The Platinum Collection
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124014; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Naco Rock
+  location: /Volumes/Musique/iTunes/Music/Compilations/Héroes del Silencio_ The Platinum Collection/2-01 Nuestros Nombres.m4a
+- copy: Nuestros Nombres
+  persistent ID: 9246C6BAA0A7FDD5
+  album: El Espiritu del Vino
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/El Espiritu del Vino/01 Nuestros Nombres.mp3
+- copy: Nuestros nombres
+  persistent ID: AC86FB7D3D8D6C56
+  album: The Platinum Collection
+  kind: MPEG audio file; bit rate: 249; sample rate: 44100
+  quality score: 113942; reasons: MP3/MPEG lossy format, 249 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/2-01 Nuestros nombres.mp3
+
+[cross-album-high-68] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'opio', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Avalancha', 'The Platinum Collection'], 'duration_seconds': '379'}
+Warning: tracks are from different albums
+- MASTER: Opio
+  persistent ID: B040D473DB2DCAD1
+  album: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124014; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-13 Opio.m4a
+- copy: opio
+  persistent ID: 8808AC70139E4ED3
+  album: Avalancha
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Avalancha/11 opio.mp3
+
+[cross-album-high-69] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'oracion', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Senderos De Traición - Edición Especial', 'Senderos de Traicion', 'The Platinum Collection'], 'duration_seconds': '246-249'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Oración
+  persistent ID: 5CD78B942FF42E54
+  album: The Platinum Collection
+  kind: MPEG audio file; bit rate: 231; sample rate: 44100
+  quality score: 113758; reasons: MP3/MPEG lossy format, 231 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/2-07 Oración.mp3
+- copy: Oración
+  persistent ID: B015186FBA6D314E
+  album: Senderos de Traicion
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113376; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 10
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Senderos de Traicion/08 Oración.mp3
+- copy: Oración
+  persistent ID: 2F117937F3DCCCDB
+  album: Senderos De Traición - Edición Especial
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-71] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'oracion', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ["Heroes del Silencio/Senda '91", 'Senderos De Traición - Edición Especial'], 'duration_seconds': '268'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Oracion
+  persistent ID: 9417834976BAA0D8
+  album: Heroes del Silencio/Senda '91
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Heroes del Silencio_Senda '91/05 Oracion.mp3
+- copy: Oración (Live)
+  persistent ID: 79417F27ABC8FBE6
+  album: Senderos De Traición - Edición Especial
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Naco Rock
+  location: <missing>
+
+[cross-album-high-72] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'parasiempre', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Avalancha', 'Parasiempre'], 'duration_seconds': '245-247'}
+Warning: tracks are from different albums
+- MASTER: parasiempre
+  persistent ID: 4BD3EABACDEAF7FF
+  album: Avalancha
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Avalancha/07 parasiempre.mp3
+- copy: Parasiempre
+  persistent ID: EC719232528C17A4
+  album: Parasiempre
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/Parasiempre/1-04 Parasiempre.mp3
+
+[cross-album-high-73] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'senda', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Senderos De Traición - Edición Especial', 'Senderos de Traicion', 'The Platinum Collection'], 'duration_seconds': '231-233'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Senda
+  persistent ID: B276DDA4FB0564EB
+  album: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/2-15 Senda.m4a
+- copy: Senda
+  persistent ID: 3475F4D20EFEB699
+  album: Senderos de Traicion
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113376; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 10
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Senderos de Traicion/06 Senda.mp3
+- copy: Senda
+  persistent ID: C7B5921C291409CE
+  album: Senderos De Traición - Edición Especial
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-75] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'tesoro', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['El Espiritu del Vino', 'El Espíritu del Víno (Edición Especial)', 'Héroes del Silencio: The Platinum Collection', 'The Platinum Collection'], 'duration_seconds': '139-140'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Tesoro
+  persistent ID: F741976C31933B1E
+  album: The Platinum Collection
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-14 Tesoro.m4a
+- copy: Tesoro
+  persistent ID: 2573DE1CA694EB0A
+  album: El Espiritu del Vino
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/El espiritu del vino/02 Tesoro.mp3
+- copy: Tesoro
+  persistent ID: 29FC989D99E8D7F0
+  album: El Espíritu del Víno (Edición Especial)
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Naco Rock
+  location: <missing>
+- copy: Tesoro
+  persistent ID: 3F6351D535C0AFC0
+  album: Héroes del Silencio: The Platinum Collection
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-78] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'virus', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Avalancha - Edición Especial', "Canciones '84-'86", 'Héroes del Silencio: The Platinum Collection', 'Rarezas', 'The platinum collection'], 'duration_seconds': '274-277'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Virus
+  persistent ID: 893060ED130BB8F8
+  album: Canciones '84-'86
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Canciones '84-'86/Virus.m4a
+- copy: virus
+  persistent ID: 11353409A7354B62
+  album: The platinum collection
+  kind: MPEG audio file; bit rate: 232; sample rate: 44100
+  quality score: 113769; reasons: MP3/MPEG lossy format, 232 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/The platinum collection/virus.mp3
+- copy: Virus
+  persistent ID: E3239763C0CCEB26
+  album: Avalancha - Edición Especial
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Virus
+  persistent ID: BD64F4A91B547DC5
+  album: Héroes del Silencio: The Platinum Collection
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Naco Rock
+  location: <missing>
+- copy: Virus
+  persistent ID: 9CCDD7ABF42C3F15
+  album: Rarezas
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Héroes <> Bunbury
+  location: <missing>

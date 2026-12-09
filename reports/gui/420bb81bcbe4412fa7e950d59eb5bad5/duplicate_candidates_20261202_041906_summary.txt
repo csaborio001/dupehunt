@@ -1,0 +1,57 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-02T04:19:06.475247+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/420bb81bcbe4412fa7e950d59eb5bad5/music_scan_20261202_041906.json
+Scan generated at: 2026-12-02T04:19:06.302732+00:00
+Artist filter: Aes Dana
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 2
+Tracks in duplicate groups: 4
+Extra copies beyond one per group: 2
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 3 track warnings/location errors
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'skyclad', 'artist': 'aes dana', 'album': 'Fahrenheit Project Part One', 'albums': ['Fahrenheit Project Part One'], 'duration_seconds': '431'}
+- MASTER: Skyclad (High Frequencies Version)
+  persistent ID: E8A7695A2555596A
+  album: Fahrenheit Project Part One
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124017; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Aes Dana/Fahrenheit Project Part One/Skyclad (High Frequencies Version).m4a
+- copy: Skyclad (High Frequencies Version)
+  persistent ID: F0B83CC619257901
+  album: Fahrenheit Project Part One
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Aes Dana/Fahrenheit Project Part One/Skyclad (High Frequencies Version).mp3
+
+[high-2] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'snoflinga', 'artist': 'aes dana', 'album': 'Klassik Lounge Nightflight Volume 4', 'albums': ['Klassik Lounge Nightflight Volume 4'], 'duration_seconds': '414'}
+- MASTER: Snoflinga
+  persistent ID: D9264E2E4E087305
+  album: Klassik Lounge Nightflight Volume 4
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124014; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Aes Dana/Klassik Lounge Nightflight Volume 4/Snoflinga.m4a
+- copy: Snoflinga
+  persistent ID: 6A606969F667E41A
+  album: Klassik Lounge Nightflight Volume 4
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Aes Dana/Klassik Lounge Nightflight Volume 4/Snoflinga.mp3

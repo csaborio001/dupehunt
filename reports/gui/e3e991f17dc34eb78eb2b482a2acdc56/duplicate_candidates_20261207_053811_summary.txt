@@ -1,0 +1,38 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T05:38:11.646617+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/e3e991f17dc34eb78eb2b482a2acdc56/music_scan_20261207_053808.json
+Scan generated at: 2026-12-07T05:38:08.508524+00:00
+Artist filter: Angel Johnson
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 1
+Tracks in duplicate groups: 2
+Extra copies beyond one per group: 1
+Timing: matching_and_master_selection: 0.002s
+Timing: candidate_memberships: 3.133s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'walking in limbo', 'artist': 'angel johnson', 'album': 'Intelligent Music Favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '281'}
+- MASTER: Walking In Limbo
+  persistent ID: F73CF086260570B2
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Walking In Limbo.mp3
+- copy: Walking In Limbo
+  persistent ID: 980FE56588A619C0
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Walking In Limbo.mp3

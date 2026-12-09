@@ -1,0 +1,22 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-12-02T01:22:53.085594+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/b1ae35c9ea5d4e918ef2c9b9a628b670/cleanup_plan_20261202_002012.json
+Dry run: no
+Actions: 6
+Applied: 6
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Music.app playlist additions were attempted because --apply was used.
+
+Actions:
+- applied: add master 7B2A6AAD15CFBBF2 to Blow Shit Up for group high-3 before removing copy 1AEAFE478869E1E4 (track added to playlist; membership verified)
+- applied: add master 7B2A6AAD15CFBBF2 to Techno Alternative Progressive Music for group high-3 before removing copy 1AEAFE478869E1E4 (track added to playlist; membership verified)
+- applied: add master 41A966ED2AFBC202 to Blow Shit Up for group high-13 before removing copy 337CE67141520767 (track added to playlist; membership verified)
+- applied: add master 41A966ED2AFBC202 to Techno Alternative Progressive Music for group high-13 before removing copy 337CE67141520767 (track added to playlist; membership verified)
+- applied: add master 44C8A71B02D920A7 to Blow Shit Up for group high-21 before removing copy 5AE2D70A8A413461 (track added to playlist; membership verified)
+- applied: add master 44C8A71B02D920A7 to Techno Alternative Progressive Music for group high-21 before removing copy 75AAA81C63E5FAD5 (track added to playlist; membership verified)

@@ -1,0 +1,18 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-12-07T02:02:26.004603+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/5af71b87aad2400aac21b54be53aece0/cleanup_plan_20261207_020200.json
+Dry run: no
+Actions: 2
+Applied: 2
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Music.app playlist additions were attempted because --apply was used.
+
+Actions:
+- applied: add master 589160B44DACB162 to Naco Rock for group cross-album-high-1 before removing copy 624E3D1E81162AA6 (track added to playlist; membership verified)
+- applied: add master 589160B44DACB162 to Popo Party for group cross-album-high-1 before removing copy DD999A1C2AE47A2D (track added to playlist; membership verified)

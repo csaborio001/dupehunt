@@ -1,0 +1,247 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-03T03:56:25.975675+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/07467483ccb24dc0a2a043f777eabc4d/duplicate_candidates_20261203_035625.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/07467483ccb24dc0a2a043f777eabc4d/duplicate_decisions_20261203_035625.json
+Dry run: yes
+Duplicate groups planned: 13
+Copies considered for later removal: 20
+Playlist migrations needed: 7
+Metadata preservation items: 7
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 13
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 1 top-level warnings
+- source scan had 11 playlist warnings
+- source scan had 32 track warnings/location errors
+
+[high-2] high
+Master: Down in a Hole [0E08856A3F383742]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Down In a Hole (Live) [A161B418CB56B057]
+Required editable playlist memberships before any future removal:
+- add master 0E08856A3F383742 to Grunge Goes Mellow before removing copy A161B418CB56B057
+Metadata preservation:
+- none
+
+[high-9] high
+Master: Nutshell (Alternate Version) (live) [B09344086610E19E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Nutshell (Alternate Version) (live) [92436D4AF978D131]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-1] cross-album-high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- am i inside [CB5628A410381E35]
+- am i inside [025ED43972B9DB05]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-3] cross-album-high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- love hate love [49417A442D454A6B]
+- love hate love [E84EEDAEC2E85761]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-4] cross-album-high
+Master: Man In The Box [EE2F232AFB213A94]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- man in the box [0A9B7818EE67084A]
+Required editable playlist memberships before any future removal:
+- add master EE2F232AFB213A94 to Rocktail before removing copy 0A9B7818EE67084A
+Metadata preservation:
+- comment: copy has a distinct comment ('www.torrentazos.com' from 0A9B7818EE67084A)
+
+[cross-album-high-5] cross-album-high
+Master: No Excuses [AA8F68A9F7D5CC60]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- No Excuses [6BF68202F5A25E4A]
+- No Excuses [C537AD53E55FD051]
+- no excuses [156D069206E3A530]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('www.torrentazos.com' from 156D069206E3A530)
+
+[cross-album-high-8] cross-album-high
+Master: Nutshell [913E07642398BF4D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Nutshell [10FE6237AFA2BE8A]
+Required editable playlist memberships before any future removal:
+- add master 913E07642398BF4D to Grunge Goes Mellow before removing copy 10FE6237AFA2BE8A
+- add master 913E07642398BF4D to Techno Alternative Progressive Music before removing copy 10FE6237AFA2BE8A
+Metadata preservation:
+- played_count: copy has higher play count (3 from 10FE6237AFA2BE8A)
+- skipped_count: copy has higher skip count (4 from 10FE6237AFA2BE8A)
+- favorited: copy is favorited and master is not (True from 10FE6237AFA2BE8A)
+
+[cross-album-high-10] cross-album-high
+Master: over now (unplugged version) [E4A9096B9693AB8E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Over Now [2B610C0609864103]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-11] cross-album-high
+Master: rain when i die [77C990B28B45952C]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Rain When I Die [88D936ACDE430148]
+Required editable playlist memberships before any future removal:
+- add master 77C990B28B45952C to 90s Alternative before removing copy 88D936ACDE430148
+Metadata preservation:
+- none
+
+[cross-album-high-12] cross-album-high
+Master: rooster [628BE47261C5FE16]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Rooster [F85083039F906352]
+- Rooster [C4C9DD98F084A0C5]
+Required editable playlist memberships before any future removal:
+- add master 628BE47261C5FE16 to 90s Alternative before removing copy C4C9DD98F084A0C5
+- add master 628BE47261C5FE16 to Techno Alternative Progressive Music before removing copy C4C9DD98F084A0C5
+Metadata preservation:
+- played_count: copy has higher play count (2 from C4C9DD98F084A0C5)
+- skipped_count: copy has higher skip count (4 from C4C9DD98F084A0C5)
+
+[cross-album-high-14] cross-album-high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- sea of sorrow [C312748FFFC2F602]
+- sea of sorrow [2805A7C794704D1E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-15] cross-album-high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- we die young [3369A678D31F463A]
+- we die young [6EE8A8D8A934444A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-16] cross-album-high
+Master: would [3EBB785D92F4A7E8]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Would? [B3D8339F308CBBBF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

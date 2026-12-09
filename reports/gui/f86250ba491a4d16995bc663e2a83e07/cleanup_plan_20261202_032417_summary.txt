@@ -1,0 +1,155 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-02T03:24:17.362452+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/f86250ba491a4d16995bc663e2a83e07/duplicate_candidates_20261202_032417.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/f86250ba491a4d16995bc663e2a83e07/duplicate_decisions_20261202_032417.json
+Dry run: yes
+Duplicate groups planned: 9
+Copies considered for later removal: 14
+Playlist migrations needed: 0
+Metadata preservation items: 4
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 9
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 1 top-level warnings
+- source scan had 11 playlist warnings
+- source scan had 11 track warnings/location errors
+
+[high-2] high
+Master: Adiemus [CE6F2DEA09024760]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Adiemus [2F08C51272E7F3C2]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-3] high
+Master: Amate Adea [E95DD86A83B0EB7A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Amate Adea [B6AF4DA6CBFDEE91]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-4] high
+Master: Cantus Inaequalis [CC0E45F981F6DA59]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Cantus Inaequalis [663CC2160A21B844]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-5] high
+Master: Cantus Insolitus [9745CB5CF3179B76]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Cantus Insolitus [4C5A9A81B84B2052]
+- Cantus Insolitus [4146B1F4B17EC46D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 4146B1F4B17EC46D)
+- skipped_count: copy has higher skip count (2 from 4146B1F4B17EC46D)
+
+[high-7] high
+Master: Cantus Iteratus [5C7D60BB6C8720F1]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Cantus Iteratus [8B4BBD0DA125DEC9]
+- Cantus Iteratus [325054B804FEE46F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-9] high
+Master: Hymn [EFE5239773B8781E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Hymn [CC2FD751EB68776B]
+- Hymn [F5C9095933EFE5CF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-11] high
+Master: In Caelum Fero [3B03738E38842F35]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- In Caelum Fero [16C4D8A8A3F9279D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-12] high
+Master: Kayama [C79DEA28B1D62B2D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Kayama [1EAD7B23703C3518]
+- Kayama [409202A2E6C8FDF9]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 1EAD7B23703C3518)
+
+[high-14] high
+Master: Tintinnabulum [DD4E2F8CE5535B6D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Tintinnabulum [619FC4FFC106968E]
+- Tintinnabulum [32BDFCBB46FC8873]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from 32BDFCBB46FC8873)

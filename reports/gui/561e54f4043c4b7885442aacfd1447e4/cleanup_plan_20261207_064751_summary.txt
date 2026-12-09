@@ -1,0 +1,100 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T06:47:51.514815+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/561e54f4043c4b7885442aacfd1447e4/duplicate_candidates_20261207_064751.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/561e54f4043c4b7885442aacfd1447e4/duplicate_decisions_20261207_064751.json
+Dry run: yes
+Duplicate groups planned: 5
+Copies considered for later removal: 7
+Playlist migrations needed: 1
+Metadata preservation items: 2
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 5
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 5 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[cross-album-high-1] cross-album-high
+Master: Corcovado (Quiet Nights Of Quiet Stars) [2FC914637CDC3981]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Corcovado (Quiet Nights Of Quiet Stars) [B22DDF4F05024797]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-2] cross-album-high
+Master: Entre Dos Tierras [85DF7FC5C23D3FB7]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Entre Dos Tierras [B72CDD700B68BB4A]
+- Entre dos tierras [7A0929DA9F279318]
+- Entre Dos Tierras [EF47DE83B891548B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- rating: copy has higher rating (10 from B72CDD700B68BB4A)
+
+[cross-album-high-5] cross-album-high
+Master: If You Can't Smile And Say Yes [91250ACE4790F341]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- If You Can't Smile And Say Yes [07071F00F2427335]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-6] cross-album-high
+Master: It Had To Be You [95A7CDA07FDD8D1C]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- It Had To Be You [E209DB1954131EA5]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-7] cross-album-high
+Master: Peaceful Night [735FB0EA5A18A806]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Peaceful Night [4E620E1DE8C104A6]
+Required editable playlist memberships before any future removal:
+- add master 735FB0EA5A18A806 to Relaxing before removing copy 4E620E1DE8C104A6
+Metadata preservation:
+- played_count: copy has higher play count (18 from 4E620E1DE8C104A6)

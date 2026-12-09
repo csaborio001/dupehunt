@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026-12-02T01:22:53.085594+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/b1ae35c9ea5d4e918ef2c9b9a628b670/cleanup_plan_20261202_002012.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "high-3",
+      "playlist_name": "Blow Shit Up",
+      "playlist_id": 344178,
+      "playlist_persistent_id": "830CC0902BBC2388",
+      "master_track_persistent_id": "7B2A6AAD15CFBBF2",
+      "source_copy_persistent_id": "1AEAFE478869E1E4",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-3",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": 349592,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "7B2A6AAD15CFBBF2",
+      "source_copy_persistent_id": "1AEAFE478869E1E4",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-13",
+      "playlist_name": "Blow Shit Up",
+      "playlist_id": 344178,
+      "playlist_persistent_id": "830CC0902BBC2388",
+      "master_track_persistent_id": "41A966ED2AFBC202",
+      "source_copy_persistent_id": "337CE67141520767",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-13",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": 349592,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "41A966ED2AFBC202",
+      "source_copy_persistent_id": "337CE67141520767",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-21",
+      "playlist_name": "Blow Shit Up",
+      "playlist_id": 344178,
+      "playlist_persistent_id": "830CC0902BBC2388",
+      "master_track_persistent_id": "44C8A71B02D920A7",
+      "source_copy_persistent_id": "5AE2D70A8A413461",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-21",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": 349592,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "44C8A71B02D920A7",
+      "source_copy_persistent_id": "75AAA81C63E5FAD5",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

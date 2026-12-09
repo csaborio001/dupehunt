@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-07T22:42:57.570836+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/0b8698868b6744e38e648464cc7b044f/cleanup_plan_20261207_224127.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "high-22",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "4681D4D49DB18836",
+      "source_copy_persistent_id": "0CC120121FCE8A1C",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-37",
+      "playlist_name": "Spotify Daily Mix",
+      "playlist_id": null,
+      "playlist_persistent_id": "3E8B41CC3571A2CF",
+      "master_track_persistent_id": "A2AD42D6B468200C",
+      "source_copy_persistent_id": "17AFA65C5D81B1D7",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-40",
+      "playlist_name": "Adult Alternative",
+      "playlist_id": null,
+      "playlist_persistent_id": "1CD258C005E72938",
+      "master_track_persistent_id": "9EA2BA662B680383",
+      "source_copy_persistent_id": "A4013D73F82E39CC",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-40",
+      "playlist_name": "Spotify Daily Mix",
+      "playlist_id": null,
+      "playlist_persistent_id": "3E8B41CC3571A2CF",
+      "master_track_persistent_id": "9EA2BA662B680383",
+      "source_copy_persistent_id": "A4013D73F82E39CC",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-40",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "9EA2BA662B680383",
+      "source_copy_persistent_id": "C95B7AD72C6279F5",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-46",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "739EF826055CFB0F",
+      "source_copy_persistent_id": "C07D526835295AB8",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-65",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "56391AB044EF3C79",
+      "source_copy_persistent_id": "D14296CCB5322EB8",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-69",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "A6493F229152F6E9",
+      "source_copy_persistent_id": "CB195B9A7E0CF584",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-206",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "F348EE92ECAFEF20",
+      "source_copy_persistent_id": "F3C6C2C09CFB3FCA",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-226",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "46954ECA6343C5AE",
+      "source_copy_persistent_id": "81E35FA925913EAD",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

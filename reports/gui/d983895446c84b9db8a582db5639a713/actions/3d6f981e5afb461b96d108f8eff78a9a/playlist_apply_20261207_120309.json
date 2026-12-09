@@ -1,0 +1,498 @@
+{
+  "generated_at": "2026-12-07T12:03:09.883124+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/d983895446c84b9db8a582db5639a713/cleanup_plan_20261207_085625.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "high-3",
+      "playlist_name": "Came Back Haunted",
+      "playlist_id": null,
+      "playlist_persistent_id": "82D24595FF35457A",
+      "master_track_persistent_id": "A24201BEFCA9B780",
+      "source_copy_persistent_id": "E483BB008DECA20F",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-5",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "1EF3B746D8595463",
+      "source_copy_persistent_id": "DF25769E7A762C03",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-5",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "1EF3B746D8595463",
+      "source_copy_persistent_id": "DF25769E7A762C03",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-10",
+      "playlist_name": "Adult Alternative",
+      "playlist_id": null,
+      "playlist_persistent_id": "1CD258C005E72938",
+      "master_track_persistent_id": "EE4CA62CEDE80FEF",
+      "source_copy_persistent_id": "8FCEC9D0681B5054",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-12",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "03062657406CF5A3",
+      "source_copy_persistent_id": "19ED5C0F470071F5",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-14",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "431A64D7CC9D6762",
+      "source_copy_persistent_id": "C98CCBB7B99B9453",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-26",
+      "playlist_name": "Best Albums",
+      "playlist_id": null,
+      "playlist_persistent_id": "D67F94E4290786BB",
+      "master_track_persistent_id": "56DD5AA5305318E2",
+      "source_copy_persistent_id": "D14B16656D81BE7C",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-26",
+      "playlist_name": "Cardio",
+      "playlist_id": null,
+      "playlist_persistent_id": "4536058A9182C4AA",
+      "master_track_persistent_id": "56DD5AA5305318E2",
+      "source_copy_persistent_id": "D14B16656D81BE7C",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-34",
+      "playlist_name": "Electrochill",
+      "playlist_id": null,
+      "playlist_persistent_id": "2E2058A6E7D1CA60",
+      "master_track_persistent_id": "83979EA6917C09D1",
+      "source_copy_persistent_id": "DA2CD44D186B419F",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-34",
+      "playlist_name": "Enigmatic Encounter",
+      "playlist_id": null,
+      "playlist_persistent_id": "119967FFF8BE0E20",
+      "master_track_persistent_id": "83979EA6917C09D1",
+      "source_copy_persistent_id": "DA2CD44D186B419F",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-40",
+      "playlist_name": "Best Albums",
+      "playlist_id": null,
+      "playlist_persistent_id": "D67F94E4290786BB",
+      "master_track_persistent_id": "575F86E600477311",
+      "source_copy_persistent_id": "E279D10AD94B6B5A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-40",
+      "playlist_name": "Indie Lobe",
+      "playlist_id": null,
+      "playlist_persistent_id": "AEF6AC55F36E13E0",
+      "master_track_persistent_id": "575F86E600477311",
+      "source_copy_persistent_id": "E279D10AD94B6B5A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-46",
+      "playlist_name": "AD01*",
+      "playlist_id": null,
+      "playlist_persistent_id": "3693AB8AF594545D",
+      "master_track_persistent_id": "E724935BE2E51E97",
+      "source_copy_persistent_id": "177013A9D8DD3EDB",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-59",
+      "playlist_name": "chill.out.brain",
+      "playlist_id": null,
+      "playlist_persistent_id": "1EF7634A94D20B4B",
+      "master_track_persistent_id": "FA28A2B8B722B627",
+      "source_copy_persistent_id": "B40FDA340E285D2A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-64",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "96E665F0899818A0",
+      "source_copy_persistent_id": "55A08D014F86C29C",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-76",
+      "playlist_name": "Came Back Haunted",
+      "playlist_id": null,
+      "playlist_persistent_id": "82D24595FF35457A",
+      "master_track_persistent_id": "6AF1A4B8B167D368",
+      "source_copy_persistent_id": "F0CADD2EE9F32741",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-83",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "B00EF88DDFA0BA48",
+      "source_copy_persistent_id": "55AB816C68D9C919",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-83",
+      "playlist_name": "More",
+      "playlist_id": null,
+      "playlist_persistent_id": "B71DAF32949D0CD8",
+      "master_track_persistent_id": "B00EF88DDFA0BA48",
+      "source_copy_persistent_id": "55AB816C68D9C919",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-129",
+      "playlist_name": "Came Back Haunted",
+      "playlist_id": null,
+      "playlist_persistent_id": "82D24595FF35457A",
+      "master_track_persistent_id": "3A0DD6F918CFB526",
+      "source_copy_persistent_id": "C609850B66219A11",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-136",
+      "playlist_name": "Good Classics",
+      "playlist_id": null,
+      "playlist_persistent_id": "0A792A8B5F090640",
+      "master_track_persistent_id": "61218C0C7A5AD2C5",
+      "source_copy_persistent_id": "973B4FE946DAEE60",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-143",
+      "playlist_name": "Disco",
+      "playlist_id": null,
+      "playlist_persistent_id": "210325F829E86F99",
+      "master_track_persistent_id": "ABF084E08FE2A62C",
+      "source_copy_persistent_id": "5799492F37BE070E",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-143",
+      "playlist_name": "Gay Party",
+      "playlist_id": null,
+      "playlist_persistent_id": "618303E3CCF1DB11",
+      "master_track_persistent_id": "ABF084E08FE2A62C",
+      "source_copy_persistent_id": "5799492F37BE070E",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-143",
+      "playlist_name": "Gay time",
+      "playlist_id": null,
+      "playlist_persistent_id": "85D2AA8DAE7C304A",
+      "master_track_persistent_id": "ABF084E08FE2A62C",
+      "source_copy_persistent_id": "5799492F37BE070E",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-152",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "3C8982660287A6F2",
+      "source_copy_persistent_id": "561F28B9DC5E6FDD",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-167",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "A0EA80F323FA64B9",
+      "source_copy_persistent_id": "0F150634676144E3",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-178",
+      "playlist_name": "AD05*",
+      "playlist_id": null,
+      "playlist_persistent_id": "3355E825D0005572",
+      "master_track_persistent_id": "8E337CCF090750D4",
+      "source_copy_persistent_id": "3744727E47957090",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-193",
+      "playlist_name": "French Songs",
+      "playlist_id": null,
+      "playlist_persistent_id": "E8A17DDB85511E4C",
+      "master_track_persistent_id": "602FAF8E934551F3",
+      "source_copy_persistent_id": "A23F7093C31C7707",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-197",
+      "playlist_name": "Coding",
+      "playlist_id": null,
+      "playlist_persistent_id": "ECAACA43CD5B37A2",
+      "master_track_persistent_id": "81E59A407FDE23B2",
+      "source_copy_persistent_id": "A2A2A6F4207EF407",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-223",
+      "playlist_name": "AD03*",
+      "playlist_id": null,
+      "playlist_persistent_id": "1BCE89962801275D",
+      "master_track_persistent_id": "D8A4D83DE7B759D3",
+      "source_copy_persistent_id": "C3CC868A4D64D3EF",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-225",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "A9023A549C7C4C6D",
+      "source_copy_persistent_id": "1CE1E33A8C7876C4",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-232",
+      "playlist_name": "latinopte",
+      "playlist_id": null,
+      "playlist_persistent_id": "7E8255DC7165F5B9",
+      "master_track_persistent_id": "007877C7DBCCB961",
+      "source_copy_persistent_id": "3926BA48FA1A938E",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-240",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "D6FB468190E8C20A",
+      "source_copy_persistent_id": "912D5A55CE3D5EB6",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-259",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "2601D40A309774A1",
+      "source_copy_persistent_id": "9EE2CB9733080142",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-271",
+      "playlist_name": "C->P",
+      "playlist_id": null,
+      "playlist_persistent_id": "7C929900C034BD9A",
+      "master_track_persistent_id": "74BBDBA38B745328",
+      "source_copy_persistent_id": "1C79F9E4004EED04",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-284",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "0E9BB42E0BC49E33",
+      "source_copy_persistent_id": "9C065BD9DAE4DB30",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-289",
+      "playlist_name": "Best Albums",
+      "playlist_id": null,
+      "playlist_persistent_id": "D67F94E4290786BB",
+      "master_track_persistent_id": "DAA479CDB8EC1888",
+      "source_copy_persistent_id": "166F5147403145EC",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-292",
+      "playlist_name": "Best Albums",
+      "playlist_id": null,
+      "playlist_persistent_id": "D67F94E4290786BB",
+      "master_track_persistent_id": "9743AF727E42AFA6",
+      "source_copy_persistent_id": "9537F8C353854BB2",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-298",
+      "playlist_name": "Best Albums",
+      "playlist_id": null,
+      "playlist_persistent_id": "D67F94E4290786BB",
+      "master_track_persistent_id": "EB122B2078C4186D",
+      "source_copy_persistent_id": "C8DEEBF2C1300E53",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-308",
+      "playlist_name": "Relaxing",
+      "playlist_id": null,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "13AA86CB973B9F66",
+      "source_copy_persistent_id": "780AADB4BDEF5BF8",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-329",
+      "playlist_name": "Acoustic Covers",
+      "playlist_id": null,
+      "playlist_persistent_id": "5E1BE72CF1181845",
+      "master_track_persistent_id": "E412708A52EC9F78",
+      "source_copy_persistent_id": "9CC0D93744016FDE",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-329",
+      "playlist_name": "Adult Alternative",
+      "playlist_id": null,
+      "playlist_persistent_id": "1CD258C005E72938",
+      "master_track_persistent_id": "E412708A52EC9F78",
+      "source_copy_persistent_id": "9CC0D93744016FDE",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-332",
+      "playlist_name": "AD10*",
+      "playlist_id": null,
+      "playlist_persistent_id": "F68BF5098352183B",
+      "master_track_persistent_id": "6EF83745891640D1",
+      "source_copy_persistent_id": "3C210F965E9CC3E7",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-332",
+      "playlist_name": "C->P",
+      "playlist_id": null,
+      "playlist_persistent_id": "7C929900C034BD9A",
+      "master_track_persistent_id": "6EF83745891640D1",
+      "source_copy_persistent_id": "3C210F965E9CC3E7",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-345",
+      "playlist_name": "Coding",
+      "playlist_id": null,
+      "playlist_persistent_id": "ECAACA43CD5B37A2",
+      "master_track_persistent_id": "50B80CF28F384FFA",
+      "source_copy_persistent_id": "71A4ADF470816B9F",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-346",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "53D154F63D3BC1EF",
+      "source_copy_persistent_id": "F147CB1159580F23",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-348",
+      "playlist_name": "Gay time",
+      "playlist_id": null,
+      "playlist_persistent_id": "85D2AA8DAE7C304A",
+      "master_track_persistent_id": "C2300696873D7FE9",
+      "source_copy_persistent_id": "CE9712C28840726A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-382",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "4C62C4D7E06EDA33",
+      "source_copy_persistent_id": "97CBE6C364E1CA44",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-393",
+      "playlist_name": "AD09*",
+      "playlist_id": null,
+      "playlist_persistent_id": "BD3B3EEF22754F1D",
+      "master_track_persistent_id": "E789859B9ECD4365",
+      "source_copy_persistent_id": "5E79AD35751422F9",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-410",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "B6F906F19FA80F78",
+      "source_copy_persistent_id": "6A2BD5D60D937DD9",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

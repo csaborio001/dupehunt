@@ -1,0 +1,37 @@
+Dupe Hunt Phase 1 Scan Summary
+===================================
+Generated at: 2026-12-02T02:59:20.707843+00:00
+Music.app version: 1.7.2
+Tracks reported by Music.app: 55389
+Local file tracks reported by Music.app: 29741
+Non-local/cloud tracks included: no
+Artist filter: Adele
+Playlist filter: none
+Playlist seed tracks: 0
+Tracks scanned: 30
+Playlists reported by Music.app: 454
+Playlists scanned: 454
+Playlist cache source: none
+Playlist memberships attached to scanned tracks: 127
+
+Safety:
+- Read-only scan only
+- No deletion, modification, moving, renaming, downloading, or audio decoding performed
+
+Track classes:
+- fileTrack: 30
+
+Media kinds:
+- song: 30
+
+Cloud statuses:
+- uploaded: 26
+- unknown: 2
+- duplicate: 1
+- matched: 1
+
+Tracks with file locations: 30
+Tracks without file locations: 0
+Top-level warnings: 0
+Track warnings/location errors: 0
+Playlist warnings: 10

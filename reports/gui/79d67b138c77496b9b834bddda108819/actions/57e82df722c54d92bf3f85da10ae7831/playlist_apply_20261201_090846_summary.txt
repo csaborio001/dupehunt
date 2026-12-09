@@ -1,0 +1,17 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-12-01T09:08:46.386668+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/79d67b138c77496b9b834bddda108819/cleanup_plan_20261201_090827.json
+Dry run: no
+Actions: 1
+Applied: 1
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Music.app playlist additions were attempted because --apply was used.
+
+Actions:
+- applied: add master 992EF2DC5F34C7EC to Alternamellow for group cross-album-high-1 before removing copy 0E09F2D39EF3941E (track added to playlist; membership verified)

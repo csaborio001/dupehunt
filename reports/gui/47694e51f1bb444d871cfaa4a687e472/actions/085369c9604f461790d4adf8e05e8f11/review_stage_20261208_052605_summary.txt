@@ -1,0 +1,21 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-08T05:26:05.334515+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/47694e51f1bb444d871cfaa4a687e472/cleanup_plan_20261208_052535.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 2
+Applied: 2
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Arsenal [32A3820D8DF158DD] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Arsenal [6494C4CCD05DF38B] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)

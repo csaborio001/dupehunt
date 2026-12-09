@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026-12-01T09:08:27.972386+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/79d67b138c77496b9b834bddda108819/cleanup_plan_20261201_090827.json",
+  "cleanup_plan_generated_at": "2026-12-01T09:08:27.971834+00:00",
+  "status": "blocked",
+  "dry_run": true,
+  "group_count": 1,
+  "issue_count": 11,
+  "blocker_count": 5,
+  "warning_count": 6,
+  "issues": [
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "backup has not been verified"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "source scan had 11 playlist warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "source scan had 16 track warnings/location errors"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-1",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-1",
+      "message": "one or more local file tracks has no readable file path"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-1",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-1",
+      "message": "tracks are from different albums"
+    },
+    {
+      "severity": "warning",
+      "group_id": "cross-album-high-1",
+      "message": "one or more candidates were not eligible as master because the local file was not verified on disk"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-1",
+      "message": "0E09F2D39EF3941E: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "cross-album-high-1",
+      "message": "0E09F2D39EF3941E: copy has scan warnings"
+    }
+  ]
+}

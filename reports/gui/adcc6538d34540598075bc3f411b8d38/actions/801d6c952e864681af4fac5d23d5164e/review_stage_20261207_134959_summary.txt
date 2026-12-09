@@ -1,0 +1,36 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T13:49:59.371354+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/adcc6538d34540598075bc3f411b8d38/cleanup_plan_20261207_134119.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 1
+Dry run: no
+Actions: 14
+Applied: 12
+Already present: 0
+Skipped: 1
+Failed: 1
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Warnings:
+- Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed.
+
+Actions:
+- skipped: Crimewave [354B617E4DA6830D] from group high-4 -> DupeHunt Review (playlist preservation blocked: master missing from subscription playlist 'Sinister Sounds'; Music.app may deny additions)
+- applied: Follow [E0D19E53D85808D6] from group high-5 -> DupeHunt Review (track added to review playlist)
+- applied: Grey Sky Eyes [6920F65C21AD349D] from group high-6 -> DupeHunt Review (track added to review playlist)
+- applied: Hidden Island [8C443BD846A324ED] from group high-7 -> DupeHunt Review (track added to review playlist)
+- applied: I Will Always [0A354A7FCE9574BF] from group high-8 -> DupeHunt Review (track added to review playlist)
+- applied: Let Me Go [1EB5D66065232868] from group high-11 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Let The Drummer Kick [E591322F5A366099] from group high-12 -> DupeHunt Review (track added to review playlist)
+- applied: Linger [C57E19922EF80D69] from group high-13 -> DupeHunt Review (track added to review playlist)
+- failed: Miedo [404A7D3AF6DF307B] from group high-14 -> DupeHunt Review (Error: Message not understood.)
+- applied: Pride And Predjudice [D89CB2584BA4AB65] from group high-15 -> DupeHunt Review (track added to review playlist)
+- applied: Put Me Down [F94EC8FA37B471A4] from group high-16 -> DupeHunt Review (track added to review playlist)
+- applied: Ring on the Sill [EF28F942CF5B7604] from group high-17 -> DupeHunt Review (track added to review playlist)
+- applied: Sunday [A55A27378F6D2234] from group high-18 -> DupeHunt Review (track added to review playlist)
+- applied: Yachts (A Man Called Adam Mix) [2713314915C26D41] from group high-19 -> DupeHunt Review (track added to review playlist)

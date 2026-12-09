@@ -1,0 +1,20 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T01:59:23.084188+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/c57bb54fcaf241fd9816e83976374937/cleanup_plan_20261207_015911.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 1
+Applied: 1
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: A Certain Romance [01B03B2801E16686] from group high-1 -> DupeHunt Review (track added to review playlist)

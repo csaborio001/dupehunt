@@ -1,0 +1,133 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-01T23:05:01.436304+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/6f6bc57be08f432db7da5d7037131d3a/duplicate_candidates_20261201_230501.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/6f6bc57be08f432db7da5d7037131d3a/duplicate_decisions_20261201_230501.json
+Dry run: yes
+Duplicate groups planned: 9
+Copies considered for later removal: 9
+Playlist migrations needed: 0
+Metadata preservation items: 10
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 9
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 21 track warnings/location errors
+
+[high-1] high
+Master: A Stranger [8E90D941F3B4A897]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- A Stranger [40AF0697F74DE53B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ("W0LF's Sound Lab 2012" from 40AF0697F74DE53B)
+
+[high-2] high
+Master: Blue [B36EB7E94458199A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Blue [5215EEF8CFA5D570]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ("W0LF's Sound Lab 2012" from 5215EEF8CFA5D570)
+
+[high-3] high
+Master: Crimes [0BC7F325D56E2C89]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Crimes [095CD7B25FEE7846]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (5 from 095CD7B25FEE7846)
+
+[high-4] high
+Master: The Noose [0F723C49ED93583F]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- The Noose [F922AC32F785630C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (13 from F922AC32F785630C)
+- skipped_count: copy has higher skip count (2 from F922AC32F785630C)
+
+[high-5] high
+Master: The Nurse Who Loved Me [9AF8E1693FA504AC]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Nurse Who Loved Me [1B85AC08E83A57D2]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ("W0LF's Sound Lab 2012" from 1B85AC08E83A57D2)
+
+[high-6] high
+Master: The Outsider [B2B2C2149FD3505D]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Outsider [3BBE1D5F2761B275]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ("W0LF's Sound Lab 2012" from 3BBE1D5F2761B275)
+
+[high-7] high
+Master: The Package [9CA3199C2CF1D027]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Package [D0841E5869B2B62F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ("W0LF's Sound Lab 2012" from D0841E5869B2B62F)
+
+[high-8] high
+Master: Vanishing [BF013A7767962E9C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Vanishing [1BD08B71AAD6999A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ("W0LF's Sound Lab 2012" from 1BD08B71AAD6999A)
+
+[high-9] high
+Master: Weak and Powerless [4532489EAA029E21]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Weak And Powerless [1C5E325EC8C524CD]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ("W0LF's Sound Lab 2012" from 1C5E325EC8C524CD)

@@ -1,0 +1,51 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T05:43:11.487337+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/d917c8448a2d4343a527e20ce3721ad6/duplicate_candidates_20261207_054311.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/d917c8448a2d4343a527e20ce3721ad6/duplicate_decisions_20261207_054311.json
+Dry run: yes
+Duplicate groups planned: 2
+Copies considered for later removal: 2
+Playlist migrations needed: 1
+Metadata preservation items: 2
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 2
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-1] high
+Master: Breathe (2AM) (Live) [E98E6CD90A38EDF1]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Breathe (2AM) (Live) [6BCCB576E9C3249D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-2] high
+Master: Breathe (2 AM) [610C7E8CCCF237EA]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Breathe (2 AM) [7F6C01B1AD055157]
+Required editable playlist memberships before any future removal:
+- add master 610C7E8CCCF237EA to ChillSheilla before removing copy 7F6C01B1AD055157
+Metadata preservation:
+- played_count: copy has higher play count (2 from 7F6C01B1AD055157)
+- skipped_count: copy has higher skip count (1 from 7F6C01B1AD055157)

@@ -1,0 +1,246 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-08T05:23:33.502398+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/12828978f3cc4db89b27df77da937b17/music_scan_20261208_052330.json
+Scan generated at: 2026-12-08T05:23:30.228854+00:00
+Artist filter: Kidneythieves
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 12
+Tracks in duplicate groups: 27
+Extra copies beyond one per group: 15
+Timing: matching_and_master_selection: 0.007s
+Timing: candidate_memberships: 3.258s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'creature', 'artist': 'kidneythieves', 'album': 'trickstereprocess', 'albums': ['Trickstereprocess'], 'duration_seconds': '270'}
+- MASTER: Creature
+  persistent ID: 0696E78190033713
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/1-06 Creature.mp3
+- copy: Creature
+  persistent ID: 76236A50C5CF4CB7
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/06 Creature.mp3
+
+[high-2] HIGH - same name, artist, album, and duration
+Key: {'name': 'feathers', 'artist': 'kidneythieves', 'album': 'trickstereprocess', 'albums': ['Trickstereprocess'], 'duration_seconds': '220'}
+- MASTER: Feathers
+  persistent ID: DD4305D125ECEC0D
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/1-04 Feathers.mp3
+- copy: Feathers
+  persistent ID: 9C98EA5E1E4E3F18
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/04 Feathers.mp3
+
+[high-3] HIGH - same name, artist, album, and duration
+Key: {'name': 'k', 'artist': 'kidneythieves', 'album': 'trickstereprocess', 'albums': ['Trickstereprocess'], 'duration_seconds': '245'}
+- MASTER: K
+  persistent ID: C916D99DC49AE4BE
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/1-07 K.mp3
+- copy: K
+  persistent ID: 7309722AD2D7D01D
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/07 K.mp3
+
+[high-4] HIGH - same name, artist, album, and duration
+Key: {'name': 'layers', 'artist': 'kidneythieves', 'album': 'trickstereprocess', 'albums': ['Trickstereprocess'], 'duration_seconds': '231'}
+- MASTER: Layers
+  persistent ID: B68C19E42BE7B497
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/1-09 Layers.mp3
+- copy: Layers
+  persistent ID: 50E2DAAB519C9E63
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/09 Layers.mp3
+
+[high-5] HIGH - same name, artist, album, and duration
+Key: {'name': 'mustard seed', 'artist': 'kidneythieves', 'album': 'trickstereprocess', 'albums': ['Trickstereprocess'], 'duration_seconds': '318'}
+- MASTER: Mustard Seed
+  persistent ID: 78F1A7035D15DA3B
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114654; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/1-11 Mustard Seed.mp3
+- copy: Mustard Seed
+  persistent ID: 34E69BB7C6389567
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/11 Mustard Seed.mp3
+
+[high-6] HIGH - same name, artist, album, and duration
+Key: {'name': 'pleasant', 'artist': 'kidneythieves', 'album': 'trickstereprocess', 'albums': ['Trickstereprocess'], 'duration_seconds': '216-218'}
+- MASTER: Pleasant (Live)
+  persistent ID: 539B4425F9ACA31A
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/1-15 Pleasant (Live).mp3
+- copy: Pleasant
+  persistent ID: 7F16DFF35225556A
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/10 Pleasant.mp3
+- copy: Pleasant
+  persistent ID: 06DCC3C15C7C4760
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/1-10 Pleasant.mp3
+- copy: Pleasant (Live)
+  persistent ID: 2C4E6235162DA00D
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/15 Pleasant (Live).mp3
+
+[high-9] HIGH - same name, artist, album, and duration
+Key: {'name': 'pretty', 'artist': 'kidneythieves', 'album': 'trickstereprocess', 'albums': ['Trickstereprocess'], 'duration_seconds': '323'}
+- MASTER: Pretty
+  persistent ID: B00F2FD258931FC0
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114654; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/1-08 Pretty.mp3
+- copy: Pretty
+  persistent ID: A91CE2E837FB6A07
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/08 Pretty.mp3
+
+[high-10] HIGH - same name, artist, album, and duration
+Key: {'name': 'sm', 'artist': 'kidneythieves', 'album': 'trickstereprocess', 'albums': ['Trickstereprocess'], 'duration_seconds': '213'}
+- MASTER: S+M (A Love Song)
+  persistent ID: 4E2EEACD37B178A9
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/1-02 S+M (A Love Song).mp3
+- copy: S&M (a Love Song)
+  persistent ID: E470FE9312EFBA49
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/02 S&M (a Love Song).mp3
+
+[high-11] HIGH - same name, artist, album, and duration
+Key: {'name': 'swanmate', 'artist': 'kidneythieves', 'album': 'trickstereprocess', 'albums': ['Trickstereprocess'], 'duration_seconds': '64'}
+- MASTER: Swanmate
+  persistent ID: 5FF25CA84A2F336C
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114643; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/1-03 Swanmate.mp3
+- copy: Swanmate
+  persistent ID: E1A56E863973BD2D
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112722; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/03 Swanmate.mp3
+
+[high-12] HIGH - same name, artist, album, and duration
+Key: {'name': 'taxicab messiah', 'artist': 'kidneythieves', 'album': 'trickstereprocess', 'albums': ['Trickstereprocess'], 'duration_seconds': '261-266'}
+- MASTER: Taxicab Messiah (Live)
+  persistent ID: CEDBA665B3FD15D3
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/1-14 Taxicab Messiah (Live).mp3
+- copy: Taxicab Messiah
+  persistent ID: E5AB4E852F5DEF7C
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/01 Taxicab Messiah.mp3
+- copy: Taxicab Messiah
+  persistent ID: EBBB6828D6473117
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/1-01 Taxicab Messiah.mp3
+
+[high-14] HIGH - same name, artist, album, and duration
+Key: {'name': 'trickster', 'artist': 'kidneythieves', 'album': 'trickstereprocess', 'albums': ['Trickstereprocess'], 'duration_seconds': '275'}
+- MASTER: Trickster
+  persistent ID: BC8F436F98FB50C5
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/1-05 Trickster.mp3
+- copy: Trickster
+  persistent ID: 3B7E156B373E4CFC
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/05 Trickster.mp3
+
+[high-15] HIGH - same name, artist, album, and duration
+Key: {'name': 'veteran', 'artist': 'kidneythieves', 'album': 'trickstereprocess', 'albums': ['Trickstereprocess'], 'duration_seconds': '239'}
+- MASTER: Veteran
+  persistent ID: 44A7447E1D742FC7
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/1-12 Veteran.mp3
+- copy: Veteran
+  persistent ID: 9D906FCFB4B69406
+  album: Trickstereprocess
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/kidneythieves/Trickstereprocess/12 Veteran.mp3

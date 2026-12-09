@@ -1,0 +1,179 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-01T23:05:01.430926+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/6f6bc57be08f432db7da5d7037131d3a/music_scan_20261201_230501.json
+Scan generated at: 2026-12-01T23:05:01.163114+00:00
+Artist filter: A Perfect Circle
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 9
+Tracks in duplicate groups: 18
+Extra copies beyond one per group: 9
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 21 track warnings/location errors
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'a stranger', 'artist': 'a perfect circle', 'album': 'thirteenth step', 'albums': ['Thirteenth Step'], 'duration_seconds': '191'}
+- MASTER: A Stranger
+  persistent ID: 8E90D941F3B4A897
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113465; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/06 A Stranger.mp3
+- copy: A Stranger
+  persistent ID: 40AF0697F74DE53B
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113465; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/06 A Stranger 1.mp3
+
+[high-2] HIGH - same name, artist, album, and duration
+Key: {'name': 'blue', 'artist': 'a perfect circle', 'album': 'thirteenth step', 'albums': ['Thirteenth Step'], 'duration_seconds': '253-254'}
+- MASTER: Blue
+  persistent ID: B36EB7E94458199A
+  album: Thirteenth Step
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124109; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/04 Blue.m4a
+- copy: Blue
+  persistent ID: 5215EEF8CFA5D570
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113467; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/04 Blue.mp3
+
+[high-3] HIGH - same name, artist, album, and duration
+Key: {'name': 'crimes', 'artist': 'a perfect circle', 'album': 'thirteenth step', 'albums': ['Thirteenth Step'], 'duration_seconds': '154'}
+- MASTER: Crimes
+  persistent ID: 0BC7F325D56E2C89
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113464; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/08 Crimes 1.mp3
+- copy: Crimes
+  persistent ID: 095CD7B25FEE7846
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113374; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 10
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/08 Crimes.mp3
+
+[high-4] HIGH - same name, artist, album, and duration
+Key: {'name': 'the noose', 'artist': 'a perfect circle', 'album': 'thirteenth step', 'albums': ['Thirteenth Step'], 'duration_seconds': '292-293'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: The Noose
+  persistent ID: 0F723C49ED93583F
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113468; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/03 The Noose.mp3
+- copy: The Noose
+  persistent ID: F922AC32F785630C
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 256; sample rate: <missing>
+  quality score: 57667; reasons: MP3/MPEG lossy format, 256 kbps, missing file path, rating 100
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-5] HIGH - same name, artist, album, and duration
+Key: {'name': 'the nurse who loved me', 'artist': 'a perfect circle', 'album': 'thirteenth step', 'albums': ['Thirteenth Step'], 'duration_seconds': '242'}
+- MASTER: The Nurse Who Loved Me
+  persistent ID: 9AF8E1693FA504AC
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113466; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/09 The Nurse Who Loved Me.mp3
+- copy: The Nurse Who Loved Me
+  persistent ID: 1B85AC08E83A57D2
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113466; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/09 The Nurse Who Loved Me 1.mp3
+
+[high-6] HIGH - same name, artist, album, and duration
+Key: {'name': 'the outsider', 'artist': 'a perfect circle', 'album': 'thirteenth step', 'albums': ['Thirteenth Step'], 'duration_seconds': '244'}
+- MASTER: The Outsider
+  persistent ID: B2B2C2149FD3505D
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113466; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/07 The Outsider.mp3
+- copy: The Outsider
+  persistent ID: 3BBE1D5F2761B275
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113466; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/07 The Outsider 1.mp3
+
+[high-7] HIGH - same name, artist, album, and duration
+Key: {'name': 'the package', 'artist': 'a perfect circle', 'album': 'thirteenth step', 'albums': ['Thirteenth Step'], 'duration_seconds': '459'}
+- MASTER: The Package
+  persistent ID: 9CA3199C2CF1D027
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113472; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/01 The Package.mp3
+- copy: The Package
+  persistent ID: D0841E5869B2B62F
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113472; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/01 The Package 1.mp3
+
+[high-8] HIGH - same name, artist, album, and duration
+Key: {'name': 'vanishing', 'artist': 'a perfect circle', 'album': 'thirteenth step', 'albums': ['Thirteenth Step'], 'duration_seconds': '290-292'}
+- MASTER: Vanishing
+  persistent ID: BF013A7767962E9C
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113468; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/Vanishing.mp3
+- copy: Vanishing
+  persistent ID: 1BD08B71AAD6999A
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113467; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/05 Vanishing.mp3
+
+[high-9] HIGH - same name, artist, album, and duration
+Key: {'name': 'weak and powerless', 'artist': 'a perfect circle', 'album': 'thirteenth step', 'albums': ['Thirteenth Step'], 'duration_seconds': '194'}
+- MASTER: Weak and Powerless
+  persistent ID: 4532489EAA029E21
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113465; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/02 Weak and Powerless.mp3
+- copy: Weak And Powerless
+  persistent ID: 1C5E325EC8C524CD
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113465; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/02 Weak And Powerless 1.mp3

@@ -1,0 +1,79 @@
+{
+  "generated_at": "2026-12-07T02:02:27.993166+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/5af71b87aad2400aac21b54be53aece0/cleanup_plan_20261207_020200.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-4",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "D2BEF0AE7D98EF21",
+      "copy_track_name": "Juegale, Apuestale",
+      "copy_track_album": "Evolucion",
+      "copy_track_artist": "Aterciopelados",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Aterciopelados/Evolucion/Juegale, Apuestale 2.mp3",
+      "master_track_persistent_id": "603D5792BD18B406",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-4",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "AE21EC18514AE13E",
+      "copy_track_name": "Juegale, Apuestale",
+      "copy_track_album": "Evolucion",
+      "copy_track_artist": "Aterciopelados",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Aterciopelados/Evolucion/Juegale, Apuestale 1.mp3",
+      "master_track_persistent_id": "603D5792BD18B406",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "BBB4FFA444D16C24",
+      "copy_track_name": "Bolero Falaz",
+      "copy_track_album": "20 Exitos Originales",
+      "copy_track_artist": "Aterciopelados",
+      "copy_track_location": null,
+      "master_track_persistent_id": "589160B44DACB162",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "624E3D1E81162AA6",
+      "copy_track_name": "Boléro Falaz",
+      "copy_track_album": "Aterciopelados: Originales - 20 Exitos",
+      "copy_track_artist": "Aterciopelados",
+      "copy_track_location": null,
+      "master_track_persistent_id": "589160B44DACB162",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "DD999A1C2AE47A2D",
+      "copy_track_name": "Boléro Falaz",
+      "copy_track_album": "Lo Esencial: Aterciopelados",
+      "copy_track_artist": "Aterciopelados",
+      "copy_track_location": null,
+      "master_track_persistent_id": "589160B44DACB162",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

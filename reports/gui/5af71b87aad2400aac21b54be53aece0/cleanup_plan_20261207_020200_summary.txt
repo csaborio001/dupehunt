@@ -1,0 +1,58 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T02:02:00.905429+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/5af71b87aad2400aac21b54be53aece0/duplicate_candidates_20261207_020200.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/5af71b87aad2400aac21b54be53aece0/duplicate_decisions_20261207_020200.json
+Dry run: yes
+Duplicate groups planned: 2
+Copies considered for later removal: 5
+Playlist migrations needed: 2
+Metadata preservation items: 0
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 2
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 7 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-4] high
+Master: Juegale, Apuestale [603D5792BD18B406]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Juegale, Apuestale [D2BEF0AE7D98EF21]
+- Juegale, Apuestale [AE21EC18514AE13E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-1] cross-album-high
+Master: Bolero Falaz [589160B44DACB162]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Bolero Falaz [BBB4FFA444D16C24]
+- Boléro Falaz [624E3D1E81162AA6]
+- Boléro Falaz [DD999A1C2AE47A2D]
+Required editable playlist memberships before any future removal:
+- add master 589160B44DACB162 to Naco Rock before removing copy 624E3D1E81162AA6
+- add master 589160B44DACB162 to Popo Party before removing copy DD999A1C2AE47A2D
+Metadata preservation:
+- none

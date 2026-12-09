@@ -1,0 +1,22 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-02T03:12:08.356004+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/7b67e9a0d85f42b18ddd394036e37841/cleanup_plan_20261202_025920.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 3
+Applied: 3
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Make You Feel My Love [273AF285892A6236] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: That's It, I Quit, I'm Moving On (Live) [CBF55A54510906C4] from group high-2 -> DupeHunt Review (track added to review playlist)
+- applied: That's It, I Quit, I'm Moving On (Live) [55E42FA42FED05B7] from group high-2 -> DupeHunt Review (track added to review playlist)

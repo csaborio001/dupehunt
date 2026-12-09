@@ -1,0 +1,628 @@
+{
+  "generated_at": "2026-12-08T12:14:00.669428+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/b299f3025f2b4180a51dadf94fb7bb54/cleanup_plan_20261208_074837.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "high-13",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "149DA4CFCB0D4F84",
+      "source_copy_persistent_id": "04ED7527A0982E3C",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-75",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "5FDB78FCF141B9F0",
+      "source_copy_persistent_id": "7FE304A6DCF5CDBE",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-158",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "610E3BB0065ED01C",
+      "source_copy_persistent_id": "55B926C2FD8D6E09",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-9",
+      "playlist_name": "Best Albums",
+      "playlist_id": null,
+      "playlist_persistent_id": "D67F94E4290786BB",
+      "master_track_persistent_id": "4B452BAF8538F41C",
+      "source_copy_persistent_id": "60792DF758CE4419",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-11",
+      "playlist_name": "Spotify Daily Mix",
+      "playlist_id": null,
+      "playlist_persistent_id": "3E8B41CC3571A2CF",
+      "master_track_persistent_id": "1746E5310E48B6B2",
+      "source_copy_persistent_id": "97A78301FAB9E4C2",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-12",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "7818FE3D13D6521F",
+      "source_copy_persistent_id": "2DAEC8040AD21AD9",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-14",
+      "playlist_name": "College Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "08B090C3E3CC7ABC",
+      "master_track_persistent_id": "88EE8A851DD1B539",
+      "source_copy_persistent_id": "062AD710297E8252",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-25",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "2BB3B48A9218670B",
+      "source_copy_persistent_id": "28A06A523C8A79A3",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-30",
+      "playlist_name": "90s Alternative",
+      "playlist_id": null,
+      "playlist_persistent_id": "2169F8B023FBC1E2",
+      "master_track_persistent_id": "1F83E52A14F9B5CB",
+      "source_copy_persistent_id": "55F24DDCAF2767F9",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-30",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "1F83E52A14F9B5CB",
+      "source_copy_persistent_id": "55F24DDCAF2767F9",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-36",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "68CBBAD17DACAD4A",
+      "source_copy_persistent_id": "03B7B04B2406CDA2",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-36",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "68CBBAD17DACAD4A",
+      "source_copy_persistent_id": "03B7B04B2406CDA2",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-36",
+      "playlist_name": "Wow",
+      "playlist_id": null,
+      "playlist_persistent_id": "A53325490AC34BD0",
+      "master_track_persistent_id": "68CBBAD17DACAD4A",
+      "source_copy_persistent_id": "03B7B04B2406CDA2",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-36",
+      "playlist_name": "SFS",
+      "playlist_id": null,
+      "playlist_persistent_id": "8FFC5EC8CF9225DF",
+      "master_track_persistent_id": "68CBBAD17DACAD4A",
+      "source_copy_persistent_id": "1172305AF47F9828",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-40",
+      "playlist_name": "Dinner Short",
+      "playlist_id": null,
+      "playlist_persistent_id": "F465ABE01DB2D3DA",
+      "master_track_persistent_id": "66DD7E12941C36BE",
+      "source_copy_persistent_id": "2A66E74CFDEF3B92",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-44",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "21EF0A1F5D569348",
+      "source_copy_persistent_id": "83AE459477DF4EF2",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-47",
+      "playlist_name": "Everyone",
+      "playlist_id": null,
+      "playlist_persistent_id": "11AB197D95CBFB9F",
+      "master_track_persistent_id": "03E75BA6216AB297",
+      "source_copy_persistent_id": "51B0FB78FDA281D3",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-58",
+      "playlist_name": "Popo Party",
+      "playlist_id": null,
+      "playlist_persistent_id": "10180023C2E14FA1",
+      "master_track_persistent_id": "704F69A98B2EDDAA",
+      "source_copy_persistent_id": "05AAE53511A8131F",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-59",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "175B1F1460C6FF14",
+      "source_copy_persistent_id": "91C7A32E3CC00C34",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-60",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "33D20BDC56187CF3",
+      "source_copy_persistent_id": "54D39FD87A8214A1",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-67",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "5F339A1CFDB19E96",
+      "source_copy_persistent_id": "4BABE502F1C54F24",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-69",
+      "playlist_name": "James",
+      "playlist_id": null,
+      "playlist_persistent_id": "4E5B500E41E8458F",
+      "master_track_persistent_id": "33C4FC01D62B3467",
+      "source_copy_persistent_id": "2D73F7A5A82357A3",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-70",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "791F767436DF79D5",
+      "source_copy_persistent_id": "0A7262D2E8B2871E",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-74",
+      "playlist_name": "College Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "08B090C3E3CC7ABC",
+      "master_track_persistent_id": "6D7F421ECB0486AF",
+      "source_copy_persistent_id": "7A450A5C0974E2ED",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-81",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "3ECDF6B1C4BADA4F",
+      "source_copy_persistent_id": "7D031B102860FD29",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-98",
+      "playlist_name": "College Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "08B090C3E3CC7ABC",
+      "master_track_persistent_id": "7C561053AF475644",
+      "source_copy_persistent_id": "0F5CBC4932C585B5",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-101",
+      "playlist_name": "College Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "08B090C3E3CC7ABC",
+      "master_track_persistent_id": "43D4AD969242FA1F",
+      "source_copy_persistent_id": "54BC8DFBF1703623",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-103",
+      "playlist_name": "All Mixed Tapes Static",
+      "playlist_id": null,
+      "playlist_persistent_id": "5D16EDBE9D04D774",
+      "master_track_persistent_id": "310C667FADCF78EE",
+      "source_copy_persistent_id": "2F0D725899213173",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-103",
+      "playlist_name": "2023_07",
+      "playlist_id": null,
+      "playlist_persistent_id": "0D594D1E62DD8552",
+      "master_track_persistent_id": "310C667FADCF78EE",
+      "source_copy_persistent_id": "2F0D725899213173",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-129",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "6DA233FAC5E9EA91",
+      "source_copy_persistent_id": "1249F2EB9F79351F",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-145",
+      "playlist_name": "Garbage",
+      "playlist_id": null,
+      "playlist_persistent_id": "49134811DDB9CD6C",
+      "master_track_persistent_id": "810ADB498318D4C5",
+      "source_copy_persistent_id": "12EB968508F6FA3A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-149",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "4A475CCB86653A94",
+      "source_copy_persistent_id": "8DA749AA2B169DB4",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-156",
+      "playlist_name": "Best Albums",
+      "playlist_id": null,
+      "playlist_persistent_id": "D67F94E4290786BB",
+      "master_track_persistent_id": "4E357C779C80B26B",
+      "source_copy_persistent_id": "6B861F0918821174",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-168",
+      "playlist_name": "World",
+      "playlist_id": null,
+      "playlist_persistent_id": "953158BAFF0DBA9D",
+      "master_track_persistent_id": "3F2BD710D0A10AE1",
+      "source_copy_persistent_id": "4092FA74B391781B",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-173",
+      "playlist_name": "Maynard Projects",
+      "playlist_id": null,
+      "playlist_persistent_id": "251C94DEEFE1A874",
+      "master_track_persistent_id": "4D3F80E6B122D2E5",
+      "source_copy_persistent_id": "3BCEF0CE6803AFD6",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-179",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "192767B9BC482A27",
+      "source_copy_persistent_id": "07C702533C86D50A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-193",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "9273D62650223039",
+      "source_copy_persistent_id": "0F50646CE478702F",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-198",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "234C4A7A3A9F9AF0",
+      "source_copy_persistent_id": "37A93630CC690B60",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-210",
+      "playlist_name": "🤘Heavy Covers🤘",
+      "playlist_id": null,
+      "playlist_persistent_id": "F5125C49DDEEC43A",
+      "master_track_persistent_id": "4807A289A0C7EA10",
+      "source_copy_persistent_id": "4C6595632396FCC3",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-210",
+      "playlist_name": "Underground Covers",
+      "playlist_id": null,
+      "playlist_persistent_id": "8E79864856CD441A",
+      "master_track_persistent_id": "4807A289A0C7EA10",
+      "source_copy_persistent_id": "4C6595632396FCC3",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-211",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "2FBF7133010482BB",
+      "source_copy_persistent_id": "2307F9184162C6F0",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-217",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "4D4AE01E0D92CA0F",
+      "source_copy_persistent_id": "1777E14662CF3ED0",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-222",
+      "playlist_name": "Grunge Goes Mellow",
+      "playlist_id": null,
+      "playlist_persistent_id": "9788C146AE99A4D6",
+      "master_track_persistent_id": "35C97ADDFBE6586F",
+      "source_copy_persistent_id": "8E08E3AF90AB541D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-223",
+      "playlist_name": "Daily Listening at The Full Planner",
+      "playlist_id": null,
+      "playlist_persistent_id": "343F01741B73FBBB",
+      "master_track_persistent_id": "9806900E123A6FD1",
+      "source_copy_persistent_id": "8410CDCC791D83EE",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-224",
+      "playlist_name": "Rammstein",
+      "playlist_id": null,
+      "playlist_persistent_id": "BA77F987CC2AA8CF",
+      "master_track_persistent_id": "4BF5AF5E9BB099BE",
+      "source_copy_persistent_id": "69AE6FCE618703BD",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-227",
+      "playlist_name": "Für Diane",
+      "playlist_id": null,
+      "playlist_persistent_id": "DE12A7D3D148CFF1",
+      "master_track_persistent_id": "3B3355A035E6644F",
+      "source_copy_persistent_id": "2729C79E33552479",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-228",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "2B87B913076B290F",
+      "source_copy_persistent_id": "6D54C031804608AA",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-234",
+      "playlist_name": "Rocktail",
+      "playlist_id": null,
+      "playlist_persistent_id": "032FAA430499E4F8",
+      "master_track_persistent_id": "66067AE93985DD67",
+      "source_copy_persistent_id": "87532635953C5305",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-240",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "595BB3C84CAD9EC0",
+      "source_copy_persistent_id": "29D9B65144A7E7D0",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-243",
+      "playlist_name": "More",
+      "playlist_id": null,
+      "playlist_persistent_id": "B71DAF32949D0CD8",
+      "master_track_persistent_id": "034F66E3C8D84737",
+      "source_copy_persistent_id": "50DAD5B376DC93F4",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-256",
+      "playlist_name": "Male 80s",
+      "playlist_id": null,
+      "playlist_persistent_id": "DCAF59E57057C149",
+      "master_track_persistent_id": "67DB23C359092994",
+      "source_copy_persistent_id": "7D28232E13D72FF0",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-256",
+      "playlist_name": "Rock 80s",
+      "playlist_id": null,
+      "playlist_persistent_id": "6992D6C9EB3902C5",
+      "master_track_persistent_id": "67DB23C359092994",
+      "source_copy_persistent_id": "7D28232E13D72FF0",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-286",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "88D364FCDCB326F9",
+      "source_copy_persistent_id": "8275AEAA8F0D27A1",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-286",
+      "playlist_name": "More",
+      "playlist_id": null,
+      "playlist_persistent_id": "B71DAF32949D0CD8",
+      "master_track_persistent_id": "88D364FCDCB326F9",
+      "source_copy_persistent_id": "8275AEAA8F0D27A1",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-291",
+      "playlist_name": "Best Albums",
+      "playlist_id": null,
+      "playlist_persistent_id": "D67F94E4290786BB",
+      "master_track_persistent_id": "3BEEECEE5DB379A8",
+      "source_copy_persistent_id": "31F8A924FE5F52F0",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-292",
+      "playlist_name": "Rocktail",
+      "playlist_id": null,
+      "playlist_persistent_id": "032FAA430499E4F8",
+      "master_track_persistent_id": "3D0E7C6BB137CE53",
+      "source_copy_persistent_id": "9157C6AE4E75E8BA",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-293",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "7F0C721FC5E6C619",
+      "source_copy_persistent_id": "64D52DD51AADACA3",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-294",
+      "playlist_name": "90s Alternative",
+      "playlist_id": null,
+      "playlist_persistent_id": "2169F8B023FBC1E2",
+      "master_track_persistent_id": "87E743AEA808DAE0",
+      "source_copy_persistent_id": "367544FFDD94FA61",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-313",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "7994F2B5C90E7022",
+      "source_copy_persistent_id": "98DB544766CF433D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-315",
+      "playlist_name": "80s Dance",
+      "playlist_id": null,
+      "playlist_persistent_id": "BE053A96D7B476B2",
+      "master_track_persistent_id": "0EC3966C9088F445",
+      "source_copy_persistent_id": "3E3C29297CDB5C47",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-315",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "0EC3966C9088F445",
+      "source_copy_persistent_id": "3E3C29297CDB5C47",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-317",
+      "playlist_name": "Blow Shit Up",
+      "playlist_id": null,
+      "playlist_persistent_id": "830CC0902BBC2388",
+      "master_track_persistent_id": "4C67615305AFCEFC",
+      "source_copy_persistent_id": "870FCE75D7C13CA3",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,35 @@
+Dupe Hunt Plan Verification Summary
+===================================
+Generated at: 2026-12-01T23:05:01.438124+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/6f6bc57be08f432db7da5d7037131d3a/cleanup_plan_20261201_230501.json
+Cleanup plan generated at: 2026-12-01T23:05:01.436304+00:00
+Status: blocked
+Dry run: yes
+Groups checked: 9
+Issues: 18
+Blockers: 13
+Warnings: 5
+
+Safety:
+- This is a read-only verification report.
+- No Music.app or file changes were made.
+
+Issues:
+- BLOCKER [global]: duplicate removal is not implemented
+- BLOCKER [global]: backup has not been verified
+- WARNING [global]: source scan had 11 playlist warnings
+- WARNING [global]: source scan had 21 track warnings/location errors
+- BLOCKER [high-1]: duplicate removal is not implemented
+- BLOCKER [high-2]: duplicate removal is not implemented
+- BLOCKER [high-3]: duplicate removal is not implemented
+- BLOCKER [high-4]: duplicate removal is not implemented
+- WARNING [high-4]: one or more local file tracks has no readable file path
+- WARNING [high-4]: one or more tracks has scan warnings
+- WARNING [high-4]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-4]: F922AC32F785630C: copy has no readable local file path
+- BLOCKER [high-4]: F922AC32F785630C: copy has scan warnings
+- BLOCKER [high-5]: duplicate removal is not implemented
+- BLOCKER [high-6]: duplicate removal is not implemented
+- BLOCKER [high-7]: duplicate removal is not implemented
+- BLOCKER [high-8]: duplicate removal is not implemented
+- BLOCKER [high-9]: duplicate removal is not implemented

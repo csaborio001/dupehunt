@@ -1,0 +1,26 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-12-07T22:42:57.570836+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/0b8698868b6744e38e648464cc7b044f/cleanup_plan_20261207_224127.json
+Dry run: no
+Actions: 10
+Applied: 10
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Music.app playlist additions were attempted because --apply was used.
+
+Actions:
+- applied: add master 4681D4D49DB18836 to Techno Alternative Progressive Music for group high-22 before removing copy 0CC120121FCE8A1C (track added to playlist; membership verified)
+- applied: add master A2AD42D6B468200C to Spotify Daily Mix for group high-37 before removing copy 17AFA65C5D81B1D7 (track added to playlist; membership verified)
+- applied: add master 9EA2BA662B680383 to Adult Alternative for group high-40 before removing copy A4013D73F82E39CC (track added to playlist; membership verified)
+- applied: add master 9EA2BA662B680383 to Spotify Daily Mix for group high-40 before removing copy A4013D73F82E39CC (track added to playlist; membership verified)
+- applied: add master 9EA2BA662B680383 to Techno Alternative Progressive Music for group high-40 before removing copy C95B7AD72C6279F5 (track added to playlist; membership verified)
+- applied: add master 739EF826055CFB0F to Mellow Drama for group high-46 before removing copy C07D526835295AB8 (track added to playlist; membership verified)
+- applied: add master 56391AB044EF3C79 to Techno Alternative Progressive Music for group high-65 before removing copy D14296CCB5322EB8 (track added to playlist; membership verified)
+- applied: add master A6493F229152F6E9 to Mellow Drama for group high-69 before removing copy CB195B9A7E0CF584 (track added to playlist; membership verified)
+- applied: add master F348EE92ECAFEF20 to Techno Alternative Progressive Music for group high-206 before removing copy F3C6C2C09CFB3FCA (track added to playlist; membership verified)
+- applied: add master 46954ECA6343C5AE to Techno Alternative Progressive Music for group high-226 before removing copy 81E35FA925913EAD (track added to playlist; membership verified)

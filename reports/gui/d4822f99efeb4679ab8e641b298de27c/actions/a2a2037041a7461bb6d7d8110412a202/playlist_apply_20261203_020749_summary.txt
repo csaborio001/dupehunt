@@ -1,0 +1,17 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-12-03T02:07:49.249138+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/d4822f99efeb4679ab8e641b298de27c/cleanup_plan_20261203_005510.json
+Dry run: no
+Actions: 0
+Applied: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Music.app playlist additions were attempted because --apply was used.
+
+Warnings:
+- cleanup plan contains no playlist migrations to apply

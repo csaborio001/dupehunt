@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-12-07T02:02:26.004603+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/5af71b87aad2400aac21b54be53aece0/cleanup_plan_20261207_020200.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "Naco Rock",
+      "playlist_id": null,
+      "playlist_persistent_id": "60E00887C89F0576",
+      "master_track_persistent_id": "589160B44DACB162",
+      "source_copy_persistent_id": "624E3D1E81162AA6",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "Popo Party",
+      "playlist_id": null,
+      "playlist_persistent_id": "10180023C2E14FA1",
+      "master_track_persistent_id": "589160B44DACB162",
+      "source_copy_persistent_id": "DD999A1C2AE47A2D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

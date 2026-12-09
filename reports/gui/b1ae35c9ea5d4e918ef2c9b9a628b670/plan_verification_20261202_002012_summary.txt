@@ -1,0 +1,93 @@
+Dupe Hunt Plan Verification Summary
+===================================
+Generated at: 2026-12-02T00:20:12.264467+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/b1ae35c9ea5d4e918ef2c9b9a628b670/cleanup_plan_20261202_002012.json
+Cleanup plan generated at: 2026-12-02T00:20:12.260233+00:00
+Status: blocked
+Dry run: yes
+Groups checked: 24
+Issues: 76
+Blockers: 50
+Warnings: 26
+
+Safety:
+- This is a read-only verification report.
+- No Music.app or file changes were made.
+
+Issues:
+- BLOCKER [global]: duplicate removal is not implemented
+- BLOCKER [global]: backup has not been verified
+- WARNING [global]: source scan had 11 playlist warnings
+- WARNING [global]: source scan had 12 track warnings/location errors
+- BLOCKER [high-1]: duplicate removal is not implemented
+- BLOCKER [high-2]: duplicate removal is not implemented
+- BLOCKER [high-3]: duplicate removal is not implemented
+- BLOCKER [high-4]: duplicate removal is not implemented
+- WARNING [high-4]: one or more local file tracks has no readable file path
+- WARNING [high-4]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-4]: 83FA1A8E82C36FF4: copy has no readable local file path
+- BLOCKER [high-4]: 83FA1A8E82C36FF4: copy has scan warnings
+- BLOCKER [high-6]: duplicate removal is not implemented
+- WARNING [high-6]: one or more local file tracks has no readable file path
+- WARNING [high-6]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-6]: 0BEC0070A49549C0: copy has no readable local file path
+- BLOCKER [high-6]: 0BEC0070A49549C0: copy has scan warnings
+- BLOCKER [high-8]: duplicate removal is not implemented
+- WARNING [high-8]: one or more local file tracks has no readable file path
+- WARNING [high-8]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-8]: A1600D9BAFC39843: copy has no readable local file path
+- BLOCKER [high-8]: A1600D9BAFC39843: copy has scan warnings
+- BLOCKER [high-10]: duplicate removal is not implemented
+- WARNING [high-10]: one or more local file tracks has no readable file path
+- WARNING [high-10]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-10]: 4F33A07192A5C6DA: copy has no readable local file path
+- BLOCKER [high-10]: 4F33A07192A5C6DA: copy has scan warnings
+- BLOCKER [high-12]: duplicate removal is not implemented
+- BLOCKER [high-13]: duplicate removal is not implemented
+- BLOCKER [high-14]: duplicate removal is not implemented
+- BLOCKER [high-15]: duplicate removal is not implemented
+- WARNING [high-15]: one or more local file tracks has no readable file path
+- WARNING [high-15]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-15]: 95FF02EFDF56F680: copy has no readable local file path
+- BLOCKER [high-15]: 95FF02EFDF56F680: copy has scan warnings
+- BLOCKER [high-17]: duplicate removal is not implemented
+- WARNING [high-17]: one or more local file tracks has no readable file path
+- WARNING [high-17]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-17]: 4921879B786F49A1: copy has no readable local file path
+- BLOCKER [high-17]: 4921879B786F49A1: copy has scan warnings
+- BLOCKER [high-19]: duplicate removal is not implemented
+- BLOCKER [high-20]: duplicate removal is not implemented
+- BLOCKER [high-21]: duplicate removal is not implemented
+- WARNING [high-21]: one or more local file tracks has no readable file path
+- WARNING [high-21]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-21]: 5AE2D70A8A413461: copy has no readable local file path
+- BLOCKER [high-21]: 5AE2D70A8A413461: copy has scan warnings
+- BLOCKER [high-24]: duplicate removal is not implemented
+- BLOCKER [high-25]: duplicate removal is not implemented
+- WARNING [high-25]: one or more local file tracks has no readable file path
+- WARNING [high-25]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-25]: 1129E4D9EB4D308F: copy has no readable local file path
+- BLOCKER [high-25]: 1129E4D9EB4D308F: copy has scan warnings
+- BLOCKER [high-27]: duplicate removal is not implemented
+- BLOCKER [high-28]: duplicate removal is not implemented
+- WARNING [high-28]: one or more local file tracks has no readable file path
+- WARNING [high-28]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-28]: A261D7B9A21EFAC7: copy has no readable local file path
+- BLOCKER [high-28]: A261D7B9A21EFAC7: copy has scan warnings
+- BLOCKER [high-30]: duplicate removal is not implemented
+- WARNING [high-30]: one or more local file tracks has no readable file path
+- WARNING [high-30]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-30]: 0D663D2555375310: copy has no readable local file path
+- BLOCKER [high-30]: 0D663D2555375310: copy has scan warnings
+- BLOCKER [high-32]: duplicate removal is not implemented
+- BLOCKER [high-33]: duplicate removal is not implemented
+- WARNING [high-33]: one or more local file tracks has no readable file path
+- WARNING [high-33]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-33]: CA05979CE0272996: copy has no readable local file path
+- BLOCKER [high-33]: CA05979CE0272996: copy has scan warnings
+- BLOCKER [high-35]: duplicate removal is not implemented
+- WARNING [high-35]: one or more local file tracks has no readable file path
+- WARNING [high-35]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-35]: F52615F4BD058302: copy has no readable local file path
+- BLOCKER [high-35]: F52615F4BD058302: copy has scan warnings
+- BLOCKER [high-37]: duplicate removal is not implemented

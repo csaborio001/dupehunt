@@ -1,0 +1,56 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-10-26T22:35:53.499079+00:00
+Source duplicate report: /Users/csaborio/Library/CloudStorage/OneDrive-Personal/ScorpioTek/DupeHunt/reports/gui/e3f8c350d8d04e0db8d0305078cfc6ee/duplicate_candidates_20261026_223553.json
+Source decision report: /Users/csaborio/Library/CloudStorage/OneDrive-Personal/ScorpioTek/DupeHunt/reports/gui/e3f8c350d8d04e0db8d0305078cfc6ee/duplicate_decisions_20261026_223553.json
+Dry run: yes
+Duplicate groups planned: 2
+Copies considered for later removal: 2
+Playlist migrations needed: 0
+Metadata preservation items: 1
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 2
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 9 playlist warnings
+- source scan had 2 track warnings/location errors
+
+[high-1] high
+Master: Baby, I Love You [0F02B5EBE491C025]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Baby, I Love You [0E9FCDD8DA3BB5F6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-2] cross-album-high
+Master: I Wanna Be Sedated [AF68BD1F3F9C2A6E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- I Wanna Be Sedated [3316192D3F0ECD8A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('TAPM' from 3316192D3F0ECD8A)

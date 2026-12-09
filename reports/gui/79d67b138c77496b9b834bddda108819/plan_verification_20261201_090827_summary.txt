@@ -1,0 +1,28 @@
+Dupe Hunt Plan Verification Summary
+===================================
+Generated at: 2026-12-01T09:08:27.972386+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/79d67b138c77496b9b834bddda108819/cleanup_plan_20261201_090827.json
+Cleanup plan generated at: 2026-12-01T09:08:27.971834+00:00
+Status: blocked
+Dry run: yes
+Groups checked: 1
+Issues: 11
+Blockers: 5
+Warnings: 6
+
+Safety:
+- This is a read-only verification report.
+- No Music.app or file changes were made.
+
+Issues:
+- BLOCKER [global]: duplicate removal is not implemented
+- BLOCKER [global]: backup has not been verified
+- WARNING [global]: source scan had 11 playlist warnings
+- WARNING [global]: source scan had 16 track warnings/location errors
+- BLOCKER [cross-album-high-1]: duplicate removal is not implemented
+- WARNING [cross-album-high-1]: one or more local file tracks has no readable file path
+- WARNING [cross-album-high-1]: one or more tracks has scan warnings
+- WARNING [cross-album-high-1]: tracks are from different albums
+- WARNING [cross-album-high-1]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [cross-album-high-1]: 0E09F2D39EF3941E: copy has no readable local file path
+- BLOCKER [cross-album-high-1]: 0E09F2D39EF3941E: copy has scan warnings

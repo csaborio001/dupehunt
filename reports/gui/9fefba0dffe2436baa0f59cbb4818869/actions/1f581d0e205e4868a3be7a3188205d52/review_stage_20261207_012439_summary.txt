@@ -1,0 +1,30 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T01:24:39.906992+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/9fefba0dffe2436baa0f59cbb4818869/cleanup_plan_20261207_012353.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 11
+Applied: 11
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Dark Road [F5A638C8B6483701] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Georgia On My Mind [B00CA4EA0B423EFE] from group high-2 -> DupeHunt Review (track added to review playlist)
+- applied: I Can Dream, Can’t I? [8F243670101A6977] from group high-3 -> DupeHunt Review (track added to review playlist)
+- applied: I Can Dream, Can’t I? [DA50BF9041B13600] from group high-3 -> DupeHunt Review (track added to review playlist)
+- applied: I Put a Spell On You [655FC7BFC3F3FA27] from group high-5 -> DupeHunt Review (track added to review playlist)
+- applied: Memphis In June [24B36129952ACCDE] from group high-6 -> DupeHunt Review (track added to review playlist)
+- applied: No More "I Love You's" [A71215125D2AAC33] from group high-7 -> DupeHunt Review (track added to review playlist)
+- applied: No More "I Love You's" [53A4FAF20DAAA799] from group high-7 -> DupeHunt Review (track added to review playlist)
+- applied: Stay by Me [704C47D640F35BFB] from group high-9 -> DupeHunt Review (track added to review playlist)
+- applied: Waiting In Vain [6BA996EF9C5A1C20] from group high-10 -> DupeHunt Review (track added to review playlist)
+- applied: You Belong To Me [4501B1C4128962D0] from group high-11 -> DupeHunt Review (track added to review playlist)

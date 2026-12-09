@@ -1,0 +1,546 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-02T00:20:12.254690+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/b1ae35c9ea5d4e918ef2c9b9a628b670/music_scan_20261202_002012.json
+Scan generated at: 2026-12-02T00:20:12.096584+00:00
+Artist filter: AFI
+Playlist filter: none
+Non-local/cloud tracks included: no
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 24
+Tracks in duplicate groups: 61
+Extra copies beyond one per group: 37
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 12 track warnings/location errors
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': '17 crimes', 'artist': 'afi', 'album': 'burials', 'albums': ['Burials'], 'duration_seconds': '177'}
+- MASTER: 17 Crimes
+  persistent ID: DE35BBE4AD0A18D3
+  album: Burials
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124107; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, favorited
+  editable playlists: Blow Shit Up, Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/AFI/Burials/1-05 17 Crimes.m4a
+- copy: 17 Crimes
+  persistent ID: 938BBF8DF750F439
+  album: Burials
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Burials/1-05 17 Crimes.mp3
+
+[high-2] HIGH - same name, artist, album, and duration
+Key: {'name': 'a deep slow panic', 'artist': 'afi', 'album': 'burials', 'albums': ['Burials'], 'duration_seconds': '242'}
+- MASTER: A Deep Slow Panic
+  persistent ID: 950A7F150240F0D9
+  album: Burials
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124109; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, favorited
+  editable playlists: Blow Shit Up, Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/AFI/Burials/1-03 A Deep Slow Panic.m4a
+- copy: A Deep Slow Panic
+  persistent ID: 06B0E84A514A3E76
+  album: Burials
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Burials/1-03 A Deep Slow Panic.mp3
+
+[high-3] HIGH - same name, artist, album, and duration
+Key: {'name': 'anxious', 'artist': 'afi', 'album': 'burials', 'albums': ['Burials'], 'duration_seconds': '231'}
+- MASTER: Anxious
+  persistent ID: 7B2A6AAD15CFBBF2
+  album: Burials
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Burials/1-12 Anxious.m4a
+- copy: Anxious
+  persistent ID: 1AEAFE478869E1E4
+  album: Burials
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Blow Shit Up, Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/AFI/Burials/1-12 Anxious.mp3
+
+[high-4] HIGH - same name, artist, album, and duration
+Key: {'name': 'bleed black', 'artist': 'afi', 'album': 'sing the sorrow', 'albums': ['Sing the Sorrow'], 'duration_seconds': '256'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Bleed Black
+  persistent ID: C5CB9A30253A44A5
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/03 Bleed Black.mp3
+- copy: Bleed Black
+  persistent ID: 83FA1A8E82C36FF4
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 107367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Bleed Black
+  persistent ID: AB1A4DF12B9E1078
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/03 Bleed Black.mp3
+
+[high-6] HIGH - same name, artist, album, and duration
+Key: {'name': 'but home is nowhere', 'artist': 'afi', 'album': 'sing the sorrow', 'albums': ['Sing the Sorrow'], 'duration_seconds': '227'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: ...But Home Is Nowhere
+  persistent ID: D217D12298B125E5
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/12 ...But Home Is Nowhere.mp3
+- copy: ...But Home Is Nowhere
+  persistent ID: 0BEC0070A49549C0
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 107366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+- copy: ...But Home Is Nowhere
+  persistent ID: B6041DAE156E19CA
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/12 ...But Home Is Nowhere.mp3
+
+[high-8] HIGH - same name, artist, album, and duration
+Key: {'name': 'dancing through sunday', 'artist': 'afi', 'album': 'sing the sorrow', 'albums': ['Sing the Sorrow'], 'duration_seconds': '147'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Dancing Through Sunday
+  persistent ID: 5B439D192718CA69
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/05 Dancing Through Sunday.mp3
+- copy: Dancing Through Sunday
+  persistent ID: A1600D9BAFC39843
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 107364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Dancing Through Sunday
+  persistent ID: 1F007BA094C43BBE
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/05 Dancing Through Sunday.mp3
+
+[high-10] HIGH - same name, artist, album, and duration
+Key: {'name': 'death of seasons', 'artist': 'afi', 'album': 'sing the sorrow', 'albums': ['Sing the Sorrow'], 'duration_seconds': '239'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Death of Seasons
+  persistent ID: 84A945286FEA6213
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/07 Death of Seasons.mp3
+- copy: Death of Seasons
+  persistent ID: 4F33A07192A5C6DA
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 107366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Death of Seasons
+  persistent ID: 33C99D719C718E54
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/07 Death of Seasons.mp3
+
+[high-12] HIGH - same name, artist, album, and duration
+Key: {'name': 'heart stops', 'artist': 'afi', 'album': 'burials', 'albums': ['Burials'], 'duration_seconds': '188'}
+- MASTER: Heart Stops
+  persistent ID: 3B288ACF860D28C9
+  album: Burials
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/AFI/Burials/1-07 Heart Stops.m4a
+- copy: Heart Stops
+  persistent ID: 0302328E1FA9D300
+  album: Burials
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Burials/1-07 Heart Stops.mp3
+
+[high-13] HIGH - same name, artist, album, and duration
+Key: {'name': 'i hope you suffer', 'artist': 'afi', 'album': 'burials', 'albums': ['Burials'], 'duration_seconds': '278'}
+- MASTER: I Hope You Suffer
+  persistent ID: 41A966ED2AFBC202
+  album: Burials
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Burials/1-02 I Hope You Suffer.m4a
+- copy: I Hope You Suffer
+  persistent ID: 337CE67141520767
+  album: Burials
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Blow Shit Up, Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/AFI/Burials/1-02 I Hope You Suffer.mp3
+
+[high-14] HIGH - same name, artist, album, and duration
+Key: {'name': 'kiss and control', 'artist': 'afi', 'album': 'december underground', 'albums': ['December Underground'], 'duration_seconds': '259'}
+- MASTER: Kiss and Control
+  persistent ID: B3602B823757153E
+  album: December Underground
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/December Underground/09 Kiss and Control.mp3
+- copy: Kiss and Control
+  persistent ID: 32876C43FD76AB89
+  album: December Underground
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/December Underground/09 Kiss and Control.mp3
+
+[high-15] HIGH - same name, artist, album, and duration
+Key: {'name': 'miseria cantare the beginning', 'artist': 'afi', 'album': 'sing the sorrow', 'albums': ['Sing the Sorrow'], 'duration_seconds': '177'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Miseria Cantare: The Beginning
+  persistent ID: 49393C80ACD2F338
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/01 Miseria Cantare_ The Beginning.mp3
+- copy: Miseria Cantare: The Beginning
+  persistent ID: 95FF02EFDF56F680
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 107365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Miseria Cantare: The Beginning
+  persistent ID: 29DF0DC111DC2414
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/01 Miseria Cantare_ The Beginning.mp3
+
+[high-17] HIGH - same name, artist, album, and duration
+Key: {'name': 'paper airplanes', 'artist': 'afi', 'album': 'sing the sorrow', 'albums': ['Sing The Sorrow'], 'duration_seconds': '238'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Paper Airplanes (Makeshift Wings)
+  persistent ID: CDE07474F4ABF50D
+  album: Sing The Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/09 Paper Airplanes (Makeshift Wings).mp3
+- copy: Paper Airplanes (Makeshift Wings)
+  persistent ID: 4921879B786F49A1
+  album: Sing The Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 107366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Paper Airplanes (Makeshift Wings)
+  persistent ID: 6F194E8806E2E82A
+  album: Sing The Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/09 Paper Airplanes (Makeshift Wings).mp3
+
+[high-19] HIGH - same name, artist, album, and duration
+Key: {'name': 'prelude 1221', 'artist': 'afi', 'album': 'december underground', 'albums': ['December Underground'], 'duration_seconds': '102'}
+- MASTER: Prelude 12/21
+  persistent ID: 97E189EFAA21F6C5
+  album: December Underground
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113363; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/December Underground/01 Prelude 12_21.mp3
+- copy: Prelude 12/21
+  persistent ID: 3F6C78A902714BAB
+  album: December Underground
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113363; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/December Underground/01 Prelude 12_21.mp3
+
+[high-20] HIGH - same name, artist, album, and duration
+Key: {'name': 'rabbits are roadkill on route 37', 'artist': 'afi', 'album': 'december underground', 'albums': ['December Underground'], 'duration_seconds': '231'}
+- MASTER: Rabbits Are Roadkill On Route 37
+  persistent ID: E075B2F2E49C20DA
+  album: December Underground
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/December Underground/Rabbits Are Roadkill On Route 37.mp3
+- copy: Rabbits Are Roadkill On Route 37
+  persistent ID: E4C180D1EC71D2B1
+  album: December Underground
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/December Underground/Rabbits Are Roadkill On Route 37.mp3
+
+[high-21] HIGH - same name, artist, album, and duration
+Key: {'name': 'silver and cold', 'artist': 'afi', 'album': 'sing the sorrow', 'albums': ['Sing the Sorrow'], 'duration_seconds': '251-252'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Silver and Cold
+  persistent ID: 44C8A71B02D920A7
+  album: Sing the Sorrow
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/04 Silver and Cold.m4a
+- copy: Silver and Cold
+  persistent ID: 5AE2D70A8A413461
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 107467; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, missing file path, preferred local track, rating 100
+  editable playlists: Blow Shit Up
+  location: <missing>
+- copy: Silver and Cold
+  persistent ID: 75AAA81C63E5FAD5
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113467; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/04 Silver and Cold.mp3
+- copy: Silver and Cold
+  persistent ID: BF495C857437BEF6
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/04 Silver and Cold.mp3
+
+[high-24] HIGH - same name, artist, album, and duration
+Key: {'name': 'summer shudder', 'artist': 'afi', 'album': 'december underground', 'albums': ['December Underground'], 'duration_seconds': '187'}
+- MASTER: Summer Shudder
+  persistent ID: 14B71D52BB49252E
+  album: December Underground
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113465; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, favorited
+  editable playlists: Blow Shit Up, Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/AFI/December Underground/04 Summer Shudder.mp3
+- copy: Summer Shudder
+  persistent ID: 2691E02256C3E878
+  album: December Underground
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/December Underground/04 Summer Shudder.mp3
+
+[high-25] HIGH - same name, artist, album, and duration
+Key: {'name': 'the great disappointment', 'artist': 'afi', 'album': 'sing the sorrow', 'albums': ['Sing the Sorrow'], 'duration_seconds': '327'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: The Great Disappointment
+  persistent ID: 3F810E9DF0981E52
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/08 The Great Disappointment.mp3
+- copy: The Great Disappointment
+  persistent ID: 1129E4D9EB4D308F
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 107369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+- copy: The Great Disappointment
+  persistent ID: 16E7432B07568ADC
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/08 The Great Disappointment.mp3
+
+[high-27] HIGH - same name, artist, album, and duration
+Key: {'name': 'the killing lights', 'artist': 'afi', 'album': 'december underground', 'albums': ['December Underground'], 'duration_seconds': '244'}
+- MASTER: The Killing Lights
+  persistent ID: 7978B1EDB57E67D9
+  album: December Underground
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/December Underground/10 The Killing Lights.m4a
+- copy: The Killing Lights
+  persistent ID: 46CCED015F6FA955
+  album: December Underground
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/December Underground/10 The Killing Lights.mp3
+
+[high-28] HIGH - same name, artist, album, and duration
+Key: {'name': 'the leaving song', 'artist': 'afi', 'album': 'sing the sorrow', 'albums': ['Sing the Sorrow'], 'duration_seconds': '164'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: The Leaving Song
+  persistent ID: B8A4A562A3AD15BC
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/11 The Leaving Song.mp3
+- copy: The Leaving Song
+  persistent ID: A261D7B9A21EFAC7
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 107365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+- copy: The Leaving Song
+  persistent ID: 49D2605D9F38A624
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/11 The Leaving Song.mp3
+
+[high-30] HIGH - same name, artist, album, and duration
+Key: {'name': 'the leaving song pt ii', 'artist': 'afi', 'album': 'sing the sorrow', 'albums': ['Sing the Sorrow'], 'duration_seconds': '211'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: The Leaving Song Pt. II
+  persistent ID: C91606BD55766763
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/02 The Leaving Song Pt. II.mp3
+- copy: The Leaving Song Pt. II
+  persistent ID: 0D663D2555375310
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 107366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+- copy: The Leaving Song Pt. II
+  persistent ID: 64EA9E52604A520C
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/02 The Leaving Song Pt. II.mp3
+
+[high-32] HIGH - same name, artist, album, and duration
+Key: {'name': 'the_hanging_garden', 'artist': 'afi', 'album': 'a fire inside', 'albums': ['A Fire Inside'], 'duration_seconds': '261'}
+- MASTER: The_Hanging_Garden
+  persistent ID: EB23D280550CDE51
+  album: A Fire Inside
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/A Fire Inside/03 The_Hanging_Garden 1.mp3
+- copy: The_Hanging_Garden
+  persistent ID: 930AD6A5D679D913
+  album: A Fire Inside
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/A Fire Inside/03 The_Hanging_Garden.mp3
+
+[high-33] HIGH - same name, artist, album, and duration
+Key: {'name': 'this celluloid dream', 'artist': 'afi', 'album': 'sing the sorrow', 'albums': ['Sing the Sorrow'], 'duration_seconds': '252'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: This Celluloid Dream
+  persistent ID: 3A6855EB6A40E654
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/10 This Celluloid Dream.mp3
+- copy: This Celluloid Dream
+  persistent ID: CA05979CE0272996
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 107367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+- copy: This Celluloid Dream
+  persistent ID: 2116E37CC99854E0
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/10 This Celluloid Dream.mp3
+
+[high-35] HIGH - same name, artist, album, and duration
+Key: {'name': 'this time imperfect', 'artist': 'afi', 'album': 'sing the sorrow', 'albums': ['Sing the Sorrow'], 'duration_seconds': '236'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: This Time Imperfect
+  persistent ID: 6D3418ECC327ABEC
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/12 This Time Imperfect.mp3
+- copy: This Time Imperfect
+  persistent ID: F52615F4BD058302
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 107366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+- copy: This Time Imperfect
+  persistent ID: 5D787A41305A80EF
+  album: Sing the Sorrow
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Sing the Sorrow/12 This Time Imperfect.mp3
+
+[high-37] HIGH - same name, artist, album, and duration
+Key: {'name': 'wild', 'artist': 'afi', 'album': 'burials', 'albums': ['Burials'], 'duration_seconds': '192'}
+- MASTER: Wild
+  persistent ID: 70F699FBBC64563C
+  album: Burials
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124208; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, favorited, rating 100
+  editable playlists: Blow Shit Up, Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/AFI/Burials/1-10 Wild.m4a
+- copy: Wild
+  persistent ID: 3300F570D788AFD1
+  album: Burials
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AFI/Burials/1-10 Wild.mp3

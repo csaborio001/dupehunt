@@ -1,0 +1,69 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T01:06:25.524325+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/f24c2151c2ca4e86b6d3d04ae6e468f6/music_scan_20261207_010622.json
+Scan generated at: 2026-12-07T01:06:22.651393+00:00
+Artist filter: Andrea Bocelli
+Playlist filter: none
+Non-local/cloud tracks included: no
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 2
+Tracks in duplicate groups: 6
+Extra copies beyond one per group: 4
+Timing: matching_and_master_selection: 0.003s
+Timing: candidate_memberships: 2.864s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'ave maria', 'artist': 'andrea bocelli', 'album': 'classical compilation', 'albums': ['Classical Compilation'], 'duration_seconds': '266-267'}
+- MASTER: Ave Maria
+  persistent ID: 23411A044A847D98
+  album: Classical Compilation
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Andrea Bocelli/Classical Compilation/Ave Maria.m4a
+- copy: Ave Maria
+  persistent ID: 7362DEA460926A10
+  album: Classical Compilation
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Andrea Bocelli/Classical Compilation/Ave Maria.mp3
+
+[high-2] HIGH - same name, artist, album, and duration
+Key: {'name': 'somos novios', 'artist': 'andrea bocelli', 'album': 'amore', 'albums': ['Amore'], 'duration_seconds': '262'}
+- MASTER: Somos Novios (It's Impossible)
+  persistent ID: C1474A6CFE4E896C
+  album: Amore
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Andrea Bocelli/Amore/Somos Novios (It's Impossible) 1.mp3
+- copy: Somos Novios (It's Impossible)
+  persistent ID: 4BBE291F8FC0E65E
+  album: Amore
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Andrea Bocelli/Amore/Somos Novios (It's Impossible).mp3
+- copy: Somos Novios (It's Impossible)
+  persistent ID: 0F7669C7B8E421A8
+  album: Amore
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Andrea Bocelli/Amore/Somos Novios (It's Impossible) 2.mp3
+- copy: Somos Novios
+  persistent ID: 60AF4CEFE85AC933
+  album: Amore
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Andrea Bocelli/Amore/05 Somos Novios.mp3

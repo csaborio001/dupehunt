@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-01T01:15:08.080812+00:00",
+  "source_scan": "/Users/csaborio/code/dupe-hunt/reports/gui/a495bc80561d4b6b9d58fe83c5006270/music_scan_20261201_011507.json",
+  "scan_generated_at": "2026-12-01T01:15:07.912980+00:00",
+  "artist_filter": "Lana Del Rey",
+  "include_non_local": false,
+  "allow_trailing_number_duplicates": true,
+  "allow_different_albums": true,
+  "master_preference": "cloud",
+  "groups": [],
+  "playlist_filter": null,
+  "loose_title_matching": true,
+  "warnings": [
+    "source scan had 1 top-level warnings",
+    "source scan had 9 playlist warnings"
+  ]
+}

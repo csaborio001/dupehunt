@@ -1,0 +1,18 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-12-01T22:11:52.552978+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/0d52f97af88146eab16cfebd03030671/cleanup_plan_20261201_132650.json
+Dry run: no
+Actions: 2
+Applied: 2
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Music.app playlist additions were attempted because --apply was used.
+
+Actions:
+- applied: add master A733047E5B2BBA71 to Techno Alternative Progressive Music for group high-1 before removing copy 06581A710A792A07 (track added to playlist; membership verified)
+- applied: add master 52AC37D888E53C39 to Maynard Projects for group high-4 before removing copy 26D5271BCC9B431E (track added to playlist; membership verified)

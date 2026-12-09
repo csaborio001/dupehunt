@@ -1,0 +1,171 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T06:08:20.835909+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/f9869eeb22b8450ba5d2a93422472043/duplicate_candidates_20261207_060820.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/f9869eeb22b8450ba5d2a93422472043/duplicate_decisions_20261207_060820.json
+Dry run: yes
+Duplicate groups planned: 13
+Copies considered for later removal: 13
+Playlist migrations needed: 0
+Metadata preservation items: 0
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 13
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-1] high
+Master: Black 14 [2A7BC4999ADCAEFB]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Black 14 [835D31D89303B4FA]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-2] high
+Master: California [7BFA909AE65B8974]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- California [0E5F88F86907E608]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-3] high
+Master: Chrysanthemum [278EA5909A8FA632]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Chrysanthemum [357D2AE500027CFC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-4] high
+Master: Dharma [B857C4E71D35E7FF]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Dharma [8AE27931AF527CEB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-5] high
+Master: Get Down Jerry [23F236C1252CDD0B]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Get Down Jerry [AA0224A37E298A50]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-6] high
+Master: Get Her Way [409F1CD628E9CD66]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Get Her Way [D4EA1C7811BEE678]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-7] high
+Master: God [3651623E9BFAA347]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- God [83ECD32A9C4BB218]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-8] high
+Master: Need [14162824CF2A0AF5]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Need [6B7F6460E6DF556B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-9] high
+Master: Nickell Bag [5A948B714C31EDA0]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Nickell Bag [789E37BC6EB8F516]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-10] high
+Master: Paper Courage [A43264715A530A6F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Paper Courage [58646A90CDF12FA4]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-11] high
+Master: R.I.P. [5C2A93ECE9EC2985]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- R.I.P. [81E03A335CFF5586]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-12] high
+Master: Riverside [1A609E4420AF5F1A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Riverside [BB4CAD4757E70DC5]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-13] high
+Master: You/Me [A4308180A65D4E2F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- You/Me [B8FB66F8312172DF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

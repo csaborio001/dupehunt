@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-01T02:39:12.167670+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/0e2411dfc4bd45329c0988cfcef71543/cleanup_plan_20261201_023912.json",
+  "dry_run": true,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": null,
+      "copy_track_persistent_id": "1874CC5D0DF9780C",
+      "copy_track_name": "So Long, Goodbye",
+      "copy_track_album": "Division",
+      "copy_track_artist": "10 Years",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/10 Years/Division/So Long, Goodbye 1.mp3",
+      "master_track_persistent_id": "EE23DA2F08B77BA6",
+      "status": "skipped",
+      "message": "playlist memberships were not captured; preserve playlists before staging",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": null,
+      "copy_track_persistent_id": "8A571E8DA896F5D1",
+      "copy_track_name": "So Long, Goodbye",
+      "copy_track_album": "Division",
+      "copy_track_artist": "10 Years",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/10 Years/Division/So Long, Goodbye 2.mp3",
+      "master_track_persistent_id": "EE23DA2F08B77BA6",
+      "status": "skipped",
+      "message": "playlist memberships were not captured; preserve playlists before staging",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

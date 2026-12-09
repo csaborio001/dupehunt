@@ -1,0 +1,32 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T06:08:42.225193+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/f9869eeb22b8450ba5d2a93422472043/cleanup_plan_20261207_060820.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 13
+Applied: 13
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Black 14 [835D31D89303B4FA] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: California [0E5F88F86907E608] from group high-2 -> DupeHunt Review (track added to review playlist)
+- applied: Chrysanthemum [357D2AE500027CFC] from group high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Dharma [8AE27931AF527CEB] from group high-4 -> DupeHunt Review (track added to review playlist)
+- applied: Get Down Jerry [AA0224A37E298A50] from group high-5 -> DupeHunt Review (track added to review playlist)
+- applied: Get Her Way [D4EA1C7811BEE678] from group high-6 -> DupeHunt Review (track added to review playlist)
+- applied: God [83ECD32A9C4BB218] from group high-7 -> DupeHunt Review (track added to review playlist)
+- applied: Need [6B7F6460E6DF556B] from group high-8 -> DupeHunt Review (track added to review playlist)
+- applied: Nickell Bag [789E37BC6EB8F516] from group high-9 -> DupeHunt Review (track added to review playlist)
+- applied: Paper Courage [58646A90CDF12FA4] from group high-10 -> DupeHunt Review (track added to review playlist)
+- applied: R.I.P. [81E03A335CFF5586] from group high-11 -> DupeHunt Review (track added to review playlist)
+- applied: Riverside [BB4CAD4757E70DC5] from group high-12 -> DupeHunt Review (track added to review playlist)
+- applied: You/Me [B8FB66F8312172DF] from group high-13 -> DupeHunt Review (track added to review playlist)

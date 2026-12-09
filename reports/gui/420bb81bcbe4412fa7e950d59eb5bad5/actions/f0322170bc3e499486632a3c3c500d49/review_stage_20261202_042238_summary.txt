@@ -1,0 +1,21 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-02T04:22:38.086364+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/420bb81bcbe4412fa7e950d59eb5bad5/cleanup_plan_20261202_041906.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 2
+Applied: 2
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Skyclad (High Frequencies Version) [F0B83CC619257901] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Snoflinga [6A606969F667E41A] from group high-2 -> DupeHunt Review (track added to review playlist)

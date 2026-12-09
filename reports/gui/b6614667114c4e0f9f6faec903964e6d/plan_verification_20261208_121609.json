@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-12-08T12:16:09.702569+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/b6614667114c4e0f9f6faec903964e6d/cleanup_plan_20261208_121609.json",
+  "cleanup_plan_generated_at": "2026-12-08T12:16:09.697365+00:00",
+  "status": "blocked",
+  "dry_run": true,
+  "group_count": 1,
+  "issue_count": 9,
+  "blocker_count": 5,
+  "warning_count": 4,
+  "issues": [
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "backup has not been verified"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "source scan had 2 track warnings/location errors"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data."
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-1",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-1",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-1",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-1",
+      "message": "35F6DB73D3DADA69: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-1",
+      "message": "35F6DB73D3DADA69: copy has scan warnings"
+    }
+  ]
+}

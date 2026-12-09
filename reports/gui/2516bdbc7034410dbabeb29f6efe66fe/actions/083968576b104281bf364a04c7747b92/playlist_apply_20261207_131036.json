@@ -1,0 +1,598 @@
+{
+  "generated_at": "2026-12-07T13:10:36.519294+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/2516bdbc7034410dbabeb29f6efe66fe/cleanup_plan_20261207_124649.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "high-4",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "B934E3BB5518DEB4",
+      "source_copy_persistent_id": "C26ADF86C8F7AA5C",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-21",
+      "playlist_name": "Chevelle",
+      "playlist_id": null,
+      "playlist_persistent_id": "7BDAF7D4F831BDE8",
+      "master_track_persistent_id": "F9EDC5E06CB9B4D7",
+      "source_copy_persistent_id": "DE4A7AFDBA70E23A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-22",
+      "playlist_name": "Popo Party",
+      "playlist_id": null,
+      "playlist_persistent_id": "10180023C2E14FA1",
+      "master_track_persistent_id": "CED2E7791F163415",
+      "source_copy_persistent_id": "332A20797C58723F",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-25",
+      "playlist_name": "Naco Rock",
+      "playlist_id": null,
+      "playlist_persistent_id": "60E00887C89F0576",
+      "master_track_persistent_id": "E2C97900E5242AED",
+      "source_copy_persistent_id": "DC13F0179AACE121",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-55",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "0D5CBCB97BF07773",
+      "source_copy_persistent_id": "7427E387DED8024D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-54",
+      "playlist_name": "Spotify Daily Mix",
+      "playlist_id": null,
+      "playlist_persistent_id": "3E8B41CC3571A2CF",
+      "master_track_persistent_id": "468DD37B1194337A",
+      "source_copy_persistent_id": "F023A4A47EAB1316",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-73",
+      "playlist_name": "Blow Shit Up",
+      "playlist_id": null,
+      "playlist_persistent_id": "830CC0902BBC2388",
+      "master_track_persistent_id": "77CD9545FD00FDDD",
+      "source_copy_persistent_id": "3DF9277CBB302E40",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-84",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "83AE459477DF4EF2",
+      "source_copy_persistent_id": "A71937A0E5C15F31",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-95",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "C62A6AB5B9D6E160",
+      "source_copy_persistent_id": "A897F8E3A5C82D26",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-99",
+      "playlist_name": "Blow Shit Up",
+      "playlist_id": null,
+      "playlist_persistent_id": "830CC0902BBC2388",
+      "master_track_persistent_id": "E78B36363298F6D6",
+      "source_copy_persistent_id": "612FD231766798AE",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-106",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "5B3419D13C65DB76",
+      "source_copy_persistent_id": "354B617E4DA6830D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-111",
+      "playlist_name": "Familia",
+      "playlist_id": null,
+      "playlist_persistent_id": "4F373B2F3A934E03",
+      "master_track_persistent_id": "9D41E826B5C35BF7",
+      "source_copy_persistent_id": "94DCF5E87259BCCB",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-115",
+      "playlist_name": "French Songs",
+      "playlist_id": null,
+      "playlist_persistent_id": "E8A17DDB85511E4C",
+      "master_track_persistent_id": "E1058F441DEE669D",
+      "source_copy_persistent_id": "0BC59BE27068BED4",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-126",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "2240D474AC561209",
+      "source_copy_persistent_id": "2EF86EECAA55E584",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-138",
+      "playlist_name": "Chevelle",
+      "playlist_id": null,
+      "playlist_persistent_id": "7BDAF7D4F831BDE8",
+      "master_track_persistent_id": "B10F1CECF8BF922B",
+      "source_copy_persistent_id": "EBF9B25EC61DF389",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-142",
+      "playlist_name": "Spotify Daily Mix",
+      "playlist_id": null,
+      "playlist_persistent_id": "3E8B41CC3571A2CF",
+      "master_track_persistent_id": "2B6A45A846D636BC",
+      "source_copy_persistent_id": "D3E8CD5C471119E2",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-156",
+      "playlist_name": "Best of 80s",
+      "playlist_id": null,
+      "playlist_persistent_id": "0F4F450FE889694E",
+      "master_track_persistent_id": "06DE129252721758",
+      "source_copy_persistent_id": "5701142EFFA4829B",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-156",
+      "playlist_name": "Female 80s",
+      "playlist_id": null,
+      "playlist_persistent_id": "B33BF16DF66575D9",
+      "master_track_persistent_id": "06DE129252721758",
+      "source_copy_persistent_id": "5701142EFFA4829B",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-158",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "F295F59FB40A6F72",
+      "source_copy_persistent_id": "E8AABB24B174532E",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-164",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "25FACDA7605E2208",
+      "source_copy_persistent_id": "915273CF07A05C3E",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-165",
+      "playlist_name": "Familia",
+      "playlist_id": null,
+      "playlist_persistent_id": "4F373B2F3A934E03",
+      "master_track_persistent_id": "AD93479E8CF46BA3",
+      "source_copy_persistent_id": "680C68A66EDE7EC8",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-166",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "C89972BF9FF33A15",
+      "source_copy_persistent_id": "6DF88DE68A678D38",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-170",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "71F6193C1B3D515A",
+      "source_copy_persistent_id": "1A2A7369BE707AC5",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-187",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "766775212EF230AF",
+      "source_copy_persistent_id": "680670D47F010022",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-189",
+      "playlist_name": "Blow Shit Up",
+      "playlist_id": null,
+      "playlist_persistent_id": "830CC0902BBC2388",
+      "master_track_persistent_id": "37D8F00A788A214C",
+      "source_copy_persistent_id": "E575F1E0609E88C1",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-194",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "ABF631BB830255A2",
+      "source_copy_persistent_id": "42AFE5A3A723CF27",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-203",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "46A42F1B75076268",
+      "source_copy_persistent_id": "4B5ACF21FBE5D455",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-222",
+      "playlist_name": "Chevelle",
+      "playlist_id": null,
+      "playlist_persistent_id": "7BDAF7D4F831BDE8",
+      "master_track_persistent_id": "4C7B7C63FE3E7D14",
+      "source_copy_persistent_id": "001D80194513B007",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-223",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "3FBA25CE12E20D3C",
+      "source_copy_persistent_id": "01EC0DD5BE52A6B2",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-228",
+      "playlist_name": "Male 80s",
+      "playlist_id": null,
+      "playlist_persistent_id": "DCAF59E57057C149",
+      "master_track_persistent_id": "FA5E5E668962D4FB",
+      "source_copy_persistent_id": "0531937FC186D589",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-228",
+      "playlist_name": "Gay Party",
+      "playlist_id": null,
+      "playlist_persistent_id": "618303E3CCF1DB11",
+      "master_track_persistent_id": "FA5E5E668962D4FB",
+      "source_copy_persistent_id": "0531937FC186D589",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-240",
+      "playlist_name": "Rompehielos",
+      "playlist_id": null,
+      "playlist_persistent_id": "F70EB5E173C683A1",
+      "master_track_persistent_id": "EC8957F71CA0A97A",
+      "source_copy_persistent_id": "C452EB93A9B5FE18",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-254",
+      "playlist_name": "Old Linner",
+      "playlist_id": null,
+      "playlist_persistent_id": "9B368F50ADA61866",
+      "master_track_persistent_id": "310FB08F8976A78E",
+      "source_copy_persistent_id": "B5539F2F3136309C",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-263",
+      "playlist_name": "Blow Shit Up",
+      "playlist_id": null,
+      "playlist_persistent_id": "830CC0902BBC2388",
+      "master_track_persistent_id": "78B157BD2FE9BDF8",
+      "source_copy_persistent_id": "C3B2380F4EF1A632",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-266",
+      "playlist_name": "Relaxing",
+      "playlist_id": null,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "E1038D769E762BFE",
+      "source_copy_persistent_id": "44ACD0728C3C62C9",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-280",
+      "playlist_name": "College Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "08B090C3E3CC7ABC",
+      "master_track_persistent_id": "CC510068B725BF5B",
+      "source_copy_persistent_id": "77912DD9F3BC4C41",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-280",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "CC510068B725BF5B",
+      "source_copy_persistent_id": "8A31B978EDE99CC4",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-291",
+      "playlist_name": "Chevelle",
+      "playlist_id": null,
+      "playlist_persistent_id": "7BDAF7D4F831BDE8",
+      "master_track_persistent_id": "B6E225154A3C3631",
+      "source_copy_persistent_id": "582BBAE08F5F02EA",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-293",
+      "playlist_name": "Naco Rock",
+      "playlist_id": null,
+      "playlist_persistent_id": "60E00887C89F0576",
+      "master_track_persistent_id": "C839DEE1491F19AB",
+      "source_copy_persistent_id": "251D8D4153FE19FD",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-309",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "740F884EE783FB59",
+      "source_copy_persistent_id": "39FF78A6AA8F805E",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-314",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "2EA8255ADCE9E6F0",
+      "source_copy_persistent_id": "EC35BC3A68C7D0E7",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-324",
+      "playlist_name": "Naco Rock",
+      "playlist_id": null,
+      "playlist_persistent_id": "60E00887C89F0576",
+      "master_track_persistent_id": "BFD1898BA1457E2F",
+      "source_copy_persistent_id": "748B7AB11832E5E6",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-340",
+      "playlist_name": "Naco Rock",
+      "playlist_id": null,
+      "playlist_persistent_id": "60E00887C89F0576",
+      "master_track_persistent_id": "B854F8CC2DDA52BA",
+      "source_copy_persistent_id": "35FAC0C33940C9FF",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-377",
+      "playlist_name": "Familia",
+      "playlist_id": null,
+      "playlist_persistent_id": "4F373B2F3A934E03",
+      "master_track_persistent_id": "BC1F415FDCC8A61A",
+      "source_copy_persistent_id": "E7AF311984AF04BC",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-405",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "E8DCB6BBA8A73880",
+      "source_copy_persistent_id": "C249028194DA684E",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-410",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "027C2815F7D71A02",
+      "source_copy_persistent_id": "B9BF084BDA3C97D6",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-415",
+      "playlist_name": "latinopte",
+      "playlist_id": null,
+      "playlist_persistent_id": "7E8255DC7165F5B9",
+      "master_track_persistent_id": "D823D8776883A7E0",
+      "source_copy_persistent_id": "B97AE6D2C6228946",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-415",
+      "playlist_name": "oda a la calle",
+      "playlist_id": null,
+      "playlist_persistent_id": "C61E6CC76E35EF60",
+      "master_track_persistent_id": "D823D8776883A7E0",
+      "source_copy_persistent_id": "BD627FA0771F9237",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-425",
+      "playlist_name": "Blow Shit Up",
+      "playlist_id": null,
+      "playlist_persistent_id": "830CC0902BBC2388",
+      "master_track_persistent_id": "6D6BF5E131D4A658",
+      "source_copy_persistent_id": "C6397032EB61DCE5",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-435",
+      "playlist_name": "Adult Alternative",
+      "playlist_id": null,
+      "playlist_persistent_id": "1CD258C005E72938",
+      "master_track_persistent_id": "4040914192EB0D22",
+      "source_copy_persistent_id": "B3F92F8F9E877A49",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-435",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "4040914192EB0D22",
+      "source_copy_persistent_id": "B3F92F8F9E877A49",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-437",
+      "playlist_name": "Naco Rock",
+      "playlist_id": null,
+      "playlist_persistent_id": "60E00887C89F0576",
+      "master_track_persistent_id": "4F2CC95CB18F16C8",
+      "source_copy_persistent_id": "9F05F7E47C4042AA",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-439",
+      "playlist_name": "Chevelle",
+      "playlist_id": null,
+      "playlist_persistent_id": "7BDAF7D4F831BDE8",
+      "master_track_persistent_id": "647F0C4856A515EC",
+      "source_copy_persistent_id": "1095221B190E02A5",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-446",
+      "playlist_name": "Enigmatic Encounter",
+      "playlist_id": null,
+      "playlist_persistent_id": "119967FFF8BE0E20",
+      "master_track_persistent_id": "9F52B41C585689C8",
+      "source_copy_persistent_id": "AB24469570817442",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-453",
+      "playlist_name": "Spotify Daily Mix",
+      "playlist_id": null,
+      "playlist_persistent_id": "3E8B41CC3571A2CF",
+      "master_track_persistent_id": "1AD186D2627FAF3F",
+      "source_copy_persistent_id": "D4A8EA2E3AF378B7",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-527",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "607B80970850EEFB",
+      "source_copy_persistent_id": "2DE9632D1DA62257",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-531",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "839B660FEF7AB48C",
+      "source_copy_persistent_id": "C56A1AF3C4DD1635",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-537",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "750B2A6D2C16A790",
+      "source_copy_persistent_id": "0FFE725435E2213A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-553",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "FEE23018D6B9754C",
+      "source_copy_persistent_id": "0F8DC6BEB413C1F4",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

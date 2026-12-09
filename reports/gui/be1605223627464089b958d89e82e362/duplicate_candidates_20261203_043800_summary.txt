@@ -1,0 +1,39 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-03T04:38:00.454052+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/be1605223627464089b958d89e82e362/music_scan_20261203_043800.json
+Scan generated at: 2026-12-03T04:38:00.321075+00:00
+Artist filter: Allison Adams Tucker
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 1
+Tracks in duplicate groups: 2
+Extra copies beyond one per group: 1
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 11 playlist warnings
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'la vie en rose', 'artist': 'allison adams tucker', 'album': 'Come With Me', 'albums': ['Come With Me'], 'duration_seconds': '189-190'}
+- MASTER: La Vie En Rose
+  persistent ID: FF58BC7D51CD691A
+  album: Come With Me
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Allison Adams Tucker/Come With Me/La Vie En Rose.m4a
+- copy: La Vie En Rose
+  persistent ID: ACD7A0D21F70486D
+  album: Come With Me
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Allison Adams Tucker/Come With Me/La Vie En Rose.mp3

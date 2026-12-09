@@ -1,0 +1,35 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-01T08:58:32.309812+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/6d29bb446ae64869a21a608ccf74b529/cleanup_plan_20261201_085409.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 13
+Dry run: no
+Actions: 13
+Applied: 0
+Already present: 13
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Warnings:
+- Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed.
+
+Actions:
+- already_present: Candy Everybody Wants [FD9127A43CAD04FA] from group high-1 -> DupeHunt Review - Shared File - Keep File (track already present in review playlist; shared physical file: remove library entry only; KEEP FILE)
+- already_present: Circle Dream [6FA516965453221B] from group high-2 -> DupeHunt Review - Shared File - Keep File (track already present in review playlist; shared physical file: remove library entry only; KEEP FILE)
+- already_present: Eden [A1A55E4EB0CCF7FB] from group high-3 -> DupeHunt Review - Shared File - Keep File (track already present in review playlist; shared physical file: remove library entry only; KEEP FILE)
+- already_present: Few and Far Between [C31A176EBF3A73EE] from group high-4 -> DupeHunt Review - Shared File - Keep File (track already present in review playlist; shared physical file: remove library entry only; KEEP FILE)
+- already_present: Gold Rush Brides [57469BA43ADEA2BE] from group high-5 -> DupeHunt Review - Shared File - Keep File (track already present in review playlist; shared physical file: remove library entry only; KEEP FILE)
+- already_present: How You've Grown [3CB98F3BD68884AE] from group high-6 -> DupeHunt Review - Shared File - Keep File (track already present in review playlist; shared physical file: remove library entry only; KEEP FILE)
+- already_present: If You Intend [36621F415D5B90A6] from group high-7 -> DupeHunt Review - Shared File - Keep File (track already present in review playlist; shared physical file: remove library entry only; KEEP FILE)
+- already_present: I'm Not the Man [7EEEDA6FA605FA8C] from group high-8 -> DupeHunt Review - Shared File - Keep File (track already present in review playlist; shared physical file: remove library entry only; KEEP FILE)
+- already_present: Jezebel [47B541BB41EC9263] from group high-9 -> DupeHunt Review - Shared File - Keep File (track already present in review playlist; shared physical file: remove library entry only; KEEP FILE)
+- already_present: Noah's Dove [EF4373FEEF8ED20D] from group high-10 -> DupeHunt Review - Shared File - Keep File (track already present in review playlist; shared physical file: remove library entry only; KEEP FILE)
+- already_present: Stockton Gala Days [073E6C0D5B184C6C] from group high-11 -> DupeHunt Review - Shared File - Keep File (track already present in review playlist; shared physical file: remove library entry only; KEEP FILE)
+- already_present: These are Days [BBAB057CA3E59908] from group high-12 -> DupeHunt Review - Shared File - Keep File (track already present in review playlist; shared physical file: remove library entry only; KEEP FILE)
+- already_present: Tolerance [35213209985FAD97] from group high-13 -> DupeHunt Review - Shared File - Keep File (track already present in review playlist; shared physical file: remove library entry only; KEEP FILE)

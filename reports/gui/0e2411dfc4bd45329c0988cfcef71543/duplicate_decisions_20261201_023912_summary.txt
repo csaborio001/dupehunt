@@ -1,0 +1,17 @@
+Dupe Hunt Duplicate Decision Summary
+====================================
+Generated at: 2026-12-01T02:39:12.166747+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/0e2411dfc4bd45329c0988cfcef71543/duplicate_candidates_20261201_023912.json
+Duplicate report generated at: 2026-12-01T02:39:12.166275+00:00
+Dry run: yes
+Accepted groups: 1
+Rejected groups: 0
+Unresolved groups: 0
+Invalid group IDs: 0
+
+Safety:
+- This is a read-only decision record.
+- No Music.app or file changes were made.
+
+Decisions:
+- accept: high-1 (hunt automatic acceptance (--accept-all))

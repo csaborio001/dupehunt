@@ -1,0 +1,264 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T13:41:19.154747+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/adcc6538d34540598075bc3f411b8d38/music_scan_20261207_134115.json
+Scan generated at: 2026-12-07T13:41:15.289933+00:00
+Artist filter: none
+Playlist filter: Little by Little
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 14
+Tracks in duplicate groups: 28
+Extra copies beyond one per group: 14
+Timing: matching_and_master_selection: 0.071s
+Timing: candidate_memberships: 3.646s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 1162 track warnings/location errors
+
+[high-4] HIGH - same name, artist, album, and duration
+Key: {'name': 'crimewave', 'artist': 'crystal castles', 'album': 'crystal castles', 'albums': ['Crystal Castles'], 'duration_seconds': '258-259'}
+- MASTER: Crimewave
+  persistent ID: 5B3419D13C65DB76
+  album: Crystal Castles
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124070; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 60
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Crystal Castles/Crystal Castles/Crimewave.m4a
+- copy: Crimewave
+  persistent ID: 354B617E4DA6830D
+  album: Crystal Castles
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113427; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 60
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Crystal Castles/Crystal Castles/Crimewave.mp3
+
+[high-5] HIGH - same name, artist, album, and duration
+Key: {'name': 'follow', 'artist': 'crystal fighters', 'album': 'star of love', 'albums': ['star of love'], 'duration_seconds': '197-198'}
+- MASTER: Follow (acoustic)
+  persistent ID: 108222B12EF7CF6C
+  album: star of love
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Crystal Fighters/star of love/13 Follow (acoustic).mp3
+- copy: Follow
+  persistent ID: E0D19E53D85808D6
+  album: star of love
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Crystal Fighters/star of love/02 Follow.mp3
+
+[high-6] HIGH - same name, artist, album, and duration
+Key: {'name': 'grey sky eyes', 'artist': 'carbon leaf', 'album': 'indian summer', 'albums': ['Indian Summer'], 'duration_seconds': '223'}
+- MASTER: Grey Sky Eyes
+  persistent ID: 25FACDA7605E2208
+  album: Indian Summer
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Carbon Leaf/Indian Summer/05 Grey Sky Eyes.m4a
+- copy: Grey Sky Eyes
+  persistent ID: 6920F65C21AD349D
+  album: Indian Summer
+  kind: MPEG audio file; bit rate: 224; sample rate: 44100
+  quality score: 113687; reasons: MP3/MPEG lossy format, 224 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Carbon Leaf/Indian Summer/05 Grey Sky Eyes.mp3
+
+[high-7] HIGH - same name, artist, album, and duration
+Key: {'name': 'hidden island', 'artist': 'cafe del mar', 'album': 'cafe del mar vol 14 disc 2', 'albums': ['Café Del Mar, Vol. 14 [Disc 2]'], 'duration_seconds': '230'}
+- MASTER: Hidden Island
+  persistent ID: 5A62072E24D42832
+  album: Café Del Mar, Vol. 14 [Disc 2]
+  kind: MPEG audio file; bit rate: 190; sample rate: 44100
+  quality score: 113346; reasons: MP3/MPEG lossy format, 190 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Café Del Mar, Vol. 14 [Disc 2]/2-09 Hidden Island.mp3
+- copy: Hidden Island
+  persistent ID: 8C443BD846A324ED
+  album: Café Del Mar, Vol. 14 [Disc 2]
+  kind: MPEG audio file; bit rate: 190; sample rate: 44100
+  quality score: 113346; reasons: MP3/MPEG lossy format, 190 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Café Del Mar, Vol. 14 [Disc 2]/2-09 Hidden Island 1.mp3
+
+[high-8] HIGH - same name, artist, album, and duration
+Key: {'name': 'i will always', 'artist': 'cranberries', 'album': 'everybody else is doing it so why cant we', 'albums': ["Everybody Else Is Doing It, So Why Can't We?"], 'duration_seconds': '162'}
+- MASTER: I Will Always
+  persistent ID: ABF631BB830255A2
+  album: Everybody Else Is Doing It, So Why Can't We?
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Mellow Drama
+  location: /Volumes/Musique/iTunes/Music/Cranberries/Everybody Else Is Doing It, So Why Can't We_/10 I Will Always.m4a
+- copy: I Will Always
+  persistent ID: 0A354A7FCE9574BF
+  album: Everybody Else Is Doing It, So Why Can't We?
+  kind: MPEG audio file; bit rate: 175; sample rate: 44100
+  quality score: 113194; reasons: MP3/MPEG lossy format, 175 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Cranberries/Everybody Else Is Doing It, So Why Can't We_/10 I Will Always.mp3
+
+[high-11] HIGH - same name, artist, album, and duration
+Key: {'name': 'let me go', 'artist': 'cake', 'album': 'prolonging the magic', 'albums': ['Prolonging The Magic'], 'duration_seconds': '236'}
+- MASTER: Let Me Go
+  persistent ID: C55C03144FADF4D4
+  album: Prolonging The Magic
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/CAKE/Prolonging The Magic/11 Let Me Go.mp3
+- copy: Let Me Go
+  persistent ID: 1EB5D66065232868
+  album: Prolonging The Magic
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/CAKE/Prolonging The Magic/11 Let Me Go.mp3
+
+[high-12] HIGH - same name, artist, album, and duration
+Key: {'name': 'let the drummer kick', 'artist': 'citizen cope', 'album': 'citizen cope', 'albums': ['Citizen Cope'], 'duration_seconds': '257'}
+- MASTER: Let The Drummer Kick
+  persistent ID: 2C199E32A24BDD08
+  album: Citizen Cope
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Citizen Cope/Citizen Cope/Let The Drummer Kick.m4a
+- copy: Let The Drummer Kick
+  persistent ID: E591322F5A366099
+  album: Citizen Cope
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Citizen Cope/Citizen Cope/Let The Drummer Kick.mp3
+
+[high-13] HIGH - same name, artist, album, and duration
+Key: {'name': 'linger', 'artist': 'cranberries', 'album': 'everybody else is doing it so why cant we', 'albums': ["Everybody Else Is Doing It, So Why Can't We?"], 'duration_seconds': '275'}
+- MASTER: Linger
+  persistent ID: FD1F73FBD6A54257
+  album: Everybody Else Is Doing It, So Why Can't We?
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Cranberries/Everybody Else Is Doing It, So Why Can't We_/07 Linger.m4a
+- copy: Linger
+  persistent ID: C57E19922EF80D69
+  album: Everybody Else Is Doing It, So Why Can't We?
+  kind: MPEG audio file; bit rate: 172; sample rate: 44100
+  quality score: 113166; reasons: MP3/MPEG lossy format, 172 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Cranberries/Everybody Else Is Doing It, So Why Can't We_/07 Linger.mp3
+
+[high-14] HIGH - same name, artist, album, and duration
+Key: {'name': 'miedo', 'artist': 'caifanes', 'album': 'el nervio del volcan', 'albums': ['El Nervio Del Volcan', 'El Nervio del Volcán'], 'duration_seconds': '218'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Miedo
+  persistent ID: C839DEE1491F19AB
+  album: El Nervio Del Volcan
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Naco Rock
+  location: /Volumes/Musique/iTunes/Music/Caifanes/El Nervio Del Volcan/02 Miedo.m4a
+- copy: Miedo
+  persistent ID: 404A7D3AF6DF307B
+  album: El Nervio del Volcán
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 118008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-15] HIGH - same name, artist, album, and duration
+Key: {'name': 'pride and predjudice', 'artist': 'various artists', 'album': 'classical chillout platinum disc 2', 'albums': ['Classical Chillout Platinum [Disc 2]'], 'duration_seconds': '234'}
+- MASTER: Pride And Predjudice
+  persistent ID: 037C9E40108B1734
+  album: Classical Chillout Platinum [Disc 2]
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum [Disc 2]/07 Pride And Predjudice.mp3
+- copy: Pride And Predjudice
+  persistent ID: D89CB2584BA4AB65
+  album: Classical Chillout Platinum [Disc 2]
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum [Disc 2]/07 Pride And Predjudice 1.mp3
+
+[high-16] HIGH - same name, artist, album, and duration
+Key: {'name': 'put me down', 'artist': 'cranberries', 'album': 'everybody else is doing it so why cant we', 'albums': ["Everybody Else Is Doing It, So Why Can't We?"], 'duration_seconds': '211-212'}
+- MASTER: Put Me Down
+  persistent ID: 401EECC920D10432
+  album: Everybody Else Is Doing It, So Why Can't We?
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124108; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, favorited
+  editable playlists: Mellow Drama
+  location: /Volumes/Musique/iTunes/Music/Cranberries/Everybody Else Is Doing It, So Why Can't We_/12 Put Me Down.m4a
+- copy: Put Me Down
+  persistent ID: F94EC8FA37B471A4
+  album: Everybody Else Is Doing It, So Why Can't We?
+  kind: MPEG audio file; bit rate: 172; sample rate: 44100
+  quality score: 113165; reasons: MP3/MPEG lossy format, 172 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Cranberries/Everybody Else Is Doing It, So Why Can't We_/12 Put Me Down.mp3
+
+[high-17] HIGH - same name, artist, album, and duration
+Key: {'name': 'ring on the sill', 'artist': 'cowboy junkies', 'album': 'pale sun crescent moon', 'albums': ['Pale Sun Crescent Moon'], 'duration_seconds': '263'}
+- MASTER: Ring on the Sill
+  persistent ID: F01C0591597F3296
+  album: Pale Sun Crescent Moon
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Cowboy Junkies/Pale Sun Crescent Moon/03 Ring on the Sill.m4a
+- copy: Ring on the Sill
+  persistent ID: EF28F942CF5B7604
+  album: Pale Sun Crescent Moon
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Cowboy Junkies/Pale Sun Crescent Moon/03 Ring on the Sill.mp3
+
+[high-18] HIGH - same name, artist, album, and duration
+Key: {'name': 'sunday', 'artist': 'cranberries', 'album': 'everybody else is doing it so why cant we', 'albums': ["Everybody Else Is Doing It, So Why Can't We?"], 'duration_seconds': '211'}
+- MASTER: Sunday
+  persistent ID: C4FBBA85F2AECB61
+  album: Everybody Else Is Doing It, So Why Can't We?
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Cranberries/Everybody Else Is Doing It, So Why Can't We_/03 Sunday.m4a
+- copy: Sunday
+  persistent ID: A55A27378F6D2234
+  album: Everybody Else Is Doing It, So Why Can't We?
+  kind: MPEG audio file; bit rate: 170; sample rate: 44100
+  quality score: 113145; reasons: MP3/MPEG lossy format, 170 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Cranberries/Everybody Else Is Doing It, So Why Can't We_/03 Sunday.mp3
+
+[high-19] HIGH - same name, artist, album, and duration
+Key: {'name': 'yachts', 'artist': 'stephane pompougnac', 'album': 'hotel costes vol 3 etage 3', 'albums': ['Hôtel Costes, Vol. 3: Étage 3'], 'duration_seconds': '339'}
+- MASTER: Yachts (A Man Called Adam Mix)
+  persistent ID: C03AE59D3677838A
+  album: Hôtel Costes, Vol. 3: Étage 3
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124014; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Hôtel Costes, Vol. 3_ Étage 3/05 Yachts (A Man Called Adam Mix).m4a
+- copy: Yachts (A Man Called Adam Mix)
+  persistent ID: 2713314915C26D41
+  album: Hôtel Costes, Vol. 3: Étage 3
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Hôtel Costes, Vol. 3_ Étage 3/05 Yachts (A Man Called Adam Mix).mp3

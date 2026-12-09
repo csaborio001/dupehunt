@@ -1,0 +1,137 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T01:23:53.583523+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/9fefba0dffe2436baa0f59cbb4818869/duplicate_candidates_20261207_012353.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/9fefba0dffe2436baa0f59cbb4818869/duplicate_decisions_20261207_012353.json
+Dry run: yes
+Duplicate groups planned: 9
+Copies considered for later removal: 11
+Playlist migrations needed: 2
+Metadata preservation items: 9
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 9
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 15 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-1] high
+Master: Dark Road [C5F11FE9480DCD1E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Dark Road [F5A638C8B6483701]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-2] high
+Master: Georgia On My Mind [CA72AA67747F33F4]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Georgia On My Mind [B00CA4EA0B423EFE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (3 from B00CA4EA0B423EFE)
+
+[high-3] high
+Master: I Can Dream, Can’t I? [9FE0056A153802EF]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- I Can Dream, Can’t I? [8F243670101A6977]
+- I Can Dream, Can’t I? [DA50BF9041B13600]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-5] high
+Master: I Put a Spell On You [A7CD5354B763F810]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- I Put a Spell On You [655FC7BFC3F3FA27]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (3 from 655FC7BFC3F3FA27)
+
+[high-6] high
+Master: Memphis In June [33D0E5EF77115BA3]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Memphis In June [24B36129952ACCDE]
+Required editable playlist memberships before any future removal:
+- add master 33D0E5EF77115BA3 to C->P before removing copy 24B36129952ACCDE
+Metadata preservation:
+- played_count: copy has higher play count (6 from 24B36129952ACCDE)
+- skipped_count: copy has higher skip count (2 from 24B36129952ACCDE)
+
+[high-7] high
+Master: No More I Love You's [5A4EC4AC8867C201]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- No More "I Love You's" [A71215125D2AAC33]
+- No More "I Love You's" [53A4FAF20DAAA799]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-9] high
+Master: Stay by Me [84C8F67DAA42F375]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Stay by Me [704C47D640F35BFB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-10] high
+Master: Waiting In Vain [5224D49BF365025F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Waiting In Vain [6BA996EF9C5A1C20]
+Required editable playlist memberships before any future removal:
+- add master 5224D49BF365025F to Mellow Drama before removing copy 6BA996EF9C5A1C20
+Metadata preservation:
+- played_count: copy has higher play count (36 from 6BA996EF9C5A1C20)
+- skipped_count: copy has higher skip count (14 from 6BA996EF9C5A1C20)
+- rating: copy has higher rating (100 from 6BA996EF9C5A1C20)
+
+[high-11] high
+Master: You Belong To Me [DB32AABA9BB0C478]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- You Belong To Me [4501B1C4128962D0]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from 4501B1C4128962D0)
+- skipped_count: copy has higher skip count (1 from 4501B1C4128962D0)

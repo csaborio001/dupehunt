@@ -1,0 +1,47 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-02T11:05:35.510118+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/46c6727ed52e4a82a39bd41ffeda0d6a/cleanup_plan_20261202_110118.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 28
+Applied: 14
+Already present: 0
+Skipped: 14
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- skipped: Alpha Beta Gaga [40118E187C04EE26] from group high-2 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- skipped: Alpha Beta Gaga [E9E99C6578D9A9DB] from group high-2 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- applied: Camille [86EA4CE9995CF3B4] from group high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Come Wander With Me [2609577E7CEB7AB4] from group high-6 -> DupeHunt Review (track added to review playlist)
+- applied: Cousin Jane [DB3B919F2A78A80B] from group high-7 -> DupeHunt Review (track added to review playlist)
+- skipped: For the World [7204D1CF3BC28FF8] from group high-8 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- skipped: For The World [64D345294DC2F80B] from group high-8 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- skipped: Ghosts [2A58B5E5FDD54D61] from group high-9 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- skipped: Ghosts [943D5CB7EB10F9B1] from group high-9 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- applied: I Shall Be Released [5A3420C99947C998] from group high-10 -> DupeHunt Review (track added to review playlist)
+- skipped: Le Long de la rivière Tendre [8530CF2592601DC9] from group high-11 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- skipped: Le Long De La Riviere Tendre [46A0498F1AA8BF91] from group high-11 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- applied: Let's Get Lost [13F89983B8330895] from group high-12 -> DupeHunt Review (track added to review playlist)
+- applied: Loving You [3F279C926000ED9A] from group high-13 -> DupeHunt Review (track added to review playlist)
+- applied: Metal Heart [43925D627BC55D97] from group high-14 -> DupeHunt Review (track added to review playlist)
+- applied: Musica [219107A8B0538083] from group high-15 -> DupeHunt Review (track added to review playlist)
+- skipped: O' Venezia Venaga Venusia [8E8D98A6B46F7A3C] from group high-16 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- skipped: O' Venezia Venaga Venusia [608967A2C888DD97] from group high-16 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- applied: Pavane Pour Une Infante Defunte [0F7E35E50707522F] from group high-17 -> DupeHunt Review (track added to review playlist)
+- applied: P.L.A. [C633DEFE88B85961] from group high-18 -> DupeHunt Review (track added to review playlist)
+- applied: Planet Caravan [C3276E2E143BC995] from group high-19 -> DupeHunt Review (track added to review playlist)
+- skipped: Sexy Boy [12D20F4F9A96D403] from group high-20 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- skipped: Sexy Boy [872FE6B089F0CC14] from group high-20 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- skipped: The Old Man's Back Again [C6B0322E740DD913] from group high-21 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- skipped: The Old Man's Back Again [64832DCC60EB2C8B] from group high-21 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- applied: All I Need [1A116B0BCEEADA42] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Cherry Blossom Girl [836CD992B8436511] from group cross-album-high-4 -> DupeHunt Review (track added to review playlist)
+- applied: Cherry Blossom Girl [A25F723235247878] from group cross-album-high-4 -> DupeHunt Review (track added to review playlist)

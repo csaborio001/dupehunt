@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-12-02T12:54:10.364250+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/c14094beefec4b0787d36267b8b971f6/cleanup_plan_20261202_125410.json",
+  "cleanup_plan_generated_at": "2026-12-02T12:54:10.363737+00:00",
+  "status": "blocked",
+  "dry_run": true,
+  "group_count": 1,
+  "issue_count": 4,
+  "blocker_count": 3,
+  "warning_count": 1,
+  "issues": [
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "backup has not been verified"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "source scan had 11 playlist warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-1",
+      "message": "duplicate removal is not implemented"
+    }
+  ]
+}

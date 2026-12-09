@@ -1,0 +1,41 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T06:06:52.857988+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/95df02426796488a82526552e8f21e50/music_scan_20261207_060649.json
+Scan generated at: 2026-12-07T06:06:49.869906+00:00
+Artist filter: Anya Marina
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 1
+Tracks in duplicate groups: 2
+Extra copies beyond one per group: 1
+Timing: matching_and_master_selection: 0.004s
+Timing: candidate_memberships: 2.979s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 1 track warnings/location errors
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'satellite heart', 'artist': 'anya marina', 'album': 'new moon soundtrack', 'albums': ['New Moon Soundtrack'], 'duration_seconds': '213-215'}
+- MASTER: Satellite Heart
+  persistent ID: 60EDE3FA2CF350EA
+  album: New Moon Soundtrack
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Anya Marina/New Moon Soundtrack/Satellite Heart.m4a
+- copy: Satellite Heart
+  persistent ID: 07E9887EF7EC4FAD
+  album: New Moon Soundtrack
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Anya Marina/New Moon Soundtrack/Satellite Heart.mp3

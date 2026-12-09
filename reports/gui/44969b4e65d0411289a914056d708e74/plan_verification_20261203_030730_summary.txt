@@ -1,0 +1,124 @@
+Dupe Hunt Plan Verification Summary
+===================================
+Generated at: 2026-12-03T03:07:30.720957+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/44969b4e65d0411289a914056d708e74/cleanup_plan_20261203_030730.json
+Cleanup plan generated at: 2026-12-03T03:07:30.718761+00:00
+Status: blocked
+Dry run: yes
+Groups checked: 13
+Issues: 107
+Blockers: 59
+Warnings: 48
+
+Safety:
+- This is a read-only verification report.
+- No Music.app or file changes were made.
+
+Issues:
+- BLOCKER [global]: duplicate removal is not implemented
+- BLOCKER [global]: backup has not been verified
+- WARNING [global]: source scan had 1 top-level warnings
+- WARNING [global]: source scan had 11 playlist warnings
+- WARNING [global]: source scan had 32 track warnings/location errors
+- BLOCKER [high-2]: duplicate removal is not implemented
+- WARNING [high-2]: one or more local file tracks has no readable file path
+- WARNING [high-2]: one or more tracks has scan warnings
+- WARNING [high-2]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-2]: A161B418CB56B057: copy has no readable local file path
+- BLOCKER [high-2]: A161B418CB56B057: copy has scan warnings
+- BLOCKER [high-9]: duplicate removal is not implemented
+- WARNING [high-9]: one or more local file tracks has no readable file path
+- WARNING [high-9]: one or more tracks has scan warnings
+- WARNING [high-9]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-9]: 92436D4AF978D131: copy has no readable local file path
+- BLOCKER [high-9]: 92436D4AF978D131: copy has scan warnings
+- BLOCKER [cross-album-high-1]: group has no master track
+- BLOCKER [cross-album-high-1]: no recommended master was selected
+- BLOCKER [cross-album-high-1]: duplicate removal is not implemented
+- WARNING [cross-album-high-1]: one or more local file tracks has no readable file path
+- WARNING [cross-album-high-1]: one or more tracks has scan warnings
+- WARNING [cross-album-high-1]: tracks are from different albums
+- WARNING [cross-album-high-1]: one or more candidates were not eligible as master because the local file was not verified on disk
+- WARNING [cross-album-high-1]: no master selected because no candidate file could be verified on disk
+- BLOCKER [cross-album-high-1]: CB5628A410381E35: no recommended master was selected
+- BLOCKER [cross-album-high-1]: CB5628A410381E35: copy has no readable local file path
+- BLOCKER [cross-album-high-1]: CB5628A410381E35: copy has scan warnings
+- BLOCKER [cross-album-high-1]: 025ED43972B9DB05: no recommended master was selected
+- BLOCKER [cross-album-high-1]: 025ED43972B9DB05: copy has no readable local file path
+- BLOCKER [cross-album-high-1]: 025ED43972B9DB05: copy has scan warnings
+- BLOCKER [cross-album-high-3]: group has no master track
+- BLOCKER [cross-album-high-3]: no recommended master was selected
+- BLOCKER [cross-album-high-3]: duplicate removal is not implemented
+- WARNING [cross-album-high-3]: one or more local file tracks has no readable file path
+- WARNING [cross-album-high-3]: one or more tracks has scan warnings
+- WARNING [cross-album-high-3]: tracks are from different albums
+- WARNING [cross-album-high-3]: one or more candidates were not eligible as master because the local file was not verified on disk
+- WARNING [cross-album-high-3]: no master selected because no candidate file could be verified on disk
+- BLOCKER [cross-album-high-3]: 49417A442D454A6B: no recommended master was selected
+- BLOCKER [cross-album-high-3]: 49417A442D454A6B: copy has no readable local file path
+- BLOCKER [cross-album-high-3]: 49417A442D454A6B: copy has scan warnings
+- BLOCKER [cross-album-high-3]: E84EEDAEC2E85761: no recommended master was selected
+- BLOCKER [cross-album-high-3]: E84EEDAEC2E85761: copy has no readable local file path
+- BLOCKER [cross-album-high-3]: E84EEDAEC2E85761: copy has scan warnings
+- BLOCKER [cross-album-high-4]: duplicate removal is not implemented
+- WARNING [cross-album-high-4]: tracks are from different albums
+- BLOCKER [cross-album-high-5]: duplicate removal is not implemented
+- WARNING [cross-album-high-5]: one or more local file tracks has no readable file path
+- WARNING [cross-album-high-5]: one or more tracks has scan warnings
+- WARNING [cross-album-high-5]: tracks are from different albums
+- WARNING [cross-album-high-5]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [cross-album-high-5]: C537AD53E55FD051: copy has no readable local file path
+- BLOCKER [cross-album-high-5]: C537AD53E55FD051: copy has scan warnings
+- BLOCKER [cross-album-high-8]: duplicate removal is not implemented
+- WARNING [cross-album-high-8]: one or more local file tracks has no readable file path
+- WARNING [cross-album-high-8]: one or more tracks has scan warnings
+- WARNING [cross-album-high-8]: tracks are from different albums
+- WARNING [cross-album-high-8]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [cross-album-high-8]: 10FE6237AFA2BE8A: copy has no readable local file path
+- BLOCKER [cross-album-high-8]: 10FE6237AFA2BE8A: copy has scan warnings
+- BLOCKER [cross-album-high-10]: duplicate removal is not implemented
+- WARNING [cross-album-high-10]: tracks are from different albums
+- BLOCKER [cross-album-high-11]: duplicate removal is not implemented
+- WARNING [cross-album-high-11]: one or more local file tracks has no readable file path
+- WARNING [cross-album-high-11]: one or more tracks has scan warnings
+- WARNING [cross-album-high-11]: tracks are from different albums
+- WARNING [cross-album-high-11]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [cross-album-high-11]: 88D936ACDE430148: copy has no readable local file path
+- BLOCKER [cross-album-high-11]: 88D936ACDE430148: copy has scan warnings
+- BLOCKER [cross-album-high-12]: duplicate removal is not implemented
+- WARNING [cross-album-high-12]: tracks are from different albums
+- BLOCKER [cross-album-high-14]: group has no master track
+- BLOCKER [cross-album-high-14]: no recommended master was selected
+- BLOCKER [cross-album-high-14]: duplicate removal is not implemented
+- WARNING [cross-album-high-14]: one or more local file tracks has no readable file path
+- WARNING [cross-album-high-14]: one or more tracks has scan warnings
+- WARNING [cross-album-high-14]: tracks are from different albums
+- WARNING [cross-album-high-14]: one or more candidates were not eligible as master because the local file was not verified on disk
+- WARNING [cross-album-high-14]: no master selected because no candidate file could be verified on disk
+- BLOCKER [cross-album-high-14]: C312748FFFC2F602: no recommended master was selected
+- BLOCKER [cross-album-high-14]: C312748FFFC2F602: copy has no readable local file path
+- BLOCKER [cross-album-high-14]: C312748FFFC2F602: copy has scan warnings
+- BLOCKER [cross-album-high-14]: 2805A7C794704D1E: no recommended master was selected
+- BLOCKER [cross-album-high-14]: 2805A7C794704D1E: copy has no readable local file path
+- BLOCKER [cross-album-high-14]: 2805A7C794704D1E: copy has scan warnings
+- BLOCKER [cross-album-high-15]: group has no master track
+- BLOCKER [cross-album-high-15]: no recommended master was selected
+- BLOCKER [cross-album-high-15]: duplicate removal is not implemented
+- WARNING [cross-album-high-15]: one or more local file tracks has no readable file path
+- WARNING [cross-album-high-15]: one or more tracks has scan warnings
+- WARNING [cross-album-high-15]: tracks are from different albums
+- WARNING [cross-album-high-15]: one or more candidates were not eligible as master because the local file was not verified on disk
+- WARNING [cross-album-high-15]: no master selected because no candidate file could be verified on disk
+- BLOCKER [cross-album-high-15]: 3369A678D31F463A: no recommended master was selected
+- BLOCKER [cross-album-high-15]: 3369A678D31F463A: copy has no readable local file path
+- BLOCKER [cross-album-high-15]: 3369A678D31F463A: copy has scan warnings
+- BLOCKER [cross-album-high-15]: 6EE8A8D8A934444A: no recommended master was selected
+- BLOCKER [cross-album-high-15]: 6EE8A8D8A934444A: copy has no readable local file path
+- BLOCKER [cross-album-high-15]: 6EE8A8D8A934444A: copy has scan warnings
+- BLOCKER [cross-album-high-16]: duplicate removal is not implemented
+- WARNING [cross-album-high-16]: one or more local file tracks has no readable file path
+- WARNING [cross-album-high-16]: one or more tracks has scan warnings
+- WARNING [cross-album-high-16]: tracks are from different albums
+- WARNING [cross-album-high-16]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [cross-album-high-16]: B3D8339F308CBBBF: copy has no readable local file path
+- BLOCKER [cross-album-high-16]: B3D8339F308CBBBF: copy has scan warnings

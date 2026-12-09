@@ -1,0 +1,1210 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T08:17:33.225660+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/37173c56306c4c2f9ab8299a8b5b01b4/music_scan_20261207_081729.json
+Scan generated at: 2026-12-07T08:17:29.658898+00:00
+Artist filter: none
+Playlist filter: Little by Little
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 62
+Tracks in duplicate groups: 129
+Extra copies beyond one per group: 67
+Timing: matching_and_master_selection: 0.055s
+Timing: candidate_memberships: 3.361s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 1482 track warnings/location errors
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'all on my mind', 'artist': 'anderson east', 'album': 'all on my mind acoustic  single', 'albums': ['All On My Mind (Acoustic) - Single'], 'duration_seconds': '230'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: All On My Mind (Acoustic)
+  persistent ID: E1A47754D38D1D95
+  album: All On My Mind (Acoustic) - Single
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Coffee + Chill
+  location: <missing>
+- copy: All On My Mind (Acoustic)
+  persistent ID: 01BF5E192AF4606C
+  album: All On My Mind (Acoustic) - Single
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Coffee + Chill
+  location: <missing>
+
+[high-2] HIGH - same name, artist, album, and duration
+Key: {'name': 'alpha beta gaga', 'artist': 'air', 'album': 'talkie walkie', 'albums': ['Talkie Walkie'], 'duration_seconds': '280'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Alpha Beta Gaga
+  persistent ID: E9E99C6578D9A9DB
+  album: Talkie Walkie
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Alpha Beta Gaga
+  persistent ID: 40118E187C04EE26
+  album: Talkie Walkie
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-3] HIGH - same name, artist, album, and duration
+Key: {'name': 'amarte ati', 'artist': 'various artists', 'album': 'para ti madre querida', 'albums': ['Para Ti Madre Querida'], 'duration_seconds': '207'}
+Warning: one or more tracks has scan warnings
+- MASTER: Amarte Ati
+  persistent ID: AF64D41BB3E73E7C
+  album: Para Ti Madre Querida
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Various Artists/Para Ti Madre Querida/18 Amarte Ati.mp3
+- copy: Amarte Ati
+  persistent ID: A903F1465A4A836B
+  album: Para Ti Madre Querida
+  kind: <missing>; bit rate: 192; sample rate: <missing>
+  quality score: 36920; reasons: unknown format family, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-4] HIGH - same name, artist, album, and duration
+Key: {'name': 'aria e memoria', 'artist': 'alessandro safina', 'album': 'insieme a te', 'albums': ['Insieme a te'], 'duration_seconds': '263-264'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Aria e memoria (We'll Be Together) [English Version]
+  persistent ID: 83E74E9252F8612B
+  album: Insieme a te
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Aria e memoria
+  persistent ID: 13736F4D83EC75B1
+  album: Insieme a te
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-5] HIGH - same name, artist, album, and duration
+Key: {'name': 'baby', 'artist': 'various artists', 'album': 'the tribes of palos verdes original motion picture soundtrack', 'albums': ['The Tribes of Palos Verdes (Original Motion Picture Soundtrack)'], 'duration_seconds': '286'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Baby (feat. Dam-Funk)
+  persistent ID: EB22FE2961B17777
+  album: The Tribes of Palos Verdes (Original Motion Picture Soundtrack)
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Baby (feat. Dam-Funk)
+  persistent ID: 0312A0A8AEC77F9C
+  album: The Tribes of Palos Verdes (Original Motion Picture Soundtrack)
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-6] HIGH - same name, artist, album, and duration
+Key: {'name': 'bad bad love', 'artist': 'various artists', 'album': 'indierock playlist may 2011', 'albums': ['Indie/Rock Playlist: May (2011)'], 'duration_seconds': '205-209'}
+Warning: one or more tracks has scan warnings
+- MASTER: Bad Bad Love
+  persistent ID: 53BA3B115C85EC41
+  album: Indie/Rock Playlist: May (2011)
+  kind: MPEG audio file; bit rate: 251; sample rate: 44100
+  quality score: 113957; reasons: MP3/MPEG lossy format, 251 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Various Artists/Indie_Rock Playlist_ May (2011)/15 Bad Bad Love.mp3
+- copy: Bad Bad Love
+  persistent ID: 4732CAFD783F1C72
+  album: Indie/Rock Playlist: May (2011)
+  kind: MPEG audio file; bit rate: 251; sample rate: <missing>
+  quality score: 57516; reasons: MP3/MPEG lossy format, 251 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-7] HIGH - same name, artist, album, and duration
+Key: {'name': 'big in japan', 'artist': 'ane brun', 'album': 'changing of the seasons french version', 'albums': ['Changing of the Seasons (French Version)'], 'duration_seconds': '188-191'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Big in Japan
+  persistent ID: D467A5BE0104FEBE
+  album: Changing of the Seasons (French Version)
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67566; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Big in Japan
+  persistent ID: EE3154621E521B6C
+  album: Changing of the Seasons (French Version)
+  kind: AAC audio file; bit rate: 191; sample rate: <missing>
+  quality score: 66916; reasons: AAC/M4A lossy format, 191 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-8] HIGH - same name, artist, album, and duration
+Key: {'name': 'binary', 'artist': 'assemblage 23', 'album': 'binary cdm', 'albums': ['Binary (CDM)'], 'duration_seconds': '342-347'}
+- MASTER: Binary (Nerve Filter Dub)
+  persistent ID: B5680456C993273C
+  album: Binary (CDM)
+  kind: MPEG audio file; bit rate: 201; sample rate: 44100
+  quality score: 113459; reasons: MP3/MPEG lossy format, 201 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Assemblage 23/Binary (CDM)/05 Binary (Nerve Filter Dub).mp3
+- copy: Binary (Album Mix)
+  persistent ID: 5744052DEE78CF95
+  album: Binary (CDM)
+  kind: MPEG audio file; bit rate: 193; sample rate: 44100
+  quality score: 113379; reasons: MP3/MPEG lossy format, 193 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Assemblage 23/Binary (CDM)/01 Binary (Album Mix).mp3
+
+[high-9] HIGH - same name, artist, album, and duration
+Key: {'name': 'bleed black', 'artist': 'afi', 'album': 'live at the hard rock cafe', 'albums': ['Live At The Hard Rock Café'], 'duration_seconds': '278'}
+Warning: one or more tracks has scan warnings
+- MASTER: Bleed Black
+  persistent ID: 066776C1AC713ABD
+  album: Live At The Hard Rock Café
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A.F.I_/Live At The Hard Rock Café/05 Bleed Black.mp3
+- copy: Bleed Black
+  persistent ID: 5621E1EF65FC9D9E
+  album: Live At The Hard Rock Café
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56926; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-10] HIGH - same name, artist, album, and duration
+Key: {'name': 'car ride', 'artist': 'alexander biggs', 'album': 'whatever helps you sleep', 'albums': ['Whatever Helps You Sleep'], 'duration_seconds': '216'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Car Ride
+  persistent ID: AE3A2A7D5795DA0F
+  album: Whatever Helps You Sleep
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Coffee + Chill
+  location: <missing>
+- copy: Car Ride
+  persistent ID: 65CD4C6973271E23
+  album: Whatever Helps You Sleep
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Coffee + Chill
+  location: <missing>
+
+[high-11] HIGH - same name, artist, album, and duration
+Key: {'name': 'check the rhime', 'artist': 'a tribe called quest', 'album': 'hits rarities  remixes', 'albums': ['Hits, Rarities & Remixes'], 'duration_seconds': '217'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Check the Rhime
+  persistent ID: E43DBC2A2E41574E
+  album: Hits, Rarities & Remixes
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Check the Rhime
+  persistent ID: D92E6DB72C1F09FE
+  album: Hits, Rarities & Remixes
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-12] HIGH - same name, artist, album, and duration
+Key: {'name': 'dance on the mountain', 'artist': 'amber maya', 'album': 'fly by night ep', 'albums': ['Fly by Night EP'], 'duration_seconds': '160'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Dance on the Mountain
+  persistent ID: BE9B7455E37C11BD
+  album: Fly by Night EP
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Coffee + Chill
+  location: <missing>
+- copy: Dance on the Mountain
+  persistent ID: 7F17AAA25CAD3C60
+  album: Fly by Night EP
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Coffee + Chill
+  location: <missing>
+
+[high-13] HIGH - same name, artist, album, and duration
+Key: {'name': 'deltitnu', 'artist': 'aydio', 'album': 'nonentity', 'albums': ['Nonentity'], 'duration_seconds': '273'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Deltitnu
+  persistent ID: CE45BAD947B934CC
+  album: Nonentity
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Deltitnu
+  persistent ID: A5335A9BF6179A99
+  album: Nonentity
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-14] HIGH - same name, artist, album, and duration
+Key: {'name': 'desafinado', 'artist': 'antonio carlos jobim', 'album': 'sun sea and sand  favourites', 'albums': ['Sun Sea And Sand - Favourites'], 'duration_seconds': '237'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Desafinado
+  persistent ID: 6ECB9DB9498E5EA3
+  album: Sun Sea And Sand - Favourites
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67608; reasons: AAC/M4A lossy format, 256 kbps, missing file path, rating 40
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Desafinado
+  persistent ID: 6658CC3E10942075
+  album: Sun Sea And Sand - Favourites
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67608; reasons: AAC/M4A lossy format, 256 kbps, missing file path, rating 40
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-15] HIGH - same name, artist, album, and duration
+Key: {'name': 'desolee', 'artist': 'amel bent', 'album': 'a 20 ans', 'albums': ['A 20 Ans', 'À 20 ans'], 'duration_seconds': '218'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Désolée
+  persistent ID: 54EBC7F061BD7CA7
+  album: À 20 ans
+  kind: MPEG audio file; bit rate: 178; sample rate: <missing>
+  quality score: 56787; reasons: MP3/MPEG lossy format, 178 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Désolée
+  persistent ID: 641EABC50235CE57
+  album: A 20 Ans
+  kind: MPEG audio file; bit rate: 178; sample rate: <missing>
+  quality score: 56784; reasons: MP3/MPEG lossy format, 178 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Désolée
+  persistent ID: A27EE0A0B0E24109
+  album: A 20 Ans
+  kind: MPEG audio file; bit rate: 178; sample rate: <missing>
+  quality score: 56784; reasons: MP3/MPEG lossy format, 178 kbps, missing file path
+  editable playlists: Familia, French Songs
+  location: <missing>
+
+[high-17] HIGH - same name, artist, album, and duration
+Key: {'name': 'document', 'artist': 'assemblage 23', 'album': 'document', 'albums': ['Document'], 'duration_seconds': '289-290'}
+- MASTER: Document (SchreibgeschÃπtzt Mix)
+  persistent ID: 75F12F3BA01979F4
+  album: Document
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Assemblage 23/Document/06 Document (SchreibgeschÃπtzt Mix).mp3
+- copy: Document (Ultimate-Gloom-Mix By Echo Image)
+  persistent ID: 17CFD09A58DF4B8A
+  album: Document
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Assemblage 23/Document/07 Document (Ultimate-Gloom-Mix By Echo Image).mp3
+
+[high-18] HIGH - same name, artist, album, and duration
+Key: {'name': 'fade away', 'artist': 'akay', 'album': 'fade away  single', 'albums': ['Fade Away - Single'], 'duration_seconds': '238'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Fade Away
+  persistent ID: 5F6FE858A7C67A66
+  album: Fade Away - Single
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Fade Away
+  persistent ID: 4E1F6B631C5D28B5
+  album: Fade Away - Single
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-19] HIGH - same name, artist, album, and duration
+Key: {'name': 'fake', 'artist': 'alexander oneal', 'album': 'hearsay', 'albums': ['Hearsay'], 'duration_seconds': '235'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Fake
+  persistent ID: FA0DD829A9777DD1
+  album: Hearsay
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Fake
+  persistent ID: C74B9041F4C22C0F
+  album: Hearsay
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-20] HIGH - same name, artist, album, and duration
+Key: {'name': 'girls not grey', 'artist': 'afi', 'album': 'live at the hard rock cafe', 'albums': ['Live At The Hard Rock Café'], 'duration_seconds': '196'}
+Warning: one or more tracks has scan warnings
+- MASTER: Girl's Not Grey
+  persistent ID: FB57A83A1E086A3A
+  album: Live At The Hard Rock Café
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A.F.I_/Live At The Hard Rock Café/03 Girl's Not Grey.mp3
+- copy: Girl's Not Grey
+  persistent ID: 38B411754EEC53D3
+  album: Live At The Hard Rock Café
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56924; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-21] HIGH - same name, artist, album, and duration
+Key: {'name': 'heyyou', 'artist': 'pink floyd redux', 'album': 'a new music experience', 'albums': ['A New Music Experience'], 'duration_seconds': '364'}
+Warning: one or more tracks has scan warnings
+- MASTER: HeyYou
+  persistent ID: D5FCC28F4A15D363
+  album: A New Music Experience
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/A New Music Experience/09 HeyYou.m4a
+- copy: HeyYou
+  persistent ID: 4BA9CE24F1E23F95
+  album: A New Music Experience
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67572; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-22] HIGH - same name, artist, album, and duration
+Key: {'name': 'highway to hell', 'artist': 'acdc', 'album': 'highway to hell', 'albums': ['Highway to Hell'], 'duration_seconds': '208'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Highway to Hell
+  persistent ID: 42DF829469E868FB
+  album: Highway to Hell
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Highway to Hell
+  persistent ID: 0F15C689A8DC9203
+  album: Highway to Hell
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-23] HIGH - same name, artist, album, and duration
+Key: {'name': 'i gave it all', 'artist': 'aquilo', 'album': 'human', 'albums': ['Human'], 'duration_seconds': '231'}
+- MASTER: I Gave It All
+  persistent ID: DBD52D426F78E694
+  album: Human
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Aquilo/Human/1-02 I Gave It All.m4a
+- copy: I Gave It All
+  persistent ID: C399A8D8D6548FC6
+  album: Human
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Mellow Drama
+  location: /Volumes/Musique/iTunes/Music/Aquilo/Human/1-02 I Gave It All.mp3
+
+[high-24] HIGH - same name, artist, album, and duration
+Key: {'name': 'independent', 'artist': 'ambient generation', 'album': 'icebreaker', 'albums': ['Icebreaker'], 'duration_seconds': '216'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Independent
+  persistent ID: B388B8B17BC902B4
+  album: Icebreaker
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56925; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Enigmatic Encounter, Relaxing
+  location: <missing>
+- copy: Independent
+  persistent ID: C46CECB64BCD3E51
+  album: Icebreaker
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56925; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-25] HIGH - same name, artist, album, and duration
+Key: {'name': 'ja nam', 'artist': 'various artists', 'album': 'putumayo presents asian lounge', 'albums': ['Putumayo Presents: Asian Lounge'], 'duration_seconds': '232-237'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Ja Nam
+  persistent ID: 05C15B910B09DC55
+  album: Putumayo Presents: Asian Lounge
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67568; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Ja Nam
+  persistent ID: 017BC7325AC58999
+  album: Putumayo Presents: Asian Lounge
+  kind: MPEG audio file; bit rate: 212; sample rate: <missing>
+  quality score: 57126; reasons: MP3/MPEG lossy format, 212 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-26] HIGH - same name, artist, album, and duration
+Key: {'name': 'knock on wood', 'artist': 'amii stewart', 'album': 'knock on wood the anthology', 'albums': ['Knock On Wood: The Anthology', 'Knock on Wood: The Anthology'], 'duration_seconds': '249'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Knock On Wood (1985 7" Remix)
+  persistent ID: E2F938F1B3EB2742
+  album: Knock On Wood: The Anthology
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Disco, Gay Party, Gay time, Popo Party
+  location: <missing>
+- copy: Knock on Wood (1985 7" Remix)
+  persistent ID: 598C4DB061FA30DA
+  album: Knock on Wood: The Anthology
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Knock on Wood (1985 7" Remix)
+  persistent ID: 78CFB5CC1EBB86F1
+  album: Knock on Wood: The Anthology
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Disco
+  location: <missing>
+
+[high-28] HIGH - same name, artist, album, and duration
+Key: {'name': 'la fille au prisunic', 'artist': 'adrienne pauly', 'album': 'adrienne pauly', 'albums': ['Adrienne Pauly'], 'duration_seconds': '225'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: La Fille Au Prisunic
+  persistent ID: E212AF25F8E3F2CD
+  album: Adrienne Pauly
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56925; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: French Songs
+  location: <missing>
+- copy: La Fille Au Prisunic
+  persistent ID: 906C7754FB5DE6AD
+  album: Adrienne Pauly
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56925; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-29] HIGH - same name, artist, album, and duration
+Key: {'name': 'lets get away from it all', 'artist': 'anita oday', 'album': 'masters of jazz 1941 volume 1', 'albums': ['Masters Of Jazz 1941 Volume 1'], 'duration_seconds': '186'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Let's Get Away From It All
+  persistent ID: 4525C11184F32713
+  album: Masters Of Jazz 1941 Volume 1
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56924; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Let's Get Away From It All
+  persistent ID: 09A3911A8A70B05F
+  album: Masters Of Jazz 1941 Volume 1
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56924; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-30] HIGH - same name, artist, album, and duration
+Key: {'name': 'lherbe tendre', 'artist': 'adrienne pauly', 'album': 'adrienne pauly', 'albums': ['Adrienne Pauly'], 'duration_seconds': '174'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: L'herbe Tendre
+  persistent ID: 37E5769FEA82EDDB
+  album: Adrienne Pauly
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56964; reasons: MP3/MPEG lossy format, 192 kbps, missing file path, rating 40
+  editable playlists: French Songs
+  location: <missing>
+- copy: L'herbe Tendre
+  persistent ID: D2AEB48CBB45E807
+  album: Adrienne Pauly
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56924; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-31] HIGH - same name, artist, album, and duration
+Key: {'name': 'living the classics', 'artist': 'aldous harding', 'album': 'party', 'albums': ['Party'], 'duration_seconds': '165'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Living the Classics
+  persistent ID: EC84C523B3EEB0D7
+  album: Party
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Coffee + Chill
+  location: <missing>
+- copy: Living the Classics
+  persistent ID: 6E1A61DB6C622201
+  album: Party
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Coffee + Chill
+  location: <missing>
+
+[high-32] HIGH - same name, artist, album, and duration
+Key: {'name': 'lo que acecha', 'artist': 'achara', 'album': 'no hay horoscopo', 'albums': ['No Hay Horóscopo'], 'duration_seconds': '277'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Lo Que Acecha
+  persistent ID: 8FAF798E9E218CCB
+  album: No Hay Horóscopo
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Lo Que Acecha
+  persistent ID: B559EFF72960135E
+  album: No Hay Horóscopo
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-33] HIGH - same name, artist, album, and duration
+Key: {'name': 'luna', 'artist': 'alessandro safina', 'album': 'insieme a te', 'albums': ['Insieme a te'], 'duration_seconds': '271-272'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Luna
+  persistent ID: 8A14948EBAC9A3CA
+  album: Insieme a te
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Luna (Spanish Version)
+  persistent ID: BA0219BA484B74D7
+  album: Insieme a te
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: C->P, Dinner, Old Linner
+  location: <missing>
+- copy: Luna (Spanish Version)
+  persistent ID: EA4AEDD762B0A0F7
+  album: Insieme a te
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Luna
+  persistent ID: 8079AC18E6B3DD5B
+  album: Insieme a te
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-36] HIGH - same name, artist, album, and duration
+Key: {'name': 'luna de plata', 'artist': 'ana belen', 'album': 'mirame', 'albums': ['Mirame'], 'duration_seconds': '224-228'}
+Warning: one or more tracks has scan warnings
+- MASTER: Luna De Plata
+  persistent ID: F78720A003B50053
+  album: Mirame
+  kind: AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Belén/Mirame/Luna De Plata.m4a
+- copy: Luna De Plata
+  persistent ID: D97BDAF299B628E5
+  album: Mirame
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67568; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-37] HIGH - same name, artist, album, and duration
+Key: {'name': 'mourn', 'artist': 'apoptygma berzerk', 'album': '7', 'albums': ['7'], 'duration_seconds': '334'}
+- MASTER: Mourn
+  persistent ID: 7444F4CC7AA62A15
+  album: 7
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Apoptygma Berzerk/7/02 Mourn.mp3
+- copy: Mourn (edit)
+  persistent ID: F7E2ED6B03818AFF
+  album: 7
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Apoptygma Berzerk/7/02 Mourn (edit).mp3
+
+[high-38] HIGH - same name, artist, album, and duration
+Key: {'name': 'nada personal', 'artist': 'ana torroja', 'album': 'esencial', 'albums': ['Esencial'], 'duration_seconds': '193'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Nada Personal
+  persistent ID: 73D1210E258F8475
+  album: Esencial
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/Nada Personal.m4a
+- copy: Nada Personal (con Armando Manzanero)
+  persistent ID: ED4FC1C30429B17F
+  album: Esencial
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 108007; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-39] HIGH - same name, artist, album, and duration
+Key: {'name': 'one crowded hour', 'artist': 'augie march', 'album': 'moo you bloody choir', 'albums': ['Moo You Bloody Choir', 'Moo, You Bloody Choir'], 'duration_seconds': '290'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: One Crowded Hour
+  persistent ID: 81A32EB6FF2A8C63
+  album: Moo You Bloody Choir
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Oz Songs
+  location: <missing>
+- copy: One Crowded Hour
+  persistent ID: 7A15BB2252758BEA
+  album: Moo, You Bloody Choir
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67570; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-40] HIGH - same name, artist, album, and duration
+Key: {'name': 'pasilda', 'artist': 'various artists', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '221'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Pasilda
+  persistent ID: 05313EFDD9F091D3
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: <missing>
+  quality score: 56283; reasons: MP3/MPEG lossy format, 128 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Pasilda
+  persistent ID: D7575C3E7857722E
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: <missing>
+  quality score: 56283; reasons: MP3/MPEG lossy format, 128 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-41] HIGH - same name, artist, album, and duration
+Key: {'name': 'peace  illusion', 'artist': 'atb', 'album': 'addicted to music', 'albums': ['Addicted To Music'], 'duration_seconds': '274'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Peace = Illusion
+  persistent ID: 699FDD66CAE776FF
+  album: Addicted To Music
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56926; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Relaxing
+  location: <missing>
+- copy: Peace = Illusion
+  persistent ID: 235A348101036D5B
+  album: Addicted To Music
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56926; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-42] HIGH - same name, artist, album, and duration
+Key: {'name': 'sexy boy', 'artist': 'air', 'album': 'moon safari', 'albums': ['Moon Safari'], 'duration_seconds': '298'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Sexy Boy
+  persistent ID: 872FE6B089F0CC14
+  album: Moon Safari
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Sexy Boy
+  persistent ID: 12D20F4F9A96D403
+  album: Moon Safari
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-43] HIGH - same name, artist, album, and duration
+Key: {'name': 'silver and cold', 'artist': 'afi', 'album': 'live at the hard rock cafe', 'albums': ['Live At The Hard Rock Café'], 'duration_seconds': '237'}
+Warning: one or more tracks has scan warnings
+- MASTER: Silver And Cold
+  persistent ID: FB7A5DEFEFAC622B
+  album: Live At The Hard Rock Café
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A.F.I_/Live At The Hard Rock Café/04 Silver And Cold.mp3
+- copy: Silver And Cold
+  persistent ID: 719E28420EBACA0D
+  album: Live At The Hard Rock Café
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56925; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-44] HIGH - same name, artist, album, and duration
+Key: {'name': 'sleeping beauty', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '303-305'}
+- MASTER: Sleeping Beauty (Extended Vinyl Intro Mix)
+  persistent ID: 9C811D3A8BC4B315
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 270; sample rate: 44100
+  quality score: 114151; reasons: MP3/MPEG lossy format, 270 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-01 Sleeping Beauty (Extended Vinyl Intro Mix).mp3
+- copy: Sleeping Beauty (Live Acoustic)
+  persistent ID: C390359626FCFBC5
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 242; sample rate: 44100
+  quality score: 113870; reasons: MP3/MPEG lossy format, 242 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-15 Sleeping Beauty (Live Acoustic).mp3
+
+[high-45] HIGH - same name, artist, album, and duration
+Key: {'name': 'slow down', 'artist': 'art feynman', 'album': 'blast off through the wicker', 'albums': ['Blast Off Through the Wicker'], 'duration_seconds': '188'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Slow Down
+  persistent ID: 67BBB94DF86FFFCA
+  album: Blast Off Through the Wicker
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Slow Down
+  persistent ID: 0AB70D3FF8B98724
+  album: Blast Off Through the Wicker
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-46] HIGH - same name, artist, album, and duration
+Key: {'name': 'sound  color', 'artist': 'alabama shakes', 'album': 'sound  color', 'albums': ['Sound & Color'], 'duration_seconds': '182'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Sound & Color
+  persistent ID: 8523EEB21631CA7E
+  album: Sound & Color
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Sound & Color
+  persistent ID: 123D2D9899DE4681
+  album: Sound & Color
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-47] HIGH - same name, artist, album, and duration
+Key: {'name': 'spirit of the valley', 'artist': 'antaeus', 'album': 'zero4', 'albums': ['Zero4'], 'duration_seconds': '267'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Spirit Of The Valley
+  persistent ID: EF033BF50AC73F3E
+  album: Zero4
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56926; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Enigmatic Encounter, Relaxing
+  location: <missing>
+- copy: Spirit Of The Valley
+  persistent ID: C50287DD1FD4BE9B
+  album: Zero4
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56926; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-48] HIGH - same name, artist, album, and duration
+Key: {'name': 'spring arrives', 'artist': 'azam ali', 'album': 'elysium for the brave', 'albums': ['Elysium For The Brave'], 'duration_seconds': '318'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Spring Arrives
+  persistent ID: 95B2C1DD30264DD5
+  album: Elysium For The Brave
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56927; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Enigmatic Encounter, Relaxing
+  location: <missing>
+- copy: Spring Arrives
+  persistent ID: E2174F098A7E6E9A
+  album: Elysium For The Brave
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56927; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-49] HIGH - same name, artist, album, and duration
+Key: {'name': 'suite bergamasque iii clair de lune andante tres expressif', 'artist': 'various artists', 'album': '50 years of musical exploration', 'albums': ['50 Years of Musical Exploration'], 'duration_seconds': '279'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Suite Bergamasque: III. Clair de Lune. Andante Très Expressif
+  persistent ID: 38F932EDFE8275A1
+  album: 50 Years of Musical Exploration
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Suite Bergamasque: III. Clair de Lune. Andante Très Expressif
+  persistent ID: 447B8AF6EA9E67E1
+  album: 50 Years of Musical Exploration
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-50] HIGH - same name, artist, album, and duration
+Key: {'name': 'taking a chance on love', 'artist': 'anita oday', 'album': 'anita sings the most', 'albums': ['Anita Sings The Most'], 'duration_seconds': '145'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Taking A Chance On Love
+  persistent ID: 7A6C088987794BEB
+  album: Anita Sings The Most
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56923; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Taking A Chance On Love
+  persistent ID: E5077F06A298C875
+  album: Anita Sings The Most
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56923; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-51] HIGH - same name, artist, album, and duration
+Key: {'name': 'the facts', 'artist': 'afta1', 'album': 'aftathoughts vol1', 'albums': ['Aftathoughts Vol.1'], 'duration_seconds': '297'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: The Facts
+  persistent ID: 4DC24A341C9A327B
+  album: Aftathoughts Vol.1
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: The Facts
+  persistent ID: B711B26791056D4A
+  album: Aftathoughts Vol.1
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-52] HIGH - same name, artist, album, and duration
+Key: {'name': 'the hanging garden', 'artist': 'afi', 'album': 'a fire inside', 'albums': ['A Fire Inside'], 'duration_seconds': '261-262'}
+Warning: one or more tracks has scan warnings
+- MASTER: The Hanging Garden
+  persistent ID: 5BC96C4C71B65CE1
+  album: A Fire Inside
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A.F.I_/A Fire Inside/03 The Hanging Garden.mp3
+- copy: The Hanging Garden
+  persistent ID: 17A9058CC24232BD
+  album: A Fire Inside
+  kind: MPEG audio file; bit rate: 128; sample rate: <missing>
+  quality score: 56288; reasons: MP3/MPEG lossy format, 128 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-53] HIGH - same name, artist, album, and duration
+Key: {'name': 'the hollow', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '222'}
+- MASTER: The Hollow (Live)
+  persistent ID: F4DA653ADC49A274
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 260; sample rate: 44100
+  quality score: 114048; reasons: MP3/MPEG lossy format, 260 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-03 The Hollow (Live).mp3
+- copy: The Hollow (Constantly Consuming Mix)
+  persistent ID: 490280F013612D41
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 252; sample rate: 44100
+  quality score: 113968; reasons: MP3/MPEG lossy format, 252 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-10 The Hollow (Constantly Consuming Mix).mp3
+
+[high-54] HIGH - same name, artist, album, and duration
+Key: {'name': 'the killing moon', 'artist': 'aha', 'album': 'mtv unplugged  summer solstice', 'albums': ['MTV Unplugged - Summer Solstice'], 'duration_seconds': '355'}
+Warning: one or more tracks has scan warnings
+Warning: no master selected because no candidate file could be verified on disk
+- copy: The Killing Moon (feat. Ian McCulloch) [MTV Unplugged]
+  persistent ID: 4A3368A2E736C1E4
+  album: MTV Unplugged - Summer Solstice
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Techno Alternative Progressive Music
+  location: <missing>
+- copy: The Killing Moon (feat. Ian McCulloch) [MTV Unplugged]
+  persistent ID: 8428A260D0BCF305
+  album: MTV Unplugged - Summer Solstice
+  kind: <missing>; bit rate: <missing>; sample rate: <missing>
+  quality score: 35000; reasons: unknown format family, missing file path
+  editable playlists: Techno Alternative Progressive Music
+  location: <missing>
+
+[high-55] HIGH - same name, artist, album, and duration
+Key: {'name': 'the minnow  the trout', 'artist': 'a fine frenzy', 'album': 'one cell in the sea', 'albums': ['One Cell In The Sea'], 'duration_seconds': '268-269'}
+- MASTER: The Minnow & The Trout
+  persistent ID: 6E146A9DAB5B24A6
+  album: One Cell In The Sea
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Fine Frenzy/One Cell In The Sea/The Minnow & The Trout.m4a
+- copy: The Minnow & The Trout
+  persistent ID: 4CAA8B12E167064F
+  album: One Cell In The Sea
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Fine Frenzy/One Cell In The Sea/The Minnow & The Trout.mp3
+
+[high-56] HIGH - same name, artist, album, and duration
+Key: {'name': 'thursday', 'artist': 'asobi seksu', 'album': 'citrus', 'albums': ['Citrus'], 'duration_seconds': '257'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Thursday
+  persistent ID: 935A437AF4920AD4
+  album: Citrus
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37640; reasons: unknown format family, 256 kbps, missing file path, rating 80
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Thursday
+  persistent ID: 428FCDB027DBB705
+  album: Citrus
+  kind: <missing>; bit rate: 192; sample rate: <missing>
+  quality score: 36920; reasons: unknown format family, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-57] HIGH - same name, artist, album, and duration
+Key: {'name': 'time to forget it', 'artist': 'various artists', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '247'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Time To Forget It
+  persistent ID: C0D736386B1C2C28
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: <missing>
+  quality score: 56283; reasons: MP3/MPEG lossy format, 128 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Time To Forget It
+  persistent ID: D43662C514FC64B7
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: <missing>
+  quality score: 56283; reasons: MP3/MPEG lossy format, 128 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-58] HIGH - same name, artist, album, and duration
+Key: {'name': 'tokyo ghost story', 'artist': 'arovane', 'album': 'lilies', 'albums': ['Lilies'], 'duration_seconds': '307'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Tokyo Ghost Story
+  persistent ID: 80E5F0D5BB0CA87A
+  album: Lilies
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Tokyo Ghost Story
+  persistent ID: 9A847DC396C12E83
+  album: Lilies
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-59] HIGH - same name, artist, album, and duration
+Key: {'name': 'tu me amas', 'artist': 'ana belen', 'album': 'mirame', 'albums': ['Mirame', 'Mírame'], 'duration_seconds': '261-265'}
+Warning: one or more tracks has scan warnings
+- MASTER: Tú Me Amas (Sabor Locura) (Con Ketama)
+  persistent ID: 2F989EB691F85494
+  album: Mírame
+  kind: AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Belén/Mírame/Tú Me Amas (Sabor Locura) (Con Ketama).m4a
+- copy: Tú Me Amas (Sabor Locura) (Con Ketama)
+  persistent ID: 1AD12B790243728D
+  album: Mirame
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67570; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Tú Me Amas (Sabor Locura) (Con Ketama)
+  persistent ID: 6A52248205E380C7
+  album: Mírame
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67570; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-61] HIGH - same name, artist, album, and duration
+Key: {'name': 'turn up the radio', 'artist': 'autograph', 'album': 'sign in please', 'albums': ['Sign In Please'], 'duration_seconds': '274-279'}
+Warning: one or more tracks has scan warnings
+- MASTER: Turn Up The Radio
+  persistent ID: 11F332D40EFFD1EC
+  album: Sign In Please
+  kind: AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Autograph/Sign In Please/Turn Up The Radio.m4a
+- copy: Turn Up the Radio
+  persistent ID: AD3D41DE179B3472
+  album: Sign In Please
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Male 80s, Rock 80s
+  location: <missing>
+
+[high-62] HIGH - same name, artist, album, and duration
+Key: {'name': 'umbrella', 'artist': 'various artists', 'album': 'punk goes crunk', 'albums': ['Punk Goes Crunk'], 'duration_seconds': '230-232'}
+Warning: one or more tracks has scan warnings
+- MASTER: Umbrella (Rihanna)
+  persistent ID: 73CCF0F37B0D17EA
+  album: Punk Goes Crunk
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113426; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 60
+  editable playlists: 🤘Heavy Covers🤘
+  location: /Volumes/Musique/iTunes/Music/Various Artists/Punk Goes Crunk/10 Umbrella (Rihanna).mp3
+- copy: Umbrella
+  persistent ID: E4938808F2ADBAF6
+  album: Punk Goes Crunk
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-63] HIGH - same name, artist, album, and duration
+Key: {'name': 'usted se me llevo la vida', 'artist': 'alexandre pires', 'album': 'alexandre pires', 'albums': ['Alexandre Pires', 'Alexandre Pirés'], 'duration_seconds': '272-275'}
+Warning: one or more tracks has scan warnings
+- MASTER: Usted Se Me Llevó La Vida
+  persistent ID: D1E2B67C615E614E
+  album: Alexandre Pires
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alexandre Pires/Alexandre Pires/01 Usted Se Me Llevó La Vida.m4a
+- copy: Usted Se Me Llevó la Vida
+  persistent ID: B558378A071D118F
+  album: Alexandre Pirés
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Familia
+  location: <missing>
+
+[high-64] HIGH - same name, artist, album, and duration
+Key: {'name': 'way i feel', 'artist': 'atu', 'album': 'pictures on silence', 'albums': ['Pictures on Silence'], 'duration_seconds': '157'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Way I Feel
+  persistent ID: B0F301BB62F5B0B0
+  album: Pictures on Silence
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Way I Feel
+  persistent ID: 45FCDFCF5248740B
+  album: Pictures on Silence
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-65] HIGH - same name, artist, album, and duration
+Key: {'name': 'when the sun comes up', 'artist': 'all our exes live in texas', 'album': 'when we fall', 'albums': ['When We Fall'], 'duration_seconds': '236'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: When the Sun Comes Up
+  persistent ID: F79E58469AC18D72
+  album: When We Fall
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Coffee + Chill
+  location: <missing>
+- copy: When the Sun Comes Up
+  persistent ID: CA3A446278D9BC00
+  album: When We Fall
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Coffee + Chill
+  location: <missing>
+
+[high-66] HIGH - same name, artist, album, and duration
+Key: {'name': 'wheres the soul', 'artist': 'ashley feraude', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '283'}
+Warning: one or more tracks has scan warnings
+- MASTER: Where's The Soul
+  persistent ID: 2F70C81FA33EBD54
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashley Feraude/Intelligent Music Favorites/12 Where's The Soul.mp3
+- copy: Where's The Soul
+  persistent ID: EE332BE498823626
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: <missing>
+  quality score: 56284; reasons: MP3/MPEG lossy format, 128 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[trailing-number-1] TRAILING-NUMBER - same title after removing a trailing number, artist, album, and duration
+Key: {'name': 'ingame', 'artist': 'various artists', 'album': 'sky force reloaded original game soundtrack', 'albums': ['Sky Force Reloaded (Original Game Soundtrack)'], 'duration_seconds': '122-124'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: In-Game 3
+  persistent ID: 2CE669A45D16402D
+  album: Sky Force Reloaded (Original Game Soundtrack)
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68005; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: In-Game 1
+  persistent ID: 652F2F0F8A44D8E2
+  album: Sky Force Reloaded (Original Game Soundtrack)
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68005; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Coding
+  location: <missing>

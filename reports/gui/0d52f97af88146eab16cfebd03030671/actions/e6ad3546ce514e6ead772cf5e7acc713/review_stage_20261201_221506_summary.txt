@@ -1,0 +1,44 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-01T22:15:06.532053+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/0d52f97af88146eab16cfebd03030671/cleanup_plan_20261201_132650.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 3
+Dry run: no
+Actions: 22
+Applied: 11
+Already present: 0
+Skipped: 0
+Failed: 11
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Warnings:
+- Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed.
+
+Actions:
+- failed: Blue - (bird shake remix) [C191864B74500EF5] from group high-1 -> DupeHunt Review (execution error: Error: Error: expected exactly one track for persistent ID C191864B74500EF5 (-2700))
+- applied: Blue - (bird shake remix) [06581A710A792A07] from group high-1 -> DupeHunt Review (track added to review playlist)
+- failed: Brena (Live) [8D6758F1B1BEDF97] from group high-3 -> DupeHunt Review (execution error: Error: Error: expected exactly one track for persistent ID 8D6758F1B1BEDF97 (-2700))
+- applied: Breña [26D5271BCC9B431E] from group high-4 -> DupeHunt Review (track added to review playlist)
+- failed: Brena (LIVE) [832A56B5A8FD1BE3] from group high-5 -> DupeHunt Review (execution error: Error: Error: expected exactly one track for persistent ID 832A56B5A8FD1BE3 (-2700))
+- applied: Breсa (Live) [EC8726A4FCDF1D3E] from group high-6 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Counting Bodies Like Sheep to [5C2A1D481E9D3D52] from group high-7 -> DupeHunt Review (track added to review playlist)
+- failed: Fiddle and the Drum (LIVE) [C826C295C3DB559E] from group high-8 -> DupeHunt Review (execution error: Error: Error: expected exactly one track for persistent ID C826C295C3DB559E (-2700))
+- failed: Fiddle And The Drum (Live) [F1EE3114C4DEE19A] from group high-9 -> DupeHunt Review (execution error: Error: Error: expected exactly one track for persistent ID F1EE3114C4DEE19A (-2700))
+- applied: Hollow - (the bunk remix) [1C44C1CBF4E97739] from group high-10 -> DupeHunt Review (track added to review playlist)
+- applied: Hollow - (constantly consuming remix) [81C9F232B7B9218C] from group high-11 -> DupeHunt Review (track added to review playlist)
+- failed: Imagine [F79DFB31C9A682F1] from group high-12 -> DupeHunt Review (execution error: Error: Error: expected exactly one track for persistent ID F79DFB31C9A682F1 (-2700))
+- applied: Imagine [49AD34E0BC3D130C] from group high-13 -> DupeHunt Review (track added to review playlist)
+- failed: Imagine [CB3E9399411D7101] from group high-14 -> DupeHunt Review (execution error: Error: Error: expected exactly one track for persistent ID CB3E9399411D7101 (-2700))
+- failed: Imagine [5E5FD1BDE7DCA3E9] from group high-15 -> DupeHunt Review (execution error: Error: Error: expected exactly one track for persistent ID 5E5FD1BDE7DCA3E9 (-2700))
+- failed: Judith (Live) [88FA0BE200E2DB54] from group high-16 -> DupeHunt Review (execution error: Error: Error: expected exactly one track for persistent ID 88FA0BE200E2DB54 (-2700))
+- applied: Judith (Live In Phoenix) [8D3FCBD34433EF59] from group high-16 -> DupeHunt Review (track added to review playlist)
+- applied: Judith (Renholder Mix) [692743EEFF9EC11D] from group high-18 -> DupeHunt Review (track added to review playlist)
+- applied: Judith (Renholder Mix) [8966FE2FB5B37769] from group high-19 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Judith (Live) [4C46DDFD8B243EE6] from group high-20 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- failed: Judith [53880843D30A6F5D] from group high-21 -> DupeHunt Review (execution error: Error: Error: expected exactly one track for persistent ID 53880843D30A6F5D (-2700))
+- failed: Judith [A50E49D810C7CFE9] from group high-22 -> DupeHunt Review (execution error: Error: Error: expected exactly one track for persistent ID A50E49D810C7CFE9 (-2700))

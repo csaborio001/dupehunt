@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-02T11:01:43.259356+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/46c6727ed52e4a82a39bd41ffeda0d6a/cleanup_plan_20261202_110118.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "high-19",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": 347333,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "A34A860711902D7A",
+      "source_copy_persistent_id": "C3276E2E143BC995",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "Lounge",
+      "playlist_id": 347182,
+      "playlist_persistent_id": "7B65813D099F6AA7",
+      "master_track_persistent_id": "7F0055DAABFF5BBA",
+      "source_copy_persistent_id": "1A116B0BCEEADA42",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "All Mixed Tapes Static",
+      "playlist_id": 342199,
+      "playlist_persistent_id": "5D16EDBE9D04D774",
+      "master_track_persistent_id": "7F0055DAABFF5BBA",
+      "source_copy_persistent_id": "1A116B0BCEEADA42",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "2024_07",
+      "playlist_id": 360891,
+      "playlist_persistent_id": "F79B8870A0DEB6E3",
+      "master_track_persistent_id": "7F0055DAABFF5BBA",
+      "source_copy_persistent_id": "1A116B0BCEEADA42",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

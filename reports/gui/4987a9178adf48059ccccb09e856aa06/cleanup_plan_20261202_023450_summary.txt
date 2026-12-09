@@ -1,0 +1,65 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-02T02:34:50.999100+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/4987a9178adf48059ccccb09e856aa06/duplicate_candidates_20261202_023450.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/4987a9178adf48059ccccb09e856aa06/duplicate_decisions_20261202_023450.json
+Dry run: yes
+Duplicate groups planned: 3
+Copies considered for later removal: 3
+Playlist migrations needed: 0
+Metadata preservation items: 4
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 3
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 1 top-level warnings
+- source scan had 11 playlist warnings
+
+[high-1] high
+Master: Amber [3177D943EB4025BB]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Amber [7CF91051716C4689]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment (' 00000758 00000720 00001BBB 00001AD5 0002BF37 0002BF37 00007EEB 00008000 0001D4EE 0001D4EE' from 7CF91051716C4689)
+
+[high-3] high
+Master: Love Song [F38F7ED495FB8E7F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Love Song [1E5B259EA939CEAC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 1E5B259EA939CEAC)
+- skipped_count: copy has higher skip count (1 from 1E5B259EA939CEAC)
+
+[cross-album-high-2] cross-album-high
+Master: Don't Stay Home [2A1F858394534469]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Dont Stay Home [1AA3493D86396989]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment (' 00000F98 00001043 00002AAC 0000240D 00015FBE 00024A1E 00008000 00008000 00007530 00007530' from 1AA3493D86396989)

@@ -1,0 +1,129 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-03T23:03:57.457698+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/cc1d415c3e104a12b0d59ef0a386024c/duplicate_candidates_20261203_230357.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/cc1d415c3e104a12b0d59ef0a386024c/duplicate_decisions_20261203_230357.json
+Dry run: yes
+Duplicate groups planned: 7
+Copies considered for later removal: 10
+Playlist migrations needed: 2
+Metadata preservation items: 8
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 7
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 15 track warnings/location errors
+
+[high-1] high
+Master: Addicted [0355B41F5E870C4F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Addicted [3300EA7056DD86A6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-6] high
+Master: Me & Mr. Jones [16CFBA044E6D57A8]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Me & Mr Jones [83BD4C8F17C2F7AC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (13 from 83BD4C8F17C2F7AC)
+- skipped_count: copy has higher skip count (3 from 83BD4C8F17C2F7AC)
+
+[high-8] high
+Master: Wake Up Alone [F8EFD75756D1D55F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Wake Up Alone [6DE3C795DB6EF282]
+- Wake Up Alone [D0AC4D3F6D6FF43C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (31 from 6DE3C795DB6EF282)
+
+[high-10] high
+Master: You Know I'm No Good [2DDC92E2BD1B7515]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- 02 You Know I'm No Good [6AD8026F79CEEE1F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- rating: copy has higher rating (100 from 6AD8026F79CEEE1F)
+
+[cross-album-high-2] cross-album-high
+Master: Back To Black [9F24FB70E908BFA2]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Back To Black [935A17CC2FDF490F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-3] cross-album-high
+Master: Just Friends [CB19C7A3D44AA036]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Just Friends [F0DD8F6A49F22503]
+- Just Friends [FCC07241BF49247D]
+- Just Friends [31EB4FBA9A53C04E]
+Required editable playlist memberships before any future removal:
+- add master CB19C7A3D44AA036 to Techno Alternative Progressive Music before removing copy FCC07241BF49247D
+Metadata preservation:
+- played_count: copy has higher play count (1 from F0DD8F6A49F22503)
+- comment: copy has a distinct comment ('Recorded with SweetFM Compilation' from F0DD8F6A49F22503)
+- played_count: copy has higher play count (32 from FCC07241BF49247D)
+- skipped_count: copy has higher skip count (4 from FCC07241BF49247D)
+
+[cross-album-high-7] cross-album-high
+Master: Valerie [5BA0AC0DB0AB5E68]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Valerie [FE5F006465C59F19]
+Required editable playlist memberships before any future removal:
+- add master 5BA0AC0DB0AB5E68 to Old Linner before removing copy FE5F006465C59F19
+Metadata preservation:
+- none

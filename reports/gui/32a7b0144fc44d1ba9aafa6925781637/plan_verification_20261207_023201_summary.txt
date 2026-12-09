@@ -1,0 +1,40 @@
+Dupe Hunt Plan Verification Summary
+===================================
+Generated at: 2026-12-07T02:32:01.099421+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/32a7b0144fc44d1ba9aafa6925781637/cleanup_plan_20261207_023201.json
+Cleanup plan generated at: 2026-12-07T02:32:01.097563+00:00
+Status: blocked
+Dry run: yes
+Groups checked: 15
+Issues: 23
+Blockers: 19
+Warnings: 4
+
+Safety:
+- This is a read-only verification report.
+- No Music.app or file changes were made.
+
+Issues:
+- BLOCKER [global]: duplicate removal is not implemented
+- BLOCKER [global]: backup has not been verified
+- WARNING [global]: source scan had 9 track warnings/location errors
+- WARNING [global]: Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+- BLOCKER [high-1]: duplicate removal is not implemented
+- BLOCKER [high-3]: duplicate removal is not implemented
+- BLOCKER [high-5]: duplicate removal is not implemented
+- BLOCKER [high-7]: duplicate removal is not implemented
+- BLOCKER [high-9]: duplicate removal is not implemented
+- BLOCKER [high-10]: duplicate removal is not implemented
+- WARNING [high-10]: one or more local file tracks has no readable file path
+- WARNING [high-10]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-10]: ED4FC1C30429B17F: copy has no readable local file path
+- BLOCKER [high-10]: ED4FC1C30429B17F: copy has scan warnings
+- BLOCKER [high-13]: duplicate removal is not implemented
+- BLOCKER [high-15]: duplicate removal is not implemented
+- BLOCKER [high-17]: duplicate removal is not implemented
+- BLOCKER [high-19]: duplicate removal is not implemented
+- BLOCKER [high-21]: duplicate removal is not implemented
+- BLOCKER [high-23]: duplicate removal is not implemented
+- BLOCKER [high-25]: duplicate removal is not implemented
+- BLOCKER [high-26]: duplicate removal is not implemented
+- BLOCKER [high-28]: duplicate removal is not implemented

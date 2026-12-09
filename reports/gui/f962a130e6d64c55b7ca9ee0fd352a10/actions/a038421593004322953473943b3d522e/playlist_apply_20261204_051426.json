@@ -1,0 +1,98 @@
+{
+  "generated_at": "2026-12-04T05:14:26.970874+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/f962a130e6d64c55b7ca9ee0fd352a10/cleanup_plan_20261203_235410.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "Old Linner",
+      "playlist_id": 331055,
+      "playlist_persistent_id": "9B368F50ADA61866",
+      "master_track_persistent_id": "4EADE17ED430064E",
+      "source_copy_persistent_id": "C6A1CBC107E1CD0A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-5",
+      "playlist_name": "Old Linner",
+      "playlist_id": 331055,
+      "playlist_persistent_id": "9B368F50ADA61866",
+      "master_track_persistent_id": "588CF080291031B3",
+      "source_copy_persistent_id": "E94CAAE34DDD074A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-6",
+      "playlist_name": "Old Linner",
+      "playlist_id": 331055,
+      "playlist_persistent_id": "9B368F50ADA61866",
+      "master_track_persistent_id": "0035515684282390",
+      "source_copy_persistent_id": "9145C2645E3E765C",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-11",
+      "playlist_name": "Old Linner",
+      "playlist_id": 331055,
+      "playlist_persistent_id": "9B368F50ADA61866",
+      "master_track_persistent_id": "0A32563B15AD9F4C",
+      "source_copy_persistent_id": "CD294257B1500E70",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-12",
+      "playlist_name": "Old Linner",
+      "playlist_id": 331055,
+      "playlist_persistent_id": "9B368F50ADA61866",
+      "master_track_persistent_id": "7C423CF3C7192175",
+      "source_copy_persistent_id": "7D7387E583C793EF",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-16",
+      "playlist_name": "Old Linner",
+      "playlist_id": 331055,
+      "playlist_persistent_id": "9B368F50ADA61866",
+      "master_track_persistent_id": "DD8359DA07BB7F37",
+      "source_copy_persistent_id": "8DE253E71A0C72BE",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-17",
+      "playlist_name": "Old Linner",
+      "playlist_id": 331055,
+      "playlist_persistent_id": "9B368F50ADA61866",
+      "master_track_persistent_id": "17594D547BFD2FA7",
+      "source_copy_persistent_id": "5DC5D14016498C7D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-7",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": 350852,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "CB19C7A3D44AA036",
+      "source_copy_persistent_id": "FCC07241BF49247D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-13",
+      "playlist_name": "Old Linner",
+      "playlist_id": 331055,
+      "playlist_persistent_id": "9B368F50ADA61866",
+      "master_track_persistent_id": "5BA0AC0DB0AB5E68",
+      "source_copy_persistent_id": "FE5F006465C59F19",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

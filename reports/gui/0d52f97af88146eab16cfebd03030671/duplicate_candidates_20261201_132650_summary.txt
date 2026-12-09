@@ -1,0 +1,1575 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-01T13:26:50.095780+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/0d52f97af88146eab16cfebd03030671/music_scan_20261201_132649.json
+Scan generated at: 2026-12-01T13:26:49.931578+00:00
+Artist filter: A Perfect Circle
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 74
+Tracks in duplicate groups: 172
+Extra copies beyond one per group: 98
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 114 track warnings/location errors
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'blue ', 'artist': 'a perfect circle', 'album': 'amotion', 'albums': ['aMOTION'], 'duration_seconds': '235-237'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Blue - (bird shake remix)
+  persistent ID: A733047E5B2BBA71
+  album: aMOTION
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/06 Blue - (bird shake remix).m4a
+- copy: Blue - (bird shake remix)
+  persistent ID: C191864B74500EF5
+  album: aMOTION
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67568; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Blue - (bird shake remix)
+  persistent ID: 06581A710A792A07
+  album: aMOTION
+  kind: AAC audio file; bit rate: 320; sample rate: <missing>
+  quality score: 68308; reasons: AAC/M4A lossy format, 320 kbps, missing file path, rating 100
+  editable playlists: Techno Alternative Progressive Music
+  location: <missing>
+
+[high-3] HIGH - same name, artist, album, and duration
+Key: {'name': 'brena', 'artist': 'a perfect circle', 'album': 'judith', 'albums': ['Judith'], 'duration_seconds': '244'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Brena (Live)
+  persistent ID: FFD4EB7E901E4FDB
+  album: Judith
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Judith/03 Brena (Live).mp3
+- copy: Brena (Live)
+  persistent ID: 8D6758F1B1BEDF97
+  album: Judith
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58209; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-4] HIGH - same name, artist, album, and duration
+Key: {'name': 'brena', 'artist': 'a perfect circle', 'album': 'mer de noms', 'albums': ['Mer De Noms', 'Mer de Noms'], 'duration_seconds': '264-265'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Brena
+  persistent ID: 52AC37D888E53C39
+  album: Mer de Noms
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Mer De Noms/11 Brena.mp3
+- copy: Breña
+  persistent ID: 26D5271BCC9B431E
+  album: Mer De Noms
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Maynard Projects
+  location: <missing>
+
+[high-5] HIGH - same name, artist, album, and duration
+Key: {'name': 'brena', 'artist': 'a perfect circle', 'album': 'mer de noms  live', 'albums': ['Mer de Noms - Live'], 'duration_seconds': '253'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Brena (LIVE)
+  persistent ID: 14EBB86DA3C38286
+  album: Mer de Noms - Live
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Mer de Noms - Live/11 Brena (LIVE).mp3
+- copy: Brena (LIVE)
+  persistent ID: 832A56B5A8FD1BE3
+  album: Mer de Noms - Live
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58210; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-6] HIGH - same name, artist, album, and duration
+Key: {'name': 'breсa', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '243'}
+- MASTER: Breсa (Live)
+  persistent ID: 0C59129CCD9771D0
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 259; sample rate: 44100
+  quality score: 114038; reasons: MP3/MPEG lossy format, 259 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-02 Breсa (Live).mp3
+- copy: Breсa (Live)
+  persistent ID: EC8726A4FCDF1D3E
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 259; sample rate: 44100
+  quality score: 114038; reasons: MP3/MPEG lossy format, 259 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-02 Breсa (Live).mp3
+
+[high-7] HIGH - same name, artist, album, and duration
+Key: {'name': 'counting bodies like sheep to', 'artist': 'a perfect circle', 'album': 'emotive', 'albums': ['Emotive '], 'duration_seconds': '336'}
+- MASTER: Counting Bodies Like Sheep to
+  persistent ID: F3502769218C1777
+  album: Emotive 
+  kind: MPEG audio file; bit rate: 228; sample rate: 44100
+  quality score: 113730; reasons: MP3/MPEG lossy format, 228 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Emotive/10 Counting Bodies Like Sheep to.mp3
+- copy: Counting Bodies Like Sheep to
+  persistent ID: 5C2A1D481E9D3D52
+  album: Emotive 
+  kind: MPEG audio file; bit rate: 228; sample rate: 44100
+  quality score: 113730; reasons: MP3/MPEG lossy format, 228 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Emotive/Counting Bodies Like Sheep to.mp3
+
+[high-8] HIGH - same name, artist, album, and duration
+Key: {'name': 'fiddle and the drum', 'artist': 'a perfect circle', 'album': 'emotive  live', 'albums': ['eMOTIVe - Live'], 'duration_seconds': '262'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Fiddle and the Drum (LIVE)
+  persistent ID: 5FEFEAF0440BE6EF
+  album: eMOTIVe - Live
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/eMOTIVe - Live/12 Fiddle and the Drum (LIVE).mp3
+- copy: Fiddle and the Drum (LIVE)
+  persistent ID: C826C295C3DB559E
+  album: eMOTIVe - Live
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58210; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-9] HIGH - same name, artist, album, and duration
+Key: {'name': 'fiddle and the drum', 'artist': 'a perfect circle', 'album': 'three sixty', 'albums': ['Three Sixty'], 'duration_seconds': '212'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Fiddle And The Drum (Live)
+  persistent ID: C6FDDA6130101178
+  album: Three Sixty
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Three Sixty/2-08 Fiddle And The Drum (Live).mp3
+- copy: Fiddle And The Drum (Live)
+  persistent ID: F1EE3114C4DEE19A
+  album: Three Sixty
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58208; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-10] HIGH - same name, artist, album, and duration
+Key: {'name': 'hollow ', 'artist': 'a perfect circle', 'album': 'amotion', 'albums': ['aMOTION'], 'duration_seconds': '192'}
+- MASTER: Hollow - (the bunk remix)
+  persistent ID: 3421FE732C257567
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/09 Hollow - (the bunk remix) 1.mp3
+- copy: Hollow - (the bunk remix)
+  persistent ID: 1C44C1CBF4E97739
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/09 Hollow - (the bunk remix).mp3
+
+[high-11] HIGH - same name, artist, album, and duration
+Key: {'name': 'hollow ', 'artist': 'a perfect circle', 'album': 'amotion', 'albums': ['aMOTION'], 'duration_seconds': '220'}
+- MASTER: Hollow - (constantly consuming remix)
+  persistent ID: 73B502739F1CEA9C
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/08 Hollow - (constantly consuming remix) 1.mp3
+- copy: Hollow - (constantly consuming remix)
+  persistent ID: 81C9F232B7B9218C
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/08 Hollow - (constantly consuming remix).mp3
+
+[high-12] HIGH - same name, artist, album, and duration
+Key: {'name': 'imagine', 'artist': 'a perfect circle', 'album': 'amotion dvda', 'albums': ['aMOTION (DVDA)'], 'duration_seconds': '288'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Imagine
+  persistent ID: 8D7C2ADBEDE9CF15
+  album: aMOTION (DVDA)
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION (DVDA)/09 Imagine.mp3
+- copy: Imagine
+  persistent ID: F79DFB31C9A682F1
+  album: aMOTION (DVDA)
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58211; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-13] HIGH - same name, artist, album, and duration
+Key: {'name': 'imagine', 'artist': 'a perfect circle', 'album': 'emotive', 'albums': ['Emotive ', 'eMOTIVe'], 'duration_seconds': '288'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Imagine
+  persistent ID: 3FDDB3FDDC8C697A
+  album: Emotive 
+  kind: MPEG audio file; bit rate: 214; sample rate: 44100
+  quality score: 113588; reasons: MP3/MPEG lossy format, 214 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Emotive/02 Imagine.mp3
+- copy: Imagine
+  persistent ID: 49AD34E0BC3D130C
+  album: eMOTIVe
+  kind: MPEG audio file; bit rate: 214; sample rate: <missing>
+  quality score: 57147; reasons: MP3/MPEG lossy format, 214 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-14] HIGH - same name, artist, album, and duration
+Key: {'name': 'imagine', 'artist': 'a perfect circle', 'album': 'imagine', 'albums': ['Imagine'], 'duration_seconds': '288'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Imagine
+  persistent ID: 2FAECBDEAD05A200
+  album: Imagine
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Imagine/01 Imagine.mp3
+- copy: Imagine
+  persistent ID: CB3E9399411D7101
+  album: Imagine
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58211; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-15] HIGH - same name, artist, album, and duration
+Key: {'name': 'imagine', 'artist': 'a perfect circle', 'album': 'three sixty', 'albums': ['Three Sixty'], 'duration_seconds': '288'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Imagine
+  persistent ID: 13A62F9197F1FD3C
+  album: Three Sixty
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Three Sixty/10 Imagine.mp3
+- copy: Imagine
+  persistent ID: 5E5FD1BDE7DCA3E9
+  album: Three Sixty
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58211; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-16] HIGH - same name, artist, album, and duration
+Key: {'name': 'judith', 'artist': 'a perfect circle', 'album': '3 libras pt 1', 'albums': ['3 Libras (pt. 1)', '3 Libras Pt 1'], 'duration_seconds': '305'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Judith (Live)
+  persistent ID: 368615F6CC16CE35
+  album: 3 Libras Pt 1
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114653; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/3 Libras Pt 1/1-03 Judith (Live).mp3
+- copy: Judith (Live)
+  persistent ID: 88FA0BE200E2DB54
+  album: 3 Libras Pt 1
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58212; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Judith (Live In Phoenix)
+  persistent ID: 8D3FCBD34433EF59
+  album: 3 Libras (pt. 1)
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/3 Libras (pt. 1)/03 Judith (Live In Phoenix).mp3
+
+[high-18] HIGH - same name, artist, album, and duration
+Key: {'name': 'judith', 'artist': 'a perfect circle', 'album': 'amotion', 'albums': ['aMOTION'], 'duration_seconds': '265'}
+- MASTER: Judith (Renholder Mix)
+  persistent ID: D94B859EE41CA93B
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/01 Judith (Renholder Mix).mp3
+- copy: Judith (Renholder Mix)
+  persistent ID: 692743EEFF9EC11D
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/01 Judith (Renholder Mix) 2.mp3
+
+[high-19] HIGH - same name, artist, album, and duration
+Key: {'name': 'judith', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '265'}
+- MASTER: Judith (Renholder Mix)
+  persistent ID: D0058E9DA8E4B7F1
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 220; sample rate: 44100
+  quality score: 113648; reasons: MP3/MPEG lossy format, 220 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-02 Judith (Renholder Mix).mp3
+- copy: Judith (Renholder Mix)
+  persistent ID: 8966FE2FB5B37769
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 220; sample rate: 44100
+  quality score: 113648; reasons: MP3/MPEG lossy format, 220 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-02 Judith (Renholder Mix).mp3
+
+[high-20] HIGH - same name, artist, album, and duration
+Key: {'name': 'judith', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '300'}
+- MASTER: Judith (Live)
+  persistent ID: 26BDBF19EAAE7429
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 270; sample rate: 44100
+  quality score: 114151; reasons: MP3/MPEG lossy format, 270 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-12 Judith (Live).mp3
+- copy: Judith (Live)
+  persistent ID: 4C46DDFD8B243EE6
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 270; sample rate: 44100
+  quality score: 114151; reasons: MP3/MPEG lossy format, 270 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-12 Judith (Live).mp3
+
+[high-21] HIGH - same name, artist, album, and duration
+Key: {'name': 'judith', 'artist': 'a perfect circle', 'album': 'judith', 'albums': ['Judith'], 'duration_seconds': '247'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Judith
+  persistent ID: 9BCF18AE8D8CBD84
+  album: Judith
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Judith/01 Judith.mp3
+- copy: Judith
+  persistent ID: 53880843D30A6F5D
+  album: Judith
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58209; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-22] HIGH - same name, artist, album, and duration
+Key: {'name': 'judith', 'artist': 'a perfect circle', 'album': 'live in phoenix', 'albums': ['Live In Phoenix'], 'duration_seconds': '266'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Judith
+  persistent ID: 9F6508BE0F0C67AD
+  album: Live In Phoenix
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114009; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Live In Phoenix/10 Judith.mp3
+- copy: Judith
+  persistent ID: A50E49D810C7CFE9
+  album: Live In Phoenix
+  kind: MPEG audio file; bit rate: 256; sample rate: <missing>
+  quality score: 57568; reasons: MP3/MPEG lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-23] HIGH - same name, artist, album, and duration
+Key: {'name': 'judith', 'artist': 'a perfect circle', 'album': 'mer de noms', 'albums': ['Mer De Noms'], 'duration_seconds': '247'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Judith
+  persistent ID: 0BB561B7142B9BE9
+  album: Mer De Noms
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Mer De Noms/Judith.mp3
+- copy: Judith
+  persistent ID: 9AE87CA327B40204
+  album: Mer De Noms
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56926; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Techno Alternative Progressive Music
+  location: <missing>
+
+[high-24] HIGH - same name, artist, album, and duration
+Key: {'name': 'judith', 'artist': 'a perfect circle', 'album': 'mer de noms  live', 'albums': ['Mer de Noms - Live'], 'duration_seconds': '259'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Judith (LIVE)
+  persistent ID: 763EDF053D9C6593
+  album: Mer de Noms - Live
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Mer de Noms - Live/04 Judith (LIVE).mp3
+- copy: Judith (LIVE)
+  persistent ID: 15D05377B29B7C9C
+  album: Mer de Noms - Live
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58210; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-25] HIGH - same name, artist, album, and duration
+Key: {'name': 'judith', 'artist': 'a perfect circle', 'album': 'three sixty', 'albums': ['Three Sixty'], 'duration_seconds': '245'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Judith
+  persistent ID: 11F56EF6FE1C7C4A
+  album: Three Sixty
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Three Sixty/02 Judith.mp3
+- copy: Judith
+  persistent ID: 39D097A957FE5723
+  album: Three Sixty
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58209; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-26] HIGH - same name, artist, album, and duration
+Key: {'name': 'judith ', 'artist': 'a perfect circle', 'album': 'amotion', 'albums': ['aMOTION'], 'duration_seconds': '265'}
+- MASTER: Judith - (renholder remix)
+  persistent ID: 1667708429D77BAA
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/01 Judith - (renholder remix) 1.mp3
+- copy: Judith - (renholder remix)
+  persistent ID: 11087F892F9BFA86
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/01 Judith - (renholder remix).mp3
+
+[high-27] HIGH - same name, artist, album, and duration
+Key: {'name': 'magdalena', 'artist': 'a perfect circle', 'album': '3 libras pt 2', 'albums': ['3 Libras (pt. 2)'], 'duration_seconds': '255'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Magdalena (Live)
+  persistent ID: 37893E6B48409115
+  album: 3 Libras (pt. 2)
+  kind: MPEG audio file; bit rate: 220; sample rate: 44100
+  quality score: 113648; reasons: MP3/MPEG lossy format, 220 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/3 Libras (pt. 2)/02 Magdalena (Live).mp3
+- copy: Magdalena (Live)
+  persistent ID: 6C77354B31D130F1
+  album: 3 Libras (pt. 2)
+  kind: MPEG audio file; bit rate: 220; sample rate: <missing>
+  quality score: 57207; reasons: MP3/MPEG lossy format, 220 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-28] HIGH - same name, artist, album, and duration
+Key: {'name': 'magdalena', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '255'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Magdalena (Live)
+  persistent ID: FD126051E6D14CF9
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 220; sample rate: 44100
+  quality score: 113648; reasons: MP3/MPEG lossy format, 220 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/01 Magdalena (Live).mp3
+- copy: Magdalena (Live)
+  persistent ID: 8943C417B8A5EB95
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 220; sample rate: <missing>
+  quality score: 57207; reasons: MP3/MPEG lossy format, 220 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Magdalena (Live)
+  persistent ID: 458F1303DFE29F91
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 220; sample rate: 44100
+  quality score: 113648; reasons: MP3/MPEG lossy format, 220 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/01 Magdalena (Live).mp3
+
+[high-30] HIGH - same name, artist, album, and duration
+Key: {'name': 'magdalena', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '276'}
+- MASTER: Magdalena (Live)
+  persistent ID: 7568A8DF97420C5F
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 253; sample rate: 44100
+  quality score: 113979; reasons: MP3/MPEG lossy format, 253 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-04 Magdalena (Live).mp3
+- copy: Magdalena (Live)
+  persistent ID: 41E2E4D20554FEE6
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 253; sample rate: 44100
+  quality score: 113979; reasons: MP3/MPEG lossy format, 253 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-04 Magdalena (Live).mp3
+
+[high-31] HIGH - same name, artist, album, and duration
+Key: {'name': 'magdalena', 'artist': 'a perfect circle', 'album': 'judith', 'albums': ['Judith'], 'duration_seconds': '255'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Magdalena (Live)
+  persistent ID: 4DD26F7118238AF5
+  album: Judith
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Judith/02 Magdalena (Live).mp3
+- copy: Magdalena (Live)
+  persistent ID: BCDFF196E9CE0774
+  album: Judith
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58210; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-32] HIGH - same name, artist, album, and duration
+Key: {'name': 'magdalena', 'artist': 'a perfect circle', 'album': 'mer de noms', 'albums': ['Mer De Noms', 'Mer de Noms'], 'duration_seconds': '246'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Magdalena
+  persistent ID: 502A34E22ACB4FE8
+  album: Mer De Noms
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Mer De Noms/Magdalena.mp3
+- copy: Magdalena
+  persistent ID: 50C0299C54E319AA
+  album: Mer de Noms
+  kind: MPEG audio file; bit rate: 160; sample rate: <missing>
+  quality score: 56605; reasons: MP3/MPEG lossy format, 160 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Magdalena
+  persistent ID: F4509B5C368FF9F3
+  album: Mer de Noms
+  kind: MPEG audio file; bit rate: 160; sample rate: <missing>
+  quality score: 56604; reasons: MP3/MPEG lossy format, 160 kbps, missing file path
+  editable playlists: Maynard Projects
+  location: <missing>
+- copy: Magdalena
+  persistent ID: CA2C28AAB415F105
+  album: Mer de Noms
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Mer De Noms/02 Magdalena.mp3
+- copy: Magdalena
+  persistent ID: 09BAAC323E9455B6
+  album: Mer De Noms
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Mer De Noms/Magdalena 1.mp3
+
+[high-36] HIGH - same name, artist, album, and duration
+Key: {'name': 'magdalena', 'artist': 'a perfect circle', 'album': 'mer de noms  live', 'albums': ['Mer de Noms - Live'], 'duration_seconds': '251'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Magdalena (LIVE)
+  persistent ID: 1BDF42585B4B87F3
+  album: Mer de Noms - Live
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Mer de Noms - Live/02 Magdalena (LIVE).mp3
+- copy: Magdalena (LIVE)
+  persistent ID: B835683FC2352A48
+  album: Mer de Noms - Live
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58210; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-37] HIGH - same name, artist, album, and duration
+Key: {'name': 'orestes', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '204'}
+- MASTER: Orestes (Acoustic Demo)
+  persistent ID: 49C74C39B2080F54
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 225; sample rate: 44100
+  quality score: 113696; reasons: MP3/MPEG lossy format, 225 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-11 Orestes (Acoustic Demo).mp3
+- copy: Orestes (Acoustic Demo)
+  persistent ID: 8B671A13D7858F31
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 225; sample rate: 44100
+  quality score: 113696; reasons: MP3/MPEG lossy format, 225 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-11 Orestes (Acoustic Demo).mp3
+
+[high-38] HIGH - same name, artist, album, and duration
+Key: {'name': 'orestes', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '303'}
+- MASTER: Orestes (Live)
+  persistent ID: 49A7E8A070C70125
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 258; sample rate: 44100
+  quality score: 114030; reasons: MP3/MPEG lossy format, 258 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-08 Orestes (Live).mp3
+- copy: Orestes (Live)
+  persistent ID: 6CB673CD8ABBA145
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 258; sample rate: 44100
+  quality score: 114030; reasons: MP3/MPEG lossy format, 258 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-08 Orestes (Live).mp3
+
+[high-39] HIGH - same name, artist, album, and duration
+Key: {'name': 'orestes', 'artist': 'a perfect circle', 'album': 'live in phoenix', 'albums': ['Live In Phoenix'], 'duration_seconds': '301'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Orestes
+  persistent ID: D60BEC89464E957C
+  album: Live In Phoenix
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114010; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Live In Phoenix/06 Orestes.mp3
+- copy: Orestes
+  persistent ID: 30A4AD8313AC7281
+  album: Live In Phoenix
+  kind: MPEG audio file; bit rate: 256; sample rate: <missing>
+  quality score: 57569; reasons: MP3/MPEG lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-40] HIGH - same name, artist, album, and duration
+Key: {'name': 'orestes', 'artist': 'a perfect circle', 'album': 'three sixty', 'albums': ['Three Sixty'], 'duration_seconds': '286'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Orestes
+  persistent ID: 4CADE8A064B84A59
+  album: Three Sixty
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Three Sixty/03 Orestes.mp3
+- copy: Orestes
+  persistent ID: 0676F18F9F1F57AF
+  album: Three Sixty
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58211; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-41] HIGH - same name, artist, album, and duration
+Key: {'name': 'outsider ', 'artist': 'a perfect circle', 'album': 'amotion', 'albums': ['aMOTION'], 'duration_seconds': '248'}
+- MASTER: Outsider - (frosted yogurt remix)
+  persistent ID: 8CE11C5BD45010A5
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/05 Outsider - (frosted yogurt remix) 1.mp3
+- copy: Outsider - (frosted yogurt remix)
+  persistent ID: 501B8E5CECBF8E6E
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/05 Outsider - (frosted yogurt remix).mp3
+- copy: Outsider - (frosted yogurt remix)
+  persistent ID: 29F075F03DEBAD80
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/05 Outsider - (frosted yogurt remix) 2.mp3
+
+[high-43] HIGH - same name, artist, album, and duration
+Key: {'name': 'outsider ', 'artist': 'a perfect circle', 'album': 'amotion', 'albums': ['aMOTION'], 'duration_seconds': '328'}
+- MASTER: Outsider - (apocalypse remix)
+  persistent ID: 8BB71E970A76BF59
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/03 Outsider - (apocalypse remix) 1.mp3
+- copy: Outsider - (apocalypse remix)
+  persistent ID: F0F2A66CEBD60939
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/03 Outsider - (apocalypse remix).mp3
+- copy: Outsider - (apocalypse remix)
+  persistent ID: 88E2AC74D9F3E99B
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/03 Outsider - (apocalypse remix) 2.mp3
+
+[high-45] HIGH - same name, artist, album, and duration
+Key: {'name': 'over', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '158'}
+- MASTER: Over (Alternate Vinyl Mix)
+  persistent ID: D841C0243F5AAFEE
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 203; sample rate: 44100
+  quality score: 113475; reasons: MP3/MPEG lossy format, 203 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-13 Over (Alternate Vinyl Mix).mp3
+- copy: Over (Alternate Vinyl Mix)
+  persistent ID: 9596657414153888
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 203; sample rate: 44100
+  quality score: 113475; reasons: MP3/MPEG lossy format, 203 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-13 Over (Alternate Vinyl Mix).mp3
+
+[high-46] HIGH - same name, artist, album, and duration
+Key: {'name': 'passive', 'artist': 'a perfect circle', 'album': 'emotive', 'albums': ['Emotive ', 'eMOTIVe'], 'duration_seconds': '250'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Passive
+  persistent ID: 67244D2DBC2E75B4
+  album: Emotive 
+  kind: MPEG audio file; bit rate: 200; sample rate: 44100
+  quality score: 113447; reasons: MP3/MPEG lossy format, 200 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Blow Shit Up
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Emotive/05 Passive.mp3
+- copy: Passive
+  persistent ID: 5235B017EDCBE9FF
+  album: eMOTIVe
+  kind: MPEG audio file; bit rate: 200; sample rate: <missing>
+  quality score: 57009; reasons: MP3/MPEG lossy format, 200 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-47] HIGH - same name, artist, album, and duration
+Key: {'name': 'peace love and understanding', 'artist': 'a perfect circle', 'album': 'emotive', 'albums': ['Emotive '], 'duration_seconds': '303'}
+- MASTER: Peace Love and Understanding
+  persistent ID: 4218901361CFF29C
+  album: Emotive 
+  kind: MPEG audio file; bit rate: 208; sample rate: 44100
+  quality score: 113528; reasons: MP3/MPEG lossy format, 208 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Emotive/Peace Love and Understanding.mp3
+- copy: Peace Love and Understanding
+  persistent ID: 5416F4CE9C20731B
+  album: Emotive 
+  kind: MPEG audio file; bit rate: 208; sample rate: 44100
+  quality score: 113528; reasons: MP3/MPEG lossy format, 208 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Emotive/03 Peace Love and Understanding.mp3
+
+[high-48] HIGH - same name, artist, album, and duration
+Key: {'name': 'peace love and understanding', 'artist': 'a perfect circle', 'album': 'stone and echo', 'albums': ['Stone And Echo'], 'duration_seconds': '287'}
+- MASTER: (What's So Funny 'Bout) Peace, Love, and Understanding
+  persistent ID: 09669B5F974A9490
+  album: Stone And Echo
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Stone And Echo/10 (What's So Funny 'Bout) Peace, Love, and Understanding 2.mp3
+- copy: (What's So Funny 'Bout) Peace, Love, and Understanding
+  persistent ID: 1F7E3C30160BAB16
+  album: Stone And Echo
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Stone And Echo/10 (What's So Funny 'Bout) Peace, Love, and Understanding.mp3
+- copy: (What's So Funny 'Bout) Peace, Love, and Understanding
+  persistent ID: 085EAAD4EC97B546
+  album: Stone And Echo
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Stone And Echo/10 (What's So Funny 'Bout) Peace, Love, and Understanding 1.mp3
+
+[high-50] HIGH - same name, artist, album, and duration
+Key: {'name': 'people are people', 'artist': 'a perfect circle', 'album': 'emotive  live', 'albums': ['eMOTIVe - Live'], 'duration_seconds': '228'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: People Are People (LIVE)
+  persistent ID: 11FF73363FEEB3F4
+  album: eMOTIVe - Live
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/eMOTIVe - Live/07 People Are People (LIVE).mp3
+- copy: People Are People (LIVE)
+  persistent ID: 96BD648D1056F568
+  album: eMOTIVe - Live
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58209; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-51] HIGH - same name, artist, album, and duration
+Key: {'name': 'people are people', 'artist': 'a perfect circle', 'album': 'three sixty', 'albums': ['Three Sixty'], 'duration_seconds': '225'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: People Are People (Live)
+  persistent ID: 454667B6E008BD67
+  album: Three Sixty
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Three Sixty/2-02 People Are People (Live).mp3
+- copy: People Are People (Live)
+  persistent ID: B27B47D36E7A91B7
+  album: Three Sixty
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58208; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-52] HIGH - same name, artist, album, and duration
+Key: {'name': 'rose', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '222'}
+- MASTER: Rose (Live)
+  persistent ID: 99CBBB6114501091
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 263; sample rate: 44100
+  quality score: 114078; reasons: MP3/MPEG lossy format, 263 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-11 Rose (Live).mp3
+- copy: Rose (Live)
+  persistent ID: D64C52056C94F4B9
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 263; sample rate: 44100
+  quality score: 114078; reasons: MP3/MPEG lossy format, 263 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-11 Rose (Live).mp3
+
+[high-53] HIGH - same name, artist, album, and duration
+Key: {'name': 'sleeping beauty', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '295'}
+- MASTER: Sleeping Beauty (Live)
+  persistent ID: AD75C442E2862007
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 259; sample rate: 44100
+  quality score: 114040; reasons: MP3/MPEG lossy format, 259 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-06 Sleeping Beauty (Live).mp3
+- copy: Sleeping Beauty (Live)
+  persistent ID: 0694D8993E1434D4
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 259; sample rate: 44100
+  quality score: 114040; reasons: MP3/MPEG lossy format, 259 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-06 Sleeping Beauty (Live).mp3
+
+[high-54] HIGH - same name, artist, album, and duration
+Key: {'name': 'sleeping beauty', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '303-305'}
+- MASTER: Sleeping Beauty (Extended Vinyl Intro Mix)
+  persistent ID: 9C811D3A8BC4B315
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 270; sample rate: 44100
+  quality score: 114151; reasons: MP3/MPEG lossy format, 270 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-01 Sleeping Beauty (Extended Vinyl Intro Mix).mp3
+- copy: Sleeping Beauty (Extended Vinyl Intro Mix)
+  persistent ID: 717A9592118CBCC4
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 270; sample rate: 44100
+  quality score: 114151; reasons: MP3/MPEG lossy format, 270 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-01 Sleeping Beauty (Extended Vinyl Intro Mix).mp3
+- copy: Sleeping Beauty (Live Acoustic)
+  persistent ID: AD13E8C409C84A90
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 242; sample rate: 44100
+  quality score: 113870; reasons: MP3/MPEG lossy format, 242 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-15 Sleeping Beauty (Live Acoustic).mp3
+- copy: Sleeping Beauty (Live Acoustic)
+  persistent ID: 25A332A6CAD6B216
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 242; sample rate: 44100
+  quality score: 113870; reasons: MP3/MPEG lossy format, 242 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-15 Sleeping Beauty (Live Acoustic).mp3
+
+[high-57] HIGH - same name, artist, album, and duration
+Key: {'name': 'the hollow', 'artist': 'a perfect circle', 'album': 'amotion', 'albums': ['aMOTION'], 'duration_seconds': '192'}
+- MASTER: The Hollow (The Bunk Mix)
+  persistent ID: 70913362143EE800
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/09 The Hollow (The Bunk Mix).mp3
+- copy: The Hollow (The Bunk Mix)
+  persistent ID: EBF6BE5197CF7D97
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/09 The Hollow (The Bunk Mix) 2.mp3
+
+[high-58] HIGH - same name, artist, album, and duration
+Key: {'name': 'the hollow', 'artist': 'a perfect circle', 'album': 'amotion', 'albums': ['aMOTION'], 'duration_seconds': '220'}
+- MASTER: The Hollow (Constantly Consuming Mix)
+  persistent ID: 6D627E6E9815C592
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/08 The Hollow (Constantly Consuming Mix).mp3
+- copy: The Hollow (Constantly Consuming Mix)
+  persistent ID: B5B0290E668FDBC5
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/08 The Hollow (Constantly Consuming Mix) 2.mp3
+
+[high-59] HIGH - same name, artist, album, and duration
+Key: {'name': 'the hollow', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '193'}
+- MASTER: The Hollow (The Bunk Mix)
+  persistent ID: 2C71C6832CD2CA9A
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 229; sample rate: 44100
+  quality score: 113736; reasons: MP3/MPEG lossy format, 229 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-12 The Hollow (The Bunk Mix).mp3
+- copy: The Hollow (The Bunk Mix)
+  persistent ID: 4AB1798976C4A70D
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 229; sample rate: 44100
+  quality score: 113736; reasons: MP3/MPEG lossy format, 229 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-12 The Hollow (The Bunk Mix).mp3
+
+[high-60] HIGH - same name, artist, album, and duration
+Key: {'name': 'the hollow', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '201'}
+- MASTER: The Hollow (2001 Mix)
+  persistent ID: 397CE055136C59A5
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 276; sample rate: 44100
+  quality score: 114207; reasons: MP3/MPEG lossy format, 276 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-05 The Hollow (2001 Mix).mp3
+- copy: The Hollow (2001 Mix)
+  persistent ID: 32C2B9703A9DFAB8
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 276; sample rate: 44100
+  quality score: 114207; reasons: MP3/MPEG lossy format, 276 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-05 The Hollow (2001 Mix).mp3
+
+[high-61] HIGH - same name, artist, album, and duration
+Key: {'name': 'the hollow', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '222'}
+- MASTER: The Hollow (Live)
+  persistent ID: F4DA653ADC49A274
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 260; sample rate: 44100
+  quality score: 114048; reasons: MP3/MPEG lossy format, 260 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-03 The Hollow (Live).mp3
+- copy: The Hollow (Live)
+  persistent ID: 1222BF0F8222F456
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 260; sample rate: 44100
+  quality score: 114048; reasons: MP3/MPEG lossy format, 260 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-03 The Hollow (Live).mp3
+- copy: The Hollow (Constantly Consuming Mix)
+  persistent ID: A103C22B6C4EA8BC
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 252; sample rate: 44100
+  quality score: 113968; reasons: MP3/MPEG lossy format, 252 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-10 The Hollow (Constantly Consuming Mix).mp3
+- copy: The Hollow (Constantly Consuming Mix)
+  persistent ID: 3D9BF05CE7CF2CFA
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 252; sample rate: 44100
+  quality score: 113968; reasons: MP3/MPEG lossy format, 252 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-10 The Hollow (Constantly Consuming Mix).mp3
+
+[high-64] HIGH - same name, artist, album, and duration
+Key: {'name': 'the hollow', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '267'}
+- MASTER: The Hollow (Live Acoustic)
+  persistent ID: 31D817F97CDCE874
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 239; sample rate: 44100
+  quality score: 113839; reasons: MP3/MPEG lossy format, 239 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-13 The Hollow (Live Acoustic).mp3
+- copy: The Hollow (Live Acoustic)
+  persistent ID: 849E4AA5E056A3D6
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 239; sample rate: 44100
+  quality score: 113839; reasons: MP3/MPEG lossy format, 239 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-13 The Hollow (Live Acoustic).mp3
+
+[high-65] HIGH - same name, artist, album, and duration
+Key: {'name': 'the hollow', 'artist': 'a perfect circle', 'album': 'live in phoenix', 'albums': ['Live In Phoenix'], 'duration_seconds': '183'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: The Hollow
+  persistent ID: 971B9A18D9319026
+  album: Live In Phoenix
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113044; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Live In Phoenix/01 The Hollow.mp3
+- copy: The Hollow
+  persistent ID: DF4D262D773C8EE2
+  album: Live In Phoenix
+  kind: MPEG audio file; bit rate: 160; sample rate: <missing>
+  quality score: 56603; reasons: MP3/MPEG lossy format, 160 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-66] HIGH - same name, artist, album, and duration
+Key: {'name': 'the hollow', 'artist': 'a perfect circle', 'album': 'mer de noms', 'albums': ['Mer de Noms'], 'duration_seconds': '179'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: The Hollow
+  persistent ID: 614070215EA0B79C
+  album: Mer de Noms
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113044; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Mer De Noms/01 The Hollow.mp3
+- copy: The Hollow
+  persistent ID: 6109050ECCAE3071
+  album: Mer de Noms
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58207; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: The Hollow
+  persistent ID: F5F70E7378B3BEB9
+  album: Mer de Noms
+  kind: MPEG audio file; bit rate: 160; sample rate: <missing>
+  quality score: 56603; reasons: MP3/MPEG lossy format, 160 kbps, missing file path
+  editable playlists: Maynard Projects
+  location: <missing>
+
+[high-68] HIGH - same name, artist, album, and duration
+Key: {'name': 'the hollow', 'artist': 'a perfect circle', 'album': 'three sixty', 'albums': ['Three Sixty'], 'duration_seconds': '178'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: The Hollow
+  persistent ID: C04E850CD9452E87
+  album: Three Sixty
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Three Sixty/01 The Hollow.mp3
+- copy: The Hollow
+  persistent ID: 1627A412F3C195C7
+  album: Three Sixty
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58207; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-69] HIGH - same name, artist, album, and duration
+Key: {'name': 'the noose', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '348'}
+- MASTER: The Noose (Live)
+  persistent ID: 555C1ECFEA75A088
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 230; sample rate: 44100
+  quality score: 113751; reasons: MP3/MPEG lossy format, 230 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-16 The Noose (Live).mp3
+- copy: The Noose (Live)
+  persistent ID: 9C280DB6149B4435
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 230; sample rate: 44100
+  quality score: 113751; reasons: MP3/MPEG lossy format, 230 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-16 The Noose (Live).mp3
+
+[high-70] HIGH - same name, artist, album, and duration
+Key: {'name': 'the outsider', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '248'}
+- MASTER: The Outsider (Frosted Yogurt Mix)
+  persistent ID: 93BDF6F20E8647AB
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 227; sample rate: 44100
+  quality score: 113718; reasons: MP3/MPEG lossy format, 227 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-07 The Outsider (Frosted Yogurt Mix).mp3
+- copy: The Outsider (Frosted Yogurt Mix)
+  persistent ID: C4177D4DC36CBDA6
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 227; sample rate: 44100
+  quality score: 113718; reasons: MP3/MPEG lossy format, 227 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-07 The Outsider (Frosted Yogurt Mix).mp3
+- copy: The Outsider (Frosted Yogurt Mix)
+  persistent ID: C05958E53462CEE5
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 227; sample rate: 44100
+  quality score: 113718; reasons: MP3/MPEG lossy format, 227 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-07 The Outsider (Frosted Yogurt Mix).mp3
+
+[high-72] HIGH - same name, artist, album, and duration
+Key: {'name': 'the outsider', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '328'}
+- MASTER: The Outsider (Apocalypse Mix)
+  persistent ID: 516007967BF83C08
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 217; sample rate: 44100
+  quality score: 113619; reasons: MP3/MPEG lossy format, 217 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-04 The Outsider (Apocalypse Mix).mp3
+- copy: The Outsider (Apocalypse Mix)
+  persistent ID: D6B27603470F15BA
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 217; sample rate: 44100
+  quality score: 113619; reasons: MP3/MPEG lossy format, 217 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-04 The Outsider (Apocalypse Mix).mp3
+- copy: The Outsider (Apocalypse Mix)
+  persistent ID: E7A27199C89F21B1
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 217; sample rate: 44100
+  quality score: 113619; reasons: MP3/MPEG lossy format, 217 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-04 The Outsider (Apocalypse Mix).mp3
+
+[high-74] HIGH - same name, artist, album, and duration
+Key: {'name': 'the outsider', 'artist': 'a perfect circle', 'album': 'thirteenth step', 'albums': ['Thirteenth Step'], 'duration_seconds': '244'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: The Outsider
+  persistent ID: B2B2C2149FD3505D
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113466; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/07 The Outsider.mp3
+- copy: The Outsider
+  persistent ID: 0CF4190D513E7156
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 57025; reasons: MP3/MPEG lossy format, 192 kbps, missing file path, rating 100
+  editable playlists: Techno Alternative Progressive Music
+  location: <missing>
+
+[high-75] HIGH - same name, artist, album, and duration
+Key: {'name': 'the outsider', 'artist': 'a perfect circle', 'album': 'three sixty', 'albums': ['Three Sixty'], 'duration_seconds': '246'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: The Outsider
+  persistent ID: 3D7C69C1B18D4631
+  album: Three Sixty
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Three Sixty/07 The Outsider.mp3
+- copy: The Outsider
+  persistent ID: 4D58C693DD0E2920
+  album: Three Sixty
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58209; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-76] HIGH - same name, artist, album, and duration
+Key: {'name': 'the package', 'artist': 'a perfect circle', 'album': 'thirteenth step', 'albums': ['Thirteenth Step'], 'duration_seconds': '459'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: The Package
+  persistent ID: 9CA3199C2CF1D027
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113472; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/01 The Package.mp3
+- copy: The Package
+  persistent ID: F9D86EB1302E26AA
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 57031; reasons: MP3/MPEG lossy format, 192 kbps, missing file path, rating 100
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-77] HIGH - same name, artist, album, and duration
+Key: {'name': 'the package', 'artist': 'a perfect circle', 'album': 'three sixty', 'albums': ['Three Sixty'], 'duration_seconds': '461'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: The Package
+  persistent ID: DC1F659277BE2700
+  album: Three Sixty
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114659; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Three Sixty/1-06 The Package.mp3
+- copy: The Package
+  persistent ID: 2C2C86F3B93434C9
+  album: Three Sixty
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58218; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-78] HIGH - same name, artist, album, and duration
+Key: {'name': 'thinking of you', 'artist': 'a perfect circle', 'album': 'amotion dvda', 'albums': ['aMOTION (DVDA)'], 'duration_seconds': '280'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Thinking Of You
+  persistent ID: 88E426ADC4674AB8
+  album: aMOTION (DVDA)
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION (DVDA)/05 Thinking Of You.mp3
+- copy: Thinking Of You
+  persistent ID: 065D1470E6113114
+  album: aMOTION (DVDA)
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58211; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-79] HIGH - same name, artist, album, and duration
+Key: {'name': 'thinking of you', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '287'}
+- MASTER: Thinking Of You (Live)
+  persistent ID: 29677154DE873DA6
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 254; sample rate: 44100
+  quality score: 113990; reasons: MP3/MPEG lossy format, 254 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-09 Thinking Of You (Live).mp3
+- copy: Thinking Of You (Live)
+  persistent ID: 74C7F082FCCD1EC7
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 254; sample rate: 44100
+  quality score: 113990; reasons: MP3/MPEG lossy format, 254 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-09 Thinking Of You (Live).mp3
+
+[high-80] HIGH - same name, artist, album, and duration
+Key: {'name': 'thinking of you', 'artist': 'a perfect circle', 'album': 'live in phoenix', 'albums': ['Live In Phoenix'], 'duration_seconds': '288'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Thinking Of You
+  persistent ID: C0A6A780A3C046F8
+  album: Live In Phoenix
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Live In Phoenix/07 Thinking Of You.mp3
+- copy: Thinking Of You
+  persistent ID: 987877367BF010F0
+  album: Live In Phoenix
+  kind: MPEG audio file; bit rate: 160; sample rate: <missing>
+  quality score: 56605; reasons: MP3/MPEG lossy format, 160 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-81] HIGH - same name, artist, album, and duration
+Key: {'name': 'thomas', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '250'}
+- MASTER: Thomas (Live)
+  persistent ID: E8D826245314B6BB
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 252; sample rate: 44100
+  quality score: 113968; reasons: MP3/MPEG lossy format, 252 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-10 Thomas (Live).mp3
+- copy: Thomas (Live)
+  persistent ID: 186D280B41882D38
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 252; sample rate: 44100
+  quality score: 113968; reasons: MP3/MPEG lossy format, 252 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/1-10 Thomas (Live).mp3
+
+[high-82] HIGH - same name, artist, album, and duration
+Key: {'name': 'thomas', 'artist': 'a perfect circle', 'album': 'mer de noms', 'albums': ['Mer De Noms', 'Mer de Noms'], 'duration_seconds': '209-210'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Thomas
+  persistent ID: FD6348B271499C83
+  album: Mer De Noms
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Mer De Noms/Thomas 1.mp3
+- copy: Thomas
+  persistent ID: EE440CD46F822A99
+  album: Mer de Noms
+  kind: MPEG audio file; bit rate: 160; sample rate: <missing>
+  quality score: 56605; reasons: MP3/MPEG lossy format, 160 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Thomas
+  persistent ID: 54CF4DE7338DED87
+  album: Mer de Noms
+  kind: MPEG audio file; bit rate: 160; sample rate: <missing>
+  quality score: 56604; reasons: MP3/MPEG lossy format, 160 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Thomas
+  persistent ID: 178B147490C6769D
+  album: Mer de Noms
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Mer De Noms/08 Thomas.mp3
+- copy: Thomas
+  persistent ID: C0EB7387FF66C45B
+  album: Mer De Noms
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Mer De Noms/Thomas.mp3
+
+[high-86] HIGH - same name, artist, album, and duration
+Key: {'name': 'vanishing', 'artist': 'a perfect circle', 'album': 'thirteenth step', 'albums': ['Thirteenth Step'], 'duration_seconds': '292'}
+- MASTER: Vanishing
+  persistent ID: BF013A7767962E9C
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113468; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/Vanishing.mp3
+- copy: Vanishing
+  persistent ID: BA3605B40CFA8419
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113468; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/05 Vanishing.mp3
+- copy: Vanishing
+  persistent ID: A510C79963D6FF7E
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113468; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/Vanishing 1.mp3
+
+[high-88] HIGH - same name, artist, album, and duration
+Key: {'name': 'weak and powerless', 'artist': 'a perfect circle', 'album': 'amotion', 'albums': ['aMOTION'], 'duration_seconds': '185'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Weak and Powerless (Tilling My Grave Mix)
+  persistent ID: 20DE54A04FF634CC
+  album: aMOTION
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/04 Weak and Powerless (Tilling My Grave Mix).m4a
+- copy: Weak and Powerless (Tilling My Grave Mix)
+  persistent ID: B6E1FFCEA8577136
+  album: aMOTION
+  kind: AAC audio file; bit rate: 320; sample rate: <missing>
+  quality score: 68206; reasons: AAC/M4A lossy format, 320 kbps, missing file path
+  editable playlists: Techno Alternative Progressive Music
+  location: <missing>
+- copy: Weak and Powerless (Tilling My Grave Mix)
+  persistent ID: 7C2A7B9A58FE2174
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58207; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Weak and Powerless (Tilling My Grave Mix)
+  persistent ID: 23B3F6383E56B42F
+  album: aMOTION
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/04 Weak and Powerless (Tilling My Grave Mix).mp3
+
+[high-91] HIGH - same name, artist, album, and duration
+Key: {'name': 'weak and powerless', 'artist': 'a perfect circle', 'album': 'bsides rarities  remixes', 'albums': ['B-Sides, Rarities & Remixes'], 'duration_seconds': '184'}
+- MASTER: Weak And Powerless (Tilling My Grave Mix)
+  persistent ID: 66CB31C224E23BA2
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 266; sample rate: 44100
+  quality score: 114107; reasons: MP3/MPEG lossy format, 266 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-06 Weak And Powerless (Tilling My Grave Mix).mp3
+- copy: Weak And Powerless (Tilling My Grave Mix)
+  persistent ID: 6CA08FF9B3B168D6
+  album: B-Sides, Rarities & Remixes
+  kind: MPEG audio file; bit rate: 266; sample rate: 44100
+  quality score: 114107; reasons: MP3/MPEG lossy format, 266 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/B-Sides, Rarities & Remixes/2-06 Weak And Powerless (Tilling My Grave Mix).mp3
+
+[high-92] HIGH - same name, artist, album, and duration
+Key: {'name': 'weak and powerless', 'artist': 'a perfect circle', 'album': 'thirteenth step', 'albums': ['Thirteenth Step'], 'duration_seconds': '194-195'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Weak and Powerless
+  persistent ID: 9107B796B4415CAF
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113465; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/02 Weak and Powerless 2.mp3
+- copy: Weak and Powerless
+  persistent ID: BF663AC728FAFBAD
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 57024; reasons: MP3/MPEG lossy format, 192 kbps, missing file path, rating 100
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Weak and Powerless
+  persistent ID: 4532489EAA029E21
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113465; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/02 Weak and Powerless.mp3
+- copy: Weak and Powerless
+  persistent ID: 329D7A435C4D6843
+  album: Thirteenth Step
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113465; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Thirteenth Step/02 Weak and Powerless 1.mp3
+
+[high-95] HIGH - same name, artist, album, and duration
+Key: {'name': 'weak and powerless', 'artist': 'a perfect circle', 'album': 'three sixty', 'albums': ['Three Sixty'], 'duration_seconds': '192'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Weak And Powerless
+  persistent ID: B01967A571FF16A6
+  album: Three Sixty
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Three Sixty/05 Weak And Powerless.mp3
+- copy: Weak And Powerless
+  persistent ID: A71CD57F0544D35C
+  album: Three Sixty
+  kind: MPEG audio file; bit rate: 320; sample rate: <missing>
+  quality score: 58207; reasons: MP3/MPEG lossy format, 320 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-96] HIGH - same name, artist, album, and duration
+Key: {'name': 'weak and powerless', 'artist': 'a perfect circle', 'album': 'weak and powerless', 'albums': ['Weak and Powerless'], 'duration_seconds': '200'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Weak and Powerless
+  persistent ID: 9E1982746428FE31
+  album: Weak and Powerless
+  kind: MPEG audio file; bit rate: 226; sample rate: 44100
+  quality score: 113706; reasons: MP3/MPEG lossy format, 226 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Weak and Powerless/01 Weak and Powerless.mp3
+- copy: Weak and Powerless
+  persistent ID: 39AB9E0E9DB6EA45
+  album: Weak and Powerless
+  kind: MPEG audio file; bit rate: 226; sample rate: <missing>
+  quality score: 57265; reasons: MP3/MPEG lossy format, 226 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-97] HIGH - same name, artist, album, and duration
+Key: {'name': 'weak and powerless ', 'artist': 'a perfect circle', 'album': 'amotion', 'albums': ['aMOTION'], 'duration_seconds': '185'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Weak And Powerless - (tilling my grave remix)
+  persistent ID: AD2B3CB453848D80
+  album: aMOTION
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/aMOTION/04 Weak And Powerless - (tilling my grave remix).m4a
+- copy: Weak And Powerless - (tilling my grave remix)
+  persistent ID: FB7B3C030B896655
+  album: aMOTION
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67566; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-98] HIGH - same name, artist, album, and duration
+Key: {'name': 'whats going on', 'artist': 'a perfect circle', 'album': 'emotive', 'albums': ['Emotive ', 'eMOTIVe'], 'duration_seconds': '294'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: What's Going on
+  persistent ID: 3B4BF45F3BCC7B9A
+  album: Emotive 
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124110; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, favorited
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/A Perfect Circle/Emotive/04 What's Going on.m4a
+- copy: What's Going on
+  persistent ID: 0E8009E137AB227D
+  album: eMOTIVe
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67570; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>

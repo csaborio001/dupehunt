@@ -1,0 +1,52 @@
+Dupe Hunt Plan Verification Summary
+===================================
+Generated at: 2026-12-04T11:08:18.626372+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/717b1b14a81b40ca9796a6aea50932f4/cleanup_plan_20261204_110818.json
+Cleanup plan generated at: 2026-12-04T11:08:18.623483+00:00
+Status: blocked
+Dry run: yes
+Groups checked: 16
+Issues: 35
+Blockers: 18
+Warnings: 17
+
+Safety:
+- This is a read-only verification report.
+- No Music.app or file changes were made.
+
+Issues:
+- BLOCKER [global]: duplicate removal is not implemented
+- BLOCKER [global]: backup has not been verified
+- WARNING [global]: source scan had 1 top-level warnings
+- WARNING [global]: source scan had 9 playlist warnings
+- BLOCKER [high-13]: duplicate removal is not implemented
+- BLOCKER [cross-album-high-1]: duplicate removal is not implemented
+- WARNING [cross-album-high-1]: tracks are from different albums
+- BLOCKER [cross-album-high-4]: duplicate removal is not implemented
+- WARNING [cross-album-high-4]: tracks are from different albums
+- BLOCKER [cross-album-high-7]: duplicate removal is not implemented
+- WARNING [cross-album-high-7]: tracks are from different albums
+- BLOCKER [cross-album-high-5]: duplicate removal is not implemented
+- WARNING [cross-album-high-5]: tracks are from different albums
+- BLOCKER [cross-album-high-11]: duplicate removal is not implemented
+- WARNING [cross-album-high-11]: tracks are from different albums
+- BLOCKER [cross-album-high-10]: duplicate removal is not implemented
+- WARNING [cross-album-high-10]: tracks are from different albums
+- BLOCKER [cross-album-high-14]: duplicate removal is not implemented
+- WARNING [cross-album-high-14]: tracks are from different albums
+- BLOCKER [cross-album-high-15]: duplicate removal is not implemented
+- WARNING [cross-album-high-15]: tracks are from different albums
+- BLOCKER [cross-album-high-16]: duplicate removal is not implemented
+- WARNING [cross-album-high-16]: tracks are from different albums
+- BLOCKER [cross-album-high-17]: duplicate removal is not implemented
+- WARNING [cross-album-high-17]: tracks are from different albums
+- BLOCKER [cross-album-high-18]: duplicate removal is not implemented
+- WARNING [cross-album-high-18]: tracks are from different albums
+- BLOCKER [cross-album-high-20]: duplicate removal is not implemented
+- WARNING [cross-album-high-20]: tracks are from different albums
+- BLOCKER [cross-album-high-21]: duplicate removal is not implemented
+- WARNING [cross-album-high-21]: tracks are from different albums
+- BLOCKER [cross-album-high-22]: duplicate removal is not implemented
+- WARNING [cross-album-high-22]: tracks are from different albums
+- BLOCKER [cross-album-high-23]: duplicate removal is not implemented
+- WARNING [cross-album-high-23]: tracks are from different albums

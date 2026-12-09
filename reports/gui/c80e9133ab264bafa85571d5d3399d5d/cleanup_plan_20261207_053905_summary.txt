@@ -1,0 +1,312 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T05:39:05.561398+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/c80e9133ab264bafa85571d5d3399d5d/duplicate_candidates_20261207_053905.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/c80e9133ab264bafa85571d5d3399d5d/duplicate_decisions_20261207_053905.json
+Dry run: yes
+Duplicate groups planned: 23
+Copies considered for later removal: 25
+Playlist migrations needed: 0
+Metadata preservation items: 4
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 23
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 3 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-3] high
+Master: All The Colours [9F380EB95342266F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- All The Colours [F7063DC8E838A2DE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-5] high
+Master: Change [BF8535894C370C6A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Change [A63D9D01854050CF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-6] high
+Master: Choking [5B1859AC5701B44F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Choking [93F53975CBDE2F86]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-7] high
+Master: Draw Your Swords [6B44614B82BEE755]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Draw Your Swords [E2EC6F2638B4AF52]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-11] high
+Master: I'll Wait [E3924673CB4407D6]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- I'll Wait [634F94C05C075466]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-13] high
+Master: Johnny And June [8447884D5073398B]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Johnny And June [9A7531FD0EDC44F6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-17] high
+Master: Lonely Hands [014B77DB4D90C7B5]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Lonely Hands [92EE9C11F01FC0EC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-18] high
+Master: Love Will Take You [08BB86E1A6733AE4]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Love Will Take You [9274FBD9983F567D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-20] high
+Master: Red Berries [6FA7C3232BB5E294]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Red Berries [627A6097C55167F1]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (22 from 627A6097C55167F1)
+- skipped_count: copy has higher skip count (2 from 627A6097C55167F1)
+
+[high-23] high
+Master: Take You Away [BBC4ECC96AF7B68F]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Take You Away [6E19C1132D402FDE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (15 from 6E19C1132D402FDE)
+
+[high-24] high
+Master: The Beast [201538FCC6714968]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Beast [F9DE40596FEB03FF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-25] high
+Master: This Way [739149B10C4A6431]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- This Way [1F6CC6C80DB986CC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-1] cross-album-high
+Master: All Of Me [A0CF3102E2A0E35D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- All Of Me [C7D6B70E3F18649E]
+- All Of Me [3426B55FCC6CFBA2]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-4] cross-album-high
+Master: Another Day [1C94B0B58633A5D0]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Another Day [12FDAF0D678189AD]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (3 from 12FDAF0D678189AD)
+
+[cross-album-high-8] cross-album-high
+Master: Fooled Myself [D13F80765280C8BE]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Fooled Myself [5694EB3054C8B316]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-9] cross-album-high
+Master: Hollywood [0F7F6805D5A14DDC]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Hollywood [B81A8583A3031A67]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-10] cross-album-high
+Master: Horse and Cart [408D9C9B5E417EA0]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Horse And Cart [5193563D36C491A6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-12] cross-album-high
+Master: I'm Yours [4ADEB29C5DFA1EA9]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- I'm Yours [CEF67044C4C939AE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-14] cross-album-high
+Master: Just A Boy [49FB3C3AE516BE4E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Just A Boy [6C786436E7755348]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-15] cross-album-high
+Master: Little Bird [4190925041C7D309]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Little Bird [C382095B3AEC9F64]
+- Little Bird [622344129355697B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-19] cross-album-high
+Master: Mango Tree [DB460535D3A4BA1A]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Mango Tree [C841CD9B95FE17DD]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-22] cross-album-high
+Master: Stranger [25C610BDCEEC15F5]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Stranger [21BC0D3B9EE13269]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-26] cross-album-high
+Master: What You Wanted [D9072F3626930972]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- What You Wanted [7F46F49C5C5C3307]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

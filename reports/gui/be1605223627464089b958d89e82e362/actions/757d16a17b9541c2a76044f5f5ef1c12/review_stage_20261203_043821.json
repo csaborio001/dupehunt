@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-03T04:38:21.873531+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/be1605223627464089b958d89e82e362/cleanup_plan_20261203_043800.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "ACD7A0D21F70486D",
+      "copy_track_name": "La Vie En Rose",
+      "copy_track_album": "Come With Me",
+      "copy_track_artist": "Allison Adams Tucker",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Allison Adams Tucker/Come With Me/La Vie En Rose.mp3",
+      "master_track_persistent_id": "FF58BC7D51CD691A",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

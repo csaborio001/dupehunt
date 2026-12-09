@@ -1,0 +1,302 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-01T13:05:35.873352+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/44b3e56913c54acfa9e4a7f088f4cb0e/duplicate_candidates_20261201_130535.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/44b3e56913c54acfa9e4a7f088f4cb0e/duplicate_decisions_20261201_130535.json
+Dry run: yes
+Duplicate groups planned: 20
+Copies considered for later removal: 24
+Playlist migrations needed: 0
+Metadata preservation items: 11
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 20
+- Rejected groups: 0
+- Unresolved groups: 74
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 138 track warnings/location errors
+- decision report leaves 74 duplicate groups unresolved
+
+[high-1] high
+Master: 3 Libras (Live In Phoenix) [A97C69EBE2801DF1]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- 3 Libras (Live) [1583F9EE522DE873]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('by Ps1Gh0sT' from 1583F9EE522DE873)
+
+[high-2] high
+Master: 3 Libras (Acoustic) [DD047B914F867194]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- 3 Libras (Acoustic) [4F6FDC9AC4B3A51B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-3] high
+Master: 3 Libras (All Main Courses Mix) [D4C3FCF7C88707BD]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- 3 Libras (All Main Courses Mix) [018514A497B7BA07]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-4] high
+Master: 3 Libras [189F7BA28FDB923C]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- 3 Libras [95AF7D1970820B66]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-5] high
+Master: 3 Libras (Live) [13C31F046B4D03BB]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- 3 Libras (Live) [6E249EE705AD711F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-6] high
+Master: 3 Libras (Feel My Ice Dub Mix) [CCED05FB21A5AD4C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- 3 Libras (Feel My Ice Dub Mix) [C3DA6B4DB0C525C8]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-7] high
+Master: 3 Libras (Live Acoustic) [AAA0E4A00643FD75]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- 3 Libras (Live Acoustic) [143F66AEA1471F8A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-8] high
+Master: 3 Libras (All Main Courses Mix) [19D60E6E95224F2A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- 3 Libras (All Main Courses Mix) [C3877CB98657A880]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-9] high
+Master: 3 Libras [4104E8A0F87D58D4]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- 3 Libras [72B07A86CBA1B54A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 72B07A86CBA1B54A)
+
+[high-10] high
+Master: 3 Libras [9302DE332F5D9C8B]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- 3 Libras [052A445C8D8DE062]
+- 3 Libras [C82C71D9510026B4]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 052A445C8D8DE062)
+- played_count: copy has higher play count (29 from C82C71D9510026B4)
+- skipped_count: copy has higher skip count (4 from C82C71D9510026B4)
+- rating: copy has higher rating (100 from C82C71D9510026B4)
+
+[high-12] high
+Master: 3 Libras (LIVE) [F67F14F3394172EE]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- 3 Libras (LIVE) [C09283B95A761B44]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-13] high
+Master: 3 Libras [E06A6997C2F39FD6]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- 3 Libras [E89392966E08335A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- skipped_count: copy has higher skip count (2 from E89392966E08335A)
+
+[high-14] high
+Master: 3 Libras (Live) [5CC536A0A7D6704F]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- 3 Libras (Live) [447A5FB35D7FAF11]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-15] high
+Master: 3 Libras - (feel my ice dub) [F5136CD7A1BB8C25]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- 3 Libras - (feel my ice dub) [191EE234ECE6B304]
+- 3 Libras - (feel my ice dub) [3397BDAA99845C50]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-17] high
+Master: 3 Libras - (all main courses remix) [B26C44E38BD899BB]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- 3 Libras - (all main courses remix) [4B64C62E028BE3D4]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-18] high
+Master: Blue (Bird Shake Mix) [B6E940BFF6D4C99F]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Blue (Bird Shake Mix) [1C955A17E6B83488]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 1C955A17E6B83488)
+
+[high-19] high
+Master: Blue [97227879285CD67E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Blue [D48B6264361D9ED5]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-20] high
+Master: Blue (Bird Shake Mix) [B6A053CCC9B3D5A2]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Blue (Bird Shake Mix) [2604A8E1E5FA8CFE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-21] high
+Master: Blue [B36EB7E94458199A]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Blue [2A3CEC33512B1F96]
+- Blue [49D80B1043736AE8]
+- Blue [90D4C63137277114]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (12 from 2A3CEC33512B1F96)
+- skipped_count: copy has higher skip count (1 from 2A3CEC33512B1F96)
+
+[high-24] high
+Master: Blue [CD4F2FC8482D9588]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Blue [922C9EC1B730659B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 922C9EC1B730659B)

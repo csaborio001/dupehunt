@@ -1,0 +1,22 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-01T23:47:15.065561+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/fca464fcc76041a9adfbc1ca567a6057/cleanup_plan_20261201_234603.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 3
+Applied: 3
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Easy Undercover [EEE2BE890FCD3F51] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Revolving [557E4D593BC00476] from group high-2 -> DupeHunt Review (track added to review playlist)
+- applied: You're Early (Album Version) [A8D5443B7FCCCDB5] from group high-3 -> DupeHunt Review (track added to review playlist)

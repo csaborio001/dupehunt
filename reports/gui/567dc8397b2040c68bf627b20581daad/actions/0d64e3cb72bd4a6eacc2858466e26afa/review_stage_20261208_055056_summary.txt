@@ -1,0 +1,109 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-08T05:50:56.886802+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/567dc8397b2040c68bf627b20581daad/cleanup_plan_20261208_053511.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 5
+Dry run: no
+Actions: 87
+Applied: 87
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Warnings:
+- Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed.
+
+Actions:
+- applied: Les Nuits (Chillout Mix Version) [B4874ECE489B9DD7] from group high-41 -> DupeHunt Review (track added to review playlist)
+- applied: Peaceful Night [AB1A07781966343A] from group high-54 -> DupeHunt Review (track added to review playlist)
+- applied: Roads Must Roll [220EEC45C8F204C4] from group high-57 -> DupeHunt Review (track added to review playlist)
+- applied: Roads Must Roll [2676B902B6128753] from group high-57 -> DupeHunt Review (track added to review playlist)
+- applied: After Dawn [009CA1A5D652C81F] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)
+- applied: After dawn [C2710E7DB38BEA48] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Blue [34FB339E25E21592] from group cross-album-high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Blue [5192170AE88ACE17] from group cross-album-high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Blue [90A8801E14547262] from group cross-album-high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Blueshift [BB33F3A86B39D9A0] from group cross-album-high-6 -> DupeHunt Review (track added to review playlist)
+- applied: Body Language (Interpretation) [962FF4A354BA1318] from group cross-album-high-7 -> DupeHunt Review (track added to review playlist)
+- applied: Breathe [1B00B0CCA195542C] from group cross-album-high-10 -> DupeHunt Review (track added to review playlist)
+- applied: Breathe [EE68EE32C1EC6422] from group cross-album-high-10 -> DupeHunt Review (track added to review playlist)
+- applied: Cleaning Apartment [CB83046945A6F1B7] from group cross-album-high-12 -> DupeHunt Review (track added to review playlist)
+- applied: Clutter [D5549B548A1954B4] from group cross-album-high-13 -> DupeHunt Review (track added to review playlist)
+- applied: Division (Ambient Mix) [66D053F9AB7F9EE0] from group cross-album-high-16 -> DupeHunt Review (track added to review playlist)
+- applied: Dunk [2D275323FDFBED8D] from group cross-album-high-17 -> DupeHunt Review (track added to review playlist)
+- applied: Dunk [8AC22CC9FD317EAE] from group cross-album-high-17 -> DupeHunt Review (track added to review playlist)
+- applied: Enigmatic Encounter (Atb And Enigma) [E8F1B853DB41C130] from group cross-album-high-19 -> DupeHunt Review (track added to review playlist)
+- applied: Everloving [6465A31F38EBED6B] from group cross-album-high-20 -> DupeHunt Review (track added to review playlist)
+- applied: Four Three [5B82A0336BE9713B] from group cross-album-high-21 -> DupeHunt Review (track added to review playlist)
+- applied: How Many, For How Long (Morphodic Bliss Mix) [114641A697F889F1] from group cross-album-high-22 -> DupeHunt Review (track added to review playlist)
+- applied: How Many, For How Long (Morphodic Bliss Mix) [FAFB9E872B51BE7E] from group cross-album-high-22 -> DupeHunt Review (track added to review playlist)
+- applied: I Remember (Instrumental) [0F77F876A5D4B222] from group cross-album-high-24 -> DupeHunt Review (track added to review playlist)
+- applied: I Remember (Instrumental) [6DD328A824985996] from group cross-album-high-24 -> DupeHunt Review (track added to review playlist)
+- applied: In the Waiting Line [89CFF48113F50CEC] from group cross-album-high-27 -> DupeHunt Review (track added to review playlist)
+- applied: In The Waiting Line [B8EE6F63368F3E5D] from group cross-album-high-27 -> DupeHunt Review (track added to review playlist)
+- applied: In the Waiting Line [582EDD78083141EB] from group cross-album-high-27 -> DupeHunt Review (track added to review playlist)
+- applied: In This World [C6430994CB845E6F] from group cross-album-high-30 -> DupeHunt Review (track added to review playlist)
+- applied: In This World [E2F06C66A71706AB] from group cross-album-high-30 -> DupeHunt Review (track added to review playlist)
+- applied: In This World [6445B1965E717D6C] from group cross-album-high-30 -> DupeHunt Review (track added to review playlist)
+- applied: Inside My Mind (Blue Skies) [E3B88F1073863D99] from group cross-album-high-33 -> DupeHunt Review (track added to review playlist)
+- applied: Inside My Mind (Blue Skies) [0BBD9EB20856AFAB] from group cross-album-high-33 -> DupeHunt Review (track added to review playlist)
+- applied: Inside My Mind (Blue Skies) [61B8D7C0374AAED8] from group cross-album-high-33 -> DupeHunt Review (track added to review playlist)
+- applied: Inside My Mind (Blue Skies) [A6DDF4BD4F13A507] from group cross-album-high-33 -> DupeHunt Review (track added to review playlist)
+- applied: Into The Dawn [707D5D0C1A917A56] from group cross-album-high-37 -> DupeHunt Review (track added to review playlist)
+- applied: Kafez [303BD3A16E4687D4] from group cross-album-high-38 -> DupeHunt Review (track added to review playlist)
+- applied: Kafez [C502EE43B60FCD36] from group cross-album-high-38 -> DupeHunt Review (track added to review playlist)
+- applied: Last Walk Around Mirror Lake (Boards Of Canada Remix) [93A4FD9A8D336F90] from group cross-album-high-40 -> DupeHunt Review (track added to review playlist)
+- applied: Living [AC8960CD2D68C523] from group cross-album-high-42 -> DupeHunt Review (track added to review playlist)
+- applied: Living [5EE0C242B58199A9] from group cross-album-high-42 -> DupeHunt Review (track added to review playlist)
+- applied: Mad World [B00AED9DDC38FCAA] from group cross-album-high-44 -> DupeHunt Review (track added to review playlist)
+- applied: Mad World [5C3558587ED4AAEC] from group cross-album-high-44 -> DupeHunt Review (track added to review playlist)
+- applied: Monday - Paracetamol [01ABD988C562ECDA] from group cross-album-high-46 -> DupeHunt Review (track added to review playlist)
+- applied: Monday - Paracetamol [0CDCFA50D5A46766] from group cross-album-high-46 -> DupeHunt Review (track added to review playlist)
+- applied: Monday - Paracetemol [12624B68D4C50471] from group cross-album-high-48 -> DupeHunt Review (track added to review playlist)
+- applied: New Cross [A94821F2891B069A] from group cross-album-high-49 -> DupeHunt Review (track added to review playlist)
+- applied: Nothing At All (Instrumental) [2A9AD8EAC1067F0E] from group cross-album-high-50 -> DupeHunt Review (track added to review playlist)
+- applied: Nothing At All (Instrumental) [385EFD738708CBE7] from group cross-album-high-50 -> DupeHunt Review (track added to review playlist)
+- applied: Nothing At All (Instrumental) [B17523C3A3A88C2F] from group cross-album-high-50 -> DupeHunt Review (track added to review playlist)
+- applied: One Of These Mornings [3F782232EC0959C0] from group cross-album-high-53 -> DupeHunt Review (track added to review playlist)
+- applied: Remembrance [290A9750045C0C63] from group cross-album-high-55 -> DupeHunt Review (track added to review playlist)
+- applied: Remembrance [5421095A0D68FFD3] from group cross-album-high-55 -> DupeHunt Review (track added to review playlist)
+- applied: Royksopp Forever [2048F9C725D3D361] from group cross-album-high-59 -> DupeHunt Review (track added to review playlist)
+- applied: Royksopp Forever [E67AB79F97CB6580] from group cross-album-high-59 -> DupeHunt Review (track added to review playlist)
+- applied: Saladin [From Kingdom Of Heaven] [1BDB54BC21AB4C61] from group cross-album-high-61 -> DupeHunt Review (track added to review playlist)
+- applied: Saladin [From Kingdom Of Heaven] [2C1DAAF3F472D911] from group cross-album-high-61 -> DupeHunt Review (track added to review playlist)
+- applied: Saladin [From Kingdom Of Heaven] [715937FF1FA3F8A9] from group cross-album-high-61 -> DupeHunt Review (track added to review playlist)
+- applied: Satellite (Floris De Haan Mix) [4B62FEE208040107] from group cross-album-high-64 -> DupeHunt Review (track added to review playlist)
+- applied: Seduction [2FF1AF92BC48A178] from group cross-album-high-65 -> DupeHunt Review (track added to review playlist)
+- applied: Siesta Del Sol [E975E540BBFB4500] from group cross-album-high-66 -> DupeHunt Review (track added to review playlist)
+- applied: Silence [10324CDC79BCB06E] from group cross-album-high-67 -> DupeHunt Review (track added to review playlist)
+- applied: Silence [237BC34D05586A6B] from group cross-album-high-67 -> DupeHunt Review (track added to review playlist)
+- applied: Terrapin [50E3F06043321319] from group cross-album-high-70 -> DupeHunt Review (track added to review playlist)
+- applied: Terrapin [B4F50BD4497B2065] from group cross-album-high-70 -> DupeHunt Review (track added to review playlist)
+- applied: Terrapin [DBECF03E1F622D69] from group cross-album-high-70 -> DupeHunt Review (track added to review playlist)
+- applied: The Noose [9AA7265EAC03DFD2] from group cross-album-high-73 -> DupeHunt Review (track added to review playlist)
+- applied: The Orbiting Suns [B45EA6E33E370E28] from group cross-album-high-74 -> DupeHunt Review (track added to review playlist)
+- applied: The Orbiting Suns [D86342AF3A527A4A] from group cross-album-high-74 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: The Phonograph [332D538789E1DED5] from group cross-album-high-76 -> DupeHunt Review (track added to review playlist)
+- applied: The Phonograph [A78480FB86685CE2] from group cross-album-high-76 -> DupeHunt Review (track added to review playlist)
+- applied: The Phonograph [AB94F78012A75D9E] from group cross-album-high-76 -> DupeHunt Review (track added to review playlist)
+- applied: Time Is The Enemy [C37C235DA6068BA8] from group cross-album-high-79 -> DupeHunt Review (track added to review playlist)
+- applied: Time Is the Enemy [8F8402A47BB83270] from group cross-album-high-79 -> DupeHunt Review (track added to review playlist)
+- applied: Time Is the Enemy [AF0BE579705E76C0] from group cross-album-high-79 -> DupeHunt Review (track added to review playlist)
+- applied: Time Of Our Lives [98398F27A7315C90] from group cross-album-high-82 -> DupeHunt Review (track added to review playlist)
+- applied: Time Of Our Lives [9B750BB5E3CB259F] from group cross-album-high-82 -> DupeHunt Review (track added to review playlist)
+- applied: Travelers (Instrumental) [6310F3FE53D4DD93] from group cross-album-high-84 -> DupeHunt Review (track added to review playlist)
+- applied: Walk In The Sky (Instrumental) [B735688B71097E97] from group cross-album-high-85 -> DupeHunt Review (track added to review playlist)
+- applied: When I Was Your Age [C3AE94E9EC99EB7E] from group cross-album-high-86 -> DupeHunt Review (track added to review playlist)
+- applied: You Are The Light [654AA8452A266C3D] from group cross-album-high-87 -> DupeHunt Review (track added to review playlist)
+- applied: You Wish [08FB4ACF8814352B] from group cross-album-high-88 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: You Wish [44A8F91B528D43FF] from group cross-album-high-88 -> DupeHunt Review (track added to review playlist)
+- applied: You Wish [D2BAF637957D2668] from group cross-album-high-88 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Concept 10 [407B63A7E0E1DF59] from group cross-album-trailing-number-1 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Concept 10 [6A8C753E2CC2D6A3] from group cross-album-trailing-number-1 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Concept 1 [F68FDEFC536018B2] from group cross-album-trailing-number-1 -> DupeHunt Review (track added to review playlist)

@@ -1,0 +1,146 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T02:07:40.297986+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/3d4f75c58d654c379e5e60eef4eda304/music_scan_20261207_020736.json
+Scan generated at: 2026-12-07T02:07:36.996437+00:00
+Artist filter: Alt-J
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 7
+Tracks in duplicate groups: 14
+Extra copies beyond one per group: 7
+Timing: matching_and_master_selection: 0.005s
+Timing: candidate_memberships: 3.289s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 3 track warnings/location errors
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'fitzpleasure', 'artist': 'altj', 'album': 'an awesome wave deluxe version', 'albums': ['An Awesome Wave (Deluxe Version)'], 'duration_seconds': '260-263'}
+- MASTER: Fitzpleasure (bretonLABS Remix)
+  persistent ID: A5AE183B0EE9AF92
+  album: An Awesome Wave (Deluxe Version)
+  kind: MPEG audio file; bit rate: 320; sample rate: 48000
+  quality score: 114690; reasons: MP3/MPEG lossy format, 320 kbps, 48000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alt-J/An Awesome Wave (Deluxe Version)/20 Fitzpleasure (bretonLABS Remix).mp3
+- copy: Fitzpleasure (Jim James 'Apple C' Remix)
+  persistent ID: 554D2D4E832EA007
+  album: An Awesome Wave (Deluxe Version)
+  kind: MPEG audio file; bit rate: 320; sample rate: 48000
+  quality score: 114690; reasons: MP3/MPEG lossy format, 320 kbps, 48000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alt-J/An Awesome Wave (Deluxe Version)/22 Fitzpleasure (Jim James 'Apple C' Remix).mp3
+
+[high-2] HIGH - same name, artist, album, and duration
+Key: {'name': 'matilda', 'artist': 'altj', 'album': 'an awesome wave deluxe version', 'albums': ['An Awesome Wave (Deluxe Version)'], 'duration_seconds': '229-230'}
+- MASTER: Matilda
+  persistent ID: 1E273762F1A438AB
+  album: An Awesome Wave (Deluxe Version)
+  kind: MPEG audio file; bit rate: 320; sample rate: 48000
+  quality score: 114689; reasons: MP3/MPEG lossy format, 320 kbps, 48000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alt-J/An Awesome Wave (Deluxe Version)/08 Matilda.mp3
+- copy: Matilda (Ghostpoet 'Gang Panang Adlit' Remix)
+  persistent ID: 44B2E0A8034EFD54
+  album: An Awesome Wave (Deluxe Version)
+  kind: MPEG audio file; bit rate: 320; sample rate: 48000
+  quality score: 114689; reasons: MP3/MPEG lossy format, 320 kbps, 48000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alt-J/An Awesome Wave (Deluxe Version)/24 Matilda (Ghostpoet 'Gang Panang Adlit' Remix).mp3
+
+[high-3] HIGH - same name, artist, album, and duration
+Key: {'name': 'matilda', 'artist': 'altj', 'album': 'matilda remixes  ep', 'albums': ['Matilda (Remixes) - EP'], 'duration_seconds': '229'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Matilda
+  persistent ID: C0F26FB23C05A261
+  album: Matilda (Remixes) - EP
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Matilda
+  persistent ID: 4E6630FACC35478C
+  album: Matilda (Remixes) - EP
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-4] HIGH - same name, artist, album, and duration
+Key: {'name': 'nara', 'artist': 'altj', 'album': 'this is all yours', 'albums': ['This Is All Yours'], 'duration_seconds': '296-301'}
+Warning: one or more tracks has scan warnings
+- MASTER: Nara
+  persistent ID: 1D06AF1C6BE3C7FC
+  album: This Is All Yours
+  kind: MPEG audio file; bit rate: 320; sample rate: 48000
+  quality score: 114692; reasons: MP3/MPEG lossy format, 320 kbps, 48000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alt-J/This Is All Yours/03 Nara.mp3
+- copy: Nara
+  persistent ID: A12E85E5D739664F
+  album: This Is All Yours
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-5] HIGH - same name, artist, album, and duration
+Key: {'name': 'something good', 'artist': 'altj', 'album': 'an awesome wave', 'albums': ['An Awesome Wave'], 'duration_seconds': '218'}
+- MASTER: Something Good
+  persistent ID: EBD04E631FA9FE97
+  album: An Awesome Wave
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alt-J/An Awesome Wave/06 Something Good.m4a
+- copy: Something Good
+  persistent ID: 75E004880DFE25DE
+  album: An Awesome Wave
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Alt-J/An Awesome Wave/06 Something Good.mp3
+
+[high-6] HIGH - same name, artist, album, and duration
+Key: {'name': 'something good', 'artist': 'altj', 'album': 'an awesome wave deluxe version', 'albums': ['An Awesome Wave (Deluxe Version)'], 'duration_seconds': '218-220'}
+- MASTER: Something Good
+  persistent ID: 5C593F980889BAA0
+  album: An Awesome Wave (Deluxe Version)
+  kind: MPEG audio file; bit rate: 320; sample rate: 48000
+  quality score: 114688; reasons: MP3/MPEG lossy format, 320 kbps, 48000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alt-J/An Awesome Wave (Deluxe Version)/06 Something Good.mp3
+- copy: Something Good (SARM Acoustic Version)
+  persistent ID: 251E4E0D897D740E
+  album: An Awesome Wave (Deluxe Version)
+  kind: MPEG audio file; bit rate: 320; sample rate: 48000
+  quality score: 114688; reasons: MP3/MPEG lossy format, 320 kbps, 48000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alt-J/An Awesome Wave (Deluxe Version)/40 Something Good (SARM Acoustic Version).mp3
+
+[high-7] HIGH - same name, artist, album, and duration
+Key: {'name': 'tessellate', 'artist': 'altj', 'album': 'an awesome wave deluxe version', 'albums': ['An Awesome Wave (Deluxe Version)'], 'duration_seconds': '182-183'}
+- MASTER: Tessellate
+  persistent ID: E35D8F69041BDEDF
+  album: An Awesome Wave (Deluxe Version)
+  kind: MPEG audio file; bit rate: 320; sample rate: 48000
+  quality score: 114687; reasons: MP3/MPEG lossy format, 320 kbps, 48000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alt-J/An Awesome Wave (Deluxe Version)/03 Tessellate.mp3
+- copy: Tessellate (SARM Acoustic Version)
+  persistent ID: 6F8479AF1B4A6FAA
+  album: An Awesome Wave (Deluxe Version)
+  kind: MPEG audio file; bit rate: 320; sample rate: 48000
+  quality score: 114687; reasons: MP3/MPEG lossy format, 320 kbps, 48000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alt-J/An Awesome Wave (Deluxe Version)/41 Tessellate (SARM Acoustic Version).mp3

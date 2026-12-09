@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-10-26T22:05:51.994590+00:00",
+  "source_cleanup_plan": "/Users/csaborio/Library/CloudStorage/OneDrive-Personal/ScorpioTek/DupeHunt/reports/gui/9dd54332b6d74627964b38f1da2b1e97/cleanup_plan_20261026_220551.json",
+  "dry_run": true,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": null,
+      "copy_track_persistent_id": "0E9FCDD8DA3BB5F6",
+      "copy_track_name": "Baby, I Love You",
+      "copy_track_album": "Greates Hits",
+      "copy_track_artist": "The Ramones",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/The Ramones/Greates Hits/15 Baby, I Love You 1.mp3",
+      "master_track_persistent_id": "0F02B5EBE491C025",
+      "status": "dry_run",
+      "message": "would add duplicate copy to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "cross-album-high-2",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": null,
+      "copy_track_persistent_id": "3316192D3F0ECD8A",
+      "copy_track_name": "I Wanna Be Sedated",
+      "copy_track_album": "Loco Live",
+      "copy_track_artist": "The Ramones",
+      "copy_track_location": null,
+      "master_track_persistent_id": "AF68BD1F3F9C2A6E",
+      "status": "dry_run",
+      "message": "would add duplicate copy to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,23 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-02T13:04:56.858319+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/c14094beefec4b0787d36267b8b971f6/cleanup_plan_20261202_125410.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 4
+Applied: 4
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Mirala, Miralo [F31BD935F0E6E653] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Mirala, Miralo [6AAEC4413BEAD65A] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Mirala, Miralo [DD21C98066A96AD0] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Mirala, Miralo [93FBBE86AC53C5C7] from group high-1 -> DupeHunt Review (track added to review playlist)

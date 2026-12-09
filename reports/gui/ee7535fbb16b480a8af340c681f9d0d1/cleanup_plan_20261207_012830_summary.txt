@@ -1,0 +1,64 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T01:28:30.673083+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/ee7535fbb16b480a8af340c681f9d0d1/duplicate_candidates_20261207_012830.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/ee7535fbb16b480a8af340c681f9d0d1/duplicate_decisions_20261207_012830.json
+Dry run: yes
+Duplicate groups planned: 3
+Copies considered for later removal: 5
+Playlist migrations needed: 0
+Metadata preservation items: 1
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 3
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 1 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-1] high
+Master: Fractales, Part 1 [3E071D9D9D987900]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Fractales, Part 1 [A81855DEFE9E8412]
+- Fractales, Part 1 [A0EA163CA4AEAB17]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-3] high
+Master: Fractales, Part 2 [C3845D091228D8ED]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Fractales, Part 2 [A02C970E3F03F5CC]
+- Fractales, Part 2 [3DAD14EAB936A6CA]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-5] high
+Master: Not a Number [FC42DEC57E35B00E]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Not a Number [9EB89C6C38182536]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (8 from 9EB89C6C38182536)

@@ -1,0 +1,25 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-12-04T05:14:26.970874+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/f962a130e6d64c55b7ca9ee0fd352a10/cleanup_plan_20261203_235410.json
+Dry run: no
+Actions: 9
+Applied: 9
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Music.app playlist additions were attempted because --apply was used.
+
+Actions:
+- applied: add master 4EADE17ED430064E to Old Linner for group high-1 before removing copy C6A1CBC107E1CD0A (track added to playlist; membership verified)
+- applied: add master 588CF080291031B3 to Old Linner for group high-5 before removing copy E94CAAE34DDD074A (track added to playlist; membership verified)
+- applied: add master 0035515684282390 to Old Linner for group high-6 before removing copy 9145C2645E3E765C (track added to playlist; membership verified)
+- applied: add master 0A32563B15AD9F4C to Old Linner for group high-11 before removing copy CD294257B1500E70 (track added to playlist; membership verified)
+- applied: add master 7C423CF3C7192175 to Old Linner for group high-12 before removing copy 7D7387E583C793EF (track added to playlist; membership verified)
+- applied: add master DD8359DA07BB7F37 to Old Linner for group high-16 before removing copy 8DE253E71A0C72BE (track added to playlist; membership verified)
+- applied: add master 17594D547BFD2FA7 to Old Linner for group high-17 before removing copy 5DC5D14016498C7D (track added to playlist; membership verified)
+- applied: add master CB19C7A3D44AA036 to Techno Alternative Progressive Music for group cross-album-high-7 before removing copy FCC07241BF49247D (track added to playlist; membership verified)
+- applied: add master 5BA0AC0DB0AB5E68 to Old Linner for group cross-album-high-13 before removing copy FE5F006465C59F19 (track added to playlist; membership verified)

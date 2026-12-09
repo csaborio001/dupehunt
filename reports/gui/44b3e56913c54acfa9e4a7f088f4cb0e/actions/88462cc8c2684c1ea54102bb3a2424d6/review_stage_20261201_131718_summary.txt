@@ -1,0 +1,46 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-01T13:17:18.542513+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/44b3e56913c54acfa9e4a7f088f4cb0e/cleanup_plan_20261201_130535.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 5
+Dry run: no
+Actions: 24
+Applied: 24
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Warnings:
+- Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed.
+
+Actions:
+- applied: 3 Libras (Live) [1583F9EE522DE873] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: 3 Libras (Acoustic) [4F6FDC9AC4B3A51B] from group high-2 -> DupeHunt Review (track added to review playlist)
+- applied: 3 Libras (All Main Courses Mix) [018514A497B7BA07] from group high-3 -> DupeHunt Review (track added to review playlist)
+- applied: 3 Libras [95AF7D1970820B66] from group high-4 -> DupeHunt Review (track added to review playlist)
+- applied: 3 Libras (Live) [6E249EE705AD711F] from group high-5 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: 3 Libras (Feel My Ice Dub Mix) [C3DA6B4DB0C525C8] from group high-6 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: 3 Libras (Live Acoustic) [143F66AEA1471F8A] from group high-7 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: 3 Libras (All Main Courses Mix) [C3877CB98657A880] from group high-8 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: 3 Libras [72B07A86CBA1B54A] from group high-9 -> DupeHunt Review (track added to review playlist)
+- applied: 3 Libras [052A445C8D8DE062] from group high-10 -> DupeHunt Review (track added to review playlist)
+- applied: 3 Libras [C82C71D9510026B4] from group high-10 -> DupeHunt Review (track added to review playlist)
+- applied: 3 Libras (LIVE) [C09283B95A761B44] from group high-12 -> DupeHunt Review (track added to review playlist)
+- applied: 3 Libras [E89392966E08335A] from group high-13 -> DupeHunt Review (track added to review playlist)
+- applied: 3 Libras (Live) [447A5FB35D7FAF11] from group high-14 -> DupeHunt Review (track added to review playlist)
+- applied: 3 Libras - (feel my ice dub) [191EE234ECE6B304] from group high-15 -> DupeHunt Review (track added to review playlist)
+- applied: 3 Libras - (feel my ice dub) [3397BDAA99845C50] from group high-15 -> DupeHunt Review (track added to review playlist)
+- applied: 3 Libras - (all main courses remix) [4B64C62E028BE3D4] from group high-17 -> DupeHunt Review (track added to review playlist)
+- applied: Blue (Bird Shake Mix) [1C955A17E6B83488] from group high-18 -> DupeHunt Review (track added to review playlist)
+- applied: Blue [D48B6264361D9ED5] from group high-19 -> DupeHunt Review (track added to review playlist)
+- applied: Blue (Bird Shake Mix) [2604A8E1E5FA8CFE] from group high-20 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Blue [2A3CEC33512B1F96] from group high-21 -> DupeHunt Review (track added to review playlist)
+- applied: Blue [49D80B1043736AE8] from group high-21 -> DupeHunt Review (track added to review playlist)
+- applied: Blue [90D4C63137277114] from group high-21 -> DupeHunt Review (track added to review playlist)
+- applied: Blue [922C9EC1B730659B] from group high-24 -> DupeHunt Review (track added to review playlist)

@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-08T05:26:05.334515+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/47694e51f1bb444d871cfaa4a687e472/cleanup_plan_20261208_052535.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "32A3820D8DF158DD",
+      "copy_track_name": "Arsenal",
+      "copy_track_album": "Chicks with Guitars",
+      "copy_track_artist": "Kidneythieves",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Arsenal.mp3",
+      "master_track_persistent_id": "5FF478FC8439FDB0",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "6494C4CCD05DF38B",
+      "copy_track_name": "Arsenal",
+      "copy_track_album": "Zerøspace",
+      "copy_track_artist": "Kidneythieves",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Compilations/Zerøspace/03 Arsenal 1.mp3",
+      "master_track_persistent_id": "5FF478FC8439FDB0",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

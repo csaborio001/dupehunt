@@ -1,0 +1,193 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-03T16:39:32.896608+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/833e8a658f8344109dcb822f89d16f0b/music_scan_20261203_163932.json
+Scan generated at: 2026-12-03T16:39:32.754298+00:00
+Artist filter: Amos Lee
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 10
+Tracks in duplicate groups: 20
+Extra copies beyond one per group: 10
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 1 track warnings/location errors
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'arms of a woman', 'artist': 'amos lee', 'album': 'Amos Lee', 'albums': ['Amos Lee'], 'duration_seconds': '251-252'}
+- MASTER: Arms Of A Woman
+  persistent ID: 826C657AB1156113
+  album: Amos Lee
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Amos Lee/Arms Of A Woman.m4a
+- copy: Arms Of A Woman
+  persistent ID: 9A2AEBB65BD67EA2
+  album: Amos Lee
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Amos Lee/Arms Of A Woman.mp3
+
+[high-2] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'baby i want you', 'artist': 'amos lee', 'album': 'Last Days At The Lodge', 'albums': ['Last Days At The Lodge'], 'duration_seconds': '180-181'}
+- MASTER: Baby I Want You
+  persistent ID: 7E08C88AC05DC34C
+  album: Last Days At The Lodge
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Last Days At The Lodge/Baby I Want You.m4a
+- copy: Baby I Want You
+  persistent ID: BB9CB929E880B230
+  album: Last Days At The Lodge
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Last Days At The Lodge/Baby I Want You.mp3
+
+[high-3] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'better days', 'artist': 'amos lee', 'album': 'Last Days At The Lodge', 'albums': ['Last Days At The Lodge'], 'duration_seconds': '170'}
+- MASTER: Better Days
+  persistent ID: 62E4443A473D74FE
+  album: Last Days At The Lodge
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Last Days At The Lodge/Better Days.m4a
+- copy: Better Days
+  persistent ID: 7EF5FE257BBE27DC
+  album: Last Days At The Lodge
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Last Days At The Lodge/Better Days.mp3
+
+[high-4] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'black river', 'artist': 'amos lee', 'album': 'Amos Lee', 'albums': ['Amos Lee'], 'duration_seconds': '211'}
+- MASTER: Black River
+  persistent ID: 9395CDBA86A01F3B
+  album: Amos Lee
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Amos Lee/Black River.m4a
+- copy: Black River
+  persistent ID: F16ABF5B08DA1CD5
+  album: Amos Lee
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Amos Lee/Black River.mp3
+
+[high-5] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'careless', 'artist': 'amos lee', 'album': 'Supply And Demand', 'albums': ['Supply And Demand'], 'duration_seconds': '286'}
+- MASTER: Careless
+  persistent ID: 7AD0DFE1338CC1BE
+  album: Supply And Demand
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Supply And Demand/Careless.m4a
+- copy: Careless
+  persistent ID: 018A64C59DCEF571
+  album: Supply And Demand
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Supply And Demand/Careless.mp3
+
+[high-6] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'it started to rain', 'artist': 'amos lee', 'album': 'Last Days At The Lodge', 'albums': ['Last Days At The Lodge'], 'duration_seconds': '184-185'}
+- MASTER: It Started To Rain
+  persistent ID: A7BC336336E8DE93
+  album: Last Days At The Lodge
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Last Days At The Lodge/It Started To Rain.m4a
+- copy: It Started To Rain
+  persistent ID: 790E87060D9312AE
+  album: Last Days At The Lodge
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Last Days At The Lodge/It Started To Rain.mp3
+
+[high-7] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'keep it loose keep it tight', 'artist': 'amos lee', 'album': 'Amos Lee', 'albums': ['Amos Lee'], 'duration_seconds': '188'}
+- MASTER: Keep It Loose, Keep It Tight
+  persistent ID: FBD226318E184CE4
+  album: Amos Lee
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Amos Lee/01 Keep It Loose, Keep It Tight.m4a
+- copy: Keep It Loose, Keep It Tight
+  persistent ID: A7973E45D558A491
+  album: Amos Lee
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Amos Lee/01 Keep It Loose, Keep It Tight 1.m4a
+
+[high-8] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'seen it all before', 'artist': 'amos lee', 'album': 'Amos Lee', 'albums': ['Amos Lee'], 'duration_seconds': '255'}
+- MASTER: Seen It All Before
+  persistent ID: 25455B3E47D6E6A8
+  album: Amos Lee
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Amos Lee/Seen It All Before.m4a
+- copy: Seen It All Before
+  persistent ID: 44CF0C4A7AE5075C
+  album: Amos Lee
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Amos Lee/Seen It All Before.mp3
+
+[high-9] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'sweet pea', 'artist': 'amos lee', 'album': 'Supply And Demand', 'albums': ['Supply And Demand'], 'duration_seconds': '130-131'}
+- MASTER: Sweet Pea
+  persistent ID: EE2C4C0CCBD6D438
+  album: Supply And Demand
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124005; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Adult Alternative
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Supply And Demand/Sweet Pea.m4a
+- copy: Sweet Pea
+  persistent ID: 27435005679BB793
+  album: Supply And Demand
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Supply And Demand/Sweet Pea.mp3
+
+[high-10] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'the wind', 'artist': 'amos lee', 'album': 'Supply And Demand', 'albums': ['Supply And Demand'], 'duration_seconds': '269-271'}
+- MASTER: The Wind
+  persistent ID: 625B45740AC5D694
+  album: Supply And Demand
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Adult Alternative
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Supply And Demand/The Wind.m4a
+- copy: The Wind
+  persistent ID: E2B11A1CDE3D72D3
+  album: Supply And Demand
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amos Lee/Supply And Demand/The Wind.mp3

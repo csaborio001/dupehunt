@@ -1,0 +1,22 @@
+Dupe Hunt Plan Verification Summary
+===================================
+Generated at: 2026-10-26T22:49:37.510656+00:00
+Source cleanup plan: /Users/csaborio/Library/CloudStorage/OneDrive-Personal/ScorpioTek/DupeHunt/reports/gui/e29f57e7c3c142ed991e6bd18b28b26b/cleanup_plan_20261026_224937.json
+Cleanup plan generated at: 2026-10-26T22:49:37.510488+00:00
+Status: blocked
+Dry run: yes
+Groups checked: 0
+Issues: 5
+Blockers: 2
+Warnings: 3
+
+Safety:
+- This is a read-only verification report.
+- No Music.app or file changes were made.
+
+Issues:
+- BLOCKER [global]: duplicate removal is not implemented
+- BLOCKER [global]: backup has not been verified
+- WARNING [global]: source scan had 1 top-level warnings
+- WARNING [global]: source scan had 9 playlist warnings
+- WARNING [global]: decision report accepted no duplicate groups; plan will contain no groups

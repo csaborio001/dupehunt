@@ -1,0 +1,1188 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-08T05:35:11.914632+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/567dc8397b2040c68bf627b20581daad/music_scan_20261208_053508.json
+Scan generated at: 2026-12-08T05:35:08.651307+00:00
+Artist filter: none
+Playlist filter: Find Dupes
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 49
+Tracks in duplicate groups: 136
+Extra copies beyond one per group: 87
+Timing: matching_and_master_selection: 0.011s
+Timing: candidate_memberships: 3.218s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 29 track warnings/location errors
+
+[high-41] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'les nuits', 'artist': 'nightmares on wax', 'album': 'All India Radio Radio', 'albums': ['All India Radio Radio'], 'duration_seconds': '257'}
+- MASTER: Les Nuits (Chillout Mix Version)
+  persistent ID: 4874BB483E0239C2
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Les Nuits (Chillout Mix Version) 1.mp3
+- copy: Les Nuits (Chillout Mix Version)
+  persistent ID: B4874ECE489B9DD7
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Les Nuits (Chillout Mix Version).mp3
+
+[high-54] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'peaceful night', 'artist': 'sterling electronica', 'album': 'All India Radio Radio', 'albums': ['All India Radio Radio'], 'duration_seconds': '418'}
+- MASTER: Peaceful Night
+  persistent ID: F9D69DBE2B7B3854
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Peaceful Night 1.mp3
+- copy: Peaceful Night
+  persistent ID: AB1A07781966343A
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Peaceful Night.mp3
+
+[high-57] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'roads must roll', 'artist': 'boom bip', 'album': 'All India Radio Radio', 'albums': ['All India Radio Radio'], 'duration_seconds': '212'}
+- MASTER: Roads Must Roll
+  persistent ID: 68858C875056C673
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Roads Must Roll 2.mp3
+- copy: Roads Must Roll
+  persistent ID: 220EEC45C8F204C4
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Roads Must Roll.mp3
+- copy: Roads Must Roll
+  persistent ID: 2676B902B6128753
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Roads Must Roll 1.mp3
+
+[cross-album-high-1] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'after dawn', 'artist': 'weathertunes', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'The Birds & The Sky'], 'duration_seconds': '242'}
+Warning: tracks are from different albums
+- MASTER: After dawn
+  persistent ID: 695DC43146047F45
+  album: The Birds & The Sky
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Birds & The Sky/03 After dawn.mp3
+- copy: After Dawn
+  persistent ID: 009CA1A5D652C81F
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/After Dawn.mp3
+- copy: After dawn
+  persistent ID: C2710E7DB38BEA48
+  album: The Birds & The Sky
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Birds & The Sky/03 After dawn 1.mp3
+
+[cross-album-high-3] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'blue', 'artist': 'way out west', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Way Out West'], 'duration_seconds': '317'}
+Warning: tracks are from different albums
+- MASTER: Blue
+  persistent ID: 9342E89814C09CDC
+  album: Way Out West
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Way Out West/01 Blue.mp3
+- copy: Blue
+  persistent ID: 34FB339E25E21592
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Blue.mp3
+- copy: Blue
+  persistent ID: 5192170AE88ACE17
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Blue 1.mp3
+- copy: Blue
+  persistent ID: 90A8801E14547262
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Blue 2.mp3
+
+[cross-album-high-6] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'blueshift', 'artist': 'jens gad', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Le Spa Sonique'], 'duration_seconds': '200'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Blueshift
+  persistent ID: 31AD43AB7CDFB1B4
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Blueshift.mp3
+- copy: Blueshift
+  persistent ID: BB33F3A86B39D9A0
+  album: Le Spa Sonique
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56924; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-7] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'body language', 'artist': 'booka shade', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Movements'], 'duration_seconds': '300-301'}
+Warning: tracks are from different albums
+- MASTER: Body Language (Interpretation)
+  persistent ID: BE0C4BE90BA3AABD
+  album: Movements
+  kind: AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Booka Shade/Movements/Body Language (Interpretation).m4a
+- copy: Body Language (Interpretation)
+  persistent ID: 962FF4A354BA1318
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Body Language (Interpretation).mp3
+
+[cross-album-high-10] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'breathe', 'artist': 'telepopmusik', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Genetic World'], 'duration_seconds': '296'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Breathe
+  persistent ID: DE19660FB87AC63D
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Breathe.mp3
+- copy: Breathe
+  persistent ID: 1B00B0CCA195542C
+  album: Genetic World
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56930; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Breathe
+  persistent ID: EE68EE32C1EC6422
+  album: Genetic World
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56967; reasons: MP3/MPEG lossy format, 192 kbps, missing file path, rating 40
+  editable playlists: Relaxing
+  location: <missing>
+
+[cross-album-high-12] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'cleaning apartment', 'artist': 'clint mansell  kronos quartet', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Enigma Radio'], 'duration_seconds': '89'}
+Warning: tracks are from different albums
+- MASTER: Cleaning Apartment
+  persistent ID: D9E03582E2746F0E
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113363; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Cleaning Apartment.mp3
+- copy: Cleaning Apartment
+  persistent ID: CB83046945A6F1B7
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113363; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Cleaning Apartment.mp3
+
+[cross-album-high-13] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'clutter', 'artist': 'ronald jenkees', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Ronald Jenkees'], 'duration_seconds': '256'}
+Warning: tracks are from different albums
+- MASTER: Clutter
+  persistent ID: 80A2D56ADD4651BB
+  album: Ronald Jenkees
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/Ronald Jenkees/04 Clutter.mp3
+- copy: Clutter
+  persistent ID: D5549B548A1954B4
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Clutter.mp3
+
+[cross-album-high-16] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'division', 'artist': 'moby', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Wait for Me'], 'duration_seconds': '98'}
+Warning: tracks are from different albums
+- MASTER: Division (Ambient Mix)
+  persistent ID: F83AF5DCD83EE87F
+  album: Wait for Me
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113363; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Relaxing
+  location: /Volumes/Musique/iTunes/Music/Moby/Wait For Me/07 Division (Ambient Mix).mp3
+- copy: Division (Ambient Mix)
+  persistent ID: 66D053F9AB7F9EE0
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113363; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Division (Ambient Mix).mp3
+
+[cross-album-high-17] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'dunk', 'artist': 'noiseshaper', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Real To Reel', 'The Signal'], 'duration_seconds': '368-372'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Dunk
+  persistent ID: 0D54F522C02D02B1
+  album: Real To Reel
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Real To Reel/11 Dunk.mp3
+- copy: Dunk
+  persistent ID: 2D275323FDFBED8D
+  album: The Signal
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67571; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Dunk
+  persistent ID: 8AC22CC9FD317EAE
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Dunk.mp3
+
+[cross-album-high-19] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'enigmatic encounter', 'artist': 'atb', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Two Worlds'], 'duration_seconds': '279-281'}
+Warning: tracks are from different albums
+- MASTER: Enigmatic Encounter
+  persistent ID: 3536FFDF6FCB5D5F
+  album: Two Worlds
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Enigmatic Encounter
+  location: /Volumes/Musique/iTunes/Music/ATB/Two Worlds/07 Enigmatic Encounter.m4a
+- copy: Enigmatic Encounter (Atb And Enigma)
+  persistent ID: E8F1B853DB41C130
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Enigmatic Encounter (Atb And Enigma) 2.mp3
+
+[cross-album-high-20] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'everloving', 'artist': 'moby', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Play'], 'duration_seconds': '206'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Everloving
+  persistent ID: 08FDA22EC0BAABA8
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113466; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, favorited
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Everloving.mp3
+- copy: Everloving
+  persistent ID: 6465A31F38EBED6B
+  album: Play
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 57024; reasons: MP3/MPEG lossy format, 192 kbps, missing file path, rating 100
+  editable playlists: AD01*
+  location: <missing>
+
+[cross-album-high-21] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'four three', 'artist': 'all india radio', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Echo Other'], 'duration_seconds': '242-243'}
+Warning: tracks are from different albums
+- MASTER: Four Three
+  persistent ID: 507B38B6F8441C75
+  album: Echo Other
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: All India Radio, Dinner, Old Linner, Relaxing
+  location: /Volumes/Musique/iTunes/Music/All India Radio/Echo Other/02 Four Three.m4a
+- copy: Four Three
+  persistent ID: 5B82A0336BE9713B
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Four Three.mp3
+
+[cross-album-high-22] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'how many for how long', 'artist': 'all india radio', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Permanent Evolutions'], 'duration_seconds': '204'}
+Warning: tracks are from different albums
+- MASTER: How Many, for How Long (Morphodic Bliss mix)
+  persistent ID: FB71903AE53FED58
+  album: Permanent Evolutions
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Relaxing
+  location: /Volumes/Musique/iTunes/Music/All India Radio/Permanent Evolutions/04 How Many, for How Long (Morphodic Bliss mix).m4a
+- copy: How Many, For How Long (Morphodic Bliss Mix)
+  persistent ID: 114641A697F889F1
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/How Many, For How Long (Morphodic Bliss Mix).mp3
+- copy: How Many, For How Long (Morphodic Bliss Mix)
+  persistent ID: FAFB9E872B51BE7E
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/How Many, For How Long (Morphodic Bliss Mix) 1.mp3
+
+[cross-album-high-24] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'i remember', 'artist': 'kaskade  deadmau5', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'I Remember (Single)'], 'duration_seconds': '283'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: I Remember (Instrumental)
+  persistent ID: 6BCCFB5AC04F6F48
+  album: I Remember (Single)
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Kaskade & Deadmau5/I Remember (Single)/I Remember (Instrumental) 1.mp3
+- copy: I Remember (Instrumental)
+  persistent ID: 0F77F876A5D4B222
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/I Remember (Instrumental).mp3
+- copy: I Remember (Instrumental)
+  persistent ID: 6DD328A824985996
+  album: I Remember (Single)
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67570; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-27] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'in the waiting line', 'artist': 'zero 7', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Garden State', 'Simple Things', 'Simple Things Special Edition'], 'duration_seconds': '272-274'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: In The Waiting Line
+  persistent ID: 553F8599F106C620
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/In The Waiting Line.mp3
+- copy: In the Waiting Line
+  persistent ID: 89CFF48113F50CEC
+  album: Simple Things Special Edition
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Old Linner
+  location: <missing>
+- copy: In The Waiting Line
+  persistent ID: B8EE6F63368F3E5D
+  album: Simple Things
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56926; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Mellow Drama, Relaxing
+  location: <missing>
+- copy: In the Waiting Line
+  persistent ID: 582EDD78083141EB
+  album: Garden State
+  kind: MPEG audio file; bit rate: 188; sample rate: 44100
+  quality score: 113327; reasons: MP3/MPEG lossy format, 188 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Garden State/03 In the Waiting Line.mp3
+
+[cross-album-high-30] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'in this world', 'artist': 'moby', 'album': '<multiple>', 'albums': ['18', 'All India Radio Radio'], 'duration_seconds': '243'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: In This World
+  persistent ID: DFE8B8253FE71968
+  album: 18
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/18/02 In This World.mp3
+- copy: In This World
+  persistent ID: C6430994CB845E6F
+  album: 18
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: In This World
+  persistent ID: E2F06C66A71706AB
+  album: 18
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: In This World
+  persistent ID: 6445B1965E717D6C
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/In This World.mp3
+
+[cross-album-high-33] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'inside my mind', 'artist': 'groove armada', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Vertigo', 'Vertigo (Import)'], 'duration_seconds': '480'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Inside My Mind (Blue Skies)
+  persistent ID: E99619E08A3E5051
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124017; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Inside My Mind (Blue Skies).m4a
+- copy: Inside My Mind (Blue Skies)
+  persistent ID: E3B88F1073863D99
+  album: Vertigo
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124017; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Electrochill
+  location: /Volumes/Musique/iTunes/Music/Compilations/Vertigo/12 Inside My Mind (Blue Skies).m4a
+- copy: Inside My Mind (Blue Skies)
+  persistent ID: 0BBD9EB20856AFAB
+  album: Vertigo (Import)
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56935; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Inside My Mind (Blue Skies)
+  persistent ID: 61B8D7C0374AAED8
+  album: Vertigo
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113372; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Vertigo/12 Inside My Mind (Blue Skies).mp3
+- copy: Inside My Mind (Blue Skies)
+  persistent ID: A6DDF4BD4F13A507
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113372; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Inside My Mind (Blue Skies).mp3
+
+[cross-album-high-37] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'into the dawn', 'artist': 'jes', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Into The Dawn - The Hits Disconnected'], 'duration_seconds': '270'}
+Warning: tracks are from different albums
+- MASTER: Into The Dawn
+  persistent ID: 44664C28AB1A9C3C
+  album: Into The Dawn - The Hits Disconnected
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113467; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: Electrochill
+  location: /Volumes/Musique/iTunes/Music/Compilations/Into The Dawn - The Hits Disconnected/05 Into The Dawn.mp3
+- copy: Into The Dawn
+  persistent ID: 707D5D0C1A917A56
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Into The Dawn.mp3
+
+[cross-album-high-38] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'kafez', 'artist': 'nurai lita', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Buddha Chillout Lounge', 'Enigma Radio'], 'duration_seconds': '385'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Kafez
+  persistent ID: A5D3FE21CB4FE9DD
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Kafez.mp3
+- copy: Kafez
+  persistent ID: 303BD3A16E4687D4
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Kafez.mp3
+- copy: Kafez
+  persistent ID: C502EE43B60FCD36
+  album: Buddha Chillout Lounge
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56929; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Relaxing
+  location: <missing>
+
+[cross-album-high-40] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'last walk around mirror lake', 'artist': 'boom bip', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Corymb'], 'duration_seconds': '271'}
+Warning: tracks are from different albums
+- MASTER: Last Walk Around Mirror Lake (Boards of Canada Remix)
+  persistent ID: F2522ED048574100
+  album: Corymb
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/Corymb/02 Last Walk Around Mirror Lake (Boards of Canada Remix).mp3
+- copy: Last Walk Around Mirror Lake (Boards Of Canada Remix)
+  persistent ID: 93A4FD9A8D336F90
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Last Walk Around Mirror Lake (Boards Of Canada Remix).mp3
+
+[cross-album-high-42] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'living', 'artist': 'moby', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Animal rights', 'Songs: 1993-1998'], 'duration_seconds': '420-421'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Living
+  persistent ID: 81037E11BC85A350
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Living.mp3
+- copy: Living
+  persistent ID: AC8960CD2D68C523
+  album: Animal rights
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112727; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Animal Rights/14 Living.mp3
+- copy: Living
+  persistent ID: 5EE0C242B58199A9
+  album: Songs: 1993-1998
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56930; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Relaxing
+  location: <missing>
+
+[cross-album-high-44] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'mad world', 'artist': 'gary jules', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Dead Like Me', 'Trading Snakeoil For Wolftickets'], 'duration_seconds': '184-186'}
+Warning: tracks are from different albums
+- MASTER: Mad World
+  persistent ID: 65F71999F96CE59E
+  album: Trading Snakeoil For Wolftickets
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Trading Snakeoil For Wolftickets/11 Mad World.mp3
+- copy: Mad World
+  persistent ID: B00AED9DDC38FCAA
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Mad World.mp3
+- copy: Mad World
+  persistent ID: 5C3558587ED4AAEC
+  album: Dead Like Me
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Dead Like Me/09 Mad World.mp3
+
+[cross-album-high-46] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'monday  paracetamol', 'artist': 'ulrich schnauss', 'album': '<multiple>', 'albums': ['A Strangely Isolated Place', 'All India Radio Radio'], 'duration_seconds': '477'}
+Warning: tracks are from different albums
+- MASTER: Monday - Paracetamol
+  persistent ID: 66087DE054F4AE89
+  album: A Strangely Isolated Place
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113372; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/A Strangely Isolated Place/Monday - Paracetamol.mp3
+- copy: Monday - Paracetamol
+  persistent ID: 01ABD988C562ECDA
+  album: A Strangely Isolated Place
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113372; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ulrich Schnauss/A Strangely Isolated Place/Monday - Paracetamol.mp3
+- copy: Monday - Paracetamol
+  persistent ID: 0CDCFA50D5A46766
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113372; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Monday - Paracetamol.mp3
+
+[cross-album-high-48] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'monday  paracetemol', 'artist': 'ulrich schnauss', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'The Art Of Chill 2'], 'duration_seconds': '397'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Monday - Paracetemol
+  persistent ID: E3546BD932E80F29
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Monday - Paracetemol.mp3
+- copy: Monday - Paracetemol
+  persistent ID: 12624B68D4C50471
+  album: The Art Of Chill 2
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56929; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Relaxing
+  location: <missing>
+
+[cross-album-high-49] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'new cross', 'artist': 'neotropic', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'White Rabbits'], 'duration_seconds': '427'}
+Warning: tracks are from different albums
+- MASTER: New Cross
+  persistent ID: 5068ABA1F0DF2890
+  album: White Rabbits
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/White Rabbits/02 New Cross.mp3
+- copy: New Cross
+  persistent ID: A94821F2891B069A
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/New Cross.mp3
+
+[cross-album-high-50] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'nothing at all', 'artist': 'rob dougan', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Furious Angels', 'Furious Angels (Instrumental Versions)'], 'duration_seconds': '354'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Nothing At All
+  persistent ID: 6EED6D6C39A7D646
+  album: Furious Angels (Instrumental Versions)
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113469; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: Electrochill
+  location: /Volumes/Musique/iTunes/Music/Compilations/Furious Angels (Instrumental Versions)/07 Nothing At All.mp3
+- copy: Nothing At All (Instrumental)
+  persistent ID: 2A9AD8EAC1067F0E
+  album: Furious Angels
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56928; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Nothing At All (Instrumental)
+  persistent ID: 385EFD738708CBE7
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Nothing At All (Instrumental).mp3
+- copy: Nothing At All (Instrumental)
+  persistent ID: B17523C3A3A88C2F
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Nothing At All (Instrumental) 1.mp3
+
+[cross-album-high-53] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'one of these mornings', 'artist': 'moby', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'The Best'], 'duration_seconds': '193'}
+Warning: tracks are from different albums
+- MASTER: One Of These Mornings
+  persistent ID: A0710A3B36388690
+  album: The Best
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Best/04 One Of These Mornings.mp3
+- copy: One Of These Mornings
+  persistent ID: 3F782232EC0959C0
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/One Of These Mornings.mp3
+
+[cross-album-high-55] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'remembrance', 'artist': 'god is an astronaut', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'The End Of The Beginning'], 'duration_seconds': '260'}
+Warning: tracks are from different albums
+- MASTER: Remembrance
+  persistent ID: 785579A7A45DFE64
+  album: The End Of The Beginning
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/The End Of The Beginning/05 Remembrance.mp3
+- copy: Remembrance
+  persistent ID: 290A9750045C0C63
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Remembrance.mp3
+- copy: Remembrance
+  persistent ID: 5421095A0D68FFD3
+  album: The End Of The Beginning
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The End Of The Beginning/Remembrance.mp3
+
+[cross-album-high-59] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'royksopp forever', 'artist': 'royksopp', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Junior'], 'duration_seconds': '300'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Röyksopp Forever
+  persistent ID: D18C323823410CE7
+  album: Junior
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Junior/05 Röyksopp Forever.mp3
+- copy: Royksopp Forever
+  persistent ID: 2048F9C725D3D361
+  album: Junior
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67571; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Royksopp Forever
+  persistent ID: E67AB79F97CB6580
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Royksopp Forever.mp3
+
+[cross-album-high-61] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'saladin', 'artist': 'hybrid', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Soundsystem 01'], 'duration_seconds': '327'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Saladin
+  persistent ID: 694C5F60FFE08706
+  album: Soundsystem 01
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Soundsystem 01/1-10 Saladin.mp3
+- copy: Saladin [From Kingdom Of Heaven]
+  persistent ID: 1BDB54BC21AB4C61
+  album: Soundsystem 01
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56927; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Saladin [From Kingdom Of Heaven]
+  persistent ID: 2C1DAAF3F472D911
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Saladin [From Kingdom Of Heaven] 1.mp3
+- copy: Saladin [From Kingdom Of Heaven]
+  persistent ID: 715937FF1FA3F8A9
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Saladin [From Kingdom Of Heaven].mp3
+
+[cross-album-high-64] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'satellite', 'artist': 'oceanlab', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Satellite'], 'duration_seconds': '272'}
+Warning: tracks are from different albums
+- MASTER: Satellite (Floris De Haan Mix)
+  persistent ID: 18E7810026992888
+  album: Satellite
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Mellow Drama
+  location: /Volumes/Musique/iTunes/Music/Compilations/Satellite/06 Satellite (Floris De Haan Mix).mp3
+- copy: Satellite (Floris De Haan Mix)
+  persistent ID: 4B62FEE208040107
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Satellite (Floris De Haan Mix).mp3
+
+[cross-album-high-65] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'seduction', 'artist': 'bassic', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'The Complete Chronicles 1991-2003'], 'duration_seconds': '287'}
+Warning: tracks are from different albums
+- MASTER: Seduction
+  persistent ID: 5C74FB2C06C426F4
+  album: The Complete Chronicles 1991-2003
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113407; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 40
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Complete Chronicles 1991-2003/4-15 Seduction.mp3
+- copy: Seduction
+  persistent ID: 2FF1AF92BC48A178
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Seduction 1.mp3
+
+[cross-album-high-66] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'siesta del sol', 'artist': 'in credo', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Es Vive / Sands Ibiza 2010: Unmixed'], 'duration_seconds': '298'}
+Warning: tracks are from different albums
+- MASTER: Siesta Del Sol (Laid Back Summer Cut)
+  persistent ID: 33B203E34C35C24A
+  album: Es Vive / Sands Ibiza 2010: Unmixed
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Relaxing
+  location: /Volumes/Musique/iTunes/Music/In Credo/Es Vive _ Sands Ibiza 2010_ Unmixed/Siesta Del Sol (Laid Back Summer Cut).mp3
+- copy: Siesta Del Sol
+  persistent ID: E975E540BBFB4500
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Siesta Del Sol.mp3
+
+[cross-album-high-67] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'silence', 'artist': 'delerium', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Silence', 'The Best Of'], 'duration_seconds': '247'}
+Warning: tracks are from different albums
+- MASTER: Silence (Album Version Edit)
+  persistent ID: 6934FB67F53946E6
+  album: Silence
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Electrochill
+  location: /Volumes/Musique/iTunes/Music/Compilations/Silence/02 Silence (Album Version Edit).m4a
+- copy: Silence
+  persistent ID: 10324CDC79BCB06E
+  album: The Best Of
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Delerium/The Best Of/02 Silence.mp3
+- copy: Silence
+  persistent ID: 237BC34D05586A6B
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Silence.mp3
+
+[cross-album-high-70] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'terrapin', 'artist': 'bonobo', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Animal Magic'], 'duration_seconds': '280'}
+Warning: tracks are from different albums
+- MASTER: Terrapin
+  persistent ID: 88CCC253BE4E2CBB
+  album: Animal Magic
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Animal Magic/05 Terrapin.mp3
+- copy: Terrapin
+  persistent ID: 50E3F06043321319
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Terrapin 1.mp3
+- copy: Terrapin
+  persistent ID: B4F50BD4497B2065
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Terrapin.mp3
+- copy: Terrapin
+  persistent ID: DBECF03E1F622D69
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Terrapin 2.mp3
+
+[cross-album-high-73] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'the noose', 'artist': 'shawn lees ping pong orchestra', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Moods & Grooves: Ubiquity Studio Sessions Vol.2'], 'duration_seconds': '139'}
+Warning: tracks are from different albums
+- MASTER: The Noose
+  persistent ID: A15B8D318501F8CA
+  album: Moods & Grooves: Ubiquity Studio Sessions Vol.2
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/Moods & Grooves_ Ubiquity Studio Sessions Vol.2/04 The Noose.mp3
+- copy: The Noose
+  persistent ID: 9AA7265EAC03DFD2
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/The Noose.mp3
+
+[cross-album-high-74] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'the orbiting suns', 'artist': 'jens gad', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Enigma Radio'], 'duration_seconds': '283'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: The Orbiting Suns
+  persistent ID: 179030FA0B8EF1B3
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Enigmatic Encounter
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/The Orbiting Suns.mp3
+- copy: The Orbiting Suns
+  persistent ID: B45EA6E33E370E28
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56926; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: The Orbiting Suns
+  persistent ID: D86342AF3A527A4A
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/The Orbiting Suns.mp3
+
+[cross-album-high-76] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'the phonograph', 'artist': 'her space holiday', 'album': '<multiple>', 'albums': ['All India Radio Radio', "Let's Get Quiet Vol. 1 [EP]"], 'duration_seconds': '293'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: The Phonograph
+  persistent ID: F4AE479FCC992D07
+  album: Let's Get Quiet Vol. 1 [EP]
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/Let's Get Quiet Vol. 1 [EP]/02 The Phonograph.m4a
+- copy: The Phonograph
+  persistent ID: 332D538789E1DED5
+  album: Let's Get Quiet Vol. 1 [EP]
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56927; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: The Phonograph
+  persistent ID: A78480FB86685CE2
+  album: Let's Get Quiet Vol. 1 [EP]
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Let's Get Quiet Vol. 1 [EP]/02 The Phonograph.mp3
+- copy: The Phonograph
+  persistent ID: AB94F78012A75D9E
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/The Phonograph.mp3
+
+[cross-album-high-79] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'time is the enemy', 'artist': 'quantic', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Life In The Rain', 'The 5th Exotic'], 'duration_seconds': '220-222'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Time Is The Enemy
+  persistent ID: B18A1CAD2BB72912
+  album: Life In The Rain
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/Life In The Rain/03 Time Is The Enemy.mp3
+- copy: Time Is The Enemy
+  persistent ID: C37C235DA6068BA8
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Time Is The Enemy.mp3
+- copy: Time Is the Enemy
+  persistent ID: 8F8402A47BB83270
+  album: The 5th Exotic
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Time Is the Enemy
+  persistent ID: AF0BE579705E76C0
+  album: The 5th Exotic
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: chill.out.brain
+  location: <missing>
+
+[cross-album-high-82] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'time of our lives', 'artist': 'paul van dyk', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Reflections'], 'duration_seconds': '263'}
+Warning: tracks are from different albums
+- MASTER: Time Of Our Lives
+  persistent ID: 704410B82ABFB83D
+  album: Reflections
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113407; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 40
+  editable playlists: Electrochill
+  location: /Volumes/Musique/iTunes/Music/Compilations/Reflections/02 Time Of Our Lives.mp3
+- copy: Time Of Our Lives
+  persistent ID: 98398F27A7315C90
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Time Of Our Lives.mp3
+- copy: Time Of Our Lives
+  persistent ID: 9B750BB5E3CB259F
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113407; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 40
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/02 Time Of Our Lives.mp3
+
+[cross-album-high-84] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'travelers', 'artist': 'hydroponic sound system', 'album': '<multiple>', 'albums': ['All India Radio ', 'All India Radio Radio'], 'duration_seconds': '306'}
+Warning: tracks are from different albums
+- MASTER: Travelers (Instrumental)
+  persistent ID: E843D402725807E6
+  album: All India Radio 
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Electrochill
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio/Travelers (Instrumental).mp3
+- copy: Travelers (Instrumental)
+  persistent ID: 6310F3FE53D4DD93
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Travelers (Instrumental).mp3
+
+[cross-album-high-85] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'walk in the sky', 'artist': 'bonobo', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Days To Come [Disc 2]'], 'duration_seconds': '246'}
+Warning: tracks are from different albums
+- MASTER: Walk In The Sky (Instrumental)
+  persistent ID: 9287E808EDA65B4D
+  album: Days To Come [Disc 2]
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/Days To Come [Disc 2]/2-06 Walk In The Sky (Instrumental).mp3
+- copy: Walk In The Sky (Instrumental)
+  persistent ID: B735688B71097E97
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Walk In The Sky (Instrumental).mp3
+
+[cross-album-high-86] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'when i was your age', 'artist': 'villain accelerate', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Maid Of Gold'], 'duration_seconds': '141'}
+Warning: tracks are from different albums
+- MASTER: When I Was Your Age
+  persistent ID: E644E976C01C6DB8
+  album: Maid Of Gold
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/Maid Of Gold/16 When I Was Your Age.mp3
+- copy: When I Was Your Age
+  persistent ID: C3AE94E9EC99EB7E
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/When I Was Your Age.mp3
+
+[cross-album-high-87] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'you are the light', 'artist': 'jawabaashikwa', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Global Chillout Lounge: 5 Disc Box Set'], 'duration_seconds': '317'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: You Are The Light
+  persistent ID: B58E644F04650FA3
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/You Are The Light.mp3
+- copy: You Are The Light
+  persistent ID: 654AA8452A266C3D
+  album: Global Chillout Lounge: 5 Disc Box Set
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56927; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Relaxing
+  location: <missing>
+
+[cross-album-high-88] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'you wish', 'artist': 'nightmares on wax', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'In A Space Outta Sound', 'In A Space, Outta Soun'], 'duration_seconds': '211'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: You Wish
+  persistent ID: DF32797D20735336
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/You Wish.mp3
+- copy: You Wish
+  persistent ID: 08FB4ACF8814352B
+  album: In A Space, Outta Soun
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/In A Space, Outta Soun/06 You Wish.mp3
+- copy: You Wish
+  persistent ID: 44A8F91B528D43FF
+  album: In A Space Outta Sound
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56925; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Relaxing
+  location: <missing>
+- copy: You Wish
+  persistent ID: D2BAF637957D2668
+  album: In A Space, Outta Soun
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/In A Space, Outta Soun/06 You Wish.mp3
+
+[cross-album-trailing-number-1] CROSS-ALBUM-TRAILING-NUMBER - same title after removing a trailing number, artist, and duration; albums may differ; different source albums
+Key: {'name': 'concept', 'artist': 'kodomo', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Still Life'], 'duration_seconds': '303-308'}
+Warning: tracks are from different albums
+- MASTER: Concept 1
+  persistent ID: A6AF3F815107A9AE
+  album: Still Life
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Coding, Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/Still Life/04 Concept 1.mp3
+- copy: Concept 10
+  persistent ID: 407B63A7E0E1DF59
+  album: Still Life
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Kodomo/Still Life/Concept 10.mp3
+- copy: Concept 10
+  persistent ID: 6A8C753E2CC2D6A3
+  album: Still Life
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Coding
+  location: /Volumes/Musique/iTunes/Music/Kodomo/Still Life/Concept 10.mp3
+- copy: Concept 1
+  persistent ID: F68FDEFC536018B2
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Concept 1.mp3

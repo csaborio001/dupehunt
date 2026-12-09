@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-07T05:37:28.606798+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/0c8318b1649642208e1391bf83759a26/cleanup_plan_20261207_023447.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review - Shared File - Keep File",
+      "playlist_persistent_id": "4327B21AE45B808A",
+      "copy_track_persistent_id": "B0A614C3568AB91A",
+      "copy_track_name": "Warrior",
+      "copy_track_album": "Intelligent Music Favorites",
+      "copy_track_artist": "Andy Caldwell",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Warrior.mp3",
+      "master_track_persistent_id": "0ED06297937BFD0C",
+      "status": "applied",
+      "message": "track added to review playlist; shared physical file: remove library entry only; KEEP FILE",
+      "shared_file": true
+    }
+  ],
+  "warnings": [
+    "Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed."
+  ]
+}

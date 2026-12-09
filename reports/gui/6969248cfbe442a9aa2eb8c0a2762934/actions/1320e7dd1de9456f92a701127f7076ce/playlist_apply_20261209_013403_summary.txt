@@ -1,0 +1,27 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-12-09T01:34:03.819798+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/6969248cfbe442a9aa2eb8c0a2762934/cleanup_plan_20261209_013134.json
+Dry run: no
+Actions: 11
+Applied: 11
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Music.app playlist additions were attempted because --apply was used.
+
+Actions:
+- applied: add master 3EB518FD1A38E32E to Mellow Drama for group high-3 before removing copy 4A8E3C07D249E7EE (track added to playlist; membership verified)
+- applied: add master 0EBCF80235950D1D to Mellow Drama for group high-5 before removing copy 335EE3BF61351761 (track added to playlist; membership verified)
+- applied: add master 07D0392E8311852E to Mellow Drama for group high-6 before removing copy 24F951649D16C32A (track added to playlist; membership verified)
+- applied: add master 123E784A10D8B1B6 to Mellow Drama for group high-9 before removing copy 0A21336B15DBD7D8 (track added to playlist; membership verified)
+- applied: add master 0847A3F1CF825401 to Mellow Drama for group high-10 before removing copy 3EC6E42AF91C2136 (track added to playlist; membership verified)
+- applied: add master 000243E9DBF1FC89 to Mellow Drama for group high-11 before removing copy 37F51A23133C1BAE (track added to playlist; membership verified)
+- applied: add master 3BEDC3FA65D893BA to Mellow Drama for group high-12 before removing copy 2C2AEE094D563B7C (track added to playlist; membership verified)
+- applied: add master 1419FCF6C420440A to Mellow Drama for group high-13 before removing copy 5A959F63B3FC56D7 (track added to playlist; membership verified)
+- applied: add master 4C1D158C916D08C4 to Mellow Drama for group high-14 before removing copy 3467BF593B90A965 (track added to playlist; membership verified)
+- applied: add master 4C1D158C916D08C4 to Wow for group high-14 before removing copy 3467BF593B90A965 (track added to playlist; membership verified)
+- applied: add master 4A331D4C5AC50A9F to Mellow Drama for group high-15 before removing copy 45A5648E8E2DF5D5 (track added to playlist; membership verified)

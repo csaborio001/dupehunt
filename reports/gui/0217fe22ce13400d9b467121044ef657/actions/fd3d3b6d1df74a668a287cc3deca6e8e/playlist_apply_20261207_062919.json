@@ -1,0 +1,88 @@
+{
+  "generated_at": "2026-12-07T06:29:19.389390+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/0217fe22ce13400d9b467121044ef657/cleanup_plan_20261207_062730.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "high-10",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "118704D0F774FADC",
+      "source_copy_persistent_id": "6912A2A53F1593E6",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-13",
+      "playlist_name": "Familia",
+      "playlist_id": null,
+      "playlist_persistent_id": "4F373B2F3A934E03",
+      "master_track_persistent_id": "AA83AA565A256D12",
+      "source_copy_persistent_id": "09CC121E891D575C",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-31",
+      "playlist_name": "Familia",
+      "playlist_id": null,
+      "playlist_persistent_id": "4F373B2F3A934E03",
+      "master_track_persistent_id": "AFBF9A9F6D502E1C",
+      "source_copy_persistent_id": "04154870ABB38041",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-45",
+      "playlist_name": "Enigmatic Encounter",
+      "playlist_id": null,
+      "playlist_persistent_id": "119967FFF8BE0E20",
+      "master_track_persistent_id": "3536FFDF6FCB5D5F",
+      "source_copy_persistent_id": "5C98AB5B27FADEC8",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-99",
+      "playlist_name": "90s Dance",
+      "playlist_id": null,
+      "playlist_persistent_id": "DC29473C5FC8538E",
+      "master_track_persistent_id": "D1AF46BE0A3737AD",
+      "source_copy_persistent_id": "5C1AA404174795F6",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-140",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "7B3A99F874089E99",
+      "source_copy_persistent_id": "DB38558A3BB5A0AF",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-150",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "0C25B6F4CBFDE141",
+      "source_copy_persistent_id": "E0CB52AD98CA04DB",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-179",
+      "playlist_name": "AD05*",
+      "playlist_id": null,
+      "playlist_persistent_id": "3355E825D0005572",
+      "master_track_persistent_id": "E21FCD5F3C87625D",
+      "source_copy_persistent_id": "2F9A78F887E5E628",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

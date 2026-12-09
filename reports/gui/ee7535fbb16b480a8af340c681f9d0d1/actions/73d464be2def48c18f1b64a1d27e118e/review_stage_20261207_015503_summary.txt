@@ -1,0 +1,24 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T01:55:03.638760+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/ee7535fbb16b480a8af340c681f9d0d1/cleanup_plan_20261207_012830.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 5
+Applied: 5
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Fractales, Part 1 [A81855DEFE9E8412] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Fractales, Part 1 [A0EA163CA4AEAB17] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Fractales, Part 2 [A02C970E3F03F5CC] from group high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Fractales, Part 2 [3DAD14EAB936A6CA] from group high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Not a Number [9EB89C6C38182536] from group high-5 -> DupeHunt Review (track added to review playlist)

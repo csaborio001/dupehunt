@@ -1,0 +1,111 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T06:07:17.435754+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/3c50d82482f44bbf80fcca38505be563/duplicate_candidates_20261207_060717.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/3c50d82482f44bbf80fcca38505be563/duplicate_decisions_20261207_060717.json
+Dry run: yes
+Duplicate groups planned: 6
+Copies considered for later removal: 6
+Playlist migrations needed: 1
+Metadata preservation items: 2
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 6
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 12 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-1] high
+Master: Avril 14th [460DB1C7A35FBA7D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Avril 14th [33ADCAEC142E151A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-2] high
+Master: Bbydhyonchord [CEA8B5121C21146A]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Bbydhyonchord [5391342FEF1A81EB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-3] high
+Master: Flim [51877203E04700DA]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Flim [8281DF7251764B6D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-4] high
+Master: Iz - Us [EC3DBA79668E3DA1]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Iz - Us [6E8F00215AB855B0]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-5] high
+Master: Pulsewidth [3BAAF831889EA563]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Pulsewidth [535D39A9398DE442]
+Required editable playlist memberships before any future removal:
+- add master 3BAAF831889EA563 to Techno Alternative Progressive Music before removing copy 535D39A9398DE442
+Metadata preservation:
+- played_count: copy has higher play count (2 from 535D39A9398DE442)
+- skipped_count: copy has higher skip count (1 from 535D39A9398DE442)
+
+[high-6] high
+Master: Xtal [F8C4C98849563407]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Xtal [5481A7CFC6AC2D7F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

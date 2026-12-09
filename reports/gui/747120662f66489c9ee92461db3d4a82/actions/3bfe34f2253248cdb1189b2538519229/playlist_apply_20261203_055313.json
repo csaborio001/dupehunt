@@ -1,0 +1,258 @@
+{
+  "generated_at": "2026-12-03T05:53:13.089731+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/747120662f66489c9ee92461db3d4a82/cleanup_plan_20261203_044036.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "high-4",
+      "playlist_name": "C->P",
+      "playlist_id": 346357,
+      "playlist_persistent_id": "7C929900C034BD9A",
+      "master_track_persistent_id": "2DF6C68715B2BCCB",
+      "source_copy_persistent_id": "51AD91669071757E",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-12",
+      "playlist_name": "Relaxing",
+      "playlist_id": 350973,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "548154697171F7C5",
+      "source_copy_persistent_id": "E5ACC246AE11FF9B",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-13",
+      "playlist_name": "All India Radio",
+      "playlist_id": 344025,
+      "playlist_persistent_id": "0E594933D82F0DDC",
+      "master_track_persistent_id": "902B329EC48A7E4B",
+      "source_copy_persistent_id": "E4E7D9272B869BEF",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-13",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": 349239,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "902B329EC48A7E4B",
+      "source_copy_persistent_id": "E4E7D9272B869BEF",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-19",
+      "playlist_name": "Relaxing",
+      "playlist_id": 350973,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "DDF0EDA9A6804F6B",
+      "source_copy_persistent_id": "5867DA8027E991DB",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-20",
+      "playlist_name": "Relaxing",
+      "playlist_id": 350973,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "4877E5FD7FF51DDF",
+      "source_copy_persistent_id": "5B26BD184EF2047D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-32",
+      "playlist_name": "Relaxing",
+      "playlist_id": 350973,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "3D05564E1D1FCB49",
+      "source_copy_persistent_id": "F10F781CA8AF23DF",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-41",
+      "playlist_name": "Relaxing",
+      "playlist_id": 350973,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "AF8B84113A148EC5",
+      "source_copy_persistent_id": "2A2C842E52F0BD46",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-42",
+      "playlist_name": "Relaxing",
+      "playlist_id": 350973,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "1AF89E2B47F2DFA5",
+      "source_copy_persistent_id": "861B5F70BD34A6DA",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-2",
+      "playlist_name": "All India Radio",
+      "playlist_id": 344025,
+      "playlist_persistent_id": "0E594933D82F0DDC",
+      "master_track_persistent_id": "35C763C97C168F52",
+      "source_copy_persistent_id": "0C44911F07C252D6",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-3",
+      "playlist_name": "All India Radio",
+      "playlist_id": 344025,
+      "playlist_persistent_id": "0E594933D82F0DDC",
+      "master_track_persistent_id": "59CC7B6E5949F029",
+      "source_copy_persistent_id": "1AB6F552DBEA4B3F",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-10",
+      "playlist_name": "All India Radio",
+      "playlist_id": 344025,
+      "playlist_persistent_id": "0E594933D82F0DDC",
+      "master_track_persistent_id": "D61510A79C56B62D",
+      "source_copy_persistent_id": "CBF0DCE7F2F6CC6C",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-14",
+      "playlist_name": "Old Linner",
+      "playlist_id": 331705,
+      "playlist_persistent_id": "9B368F50ADA61866",
+      "master_track_persistent_id": "507B38B6F8441C75",
+      "source_copy_persistent_id": "96311902C722CCC8",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-14",
+      "playlist_name": "Dinner",
+      "playlist_id": 347740,
+      "playlist_persistent_id": "BB7DC242D8DECB25",
+      "master_track_persistent_id": "507B38B6F8441C75",
+      "source_copy_persistent_id": "96311902C722CCC8",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-14",
+      "playlist_name": "All India Radio",
+      "playlist_id": 344025,
+      "playlist_persistent_id": "0E594933D82F0DDC",
+      "master_track_persistent_id": "507B38B6F8441C75",
+      "source_copy_persistent_id": "33A821859FB1CAC7",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-14",
+      "playlist_name": "Relaxing",
+      "playlist_id": 350973,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "507B38B6F8441C75",
+      "source_copy_persistent_id": "59C47C9FC5D78E47",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-18",
+      "playlist_name": "All India Radio",
+      "playlist_id": 344025,
+      "playlist_persistent_id": "0E594933D82F0DDC",
+      "master_track_persistent_id": "E82C98C4750ACF1C",
+      "source_copy_persistent_id": "C7A00F61D02E5E43",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-21",
+      "playlist_name": "All India Radio",
+      "playlist_id": 344025,
+      "playlist_persistent_id": "0E594933D82F0DDC",
+      "master_track_persistent_id": "E90204FFC6E99762",
+      "source_copy_persistent_id": "64ABD228440EAA8D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-22",
+      "playlist_name": "Relaxing",
+      "playlist_id": 350973,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "FB71903AE53FED58",
+      "source_copy_persistent_id": "BABC6113CEAB3E37",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-28",
+      "playlist_name": "Relaxing",
+      "playlist_id": 350973,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "F70240741947195A",
+      "source_copy_persistent_id": "AB69ADC4B1C9F708",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-38",
+      "playlist_name": "Relaxing",
+      "playlist_id": 350973,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "B72CDB8F8D20A5CC",
+      "source_copy_persistent_id": "9039A7883B8E1E38",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-50",
+      "playlist_name": "Relaxing",
+      "playlist_id": 350973,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "EB81B778787A18D8",
+      "source_copy_persistent_id": "176B2C0F68D4E172",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-52",
+      "playlist_name": "All India Radio",
+      "playlist_id": 344025,
+      "playlist_persistent_id": "0E594933D82F0DDC",
+      "master_track_persistent_id": "9E9FA74A94615FC8",
+      "source_copy_persistent_id": "531EB065727AC104",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-53",
+      "playlist_name": "All India Radio",
+      "playlist_id": 344025,
+      "playlist_persistent_id": "0E594933D82F0DDC",
+      "master_track_persistent_id": "C94390212C048DEB",
+      "source_copy_persistent_id": "FA5F2F3834CA679D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-54",
+      "playlist_name": "Relaxing",
+      "playlist_id": 350973,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "EFC8498EED02B999",
+      "source_copy_persistent_id": "BB45DA9716553C01",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

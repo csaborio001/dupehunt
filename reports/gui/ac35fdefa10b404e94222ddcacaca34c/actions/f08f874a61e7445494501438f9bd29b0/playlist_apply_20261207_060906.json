@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-12-07T06:09:06.665339+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/ac35fdefa10b404e94222ddcacaca34c/cleanup_plan_20261207_060856.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "high-2",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "5518884A57BEC112",
+      "source_copy_persistent_id": "79E6E309D061BE78",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-3",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "1C02F8D742FFC4C1",
+      "source_copy_persistent_id": "E446A4A3153BFF27",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

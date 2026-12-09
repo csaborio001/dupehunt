@@ -1,0 +1,46 @@
+Dupe Hunt Phase 1 Scan Summary
+===================================
+Generated at: 2026-12-07T01:18:26.680310+00:00
+Music.app version: 1.7.2
+Tracks reported by Music.app: 54414
+Local file tracks reported by Music.app: 29116
+Non-local/cloud tracks included: yes
+Artist filter: Annie Lennox
+Playlist filter: none
+Playlist seed tracks: 0
+Tracks scanned: 69
+Playlists reported by Music.app: 456
+Playlists scanned: 0
+Playlist cache source: none
+Playlist memberships attached to scanned tracks: 0
+
+Safety:
+- Read-only scan only
+- No deletion, modification, moving, renaming, downloading, or audio decoding performed
+
+Track classes:
+- fileTrack: 54
+- sharedTrack: 15
+
+Media kinds:
+- song: 69
+
+Cloud statuses:
+- matched: 27
+- uploaded: 18
+- subscription: 14
+- duplicate: 9
+- no longer available: 1
+
+Tracks with file locations: 54
+Tracks without file locations: 15
+Top-level warnings: 0
+Track warnings/location errors: 15
+Playlist warnings: 0
+
+Stage timings (seconds; scan total includes the scan stages):
+- library_overview: 0.379
+- track_metadata: 3.695
+- playlist_metadata: 0.000
+- membership_attachment: 0.000
+- scan_total: 4.074

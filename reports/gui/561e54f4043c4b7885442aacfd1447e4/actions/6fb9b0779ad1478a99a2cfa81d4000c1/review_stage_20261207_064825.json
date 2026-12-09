@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-07T06:48:25.513163+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/561e54f4043c4b7885442aacfd1447e4/cleanup_plan_20261207_064751.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "B22DDF4F05024797",
+      "copy_track_name": "Corcovado (Quiet Nights Of Quiet Stars)",
+      "copy_track_album": "Getz Au Go-Go",
+      "copy_track_artist": "The Stan Getz Quartet",
+      "copy_track_location": null,
+      "master_track_persistent_id": "2FC914637CDC3981",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "cross-album-high-2",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "B72CDD700B68BB4A",
+      "copy_track_name": "Entre Dos Tierras",
+      "copy_track_album": "Senderos de Traicion",
+      "copy_track_artist": "Heroes del Silencio",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Heroes del silencio/Senderos de Traicion/01 Entre Dos Tierras.mp3",
+      "master_track_persistent_id": "85DF7FC5C23D3FB7",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "cross-album-high-2",
+      "playlist_name": "DupeHunt Review - Shared File - Keep File",
+      "playlist_persistent_id": "4327B21AE45B808A",
+      "copy_track_persistent_id": "7A0929DA9F279318",
+      "copy_track_name": "Entre dos tierras",
+      "copy_track_album": "The Platinum Collection",
+      "copy_track_artist": "Héroes Del Silencio",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-01 Entre dos tierras 1.m4a",
+      "master_track_persistent_id": "85DF7FC5C23D3FB7",
+      "status": "applied",
+      "message": "track added to review playlist; shared physical file: remove library entry only; KEEP FILE",
+      "shared_file": true
+    },
+    {
+      "group_id": "cross-album-high-2",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "EF47DE83B891548B",
+      "copy_track_name": "Entre Dos Tierras",
+      "copy_track_album": "Senderos De Traición - Edición Especial",
+      "copy_track_artist": "Héroes del Silencio",
+      "copy_track_location": null,
+      "master_track_persistent_id": "85DF7FC5C23D3FB7",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "cross-album-high-5",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "07071F00F2427335",
+      "copy_track_name": "If You Can't Smile And Say Yes",
+      "copy_track_album": "Selection Of Nat King Cole Trio [Disc 1]",
+      "copy_track_artist": "Nat King Cole Trio",
+      "copy_track_location": null,
+      "master_track_persistent_id": "91250ACE4790F341",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "cross-album-high-6",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "E209DB1954131EA5",
+      "copy_track_name": "It Had To Be You",
+      "copy_track_album": "Pink Martini Radio",
+      "copy_track_artist": "Perry Como",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/1-12 It Had To Be You.mp3",
+      "master_track_persistent_id": "95A7CDA07FDD8D1C",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "cross-album-high-7",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "4E620E1DE8C104A6",
+      "copy_track_name": "Peaceful Night",
+      "copy_track_album": "Sterling",
+      "copy_track_artist": "Sterling",
+      "copy_track_location": null,
+      "master_track_persistent_id": "735FB0EA5A18A806",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": [
+    "Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed."
+  ]
+}

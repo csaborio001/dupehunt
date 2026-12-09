@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-07T05:54:04.791519+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/d917c8448a2d4343a527e20ce3721ad6/cleanup_plan_20261207_054311.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review - Shared File - Keep File",
+      "playlist_persistent_id": "4327B21AE45B808A",
+      "copy_track_persistent_id": "6BCCB576E9C3249D",
+      "copy_track_name": "Breathe (2AM) (Live)",
+      "copy_track_album": "Studio 7: Live From The Archives, Vol. 3",
+      "copy_track_artist": "Anna Nalick",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Anna Nalick/Studio 7_ Live From The Archives, Vol. 3/Breathe (2AM) (Live).mp3",
+      "master_track_persistent_id": "E98E6CD90A38EDF1",
+      "status": "applied",
+      "message": "track added to review playlist; shared physical file: remove library entry only; KEEP FILE",
+      "shared_file": true
+    },
+    {
+      "group_id": "high-2",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "7F6C01B1AD055157",
+      "copy_track_name": "Breathe (2 AM)",
+      "copy_track_album": "Wreck Of The Day",
+      "copy_track_artist": "Anna Nalick",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Anna Nalick/Wreck Of The Day/Breathe (2 AM).mp3",
+      "master_track_persistent_id": "610C7E8CCCF237EA",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": [
+    "Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed."
+  ]
+}

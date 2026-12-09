@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-01T23:29:29.039169+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/3446b1fca10a48a8a98a41ef645cd3be/cleanup_plan_20261201_232621.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "55E6A7C71E24B48B",
+      "copy_track_persistent_id": "009E0AF25792EEC0",
+      "copy_track_name": "Danny, Dakota & the Wishing Well",
+      "copy_track_album": "Sand & Snow (Deluxe Edition)",
+      "copy_track_artist": "A Silent Film",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/A Silent Film/Sand & Snow (Deluxe Edition)/03 Danny, Dakota & the Wishing Well 1.mp3",
+      "master_track_persistent_id": "93709FB44E97F711",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "55E6A7C71E24B48B",
+      "copy_track_persistent_id": "A8D9AE4D21DA19A6",
+      "copy_track_name": "Danny, Dakota & the Wishing Well",
+      "copy_track_album": "Sand & Snow (Deluxe Edition)",
+      "copy_track_artist": "A Silent Film",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/A Silent Film/Sand & Snow (Deluxe Edition)/03 Danny, Dakota & the Wishing Well 2.mp3",
+      "master_track_persistent_id": "93709FB44E97F711",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

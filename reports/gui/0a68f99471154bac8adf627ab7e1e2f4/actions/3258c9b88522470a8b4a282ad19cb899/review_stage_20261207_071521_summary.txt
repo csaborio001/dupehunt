@@ -1,0 +1,20 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T07:15:21.285831+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/0a68f99471154bac8adf627ab7e1e2f4/cleanup_plan_20261207_071515.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 1
+Applied: 1
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Hang Him Higher (Instrumental) [74FADBD0D97FC90B] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)

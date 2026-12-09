@@ -1,0 +1,29 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-03T23:00:42.343229+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/833e8a658f8344109dcb822f89d16f0b/cleanup_plan_20261203_163932.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 10
+Applied: 10
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Arms Of A Woman [9A2AEBB65BD67EA2] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Baby I Want You [BB9CB929E880B230] from group high-2 -> DupeHunt Review (track added to review playlist)
+- applied: Better Days [7EF5FE257BBE27DC] from group high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Black River [F16ABF5B08DA1CD5] from group high-4 -> DupeHunt Review (track added to review playlist)
+- applied: Careless [018A64C59DCEF571] from group high-5 -> DupeHunt Review (track added to review playlist)
+- applied: It Started To Rain [790E87060D9312AE] from group high-6 -> DupeHunt Review (track added to review playlist)
+- applied: Keep It Loose, Keep It Tight [A7973E45D558A491] from group high-7 -> DupeHunt Review (track added to review playlist)
+- applied: Seen It All Before [44CF0C4A7AE5075C] from group high-8 -> DupeHunt Review (track added to review playlist)
+- applied: Sweet Pea [27435005679BB793] from group high-9 -> DupeHunt Review (track added to review playlist)
+- applied: The Wind [E2B11A1CDE3D72D3] from group high-10 -> DupeHunt Review (track added to review playlist)

@@ -1,0 +1,248 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T05:39:19.305595+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/b49178a05ef64728817e7fbc2285252f/music_scan_20261207_053916.json
+Scan generated at: 2026-12-07T05:39:16.179262+00:00
+Artist filter: Angus and Julia Stone
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 13
+Tracks in duplicate groups: 26
+Extra copies beyond one per group: 13
+Timing: matching_and_master_selection: 0.006s
+Timing: candidate_memberships: 3.111s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 3 track warnings/location errors
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'all the colours', 'artist': 'angus and julia stone', 'album': 'red berries', 'albums': ['Red Berries'], 'duration_seconds': '272'}
+- MASTER: All The Colours
+  persistent ID: 9F380EB95342266F
+  album: Red Berries
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/Red Berries/1-03 All The Colours.mp3
+- copy: All The Colours
+  persistent ID: F7063DC8E838A2DE
+  album: Red Berries
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/Red Berries/1-03 All The Colours.mp3
+
+[high-2] HIGH - same name, artist, album, and duration
+Key: {'name': 'change', 'artist': 'angus and julia stone', 'album': 'red berries', 'albums': ['Red Berries'], 'duration_seconds': '204'}
+- MASTER: Change
+  persistent ID: BF8535894C370C6A
+  album: Red Berries
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/Red Berries/1-10 Change.mp3
+- copy: Change
+  persistent ID: A63D9D01854050CF
+  album: Red Berries
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/Red Berries/1-10 Change.mp3
+
+[high-3] HIGH - same name, artist, album, and duration
+Key: {'name': 'choking', 'artist': 'angus and julia stone', 'album': 'red berries', 'albums': ['Red Berries'], 'duration_seconds': '348'}
+- MASTER: Choking
+  persistent ID: 5B1859AC5701B44F
+  album: Red Berries
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124113; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/Red Berries/1-04 Choking.m4a
+- copy: Choking
+  persistent ID: 93F53975CBDE2F86
+  album: Red Berries
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/Red Berries/1-04 Choking.m4a
+
+[high-4] HIGH - same name, artist, album, and duration
+Key: {'name': 'draw your swords', 'artist': 'angus and julia stone', 'album': 'down the way', 'albums': ['Down The Way'], 'duration_seconds': '396'}
+- MASTER: Draw Your Swords
+  persistent ID: 6B44614B82BEE755
+  album: Down The Way
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124015; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Mellow Drama
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/Down The Way/11 Draw Your Swords.m4a
+- copy: Draw Your Swords
+  persistent ID: E2EC6F2638B4AF52
+  album: Down The Way
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114656; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/Down The Way/11 Draw Your Swords.mp3
+
+[high-5] HIGH - same name, artist, album, and duration
+Key: {'name': 'ill wait', 'artist': 'angus and julia stone', 'album': 'red berries', 'albums': ['Red Berries'], 'duration_seconds': '182'}
+- MASTER: I'll Wait
+  persistent ID: E3924673CB4407D6
+  album: Red Berries
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/Red Berries/1-09 I'll Wait.mp3
+- copy: I'll Wait
+  persistent ID: 634F94C05C075466
+  album: Red Berries
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/Red Berries/1-09 I'll Wait.mp3
+
+[high-6] HIGH - same name, artist, album, and duration
+Key: {'name': 'johnny and june', 'artist': 'angus and julia stone', 'album': 'red berries', 'albums': ['Red Berries'], 'duration_seconds': '193'}
+- MASTER: Johnny And June
+  persistent ID: 8447884D5073398B
+  album: Red Berries
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/Red Berries/1-06 Johnny And June.mp3
+- copy: Johnny And June
+  persistent ID: 9A7531FD0EDC44F6
+  album: Red Berries
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/Red Berries/1-06 Johnny And June.mp3
+
+[high-7] HIGH - same name, artist, album, and duration
+Key: {'name': 'little bird', 'artist': 'angus and julia stone', 'album': 'red berries', 'albums': ['Red Berries'], 'duration_seconds': '268'}
+- MASTER: Little Bird
+  persistent ID: 4190925041C7D309
+  album: Red Berries
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/Red Berries/1-08 Little Bird.mp3
+- copy: Little Bird
+  persistent ID: C382095B3AEC9F64
+  album: Red Berries
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/Red Berries/1-08 Little Bird.mp3
+
+[high-8] HIGH - same name, artist, album, and duration
+Key: {'name': 'lonely hands', 'artist': 'angus and julia stone', 'album': 'red berries', 'albums': ['Red Berries'], 'duration_seconds': '227'}
+- MASTER: Lonely Hands
+  persistent ID: 014B77DB4D90C7B5
+  album: Red Berries
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/Red Berries/1-01 Lonely Hands.mp3
+- copy: Lonely Hands
+  persistent ID: 92EE9C11F01FC0EC
+  album: Red Berries
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/Red Berries/1-01 Lonely Hands.mp3
+
+[high-9] HIGH - same name, artist, album, and duration
+Key: {'name': 'love will take you', 'artist': 'angus and julia stone', 'album': 'the twilight saga breaking dawn pt 1 original motion picture soundtrack', 'albums': ['The Twilight Saga: Breaking Dawn, Pt. 1 (Original Motion Picture Soundtrack)'], 'duration_seconds': '270'}
+- MASTER: Love Will Take You
+  persistent ID: 08BB86E1A6733AE4
+  album: The Twilight Saga: Breaking Dawn, Pt. 1 (Original Motion Picture Soundtrack)
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/The Twilight Saga_ Breaking Dawn, Pt. 1 (Original Motion Picture Soundtrack)/Love Will Take You.m4a
+- copy: Love Will Take You
+  persistent ID: 9274FBD9983F567D
+  album: The Twilight Saga: Breaking Dawn, Pt. 1 (Original Motion Picture Soundtrack)
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/The Twilight Saga_ Breaking Dawn, Pt. 1 (Original Motion Picture Soundtrack)/Love Will Take You.m4a
+
+[high-10] HIGH - same name, artist, album, and duration
+Key: {'name': 'red berries', 'artist': 'angus and julia stone', 'album': 'red berries', 'albums': ['Red Berries'], 'duration_seconds': '304-308'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Red Berries
+  persistent ID: 6FA7C3232BB5E294
+  album: Red Berries
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67570; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: Mellow Drama
+  location: <missing>
+- copy: Red Berries
+  persistent ID: 627A6097C55167F1
+  album: Red Berries
+  kind: Apple Music AAC audio file; bit rate: 191; sample rate: <missing>
+  quality score: 66920; reasons: AAC/M4A lossy format, 191 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-11] HIGH - same name, artist, album, and duration
+Key: {'name': 'take you away', 'artist': 'angus and julia stone', 'album': 'red berries', 'albums': ['Red Berries'], 'duration_seconds': '227-230'}
+Warning: one or more tracks has scan warnings
+- MASTER: Take You Away
+  persistent ID: BBC4ECC96AF7B68F
+  album: Red Berries
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/Red Berries/1-05 Take You Away.m4a
+- copy: Take You Away
+  persistent ID: 6E19C1132D402FDE
+  album: Red Berries
+  kind: AAC audio file; bit rate: 192; sample rate: <missing>
+  quality score: 66928; reasons: AAC/M4A lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-12] HIGH - same name, artist, album, and duration
+Key: {'name': 'the beast', 'artist': 'angus and julia stone', 'album': 'a book like this', 'albums': ['A Book Like This'], 'duration_seconds': '232'}
+- MASTER: The Beast
+  persistent ID: 201538FCC6714968
+  album: A Book Like This
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/A Book Like This/01 The Beast.m4a
+- copy: The Beast
+  persistent ID: F9DE40596FEB03FF
+  album: A Book Like This
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/A Book Like This/01 The Beast.m4a
+
+[high-13] HIGH - same name, artist, album, and duration
+Key: {'name': 'this way', 'artist': 'angus and julia stone', 'album': 'red berries', 'albums': ['Red Berries'], 'duration_seconds': '160'}
+- MASTER: This Way
+  persistent ID: 739149B10C4A6431
+  album: Red Berries
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/Red Berries/1-07 This Way.mp3
+- copy: This Way
+  persistent ID: 1F6CC6C80DB986CC
+  album: Red Berries
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Angus And Julia Stone/Red Berries/1-07 This Way.mp3

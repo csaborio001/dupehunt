@@ -1,0 +1,43 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T02:05:42.413312+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/fec521f9b80f4e598da97d47ab3a6420/music_scan_20261207_020538.json
+Scan generated at: 2026-12-07T02:05:38.751813+00:00
+Artist filter: Heroes del silencio
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 1
+Tracks in duplicate groups: 2
+Extra copies beyond one per group: 1
+Timing: matching_and_master_selection: 0.003s
+Timing: candidate_memberships: 3.643s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 42 track warnings/location errors
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'entre dos tierras', 'artist': 'heroes del silencio', 'album': 'the platinum collection', 'albums': ['The Platinum Collection'], 'duration_seconds': '365-368'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Entre dos tierras
+  persistent ID: 0FF85BF51ECDDF59
+  album: The Platinum Collection
+  kind: MPEG audio file; bit rate: 247; sample rate: 44100
+  quality score: 113922; reasons: MP3/MPEG lossy format, 247 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-01 Entre dos tierras.mp3
+- copy: Entre dos tierras
+  persistent ID: 7A0929DA9F279318
+  album: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 118014; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>

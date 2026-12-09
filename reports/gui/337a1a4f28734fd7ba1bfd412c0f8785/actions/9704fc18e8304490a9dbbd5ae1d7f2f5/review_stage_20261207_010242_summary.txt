@@ -1,0 +1,108 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T01:02:42.694144+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/337a1a4f28734fd7ba1bfd412c0f8785/cleanup_plan_20261207_004405.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 8
+Dry run: no
+Actions: 86
+Applied: 73
+Already present: 12
+Skipped: 0
+Failed: 1
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Warnings:
+- Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed.
+
+Actions:
+- already_present: Agosto [3342491B9495A215] from group high-1 -> DupeHunt Review (track already present in review playlist)
+- already_present: Apuesta por el Rock'n'Roll [332EEEFE20CF932F] from group high-2 -> DupeHunt Review (track already present in review playlist)
+- already_present: Bendecida [4EAA4502162BDF4D] from group high-3 -> DupeHunt Review (track already present in review playlist)
+- already_present: Con nombre de guerra [60CF2B1421664B36] from group high-7 -> DupeHunt Review (track already present in review playlist)
+- already_present: Con nombre de guerra [E0831F23432BB7D1] from group high-7 -> DupeHunt Review (track already present in review playlist)
+- already_present: Con nombre de guerra (versión acústica) [53C683DF20C70F92] from group high-7 -> DupeHunt Review (track already present in review playlist)
+- already_present: Con Nombre De Guerra [D709F3197AFE01EE] from group high-4 -> DupeHunt Review (track already present in review playlist)
+- already_present: Con Nombre De Guerra [A115571B16667DBB] from group high-4 -> DupeHunt Review (track already present in review playlist)
+- already_present: Con Nombre De Guerra [7B0C292F498B63B7] from group high-6 -> DupeHunt Review (track already present in review playlist)
+- already_present: Decadencia [4E46B8F8721D6457] from group high-10 -> DupeHunt Review - Shared File - Keep File (track already present in review playlist; shared physical file: remove library entry only; KEEP FILE)
+- already_present: Decadencia [D058E3C699898D7F] from group high-10 -> DupeHunt Review (track already present in review playlist)
+- already_present: Decadencia [FC3A6FDEE8235242] from group high-10 -> DupeHunt Review (track already present in review playlist)
+- applied: Deshacer el mundo [A2CCD8A685F9BCCC] from group high-13 -> DupeHunt Review (track added to review playlist)
+- applied: Deshacer el mundo [DA4B9CAF7BB75B4E] from group high-13 -> DupeHunt Review (track added to review playlist)
+- applied: Deshacer el mundo (en directo) [91CF165BC3FA6BAE] from group high-15 -> DupeHunt Review (track added to review playlist)
+- applied: Despertar [6FE07DC0D8C29176] from group high-16 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Despertar [BBD6854AD5800B15] from group high-16 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Despertar [2428ED4922BA3B30] from group high-18 -> DupeHunt Review (track added to review playlist)
+- applied: El camino del exceso [515FADFC632DB82E] from group high-19 -> DupeHunt Review (track added to review playlist)
+- applied: El camino del exceso (versión en directo Rock'am'Ring) [08A68D239CDBC775] from group high-20 -> DupeHunt Review (track added to review playlist)
+- applied: El Cuadro II [3CAF44EB30017FB3] from group high-21 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: El Cuadro II [667345191E134353] from group high-21 -> DupeHunt Review (track added to review playlist)
+- applied: El Cuadro II [45FC8EDBFEBCEC95] from group high-21 -> DupeHunt Review (track added to review playlist)
+- applied: El estanque (en directo) [2CDF891E936826B7] from group high-24 -> DupeHunt Review (track added to review playlist)
+- applied: El mar no cesa (en directo) [22C24BCD4E373806] from group high-25 -> DupeHunt Review (track added to review playlist)
+- applied: en brazos de la fiebre [597B8F80ACCE05E0] from group high-26 -> DupeHunt Review (track added to review playlist)
+- applied: En brazos de la fiebre [5C7948CB76450AF9] from group high-27 -> DupeHunt Review (track added to review playlist)
+- applied: Entre Dos Tierras [9D1F5C785997C9CC] from group high-29 -> DupeHunt Review (track added to review playlist)
+- applied: Entre Dos Tierras [E14E50961662F86E] from group high-29 -> DupeHunt Review (track added to review playlist)
+- applied: Entre dos tierras [A9660EE70AB8C6AD] from group high-28 -> DupeHunt Review (track added to review playlist)
+- failed: Entre dos tierras [7A0929DA9F279318] from group high-31 -> DupeHunt Review (Error: Message not understood.)
+- applied: Flor De Loto [D48F9AD9A2C022A9] from group high-32 -> DupeHunt Review (track added to review playlist)
+- applied: Flor De Loto [867CEB4C76E99800] from group high-32 -> DupeHunt Review (track added to review playlist)
+- applied: Flor venenosa [3940D98798690009] from group high-34 -> DupeHunt Review (track added to review playlist)
+- applied: Fuente Esperanza [BF3EC2012A5DEA49] from group high-35 -> DupeHunt Review (track added to review playlist)
+- applied: Fuente esperanza [3E0BFAADA8F6887B] from group high-36 -> DupeHunt Review (track added to review playlist)
+- applied: Hace Tiempo [2029B18C89C6219A] from group high-37 -> DupeHunt Review (track added to review playlist)
+- applied: Hace Tiempo [222F8160319EC9BE] from group high-38 -> DupeHunt Review (track added to review playlist)
+- applied: Hechizo [F03B2D46361812B0] from group high-39 -> DupeHunt Review (track added to review playlist)
+- applied: Hechizo [A7814A383589393E] from group high-39 -> DupeHunt Review (track added to review playlist)
+- applied: Hechizo [454EA86D54F564DE] from group high-39 -> DupeHunt Review (track added to review playlist)
+- applied: Héroe De Leyenda (Nueva Mezcla) [2000 Remastered Version] [387CC89D62A14C43] from group high-42 -> DupeHunt Review (track added to review playlist)
+- applied: Héroe de leyenda [17BBA76382BF02E8] from group high-43 -> DupeHunt Review (track added to review playlist)
+- applied: Héroe de leyenda (versión acústica) [6081FDD8068B1D4E] from group high-44 -> DupeHunt Review (track added to review playlist)
+- applied: Iberia sumergida (versión acústica) [8A14412C40B67D5B] from group high-45 -> DupeHunt Review (track added to review playlist)
+- applied: Iberia sumergida (versión acústica) [AC7BEB3D00BC510C] from group high-45 -> DupeHunt Review (track added to review playlist)
+- applied: Iberia sumergida (versión en directo Rock'am'Ring) [E0FEC827A9DC0186] from group high-47 -> DupeHunt Review (track added to review playlist)
+- applied: La Carta [041F80E7A107C7F5] from group high-48 -> DupeHunt Review (track added to review playlist)
+- applied: La Carta [8F3194AF4A0E786E] from group high-48 -> DupeHunt Review (track added to review playlist)
+- applied: La Carta [F04BEBC679B78EE4] from group high-48 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: La carta [EB7BA53B2A58616B] from group high-51 -> DupeHunt Review (track added to review playlist)
+- applied: La carta (versión acústica) [71F6D07D77FD38CC] from group high-52 -> DupeHunt Review (track added to review playlist)
+- applied: La chispa adecuada (Bendecida 3) [A69BDDBE52E759CB] from group high-53 -> DupeHunt Review (track added to review playlist)
+- applied: La chispa adecuada (Bendecida 3) [5D4B8EA2A942F7CB] from group high-53 -> DupeHunt Review (track added to review playlist)
+- applied: La Herida [5D236BA1FE1CF740] from group high-55 -> DupeHunt Review (track added to review playlist)
+- applied: La Herida [5DE6DBF1080D970E] from group high-55 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: La herida (versión acústica) [0D7B2D2AEDC0D5BF] from group high-57 -> DupeHunt Review (track added to review playlist)
+- applied: La herida [B7ED043F5E8C8C6C] from group high-58 -> DupeHunt Review (track added to review playlist)
+- applied: La Sirena Varada [DB3CD640819071C0] from group high-59 -> DupeHunt Review (track added to review playlist)
+- applied: La Sirena Varada [5F37C1BC114C74D5] from group high-59 -> DupeHunt Review (track added to review playlist)
+- applied: La sirena varada [751277649C90B15A] from group high-61 -> DupeHunt Review (track added to review playlist)
+- applied: La sirena varada (versión acústica 2) [95856D8EE23F33A4] from group high-61 -> DupeHunt Review (track added to review playlist)
+- applied: la sirena varada (versión acús [26264380478E8514] from group high-63 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Los placeres de la pobreza [A1930F6F084407D6] from group high-64 -> DupeHunt Review (track added to review playlist)
+- applied: Malas Intenciones [93E3E3CA6BB05B6D] from group high-65 -> DupeHunt Review (track added to review playlist)
+- applied: Malas Intenciones [C7D5CB5DF94D073C] from group high-65 -> DupeHunt Review (track added to review playlist)
+- applied: Maldito Duende [44613AA8B951519D] from group high-67 -> DupeHunt Review (track added to review playlist)
+- applied: Maldito Duende [6F1BEAD6713AA479] from group high-67 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Maldito Duende [58CAC4D1A57275BC] from group high-67 -> DupeHunt Review (track added to review playlist)
+- applied: Maldito duende [A0D252C52251BAD7] from group high-70 -> DupeHunt Review (track added to review playlist)
+- applied: Maradentro [C0FFA5667813D94E] from group high-71 -> DupeHunt Review (track added to review playlist)
+- applied: No más lágrimas [0619DB0939D32792] from group high-72 -> DupeHunt Review (track added to review playlist)
+- applied: Nuestros nombres [DB763EC4E0B54618] from group high-73 -> DupeHunt Review (track added to review playlist)
+- applied: Opio [53839919C4A2A4E8] from group high-74 -> DupeHunt Review (track added to review playlist)
+- applied: Opio [638193173EB6838C] from group high-74 -> DupeHunt Review (track added to review playlist)
+- applied: Oración [3D95E6DBD752120F] from group high-76 -> DupeHunt Review (track added to review playlist)
+- applied: Rueda, Fortuna [4556A2B1F6E3837A] from group high-77 -> DupeHunt Review (track added to review playlist)
+- applied: Rueda, Fortuna [A0FF8FB3549BA623] from group high-77 -> DupeHunt Review (track added to review playlist)
+- applied: Rueda, Fortuna [CBE20CBACF551A3C] from group high-77 -> DupeHunt Review (track added to review playlist)
+- applied: rueda, fortuna! [BC5C8ABE1AA79264] from group high-77 -> DupeHunt Review (track added to review playlist)
+- applied: rueda, fortuna! [5348AF5DCDF324B4] from group high-77 -> DupeHunt Review (track added to review playlist)
+- applied: Senda [B858D3DF1230A6D3] from group high-82 -> DupeHunt Review (track added to review playlist)
+- applied: Senda [EB513DCCE1788E7C] from group high-82 -> DupeHunt Review (track added to review playlist)
+- applied: Senda [61F520AD078EF161] from group high-84 -> DupeHunt Review (track added to review playlist)
+- applied: Sirena varada [12F7F2820CF4463B] from group high-85 -> DupeHunt Review (track added to review playlist)
+- applied: Tesoro [F5AC1ED897EBD125] from group high-86 -> DupeHunt Review (track added to review playlist)

@@ -1,0 +1,14 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-10-26T21:53:51.183120+00:00
+Source cleanup plan: /Users/csaborio/Library/CloudStorage/OneDrive-Personal/ScorpioTek/DupeHunt/reports/gui/56d6d40ca2eb498b908288369e07aae8/cleanup_plan_20261026_215351.json
+Dry run: yes
+Actions: 0
+Applied: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- No Music.app changes were made because --apply was not used.

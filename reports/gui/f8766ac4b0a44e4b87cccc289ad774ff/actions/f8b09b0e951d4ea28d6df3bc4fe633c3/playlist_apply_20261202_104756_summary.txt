@@ -1,0 +1,17 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-12-02T10:47:56.498124+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/f8766ac4b0a44e4b87cccc289ad774ff/cleanup_plan_20261202_104744.json
+Dry run: no
+Actions: 1
+Applied: 1
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Music.app playlist additions were attempted because --apply was used.
+
+Actions:
+- applied: add master 7F0055DAABFF5BBA to Mellow Drama for group high-1 before removing copy EBEA015F2B298615 (track already present in playlist; membership verified)

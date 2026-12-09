@@ -1,0 +1,371 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-02T10:58:14.279323+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/a88a7c2e0d54463594655a5a2eba82bc/duplicate_candidates_20261202_105814.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/a88a7c2e0d54463594655a5a2eba82bc/duplicate_decisions_20261202_105814.json
+Dry run: yes
+Duplicate groups planned: 20
+Copies considered for later removal: 28
+Playlist migrations needed: 4
+Metadata preservation items: 8
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 20
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 1 top-level warnings
+- source scan had 11 playlist warnings
+- source scan had 60 track warnings/location errors
+
+[high-2] high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- Alpha Beta Gaga [40118E187C04EE26]
+- Alpha Beta Gaga [E9E99C6578D9A9DB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-20] high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- Sexy Boy [12D20F4F9A96D403]
+- Sexy Boy [872FE6B089F0CC14]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-1] cross-album-high
+Master: All I Need [7F0055DAABFF5BBA]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- All I Need [1A116B0BCEEADA42]
+Required editable playlist memberships before any future removal:
+- add master 7F0055DAABFF5BBA to Lounge before removing copy 1A116B0BCEEADA42
+- add master 7F0055DAABFF5BBA to All Mixed Tapes Static before removing copy 1A116B0BCEEADA42
+- add master 7F0055DAABFF5BBA to 2024_07 before removing copy 1A116B0BCEEADA42
+Metadata preservation:
+- played_count: copy has higher play count (5 from 1A116B0BCEEADA42)
+
+[cross-album-high-3] cross-album-high
+Master: Camille [251C897ACB86382E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Camille [86EA4CE9995CF3B4]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-4] cross-album-high
+Master: Cherry Blossom Girl (Radio Mix) [DABEF5FB8174DE78]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Cherry Blossom Girl [836CD992B8436511]
+- Cherry Blossom Girl [A25F723235247878]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Compilation' from 836CD992B8436511)
+- comment: copy has a distinct comment ('Compilation' from A25F723235247878)
+
+[cross-album-high-6] cross-album-high
+Master: Come Wander With Me [E3128FF9DE21C773]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Come Wander With Me [2609577E7CEB7AB4]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Master' from 2609577E7CEB7AB4)
+
+[cross-album-high-7] cross-album-high
+Master: Cousin Jane [562FB30F564671BD]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Cousin Jane [DB3B919F2A78A80B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-8] cross-album-high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- For The World [64D345294DC2F80B]
+- For the World [7204D1CF3BC28FF8]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-9] cross-album-high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- Ghosts [943D5CB7EB10F9B1]
+- Ghosts [2A58B5E5FDD54D61]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-10] cross-album-high
+Master: I Shall Be Released [41D19E0B7D37CFF3]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- I Shall Be Released [5A3420C99947C998]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- skipped_count: copy has higher skip count (1 from 5A3420C99947C998)
+
+[cross-album-high-11] cross-album-high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- Le Long De La Riviere Tendre [46A0498F1AA8BF91]
+- Le Long de la rivière Tendre [8530CF2592601DC9]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-12] cross-album-high
+Master: Let's Get Lost [9AEA407B571330F3]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Let's Get Lost [13F89983B8330895]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 13F89983B8330895)
+
+[cross-album-high-13] cross-album-high
+Master: Loving You [1546B9CDFBAA301D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Loving You [3F279C926000ED9A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-14] cross-album-high
+Master: Metal Heart [C4DF5D6027F721D1]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Metal Heart [43925D627BC55D97]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-15] cross-album-high
+Master: Musica [F303F5F00609CA91]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Musica [219107A8B0538083]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-16] cross-album-high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- O' Venezia Venaga Venusia [8E8D98A6B46F7A3C]
+- O' Venezia Venaga Venusia [608967A2C888DD97]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-17] cross-album-high
+Master: Pavane pour une infante défunte [AF022470E4D51803]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Pavane Pour Une Infante Defunte [0F7E35E50707522F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-18] cross-album-high
+Master: P.L.A. [F78DC31EB8704E02]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- P.L.A. [C633DEFE88B85961]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-19] cross-album-high
+Master: Planet Caravan [A34A860711902D7A]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Planet Caravan [C3276E2E143BC995]
+Required editable playlist memberships before any future removal:
+- add master A34A860711902D7A to Mellow Drama before removing copy C3276E2E143BC995
+Metadata preservation:
+- played_count: copy has higher play count (48 from C3276E2E143BC995)
+- skipped_count: copy has higher skip count (6 from C3276E2E143BC995)
+
+[cross-album-high-21] cross-album-high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- The Old Man's Back Again [64832DCC60EB2C8B]
+- The Old Man's Back Again [C6B0322E740DD913]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

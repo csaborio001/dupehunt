@@ -1,0 +1,2854 @@
+{
+  "source_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/b299f3025f2b4180a51dadf94fb7bb54/cleanup_plan_20261208_074837.json",
+  "rows": [
+    {
+      "group_id": "high-75",
+      "copy_id": "7FE304A6DCF5CDBE",
+      "copy_title": "Easy On The Eye",
+      "master_id": "5FDB78FCF141B9F0",
+      "master_title": "Easy On The Eye",
+      "artist": "Gemma Hayes",
+      "album": "The Roads Don't Love You",
+      "master_album": "The Roads Don't Love You",
+      "duration_difference": 0.204986572265625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "high-158",
+      "copy_id": "55B926C2FD8D6E09",
+      "copy_title": "Lovely Cup",
+      "master_id": "610E3BB0065ED01C",
+      "master_title": "Lovely Cup",
+      "artist": "Grouplove",
+      "album": "Never Trust A Happy Song",
+      "master_album": "Never Trust A Happy Song",
+      "duration_difference": 0.13299560546875,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-1",
+      "copy_id": "4E5D6819087DFBE2",
+      "copy_title": "19-2000",
+      "master_id": "292DBB0B310F87C5",
+      "master_title": "19-2000",
+      "artist": "Gorillaz",
+      "album": "Gorillaz",
+      "master_album": "Gorillaz [Canada]",
+      "duration_difference": 1.9380035400390625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-2",
+      "copy_id": "876CF83CDA88CAB9",
+      "copy_title": "4 AM (Adam K & Soha Mix)",
+      "master_id": "72A0CCE2947996E6",
+      "master_title": "4 AM (Adam K & Soha Dub)",
+      "artist": "Kaskade",
+      "album": "All India Radio ",
+      "master_album": "4 AM",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "red",
+        "default_selected": false,
+        "concerns": [
+          {
+            "code": "conflicting_recording_versions",
+            "severity": "red",
+            "message": "Different recording/version labels: 4 AM (Adam K & Soha Dub) vs 4 AM (Adam K & Soha Mix). Review before including this group."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": true
+    },
+    {
+      "group_id": "cross-album-high-3",
+      "copy_id": "7850DCDB18FD73CE",
+      "copy_title": "6 Underground (Nellee Hooper Edit)",
+      "master_id": "483B7003BB3211E2",
+      "master_title": "6 Underground [Nellee Hooper Edit]",
+      "artist": "Sneaker Pimps",
+      "album": "Intelligent Music Favorites",
+      "master_album": "Becoming X",
+      "duration_difference": 2.438995361328125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-8",
+      "copy_id": "7496FC4690AE9F45",
+      "copy_title": "Alec Eiffel",
+      "master_id": "15D263CF84139382",
+      "master_title": "Alec Eiffel",
+      "artist": "Pixies",
+      "album": "Wave of Mutilation: Best of Pixies",
+      "master_album": "Wave Of Mutilation - Best Of Pixies",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "amber",
+        "default_selected": true,
+        "concerns": [
+          {
+            "code": "cloud_keeper",
+            "severity": "amber",
+            "message": "Keeper has no local file path. Cloud playback availability has not been verified."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-9",
+      "copy_id": "60792DF758CE4419",
+      "copy_title": "All Over You",
+      "master_id": "4B452BAF8538F41C",
+      "master_title": "All Over You",
+      "artist": "LIVE",
+      "album": "Throwing Copper (25th Anniversary Edition)",
+      "master_album": "Throwing Copper",
+      "duration_difference": 0.555999755859375,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-11",
+      "copy_id": "97A78301FAB9E4C2",
+      "copy_title": "Androgyny",
+      "master_id": "1746E5310E48B6B2",
+      "master_title": "Androgyny",
+      "artist": "Garbage",
+      "album": "Beautiful Garbage (Remastered)",
+      "master_album": "Beautiful Garbage",
+      "duration_difference": 0.001007080078125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-14",
+      "copy_id": "062AD710297E8252",
+      "copy_title": "Are You Gonna Go My Way",
+      "master_id": "88EE8A851DD1B539",
+      "master_title": "Are You Gonna Go My Way",
+      "artist": "Lenny Kravitz",
+      "album": "Greatest Hits",
+      "master_album": "Lenny Kravitz Greatest Hits",
+      "duration_difference": 0.0219879150390625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-16",
+      "copy_id": "5FDC46884FAFB806",
+      "copy_title": "Are You That Somebody (Live)",
+      "master_id": "3AEB9A8961502798",
+      "master_title": "Are You That Somebody",
+      "artist": "Gossip",
+      "album": "Live In Liverpool / Music for Men",
+      "master_album": "Listen Up! (Single)",
+      "duration_difference": 0.173004150390625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "red",
+        "default_selected": false,
+        "concerns": [
+          {
+            "code": "conflicting_recording_versions",
+            "severity": "red",
+            "message": "Different recording/version labels: Are You That Somebody vs Are You That Somebody (Live). Review before including this group."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": true
+    },
+    {
+      "group_id": "cross-album-high-17",
+      "copy_id": "152B10AF46F29418",
+      "copy_title": "Asche Zu Asche (Live)",
+      "master_id": "2BB76EB4E7513BE5",
+      "master_title": "Asche Zu Asche",
+      "artist": "Rammstein",
+      "album": "Asche Zu Asche",
+      "master_album": "Live Aus Berlin",
+      "duration_difference": 0.0529937744140625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "red",
+        "default_selected": false,
+        "concerns": [
+          {
+            "code": "conflicting_recording_versions",
+            "severity": "red",
+            "message": "Different recording/version labels: Asche Zu Asche vs Asche Zu Asche (Live). Review before including this group."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": true
+    },
+    {
+      "group_id": "cross-album-high-19",
+      "copy_id": "4231CED220766178",
+      "copy_title": "Banquet (Live)",
+      "master_id": "5C0238A398D06C83",
+      "master_title": "Banquet (Live on iTunes Version)",
+      "artist": "Bloc Party",
+      "album": "Banquet (iTunes Version) - Single",
+      "master_album": "Banquet (Online Music)",
+      "duration_difference": 0.00299072265625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "red",
+        "default_selected": false,
+        "concerns": [
+          {
+            "code": "conflicting_recording_versions",
+            "severity": "red",
+            "message": "Different recording/version labels: Banquet (Live on iTunes Version) vs Banquet (Live). Review before including this group."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": true
+    },
+    {
+      "group_id": "cross-album-high-21",
+      "copy_id": "17B2FD741F23743B",
+      "copy_title": "Believe",
+      "master_id": "08EAB97FDE58B08B",
+      "master_title": "Believe",
+      "artist": "Morgan Page",
+      "album": "Believe (Bonus Track Version)",
+      "master_album": "Believe",
+      "duration_difference": 0.0189971923828125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-22",
+      "copy_id": "90C745E74033A193",
+      "copy_title": "Billie Jean",
+      "master_id": "65CCB1A3A4582B69",
+      "master_title": "Billie Jean",
+      "artist": "Heath Brandon",
+      "album": "Stand Clear of the Closing Doors - EP",
+      "master_album": "Purchased Music",
+      "duration_difference": 0.001007080078125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-25",
+      "copy_id": "28A06A523C8A79A3",
+      "copy_title": "Bleed Like Me",
+      "master_id": "2BB3B48A9218670B",
+      "master_title": "Bleed Like Me",
+      "artist": "Garbage",
+      "album": "Bleed like Me",
+      "master_album": "Absolute Garbage",
+      "duration_difference": 3.003997802734375,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-26",
+      "copy_id": "1AC49BD1BFECE3B4",
+      "copy_title": "Blitz (Original Mix)",
+      "master_id": "383CE62502A864DC",
+      "master_title": "Blitz",
+      "artist": "Digitalism",
+      "album": "Kitsuné: Blitz - EP",
+      "master_album": "Kitsune: Blitz EP",
+      "duration_difference": 0.1519775390625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "red",
+        "default_selected": false,
+        "concerns": [
+          {
+            "code": "conflicting_recording_versions",
+            "severity": "red",
+            "message": "Different recording/version labels: Blitz vs Blitz (Original Mix). Review before including this group."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": true
+    },
+    {
+      "group_id": "cross-album-high-30",
+      "copy_id": "55F24DDCAF2767F9",
+      "copy_title": "Bound For The Floor",
+      "master_id": "1F83E52A14F9B5CB",
+      "master_title": "Bound For The Floor",
+      "artist": "Local H",
+      "album": "As Good As Dead",
+      "master_album": "As Good As Dead (Explicit)",
+      "duration_difference": 0.125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-35",
+      "copy_id": "050DE18757409D89",
+      "copy_title": "Breaking the Girl",
+      "master_id": "4630FC1B10EEC075",
+      "master_title": "Breaking The Girl",
+      "artist": "Red Hot Chili Peppers",
+      "album": "Blood Sugar Sex Magik (Deluxe Edition)",
+      "master_album": "Blood Sugar Sex Magik",
+      "duration_difference": 0.2659912109375,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-36",
+      "copy_id": "03B7B04B2406CDA2",
+      "copy_title": "Breathe Me",
+      "master_id": "68CBBAD17DACAD4A",
+      "master_title": "Breathe Me",
+      "artist": "Sia",
+      "album": "Colour The Small One",
+      "master_album": "Franchute",
+      "duration_difference": 3.733001708984375,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-36",
+      "copy_id": "1172305AF47F9828",
+      "copy_title": "Breathe Me",
+      "master_id": "68CBBAD17DACAD4A",
+      "master_title": "Breathe Me",
+      "artist": "Sia",
+      "album": "Colour the Small One (Deluxe Edition)",
+      "master_album": "Franchute",
+      "duration_difference": 2.95001220703125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-39",
+      "copy_id": "2BC15B988844BC98",
+      "copy_title": "Broken Wings",
+      "master_id": "24FA4FA4ADFB26D4",
+      "master_title": "Broken Wings",
+      "artist": "Repeat Offender",
+      "album": "To a Modern Love - Ep",
+      "master_album": "To A Modern Love",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-40",
+      "copy_id": "2A66E74CFDEF3B92",
+      "copy_title": "Brothers In Arms (Remastered 1996)",
+      "master_id": "66DD7E12941C36BE",
+      "master_title": "Brothers In Arms",
+      "artist": "Dire Straits",
+      "album": "Brothers In Arms (Remastered 1996)",
+      "master_album": "Brothers In Arms",
+      "duration_difference": 1.131988525390625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "red",
+        "default_selected": false,
+        "concerns": [
+          {
+            "code": "conflicting_recording_versions",
+            "severity": "red",
+            "message": "Different recording/version labels: Brothers In Arms vs Brothers In Arms (Remastered 1996). Review before including this group."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": true
+    },
+    {
+      "group_id": "cross-album-high-43",
+      "copy_id": "4BE51342DFAD4495",
+      "copy_title": "Catch",
+      "master_id": "0138E0DE57C88283",
+      "master_title": "Catch",
+      "artist": "The Cure",
+      "album": "Catch",
+      "master_album": "Kiss Me, Kiss Me, Kiss Me",
+      "duration_difference": 1.1219940185546875,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-47",
+      "copy_id": "51B0FB78FDA281D3",
+      "copy_title": "Clocks",
+      "master_id": "03E75BA6216AB297",
+      "master_title": "Clocks",
+      "artist": "Coldplay",
+      "album": "Clocks - Single",
+      "master_album": "A Rush Of Blood To The Head",
+      "duration_difference": 1.2030029296875,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-47",
+      "copy_id": "849A131CD7DDC2C4",
+      "copy_title": "Clocks",
+      "master_id": "03E75BA6216AB297",
+      "master_title": "Clocks",
+      "artist": "Coldplay",
+      "album": "The Alternative Album 3",
+      "master_album": "A Rush Of Blood To The Head",
+      "duration_difference": 2.35101318359375,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-50",
+      "copy_id": "992C0A0571BEEF4C",
+      "copy_title": "Close To Me",
+      "master_id": "375FB220523BB0C8",
+      "master_title": "Close To Me",
+      "artist": "The Cure",
+      "album": "Kiss Me, Kiss Me, Kiss Me",
+      "master_album": "Greatest Hits",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "amber",
+        "default_selected": true,
+        "concerns": [
+          {
+            "code": "cloud_keeper",
+            "severity": "amber",
+            "message": "Keeper has no local file path. Cloud playback availability has not been verified."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-50",
+      "copy_id": "7551EDFB3599BD4F",
+      "copy_title": "Close To Me",
+      "master_id": "375FB220523BB0C8",
+      "master_title": "Close To Me",
+      "artist": "The Cure",
+      "album": "Acoustic Hits",
+      "master_album": "Greatest Hits",
+      "duration_difference": 2.3560028076171875,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "amber",
+        "default_selected": true,
+        "concerns": [
+          {
+            "code": "cloud_keeper",
+            "severity": "amber",
+            "message": "Keeper has no local file path. Cloud playback availability has not been verified."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-53",
+      "copy_id": "3A9A0D27B605EDB2",
+      "copy_title": "Contestant #8",
+      "master_id": "75B340BDF843EC0D",
+      "master_title": "Contestant #8",
+      "artist": "The Local Division",
+      "album": "Pure Electric Light - EP",
+      "master_album": "Pure Electric Light",
+      "duration_difference": 0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-53",
+      "copy_id": "208EDEE0420F0AAF",
+      "copy_title": "Contestant #8",
+      "master_id": "75B340BDF843EC0D",
+      "master_title": "Contestant #8",
+      "artist": "The Local Division",
+      "album": "Pure Electric Light EP",
+      "master_album": "Pure Electric Light",
+      "duration_difference": 0.126007080078125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-58",
+      "copy_id": "05AAE53511A8131F",
+      "copy_title": "Da Funk",
+      "master_id": "704F69A98B2EDDAA",
+      "master_title": "Da Funk",
+      "artist": "Daft Punk",
+      "album": "Musique, Vol. 1 (1993-2005)",
+      "master_album": "Homework",
+      "duration_difference": 0.02001953125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-59",
+      "copy_id": "91C7A32E3CC00C34",
+      "copy_title": "Days Go On",
+      "master_id": "175B1F1460C6FF14",
+      "master_title": "Days Go On",
+      "artist": "Greg Laswell",
+      "album": "Three Flights From Alto Nido",
+      "master_album": "How The Day Sounds",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-60",
+      "copy_id": "54D39FD87A8214A1",
+      "copy_title": "Desperately Wanting",
+      "master_id": "33D20BDC56187CF3",
+      "master_title": "Desperately Wanting",
+      "artist": "Better Than Ezra",
+      "album": "Better Than Ezra: Greatest Hits",
+      "master_album": "Friction Baby",
+      "duration_difference": 0.360015869140625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-64",
+      "copy_id": "59B158025EC9A0BB",
+      "copy_title": "Doin' Time",
+      "master_id": "16587A97BCFFEAED",
+      "master_title": "Doin' Time (Album Version)",
+      "artist": "Sublime",
+      "album": "Sublime",
+      "master_album": "Doin' Time",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "red",
+        "default_selected": false,
+        "concerns": [
+          {
+            "code": "conflicting_recording_versions",
+            "severity": "red",
+            "message": "Different recording/version labels: Doin' Time (Album Version) vs Doin' Time. Review before including this group."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": true
+    },
+    {
+      "group_id": "cross-album-high-67",
+      "copy_id": "4BABE502F1C54F24",
+      "copy_title": "Don't Look Back In Anger",
+      "master_id": "5F339A1CFDB19E96",
+      "master_title": "Don't Look Back in Anger (Remastered)",
+      "artist": "Oasis",
+      "album": "Greatest Hits",
+      "master_album": "(What's The Story) Morning Glory? [Deluxe Remastered Edition]",
+      "duration_difference": 1.77398681640625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "red",
+        "default_selected": false,
+        "concerns": [
+          {
+            "code": "conflicting_recording_versions",
+            "severity": "red",
+            "message": "Different recording/version labels: Don't Look Back in Anger (Remastered) vs Don't Look Back In Anger. Review before including this group."
+          },
+          {
+            "code": "cloud_keeper",
+            "severity": "amber",
+            "message": "Keeper has no local file path. Cloud playback availability has not been verified."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": true
+    },
+    {
+      "group_id": "cross-album-high-69",
+      "copy_id": "2D73F7A5A82357A3",
+      "copy_title": "Don't Wait That Long",
+      "master_id": "33C4FC01D62B3467",
+      "master_title": "Don't Wait That Long",
+      "artist": "James",
+      "album": "Seven (Digitally Remastered)",
+      "master_album": "Seven",
+      "duration_difference": 0.081024169921875,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-70",
+      "copy_id": "0A7262D2E8B2871E",
+      "copy_title": "Du Riechst So Gut",
+      "master_id": "791F767436DF79D5",
+      "master_title": "Du Riechst So Gut",
+      "artist": "Rammstein",
+      "album": "Herzeleid",
+      "master_album": "Sehnsucht",
+      "duration_difference": 0.093994140625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-70",
+      "copy_id": "163C21D6910510F7",
+      "copy_title": "Du riechst so gut",
+      "master_id": "791F767436DF79D5",
+      "master_title": "Du Riechst So Gut",
+      "artist": "Rammstein",
+      "album": "Made in Germany",
+      "master_album": "Sehnsucht",
+      "duration_difference": 0.156005859375,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-74",
+      "copy_id": "7A450A5C0974E2ED",
+      "copy_title": "Dyslexic Heart",
+      "master_id": "6D7F421ECB0486AF",
+      "master_title": "Dyslexic Heart",
+      "artist": "Paul Westerberg",
+      "album": "The Resterberg",
+      "master_album": "Besterberg: The Best Of Paul Westerberg",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-77",
+      "copy_id": "11FB635E26386F95",
+      "copy_title": "Edge Hill",
+      "master_id": "57F3C51211315337",
+      "master_title": "Edge Hill",
+      "artist": "Groove Armada",
+      "album": "All India Radio Radio",
+      "master_album": "Goodbye Country (Hello Nightclub)",
+      "duration_difference": 0.470001220703125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-81",
+      "copy_id": "7D031B102860FD29",
+      "copy_title": "English Summer Rain (single version)",
+      "master_id": "3ECDF6B1C4BADA4F",
+      "master_title": "English Summer Rain",
+      "artist": "Placebo",
+      "album": "Once More With Feeling: Singles 1996-2004",
+      "master_album": "Once More With Feeling: Singles 1996-2004 [Disc 1]",
+      "duration_difference": 0.0160064697265625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "red",
+        "default_selected": false,
+        "concerns": [
+          {
+            "code": "conflicting_recording_versions",
+            "severity": "red",
+            "message": "Different recording/version labels: English Summer Rain vs English Summer Rain (single version). Review before including this group."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": true
+    },
+    {
+      "group_id": "cross-album-high-84",
+      "copy_id": "3CCC576B74B6FE09",
+      "copy_title": "Every Day Is Exactly The Same (Sam Fog, Carlos D)",
+      "master_id": "66DD2335E4C6B609",
+      "master_title": "Every Day Is Exactly The Same (Sam Fog Vs. Carlos D Mix)",
+      "artist": "Nine Inch Nails",
+      "album": "With Teeth (remixes)",
+      "master_album": "Every Day Is Exactly The Same",
+      "duration_difference": 0.0780029296875,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "red",
+        "default_selected": false,
+        "concerns": [
+          {
+            "code": "conflicting_recording_versions",
+            "severity": "red",
+            "message": "Different recording/version labels: Every Day Is Exactly The Same (Sam Fog Vs. Carlos D Mix) vs Every Day Is Exactly The Same (Sam Fog, Carlos D). Review before including this group."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": true
+    },
+    {
+      "group_id": "cross-album-high-86",
+      "copy_id": "683616279ED35D7C",
+      "copy_title": "Fall On Me",
+      "master_id": "3F83577519DF69BC",
+      "master_title": "Fall On Me",
+      "artist": "REM",
+      "album": "TAPM",
+      "master_album": "Life's Rich Pageant",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-91",
+      "copy_id": "7861888FA0FB20AD",
+      "copy_title": "Feel It Still",
+      "master_id": "792D9D1D8083917B",
+      "master_title": "Feel It Still",
+      "artist": "Portugal. The Man",
+      "album": "Woodstock (Deluxe Edition)",
+      "master_album": "Feel It Still - Single",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "amber",
+        "default_selected": true,
+        "concerns": [
+          {
+            "code": "cloud_keeper",
+            "severity": "amber",
+            "message": "Keeper has no local file path. Cloud playback availability has not been verified."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-92",
+      "copy_id": "0EADC562F70D81B9",
+      "copy_title": "Feel the Pain",
+      "master_id": "172B51A31B70FF1C",
+      "master_title": "Feel The Pain",
+      "artist": "Dinosaur Jr.",
+      "album": "Without a Sound",
+      "master_album": "Audio CD",
+      "duration_difference": 0.1209716796875,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-93",
+      "copy_id": "0323C7EE87057DA5",
+      "copy_title": "Fernando Pando",
+      "master_id": "2AD29B617EDA707B",
+      "master_title": "Fernando Pando",
+      "artist": "The Virgins",
+      "album": "'07",
+      "master_album": "The Virgins",
+      "duration_difference": 3.5429840087890625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-95",
+      "copy_id": "869207921EC7BDFE",
+      "copy_title": "06 - Found Out About You",
+      "master_id": "10274ECE98C769D0",
+      "master_title": "Found Out About You",
+      "artist": "Gin Blossoms",
+      "album": "Outside Looking In - The Best Of The Gin Blossoms",
+      "master_album": "Outside Looking In: The Best Of The Gin Blossoms",
+      "duration_difference": 0.944000244140625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-98",
+      "copy_id": "0F5CBC4932C585B5",
+      "copy_title": "Good Riddance (Time of Your Life)",
+      "master_id": "7C561053AF475644",
+      "master_title": "Good Riddance (Time Of Your Life)",
+      "artist": "Green Day",
+      "album": "Nimrod (25th Anniversary Edition)",
+      "master_album": "International Superhits!",
+      "duration_difference": 0.5319976806640625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-101",
+      "copy_id": "54BC8DFBF1703623",
+      "copy_title": "Hanging By a Moment",
+      "master_id": "43D4AD969242FA1F",
+      "master_title": "Hanging By A Moment",
+      "artist": "Lifehouse",
+      "album": "No Name Face (U.K. Version)",
+      "master_album": "No Name Face",
+      "duration_difference": 0.29400634765625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-102",
+      "copy_id": "94BE2515E4AF110F",
+      "copy_title": "Hello Stranger",
+      "master_id": "650AFCDD2217CB66",
+      "master_title": "Hello Stranger",
+      "artist": "Tje Austin",
+      "album": "Hello Stranger - Single",
+      "master_album": "Hello Stranger [Single]",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-103",
+      "copy_id": "2F0D725899213173",
+      "copy_title": "Here",
+      "master_id": "310C667FADCF78EE",
+      "master_title": "Here",
+      "artist": "Sloan Peterson",
+      "album": "Midnight Love, Vol. 2",
+      "master_album": "Here - Single",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "amber",
+        "default_selected": true,
+        "concerns": [
+          {
+            "code": "cloud_keeper",
+            "severity": "amber",
+            "message": "Keeper has no local file path. Cloud playback availability has not been verified."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-120",
+      "copy_id": "274D6C61FB839BD1",
+      "copy_title": "I Got ID",
+      "master_id": "053A85FA41C58FF2",
+      "master_title": "I Got ID",
+      "artist": "Pearl Jam",
+      "album": "Rearviewmirror (Greatest Hits 1991-2003)",
+      "master_album": "Rearviewmirror (Greatest Hits 1991-2003) [Disc 1]",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-124",
+      "copy_id": "575D9177D447584D",
+      "copy_title": "I'm Free",
+      "master_id": "54092D7B0C7B1C2B",
+      "master_title": "I'm Free",
+      "artist": "Soup Dragons",
+      "album": "Greatest Hits",
+      "master_album": "Cutting Edge Vol. 2: Best Of Modern Rock Hits",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-129",
+      "copy_id": "601D41BC7A7BC146",
+      "copy_title": "In Between Days",
+      "master_id": "6DA233FAC5E9EA91",
+      "master_title": "In Between Days",
+      "artist": "The Cure",
+      "album": "The Head On the Door (Remastered) [Bonus Version]",
+      "master_album": "Staring At The Sea: The Singles 1979-1985",
+      "duration_difference": 1.2429962158203125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-129",
+      "copy_id": "1249F2EB9F79351F",
+      "copy_title": "In Between Days",
+      "master_id": "6DA233FAC5E9EA91",
+      "master_title": "In Between Days",
+      "artist": "The Cure",
+      "album": "Greatest Hits",
+      "master_album": "Staring At The Sea: The Singles 1979-1985",
+      "duration_difference": 1.321990966796875,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-129",
+      "copy_id": "58F85B8939ADBE00",
+      "copy_title": "In Between Days",
+      "master_id": "6DA233FAC5E9EA91",
+      "master_title": "In Between Days",
+      "artist": "The Cure",
+      "album": "Kiss Me, Kiss Me, Kiss Me",
+      "master_album": "Staring At The Sea: The Singles 1979-1985",
+      "duration_difference": 1.321990966796875,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-135",
+      "copy_id": "0FA84D793AD6C16A",
+      "copy_title": "Iris",
+      "master_id": "2A713051BF765845",
+      "master_title": "Iris",
+      "artist": "The Goo Goo Dolls",
+      "album": "Greatest Hits, Volume One: The Singles",
+      "master_album": "Dizzy Up The Girl",
+      "duration_difference": 0.235015869140625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-136",
+      "copy_id": "84AB794852EDAF6A",
+      "copy_title": "It's A Shame",
+      "master_id": "06ACA6A23A31759B",
+      "master_title": "It's A Shame",
+      "artist": "Elefant",
+      "album": "TAPM",
+      "master_album": "The Black Magic Show",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-144",
+      "copy_id": "012CA993EF9A1690",
+      "copy_title": "Keine Lust",
+      "master_id": "350F0B6387E07E75",
+      "master_title": "Keine Lust",
+      "artist": "Rammstein",
+      "album": "Made in Germany (Special Edition)",
+      "master_album": "Reise, Reise",
+      "duration_difference": 0.8130035400390625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-145",
+      "copy_id": "12EB968508F6FA3A",
+      "copy_title": "Kick My Ass",
+      "master_id": "810ADB498318D4C5",
+      "master_title": "Kick My Ass",
+      "artist": "Garbage",
+      "album": "Garbage 20th Anniversary Super Deluxe Edition (Remastered)",
+      "master_album": "Day Tripper!",
+      "duration_difference": 2.1100006103515625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-147",
+      "copy_id": "8DC4C3EA4731D229",
+      "copy_title": "Kinda I Want To",
+      "master_id": "8BFEBA3AB0A43E94",
+      "master_title": "Kinda I Want To",
+      "artist": "Nine Inch Nails",
+      "album": "Pretty Hate Machine (Remastered)",
+      "master_album": "Pretty Hate Machine",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-149",
+      "copy_id": "8DA749AA2B169DB4",
+      "copy_title": "King of the Mountain (2011 Remaster)",
+      "master_id": "4A475CCB86653A94",
+      "master_title": "King of the Mountain",
+      "artist": "Midnight Oil",
+      "album": "Blue Sky Mining (Remastered)",
+      "master_album": "Blue Sky Mining",
+      "duration_difference": 0.2639923095703125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "red",
+        "default_selected": false,
+        "concerns": [
+          {
+            "code": "conflicting_recording_versions",
+            "severity": "red",
+            "message": "Different recording/version labels: King of the Mountain vs King of the Mountain (2011 Remaster). Review before including this group."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": true
+    },
+    {
+      "group_id": "cross-album-high-150",
+      "copy_id": "5F1AAB4A4DA8FE1B",
+      "copy_title": "Kiss Off",
+      "master_id": "5E91EE79B574210C",
+      "master_title": "Kiss Off",
+      "artist": "Violent Femmes",
+      "album": "Violent Femmes",
+      "master_album": "Add It Up (1981-1993)",
+      "duration_difference": 0.052978515625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-151",
+      "copy_id": "28F95AC58CD5E7FE",
+      "copy_title": "Laid",
+      "master_id": "7A36C4FAB89AC7AF",
+      "master_title": "Laid",
+      "artist": "Better Than Ezra",
+      "album": "Better Than Ezra: Greatest Hits",
+      "master_album": "The Covershow - Volume 03 - Side A - Covers",
+      "duration_difference": 0.2400054931640625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-156",
+      "copy_id": "6B861F0918821174",
+      "copy_title": "Lightning Crashes",
+      "master_id": "4E357C779C80B26B",
+      "master_title": "Lightning Crashes",
+      "artist": "LIVE",
+      "album": "Throwing Copper (25th Anniversary Edition)",
+      "master_album": "Throwing Copper",
+      "duration_difference": 1.67999267578125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-168",
+      "copy_id": "4092FA74B391781B",
+      "copy_title": "Makambo",
+      "master_id": "3F2BD710D0A10AE1",
+      "master_title": "Makambo",
+      "artist": "Geoffrey Oryema",
+      "album": "Exile (Real World Gold)",
+      "master_album": "Exile",
+      "duration_difference": 0.001007080078125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-172",
+      "copy_id": "18FD82C780516527",
+      "copy_title": "Milk & Wine",
+      "master_id": "0B563671DBA9614C",
+      "master_title": "Milk & Wine",
+      "artist": "Nephew",
+      "album": "Usadsb",
+      "master_album": "USA DSB",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-173",
+      "copy_id": "3BCEF0CE6803AFD6",
+      "copy_title": "Momma Sed",
+      "master_id": "4D3F80E6B122D2E5",
+      "master_title": "Momma Sed",
+      "artist": "Puscifer",
+      "album": "V Is For Vagina (Deluxe)",
+      "master_album": "V Is For Vagina",
+      "duration_difference": 3.8389892578125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-174",
+      "copy_id": "9544C94CA2286446",
+      "copy_title": "Morning After",
+      "master_id": "945828932C2B6044",
+      "master_title": "Morning After",
+      "artist": "Chester Bennington Vs Julien",
+      "album": "Underworld: Evolution (Original Motion Picture Soundtrack)",
+      "master_album": "Underworld Evolution",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-175",
+      "copy_id": "489096CC33B6FD7B",
+      "copy_title": "Movie Klip",
+      "master_id": "672B36B158FB54BE",
+      "master_title": "Movie Klip",
+      "artist": "Nephew",
+      "album": "Usadsb",
+      "master_album": "USA DSB",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-176",
+      "copy_id": "4E0A881B260173C8",
+      "copy_title": "Mrs. Potter's Lullaby",
+      "master_id": "740F884EE783FB59",
+      "master_title": "Mrs. Potter's Lullaby",
+      "artist": "Counting Crows",
+      "album": "Recovering the Satellites",
+      "master_album": "Films About Ghosts",
+      "duration_difference": 1.15899658203125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-179",
+      "copy_id": "07C702533C86D50A",
+      "copy_title": "Never Gonna Stop (The Red Red Kroovy)",
+      "master_id": "192767B9BC482A27",
+      "master_title": "Never Gonna Stop (The Red,Red Kroovy)",
+      "artist": "Rob Zombie",
+      "album": "Past, Present & Future Disc 1",
+      "master_album": "The Sinister Urge (Explicit)",
+      "duration_difference": 1.40899658203125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-193",
+      "copy_id": "2964136AF55612E9",
+      "copy_title": "Only Happy When It Rains (Early Demo Mix)",
+      "master_id": "9273D62650223039",
+      "master_title": "Only Happy When It Rains",
+      "artist": "Garbage",
+      "album": "Garbage (20th Anniversary Super Deluxe Edition) [Remastered]",
+      "master_album": "Absolute Garbage",
+      "duration_difference": 0.4510040283203125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "red",
+        "default_selected": false,
+        "concerns": [
+          {
+            "code": "conflicting_recording_versions",
+            "severity": "red",
+            "message": "Different recording/version labels: Only Happy When It Rains vs Only Happy When It Rains (Early Demo Mix). Review before including this group."
+          },
+          {
+            "code": "shared_media_file",
+            "severity": "amber",
+            "message": "Multiple library entries share a physical file. If removing an entry manually, choose Keep File; never move the shared file to the Bin."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": true
+    },
+    {
+      "group_id": "cross-album-high-197",
+      "copy_id": "44D5347015FF3190",
+      "copy_title": "Ooh La La",
+      "master_id": "7C421546BE3A1521",
+      "master_title": "Ooh La La",
+      "artist": "Goldfrapp",
+      "album": "The Singles",
+      "master_album": "Supernature",
+      "duration_difference": 1.261993408203125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-198",
+      "copy_id": "37A93630CC690B60",
+      "copy_title": "Other Side Of The World",
+      "master_id": "234C4A7A3A9F9AF0",
+      "master_title": "Other Side of the World",
+      "artist": "KT Tunstall",
+      "album": "Eye To The Telescope",
+      "master_album": "101 Dinner Songs",
+      "duration_difference": 1.8289947509765625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-211",
+      "copy_id": "8F18B057685064B5",
+      "copy_title": "Plug In Baby",
+      "master_id": "2FBF7133010482BB",
+      "master_title": "Plug In Baby",
+      "artist": "Muse",
+      "album": "Plug In Baby (CD Single) Japan",
+      "master_album": "Plug In Baby",
+      "duration_difference": 1.803009033203125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-211",
+      "copy_id": "2307F9184162C6F0",
+      "copy_title": "Plug In Baby",
+      "master_id": "2FBF7133010482BB",
+      "master_title": "Plug In Baby",
+      "artist": "Muse",
+      "album": "Plug In Baby (CD Single) CD2",
+      "master_album": "Plug In Baby",
+      "duration_difference": 0.053009033203125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-217",
+      "copy_id": "1777E14662CF3ED0",
+      "copy_title": "Put Down That Weapon",
+      "master_id": "4D4AE01E0D92CA0F",
+      "master_title": "Put Down That Weapon",
+      "artist": "Midnight Oil",
+      "album": "Essential Oils (Remastered)",
+      "master_album": "Diesel and Dust",
+      "duration_difference": 0.019989013671875,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-221",
+      "copy_id": "5C3878E60498784A",
+      "copy_title": "Redemption Song",
+      "master_id": "8145E99901BCC9CE",
+      "master_title": "Redemption Song (with Joe Strummer)",
+      "artist": "Johnny Cash",
+      "album": "Cash Unearthed (Box Set)",
+      "master_album": "Unearthed",
+      "duration_difference": 0.576995849609375,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-222",
+      "copy_id": "8E08E3AF90AB541D",
+      "copy_title": "River of Deceit",
+      "master_id": "35C97ADDFBE6586F",
+      "master_title": "River Of Deceit",
+      "artist": "Mad Season",
+      "album": "Above (Deluxe Edition)",
+      "master_album": "Above",
+      "duration_difference": 1.652984619140625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-223",
+      "copy_id": "8410CDCC791D83EE",
+      "copy_title": "Robbers",
+      "master_id": "9806900E123A6FD1",
+      "master_title": "Robbers",
+      "artist": "The 1975",
+      "album": "The 1975",
+      "master_album": "The 1975 (Deluxe Edition)",
+      "duration_difference": 0.027008056640625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-224",
+      "copy_id": "3D766A39CD7B65D0",
+      "copy_title": "Rosenrot",
+      "master_id": "4BF5AF5E9BB099BE",
+      "master_title": "Rosenrot",
+      "artist": "Rammstein",
+      "album": "Made in Germany 1995-2011 (Standard Version)",
+      "master_album": "Made in Germany",
+      "duration_difference": 2.2449951171875,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "amber",
+        "default_selected": true,
+        "concerns": [
+          {
+            "code": "cloud_keeper",
+            "severity": "amber",
+            "message": "Keeper has no local file path. Cloud playback availability has not been verified."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-224",
+      "copy_id": "69AE6FCE618703BD",
+      "copy_title": "Rosenrot",
+      "master_id": "4BF5AF5E9BB099BE",
+      "master_title": "Rosenrot",
+      "artist": "Rammstein",
+      "album": "Rosenrot",
+      "master_album": "Made in Germany",
+      "duration_difference": 0.1500091552734375,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "amber",
+        "default_selected": true,
+        "concerns": [
+          {
+            "code": "cloud_keeper",
+            "severity": "amber",
+            "message": "Keeper has no local file path. Cloud playback availability has not been verified."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-226",
+      "copy_id": "618A3D90EC283247",
+      "copy_title": "Run Like Hell",
+      "master_id": "0A68B77E943842E3",
+      "master_title": "Run Like Hell",
+      "artist": "Pink Floyd",
+      "album": "Pulse2",
+      "master_album": "Pulse",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "amber",
+        "default_selected": true,
+        "concerns": [
+          {
+            "code": "cloud_keeper",
+            "severity": "amber",
+            "message": "Keeper has no local file path. Cloud playback availability has not been verified."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-227",
+      "copy_id": "2729C79E33552479",
+      "copy_title": "Say Hello 2 Heaven (Outtake)",
+      "master_id": "3B3355A035E6644F",
+      "master_title": "Say Hello 2 Heaven",
+      "artist": "Temple of the Dog",
+      "album": "Temple of the Dog (Deluxe Edition)",
+      "master_album": "Temple Of The Dog",
+      "duration_difference": 1.803009033203125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-228",
+      "copy_id": "6D54C031804608AA",
+      "copy_title": "Say Something",
+      "master_id": "2B87B913076B290F",
+      "master_title": "Say Something",
+      "artist": "James",
+      "album": "Laid",
+      "master_album": "Laid (Deluxe Edition)",
+      "duration_difference": 0.290008544921875,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "amber",
+        "default_selected": true,
+        "concerns": [
+          {
+            "code": "cloud_keeper",
+            "severity": "amber",
+            "message": "Keeper has no local file path. Cloud playback availability has not been verified."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-229",
+      "copy_id": "84C5A46EEB9D525A",
+      "copy_title": "Scar Tissue",
+      "master_id": "943E3BE9BD457584",
+      "master_title": "Scar Tissue",
+      "artist": "Red Hot Chili Peppers",
+      "album": "Californication (Deluxe Edition)",
+      "master_album": "Greatest Hits",
+      "duration_difference": 1.7440032958984375,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-231",
+      "copy_id": "665F014457984B70",
+      "copy_title": "04-Scared As you",
+      "master_id": "428ADE6988A90457",
+      "master_title": "Scared As You",
+      "artist": "The Cure",
+      "album": "Join the Dots 1992-1996",
+      "master_album": "Join The Dots: B-Sides & Rarities 1978-2001 [Disc 3]",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "amber",
+        "default_selected": true,
+        "concerns": [
+          {
+            "code": "cloud_keeper",
+            "severity": "amber",
+            "message": "Keeper has no local file path. Cloud playback availability has not been verified."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-231",
+      "copy_id": "24EC0A3549DDA10A",
+      "copy_title": "Scared As You",
+      "master_id": "428ADE6988A90457",
+      "master_title": "Scared As You",
+      "artist": "The Cure",
+      "album": "The Complete B-side Collection 1987-1992",
+      "master_album": "Join The Dots: B-Sides & Rarities 1978-2001 [Disc 3]",
+      "duration_difference": 1.8560028076171875,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "amber",
+        "default_selected": true,
+        "concerns": [
+          {
+            "code": "cloud_keeper",
+            "severity": "amber",
+            "message": "Keeper has no local file path. Cloud playback availability has not been verified."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-233",
+      "copy_id": "7E2E1514C5CD51B1",
+      "copy_title": "Self Esteem",
+      "master_id": "8B755779085B5711",
+      "master_title": "Self Esteem",
+      "artist": "The Offspring",
+      "album": "Smash (Remastered)",
+      "master_album": "Smash",
+      "duration_difference": 0.066986083984375,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-234",
+      "copy_id": "87532635953C5305",
+      "copy_title": "Sex Type Thing",
+      "master_id": "66067AE93985DD67",
+      "master_title": "Sex Type Thing",
+      "artist": "Stone Temple Pilots",
+      "album": "Core (Super Deluxe Edition)",
+      "master_album": "Core",
+      "duration_difference": 0.9219970703125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-240",
+      "copy_id": "29D9B65144A7E7D0",
+      "copy_title": "Smack My Bitch Up",
+      "master_id": "595BB3C84CAD9EC0",
+      "master_title": "Smack My Bitch Up",
+      "artist": "The Prodigy",
+      "album": "The Fat Of The Land",
+      "master_album": "Their Law: The Singles 1990/2005",
+      "duration_difference": 0.652984619140625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "amber",
+        "default_selected": true,
+        "concerns": [
+          {
+            "code": "cloud_keeper",
+            "severity": "amber",
+            "message": "Keeper has no local file path. Cloud playback availability has not been verified."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-241",
+      "copy_id": "3E557F8E4E34522C",
+      "copy_title": "Somebody to Shove (2022 Remaster)",
+      "master_id": "154492FC1AD84624",
+      "master_title": "Somebody to Shove",
+      "artist": "Soul Asylum",
+      "album": "Grave Dancers Union (2022 Remaster)",
+      "master_album": "Grave Dancers Union",
+      "duration_difference": 0.6309967041015625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "red",
+        "default_selected": false,
+        "concerns": [
+          {
+            "code": "conflicting_recording_versions",
+            "severity": "red",
+            "message": "Different recording/version labels: Somebody to Shove vs Somebody to Shove (2022 Remaster). Review before including this group."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": true
+    },
+    {
+      "group_id": "cross-album-high-241",
+      "copy_id": "3E364DB81DDADF05",
+      "copy_title": "Somebody to Shove",
+      "master_id": "154492FC1AD84624",
+      "master_title": "Somebody to Shove",
+      "artist": "Soul Asylum",
+      "album": "Grave Dancers Union (2022 Remaster)",
+      "master_album": "Grave Dancers Union",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "red",
+        "default_selected": false,
+        "concerns": [
+          {
+            "code": "conflicting_recording_versions",
+            "severity": "red",
+            "message": "Different recording/version labels: Somebody to Shove vs Somebody to Shove (2022 Remaster). Review before including this group."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-243",
+      "copy_id": "50DAD5B376DC93F4",
+      "copy_title": "Something to Remember Me By (Radio Edit)",
+      "master_id": "034F66E3C8D84737",
+      "master_title": "Something To Remember Me By (Radio Edit)",
+      "artist": "The Horrors",
+      "album": "Something to Remember Me By - Single",
+      "master_album": "Something To Remember Me By",
+      "duration_difference": 0.05499267578125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-246",
+      "copy_id": "7365C835A0D73C17",
+      "copy_title": "Special Needs (edit)",
+      "master_id": "1CFCA3442F9FD1CF",
+      "master_title": "Special Needs",
+      "artist": "Placebo",
+      "album": "Once More With Feeling: Singles 1996-2004",
+      "master_album": "Once More With Feeling: Singles 1996-2004 [Disc 1]",
+      "duration_difference": 0.022003173828125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "red",
+        "default_selected": false,
+        "concerns": [
+          {
+            "code": "conflicting_recording_versions",
+            "severity": "red",
+            "message": "Different recording/version labels: Special Needs vs Special Needs (edit). Review before including this group."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": true
+    },
+    {
+      "group_id": "cross-album-high-247",
+      "copy_id": "1D8FF19F887AD87F",
+      "copy_title": "Starlight",
+      "master_id": "6011069D3220F615",
+      "master_title": "Starlight",
+      "artist": "Muse",
+      "album": "Six Studio Albums",
+      "master_album": "Black Holes and Revelations",
+      "duration_difference": 0.1490020751953125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "amber",
+        "default_selected": true,
+        "concerns": [
+          {
+            "code": "cloud_keeper",
+            "severity": "amber",
+            "message": "Keeper has no local file path. Cloud playback availability has not been verified."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-252",
+      "copy_id": "228B2460484BDE5F",
+      "copy_title": "Supermassive Black Hole",
+      "master_id": "2F012A31158417AA",
+      "master_title": "Supermassive Black Hole",
+      "artist": "Muse",
+      "album": "Six Studio Albums",
+      "master_album": "Black Holes and Revelations",
+      "duration_difference": 0.41400146484375,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "amber",
+        "default_selected": true,
+        "concerns": [
+          {
+            "code": "cloud_keeper",
+            "severity": "amber",
+            "message": "Keeper has no local file path. Cloud playback availability has not been verified."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-252",
+      "copy_id": "08B3C66BAA49F11A",
+      "copy_title": "Supermassive Black Hole",
+      "master_id": "2F012A31158417AA",
+      "master_title": "Supermassive Black Hole",
+      "artist": "Muse",
+      "album": "Supermassive Black Hole [Single]",
+      "master_album": "Black Holes and Revelations",
+      "duration_difference": 2.873992919921875,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "amber",
+        "default_selected": true,
+        "concerns": [
+          {
+            "code": "cloud_keeper",
+            "severity": "amber",
+            "message": "Keeper has no local file path. Cloud playback availability has not been verified."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-256",
+      "copy_id": "7D28232E13D72FF0",
+      "copy_title": "Synchronicity II (Remastered 2003)",
+      "master_id": "67DB23C359092994",
+      "master_title": "Synchronicity II",
+      "artist": "The Police",
+      "album": "Synchronicity (Remastered 2003)",
+      "master_album": "Synchronicity",
+      "duration_difference": 0.89300537109375,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "red",
+        "default_selected": false,
+        "concerns": [
+          {
+            "code": "conflicting_recording_versions",
+            "severity": "red",
+            "message": "Different recording/version labels: Synchronicity II vs Synchronicity II (Remastered 2003). Review before including this group."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": true
+    },
+    {
+      "group_id": "cross-album-high-257",
+      "copy_id": "484B06E143E04611",
+      "copy_title": "Taxi Ride",
+      "master_id": "761C255819ACD25D",
+      "master_title": "Taxi Ride",
+      "artist": "Tori Amos",
+      "album": "Scarlet's Walk (2023 Remaster)",
+      "master_album": "Scarlet's Walk",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-258",
+      "copy_id": "7CE6A95E287D2843",
+      "copy_title": "Tell Me Where It Hurts",
+      "master_id": "66A8FC8B38968DDC",
+      "master_title": "Tell Me Where It Hurts",
+      "artist": "Garbage",
+      "album": "Tell Me Where It Hurts",
+      "master_album": "Absolute Garbage",
+      "duration_difference": 1.7289886474609375,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-263",
+      "copy_id": "3C74BEE0F682A135",
+      "copy_title": "The Day We Woke Up Without Mouths",
+      "master_id": "47CE6D4FE4358270",
+      "master_title": "The Day We Woke Up Without Mouths",
+      "artist": "The Clock Work Army",
+      "album": "A Catalyst for Change - EP",
+      "master_album": "A Catalyst For Change EP",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-275",
+      "copy_id": "305B49F6BF5DE9B5",
+      "copy_title": "The Next Step You'll Take",
+      "master_id": "072958514E2E24FD",
+      "master_title": "The Next Step You'll Take",
+      "artist": "Club 8",
+      "album": "Strangely Beautiful",
+      "master_album": "Pink Martini Radio",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-275",
+      "copy_id": "83F3273C0B052083",
+      "copy_title": "The Next Step You'll Take",
+      "master_id": "072958514E2E24FD",
+      "master_title": "The Next Step You'll Take",
+      "artist": "Club 8",
+      "album": "Beyond the Sea",
+      "master_album": "Pink Martini Radio",
+      "duration_difference": 0.13800048828125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-279",
+      "copy_id": "8BF4F67E8DD85ED8",
+      "copy_title": "The Science Of Selling Yourself Short",
+      "master_id": "0F8D15B4EBBE144F",
+      "master_title": "The Science Of Selling Yourself Short",
+      "artist": "Less Than Jake",
+      "album": "Anthem",
+      "master_album": "Audio CD",
+      "duration_difference": 1.579986572265625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-280",
+      "copy_id": "5D30584E5B8DB7A2",
+      "copy_title": "The Story",
+      "master_id": "25A2231E6B83F9DD",
+      "master_title": "The Story",
+      "artist": "Brandi Carlile",
+      "album": "Mellow Drama",
+      "master_album": "The Story",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-281",
+      "copy_id": "262A021C6E2B453A",
+      "copy_title": "The World Has Turned and Left Me Here",
+      "master_id": "304C9B71EA8F1BD9",
+      "master_title": "The World Has Turned and Left Me Here",
+      "artist": "Weezer",
+      "album": "Weezer (Deluxe Edition)",
+      "master_album": "Weezer",
+      "duration_difference": 0.055999755859375,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-286",
+      "copy_id": "8275AEAA8F0D27A1",
+      "copy_title": "They",
+      "master_id": "88D364FCDCB326F9",
+      "master_title": "They",
+      "artist": "Jem",
+      "album": "Finally Woken",
+      "master_album": "It All Starts Here... [EP]",
+      "duration_difference": 1.968994140625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "amber",
+        "default_selected": true,
+        "concerns": [
+          {
+            "code": "cloud_keeper",
+            "severity": "amber",
+            "message": "Keeper has no local file path. Cloud playback availability has not been verified."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-291",
+      "copy_id": "31F8A924FE5F52F0",
+      "copy_title": "Ultraviolet (Light My Way)",
+      "master_id": "3BEEECEE5DB379A8",
+      "master_title": "Ultraviolet (Light My Way)",
+      "artist": "U2",
+      "album": "Achtung Baby (20th Anniversary Deluxe Edition)",
+      "master_album": "Achtung Baby",
+      "duration_difference": 0.063995361328125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-292",
+      "copy_id": "9157C6AE4E75E8BA",
+      "copy_title": "Under the Bridge",
+      "master_id": "3D0E7C6BB137CE53",
+      "master_title": "Under The Bridge",
+      "artist": "Red Hot Chili Peppers",
+      "album": "Blood Sugar Sex Magik (Deluxe Edition)",
+      "master_album": "Blood Sugar Sex Magik",
+      "duration_difference": 0.082000732421875,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-293",
+      "copy_id": "64D52DD51AADACA3",
+      "copy_title": "Uninvited (Live)",
+      "master_id": "7F0C721FC5E6C619",
+      "master_title": "Uninvited",
+      "artist": "Alanis Morissette",
+      "album": "MTV Unplugged (Live)",
+      "master_album": "MTV Unplugged",
+      "duration_difference": 0.2349853515625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "red",
+        "default_selected": false,
+        "concerns": [
+          {
+            "code": "conflicting_recording_versions",
+            "severity": "red",
+            "message": "Different recording/version labels: Uninvited vs Uninvited (Live). Review before including this group."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": true
+    },
+    {
+      "group_id": "cross-album-high-294",
+      "copy_id": "367544FFDD94FA61",
+      "copy_title": "Vasoline",
+      "master_id": "87E743AEA808DAE0",
+      "master_title": "Vasoline",
+      "artist": "Stone Temple Pilots",
+      "album": "Purple",
+      "master_album": "Thank You",
+      "duration_difference": 0.391998291015625,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "amber",
+        "default_selected": true,
+        "concerns": [
+          {
+            "code": "cloud_keeper",
+            "severity": "amber",
+            "message": "Keeper has no local file path. Cloud playback availability has not been verified."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-302",
+      "copy_id": "565EFA65DBB6DA7A",
+      "copy_title": "Whatever",
+      "master_id": "36C15233D8117A38",
+      "master_title": "Whatever",
+      "artist": "Godsmack",
+      "album": "Good Times, Bad Times - Ten Years of Godsmack",
+      "master_album": "Godsmack",
+      "duration_difference": 0.9199981689453125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-309",
+      "copy_id": "244C2A2311CA7180",
+      "copy_title": "Worked Up So Sexual",
+      "master_id": "3077829ED7C83085",
+      "master_title": "Worked Up So Sexual",
+      "artist": "The Faint",
+      "album": "Blank-Wave Arcade",
+      "master_album": "Blank Wave Arcade",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-310",
+      "copy_id": "503ABE13FB38FA4B",
+      "copy_title": "Writing On The Wall",
+      "master_id": "48B2C518A3B23330",
+      "master_title": "Writing On The Wall",
+      "artist": "Cities",
+      "album": "A Strange Education",
+      "master_album": "Stranded In Stereo Volume 04",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-311",
+      "copy_id": "5B8110DB38CEB336",
+      "copy_title": "Xpander Edit",
+      "master_id": "2119CD61B047F8C0",
+      "master_title": "Xpander Edit",
+      "artist": "Sasha",
+      "album": "Xpander EP",
+      "master_album": "EP",
+      "duration_difference": 0.0,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-312",
+      "copy_id": "3580910A8595E967",
+      "copy_title": "Y Control",
+      "master_id": "0C7EE2A27D8A3A01",
+      "master_title": "Y Control",
+      "artist": "Yeah Yeah Yeahs",
+      "album": "Fever To Tell (Deluxe Remastered)",
+      "master_album": "Fever To Tell",
+      "duration_difference": 0.1199951171875,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-313",
+      "copy_id": "98DB544766CF433D",
+      "copy_title": "Yellow Ledbetter",
+      "master_id": "7994F2B5C90E7022",
+      "master_title": "Yellow Ledbetter",
+      "artist": "Pearl Jam",
+      "album": "Lost Dogs",
+      "master_album": "Rearviewmirror (Greatest Hits 1991-2003)",
+      "duration_difference": 2.167999267578125,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "amber",
+        "default_selected": true,
+        "concerns": [
+          {
+            "code": "cloud_keeper",
+            "severity": "amber",
+            "message": "Keeper has no local file path. Cloud playback availability has not been verified."
+          }
+        ]
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    },
+    {
+      "group_id": "cross-album-high-317",
+      "copy_id": "870FCE75D7C13CA3",
+      "copy_title": "Zero",
+      "master_id": "4C67615305AFCEFC",
+      "master_title": "Zero",
+      "artist": "The Smashing Pumpkins",
+      "album": "Greatest Hits - Rotten Apples",
+      "master_album": "Mellon Collie and the Infinite Sadness (Disc 1)",
+      "duration_difference": 0.5149993896484375,
+      "same_path": false,
+      "assessment": {
+        "rule_version": 1,
+        "severity": "normal",
+        "default_selected": true,
+        "concerns": []
+      },
+      "copy_in_library": true,
+      "keeper_in_library": true,
+      "copy_in_review_now": true,
+      "pair_version_label_conflict": false
+    }
+  ],
+  "checked_at": "2026-12-08T12:24:26.554213+00:00",
+  "summary": {
+    "requested_entries": 119,
+    "red_group_entries": 17,
+    "red_groups": 16,
+    "pair_label_conflicts": 16,
+    "copies_still_in_library": 119,
+    "keepers_still_in_library": 119,
+    "copies_in_review_now": 119,
+    "review_total": 128
+  }
+}

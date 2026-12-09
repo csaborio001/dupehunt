@@ -1,0 +1,31 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-02T03:21:48.522609+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/64a09626bb2443218db0b75a14ac3e07/cleanup_plan_20261202_031447.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 6
+Dry run: no
+Actions: 9
+Applied: 9
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Warnings:
+- Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed.
+
+Actions:
+- applied: Adiemus [2F08C51272E7F3C2] from group high-1 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Amate Adea [B6AF4DA6CBFDEE91] from group high-2 -> DupeHunt Review (track added to review playlist)
+- applied: Cantus Inaequalis [663CC2160A21B844] from group high-3 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Cantus Insolitus [4C5A9A81B84B2052] from group high-4 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Cantus Iteratus [325054B804FEE46F] from group high-5 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Hymn [EFE5239773B8781E] from group high-6 -> DupeHunt Review (track added to review playlist)
+- applied: In Caelum Fero [16C4D8A8A3F9279D] from group high-7 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Kayama [409202A2E6C8FDF9] from group high-8 -> DupeHunt Review (track added to review playlist)
+- applied: Tintinnabulum [619FC4FFC106968E] from group high-9 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)

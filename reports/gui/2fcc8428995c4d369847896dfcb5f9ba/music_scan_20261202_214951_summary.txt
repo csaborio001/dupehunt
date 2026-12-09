@@ -1,0 +1,35 @@
+Dupe Hunt Phase 1 Scan Summary
+===================================
+Generated at: 2026-12-02T21:49:51.372585+00:00
+Music.app version: 1.7.2
+Tracks reported by Music.app: 55329
+Local file tracks reported by Music.app: 29702
+Non-local/cloud tracks included: no
+Artist filter: Alex Nackman
+Playlist filter: none
+Playlist seed tracks: 0
+Tracks scanned: 2
+Playlists reported by Music.app: 454
+Playlists scanned: 454
+Playlist cache source: none
+Playlist memberships attached to scanned tracks: 9
+
+Safety:
+- Read-only scan only
+- No deletion, modification, moving, renaming, downloading, or audio decoding performed
+
+Track classes:
+- fileTrack: 2
+
+Media kinds:
+- song: 2
+
+Cloud statuses:
+- matched: 1
+- duplicate: 1
+
+Tracks with file locations: 2
+Tracks without file locations: 0
+Top-level warnings: 0
+Track warnings/location errors: 0
+Playlist warnings: 11

@@ -1,0 +1,20 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-01T01:15:08.081839+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/a495bc80561d4b6b9d58fe83c5006270/cleanup_plan_20261201_011508.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: yes
+Actions: 0
+Applied: 0
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- No Music.app changes were made because --apply was not used.
+
+Warnings:
+- cleanup plan contains no accepted duplicate groups to stage

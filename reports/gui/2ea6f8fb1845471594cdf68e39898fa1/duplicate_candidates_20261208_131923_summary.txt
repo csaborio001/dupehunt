@@ -1,0 +1,46 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-08T13:19:23.354910+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/2ea6f8fb1845471594cdf68e39898fa1/music_scan_20261208_131920.json
+Scan generated at: 2026-12-08T13:19:20.072971+00:00
+Artist filter: none
+Playlist filter: Duplicate Mess
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 1
+Tracks in duplicate groups: 3
+Extra copies beyond one per group: 2
+Timing: matching_and_master_selection: 0.000s
+Timing: candidate_memberships: 3.252s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+[cross-album-high-1] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'girls just want to have fun', 'artist': 'morgan arons', 'album': '<multiple>', 'albums': ['Morgan', 'Morgan Arons', 'TAPM'], 'duration_seconds': '146'}
+Warning: tracks are from different albums
+- MASTER: Girls Just Want to Have Fun
+  persistent ID: 998EFC46ABA3541D
+  album: Morgan Arons
+  kind: AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: 2026_11, All Mixed Tapes Static, Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Morgan Arons/Morgan Arons/04 Girls Just Want to Have Fun.m4a
+- copy: Girls Just Want to Have Fun
+  persistent ID: 40206BDBD32F3168
+  album: TAPM
+  kind: Purchased AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/TAPM/04 Girls Just Want to Have Fun.m4a
+- copy: Girls Just Want to Have Fun
+  persistent ID: D299BD2354570D65
+  album: Morgan
+  kind: Purchased AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Morgan/04 Girls Just Want to Have Fun.m4a

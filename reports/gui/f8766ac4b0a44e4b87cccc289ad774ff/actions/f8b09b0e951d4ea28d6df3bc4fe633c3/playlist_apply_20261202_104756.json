@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-02T10:47:56.498124+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/f8766ac4b0a44e4b87cccc289ad774ff/cleanup_plan_20261202_104744.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": 347333,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "7F0055DAABFF5BBA",
+      "source_copy_persistent_id": "EBEA015F2B298615",
+      "status": "applied",
+      "message": "track already present in playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

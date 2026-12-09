@@ -1,0 +1,248 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-04T11:08:18.623483+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/717b1b14a81b40ca9796a6aea50932f4/duplicate_candidates_20261204_110818.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/717b1b14a81b40ca9796a6aea50932f4/duplicate_decisions_20261204_110818.json
+Dry run: yes
+Duplicate groups planned: 16
+Copies considered for later removal: 22
+Playlist migrations needed: 0
+Metadata preservation items: 16
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 16
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 1 top-level warnings
+- source scan had 9 playlist warnings
+
+[high-13] high
+Master: Here (PSB New Extended Mix) [60726C11524B2A09]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Here (PSB New Extended Dub) [08AE7B039760615E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-1] cross-album-high
+Master: Always On My Mind [339A47EDE1AC1F1D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Always On My Mind (7" Instrumental) [4DC379F11DA427CE]
+- Always On My Mind (Love Me Tender Version - Original Mix) [0573BD90F1552852]
+- 09 - Always on my mind (demo version) [84590E0752C83B5D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 4DC379F11DA427CE)
+
+[cross-album-high-4] cross-album-high
+Master: Bet she's not your girlfriend [65A88EC89A4EFB47]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- 05 - Bet she's not your girlfriend [4566B77CA8E15627]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment (' 0000091B 00000000 00002039 00000000 0003556E 00000000 00008000 00000000 00013547 00000000' from 4566B77CA8E15627)
+
+[cross-album-high-7] cross-album-high
+Master: Domino Dancing [F6C623A8C22F4296]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Domino dancing (Disco) [8FF70F60573DB4A7]
+- Domino Dancing [Disco Mix] [5A9D60F552008FCC]
+- Domino Dancing (Disco Mix) [A7C1DEBD8E16B419]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from 8FF70F60573DB4A7)
+- comment: copy has a distinct comment ('www.theendoftheworld.org/psb' from 8FF70F60573DB4A7)
+- played_count: copy has higher play count (4 from A7C1DEBD8E16B419)
+- skipped_count: copy has higher skip count (4 from A7C1DEBD8E16B419)
+- comment: copy has a distinct comment ('sanmarino®' from A7C1DEBD8E16B419)
+
+[cross-album-high-5] cross-album-high
+Master: Domino Dancing (Demo Version) [34B018F1990DEB21]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- 03 - Domino dancing (demo version) [A279DEAE0FC93924]
+- 04 - Domino dancing (alternative version) [47B7405508F40156]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- skipped_count: copy has higher skip count (1 from A279DEAE0FC93924)
+- played_count: copy has higher play count (1 from 47B7405508F40156)
+
+[cross-album-high-11] cross-album-high
+Master: Don Juan (Disco Mix) [2FF96FA5EC8942D7]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Don Juan [Disco Mix] [60546BAB9BFDB588]
+- 07 - Don Juan (disco mix) [C3C753CDC37BFE67]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- rating: copy has higher rating (40 from 60546BAB9BFDB588)
+
+[cross-album-high-10] cross-album-high
+Master: Don Juan (Demo Version) [8ABDC982C4F17548]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- 02 - Don Juan (demo version) [080596E730CCC027]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-14] cross-album-high
+Master: I Want To Wake Up [49F5CC9B705896E0]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- I Want to Wake Up [E0CDC52EE0186426]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment (' 00000ED8 00000000 00004BB9 00000000 0003829E 00000000 00008000 00000000 00046D15 00000000' from E0CDC52EE0186426)
+
+[cross-album-high-15] cross-album-high
+Master: I Wouldn't Normally Do This Kind of Thing [DJ Pierre Wild Pitch Mix] [EBD67B9B8DA18010]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- I Wouldn't Normally Do This Kind of Thing [F356349370C091AB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment (' 0000073A 00000000 00001F6D 00000000 0001ADF5 00000000 00007B7F 00000000 00009C85 00000000' from F356349370C091AB)
+
+[cross-album-high-16] cross-album-high
+Master: It's Alright [306CB206C39EB9FF]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- It's Alright (Trevor Horn Mix) [EF44D2EB2B251131]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from EF44D2EB2B251131)
+- comment: copy has a distinct comment ('sanmarino®' from EF44D2EB2B251131)
+
+[cross-album-high-17] cross-album-high
+Master: Nothing Has Been Proved [C5CEE34883003DB0]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- 09 - Nothing has been proved (demo for Dusty) [8FF036E70359C450]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-18] cross-album-high
+Master: Paninaro (Italian Remix) [24FA9C2F036B9ADE]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Paninaro (Italian Remix) [5C302F7CAEC724DB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-20] cross-album-high
+Master: Suburbia (The Full Horror) [F7FF24806DE9115E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Suburbia (The Full Horror) [CCB972A98A94BC9D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-21] cross-album-high
+Master: The Sound Of The Atom Splitting [40EBEB35C1698FF3]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- The sound of the atom splitting (Edit) [D3867287CBFEA534]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-22] cross-album-high
+Master: What Keeps Mankind Alive? [9F926331DA8F9C65]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- 06 - What keeps mankind alive [7779F1A1DDC53ABD]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-23] cross-album-high
+Master: Where The Streets Have No Name [9290FB70F46703E4]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Where The Streets Have No Name (I Can't Take My Eyes Off You) [D8134C74A4581642]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from D8134C74A4581642)
+- comment: copy has a distinct comment ('ÜberStandard - UberNet.org' from D8134C74A4581642)

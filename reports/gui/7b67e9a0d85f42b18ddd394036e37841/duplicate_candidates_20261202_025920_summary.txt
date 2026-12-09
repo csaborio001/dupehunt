@@ -1,0 +1,63 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-02T02:59:20.851355+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/7b67e9a0d85f42b18ddd394036e37841/music_scan_20261202_025920.json
+Scan generated at: 2026-12-02T02:59:20.707843+00:00
+Artist filter: Adele
+Playlist filter: none
+Non-local/cloud tracks included: no
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 2
+Tracks in duplicate groups: 5
+Extra copies beyond one per group: 3
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 10 playlist warnings
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'make you feel my love', 'artist': 'adele', 'album': '19', 'albums': ['19'], 'duration_seconds': '212-214'}
+- MASTER: Make You Feel My Love
+  persistent ID: 8EAA74D7D0639C15
+  album: 19
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Adult Alternative, Cover's from Spotify, 🤘Heavy Covers🤘
+  location: /Volumes/Musique/iTunes/Music/Adele/19/Make You Feel My Love.m4a
+- copy: Make You Feel My Love
+  persistent ID: 273AF285892A6236
+  album: 19
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adele/19/Make You Feel My Love.mp3
+
+[high-2] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'thats it i quit im moving on', 'artist': 'adele', 'album': 'iTunes Live From SoHo', 'albums': ['iTunes Live From SoHo'], 'duration_seconds': '144'}
+- MASTER: That's It, I Quit, I'm Moving On (Live)
+  persistent ID: C7A262A1B460BAA9
+  album: iTunes Live From SoHo
+  kind: Purchased AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adele/iTunes Live From SoHo/08 That's It, I Quit, I'm Moving On (Live) 1.m4a
+- copy: That's It, I Quit, I'm Moving On (Live)
+  persistent ID: CBF55A54510906C4
+  album: iTunes Live From SoHo
+  kind: Purchased AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adele/iTunes Live From SoHo/08 That's It, I Quit, I'm Moving On (Live).m4a
+- copy: That's It, I Quit, I'm Moving On (Live)
+  persistent ID: 55E42FA42FED05B7
+  album: iTunes Live From SoHo
+  kind: Purchased AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adele/iTunes Live From SoHo/08 That's It, I Quit, I'm Moving On (Live) 2.m4a

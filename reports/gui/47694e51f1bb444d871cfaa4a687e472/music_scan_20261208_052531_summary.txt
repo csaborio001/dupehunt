@@ -1,0 +1,42 @@
+Dupe Hunt Phase 1 Scan Summary
+===================================
+Generated at: 2026-12-08T05:25:31.936939+00:00
+Music.app version: 1.7.2
+Tracks reported by Music.app: 55645
+Local file tracks reported by Music.app: 33618
+Non-local/cloud tracks included: yes
+Artist filter: Kidneythieves
+Playlist filter: none
+Playlist seed tracks: 0
+Tracks scanned: 45
+Playlists reported by Music.app: 457
+Playlists scanned: 0
+Playlist cache source: none
+Playlist memberships attached to scanned tracks: 0
+
+Safety:
+- Read-only scan only
+- No deletion, modification, moving, renaming, downloading, or audio decoding performed
+
+Track classes:
+- fileTrack: 45
+
+Media kinds:
+- song: 45
+
+Cloud statuses:
+- unknown: 39
+- uploaded: 6
+
+Tracks with file locations: 45
+Tracks without file locations: 0
+Top-level warnings: 0
+Track warnings/location errors: 0
+Playlist warnings: 0
+
+Stage timings (seconds; scan total includes the scan stages):
+- library_overview: 0.366
+- track_metadata: 3.545
+- playlist_metadata: 0.000
+- membership_attachment: 0.000
+- scan_total: 3.911

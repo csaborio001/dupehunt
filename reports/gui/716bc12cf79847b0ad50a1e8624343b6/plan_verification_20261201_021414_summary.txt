@@ -1,0 +1,22 @@
+Dupe Hunt Plan Verification Summary
+===================================
+Generated at: 2026-12-01T02:14:14.370331+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/716bc12cf79847b0ad50a1e8624343b6/cleanup_plan_20261201_021414.json
+Cleanup plan generated at: 2026-12-01T02:14:14.370174+00:00
+Status: blocked
+Dry run: yes
+Groups checked: 0
+Issues: 5
+Blockers: 2
+Warnings: 3
+
+Safety:
+- This is a read-only verification report.
+- No Music.app or file changes were made.
+
+Issues:
+- BLOCKER [global]: duplicate removal is not implemented
+- BLOCKER [global]: backup has not been verified
+- WARNING [global]: source scan had 2 top-level warnings
+- WARNING [global]: source scan had 9 playlist warnings
+- WARNING [global]: decision report accepted no duplicate groups; plan will contain no groups

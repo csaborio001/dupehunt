@@ -1,0 +1,84 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-03T03:55:34.268435+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/f4d28bdbec0f49afaf7bb62293e0146c/duplicate_candidates_20261203_035534.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/f4d28bdbec0f49afaf7bb62293e0146c/duplicate_decisions_20261203_035534.json
+Dry run: yes
+Duplicate groups planned: 4
+Copies considered for later removal: 6
+Playlist migrations needed: 3
+Metadata preservation items: 4
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 4
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 11 playlist warnings
+
+[cross-album-high-1] cross-album-high
+Master: Man In The Box [EE2F232AFB213A94]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- man in the box [0A9B7818EE67084A]
+Required editable playlist memberships before any future removal:
+- add master EE2F232AFB213A94 to Rocktail before removing copy 0A9B7818EE67084A
+Metadata preservation:
+- comment: copy has a distinct comment ('www.torrentazos.com' from 0A9B7818EE67084A)
+
+[cross-album-high-2] cross-album-high
+Master: No Excuses [AA8F68A9F7D5CC60]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- No Excuses [6BF68202F5A25E4A]
+- no excuses [156D069206E3A530]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('www.torrentazos.com' from 156D069206E3A530)
+
+[cross-album-high-4] cross-album-high
+Master: over now (unplugged version) [E4A9096B9693AB8E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Over Now [2B610C0609864103]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-5] cross-album-high
+Master: rooster [628BE47261C5FE16]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Rooster [F85083039F906352]
+- Rooster [C4C9DD98F084A0C5]
+Required editable playlist memberships before any future removal:
+- add master 628BE47261C5FE16 to 90s Alternative before removing copy C4C9DD98F084A0C5
+- add master 628BE47261C5FE16 to Techno Alternative Progressive Music before removing copy C4C9DD98F084A0C5
+Metadata preservation:
+- played_count: copy has higher play count (2 from C4C9DD98F084A0C5)
+- skipped_count: copy has higher skip count (4 from C4C9DD98F084A0C5)

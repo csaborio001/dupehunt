@@ -1,0 +1,21 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-10-26T22:36:21.052015+00:00
+Source cleanup plan: /Users/csaborio/Library/CloudStorage/OneDrive-Personal/ScorpioTek/DupeHunt/reports/gui/e3f8c350d8d04e0db8d0305078cfc6ee/cleanup_plan_20261026_223553.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 2
+Applied: 0
+Already present: 0
+Skipped: 0
+Failed: 2
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- failed: Baby, I Love You [0E9FCDD8DA3BB5F6] from group high-1 -> DupeHunt Review (execution error: Error: Error: Can't get object. (-1728))
+- failed: I Wanna Be Sedated [3316192D3F0ECD8A] from group cross-album-high-2 -> DupeHunt Review (execution error: Error: Error: Can't get object. (-1728))

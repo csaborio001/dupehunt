@@ -1,0 +1,69 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-01T09:28:25.031902+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/7785852ed4f744158fb6fd92a05590be/music_scan_20261201_092824.json
+Scan generated at: 2026-12-01T09:28:24.867950+00:00
+Artist filter: 120 Days
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 2
+Tracks in duplicate groups: 5
+Extra copies beyond one per group: 3
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 4 track warnings/location errors
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'come out come down fade out be gone', 'artist': '120 days', 'album': '120 Days', 'albums': ['120 Days'], 'duration_seconds': '531'}
+- MASTER: Come Out (Come Down, Fade Out, Be Gone
+  persistent ID: CA4BEBE5C01D375B
+  album: 120 Days
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113373; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/120 Days/120 Days/01 Come Out (Come Down, Fade Out, Be Gone.mp3
+- copy: Come Out (Come Down, Fade Out, Be Gone
+  persistent ID: A0CFAA5A4A5B388A
+  album: 120 Days
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113373; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/120 Days/120 Days/01 Come Out (Come Down, Fade Out, Be Gone 1.mp3
+- copy: Come Out (Come Down, Fade Out, Be Gone
+  persistent ID: F925D6FE9DBF542E
+  album: 120 Days
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113373; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/120 Days/120 Days/01 Come Out (Come Down, Fade Out, Be Gone 2.mp3
+
+[high-3] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'keep on smiling', 'artist': '120 days', 'album': '120 Days', 'albums': ['120 Days'], 'duration_seconds': '330'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more local file paths does not exist on disk
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+Warning: no master selected because no candidate file could be verified on disk
+- copy: keep on smiling
+  persistent ID: 9381D6746DD69CF1
+  album: 120 Days
+  kind: <missing>; bit rate: 192; sample rate: <missing>
+  quality score: 36920; reasons: unknown format family, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Keep on Smiling
+  persistent ID: A70E8E19E31B1D1E
+  album: 120 Days
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114011; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/120 Days/120 Days/06 Keep on Smiling.mp3

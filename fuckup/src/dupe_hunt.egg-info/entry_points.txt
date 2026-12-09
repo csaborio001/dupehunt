@@ -1,0 +1,2 @@
+[console_scripts]
+dupe-hunt = music_deduper.cli:main

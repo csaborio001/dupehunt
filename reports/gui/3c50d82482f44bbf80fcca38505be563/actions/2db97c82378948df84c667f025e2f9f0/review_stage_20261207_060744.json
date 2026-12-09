@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-12-07T06:07:44.497654+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/3c50d82482f44bbf80fcca38505be563/cleanup_plan_20261207_060717.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "33ADCAEC142E151A",
+      "copy_track_name": "Avril 14th",
+      "copy_track_album": "Drukqs",
+      "copy_track_artist": "Aphex Twin",
+      "copy_track_location": null,
+      "master_track_persistent_id": "460DB1C7A35FBA7D",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-2",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "5391342FEF1A81EB",
+      "copy_track_name": "Bbydhyonchord",
+      "copy_track_album": "Drukqs",
+      "copy_track_artist": "Aphex Twin",
+      "copy_track_location": null,
+      "master_track_persistent_id": "CEA8B5121C21146A",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-3",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "8281DF7251764B6D",
+      "copy_track_name": "Flim",
+      "copy_track_album": "Come to Daddy",
+      "copy_track_artist": "Aphex Twin",
+      "copy_track_location": null,
+      "master_track_persistent_id": "51877203E04700DA",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-4",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "6E8F00215AB855B0",
+      "copy_track_name": "Iz - Us",
+      "copy_track_album": "Come to Daddy",
+      "copy_track_artist": "Aphex Twin",
+      "copy_track_location": null,
+      "master_track_persistent_id": "EC3DBA79668E3DA1",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-5",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "535D39A9398DE442",
+      "copy_track_name": "Pulsewidth",
+      "copy_track_album": "Selected Ambient Works 85-92",
+      "copy_track_artist": "Aphex Twin",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Aphex Twin/Selected Ambient Works 85-92/Pulsewidth.mp3",
+      "master_track_persistent_id": "3BAAF831889EA563",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-6",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "5481A7CFC6AC2D7F",
+      "copy_track_name": "Xtal",
+      "copy_track_album": "Selected Ambient Works 85-92",
+      "copy_track_artist": "Aphex Twin",
+      "copy_track_location": null,
+      "master_track_persistent_id": "F8C4C98849563407",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

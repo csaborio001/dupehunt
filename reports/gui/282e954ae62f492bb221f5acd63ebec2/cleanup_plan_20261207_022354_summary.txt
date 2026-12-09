@@ -1,0 +1,40 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T02:23:54.164529+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/282e954ae62f492bb221f5acd63ebec2/duplicate_candidates_20261207_022354.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/282e954ae62f492bb221f5acd63ebec2/duplicate_decisions_20261207_022354.json
+Dry run: yes
+Duplicate groups planned: 1
+Copies considered for later removal: 1
+Playlist migrations needed: 0
+Metadata preservation items: 0
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 1
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 2 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-1] high
+Master: While My Guitar Gently Weeps [21349AD1478FF9EC]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- While My Guitar Gently Weeps [50718FBAF24A60CE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

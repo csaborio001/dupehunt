@@ -1,0 +1,41 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-02T03:32:36.839655+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/bcfc687781384dd88d280b8e300f6169/duplicate_candidates_20261202_033236.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/bcfc687781384dd88d280b8e300f6169/duplicate_decisions_20261202_033236.json
+Dry run: yes
+Duplicate groups planned: 1
+Copies considered for later removal: 1
+Playlist migrations needed: 0
+Metadata preservation items: 2
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 1
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 2 track warnings/location errors
+
+[high-1] high
+Master: Can't Sleep [C02A305BE7F6CAA0]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Can't Sleep [B788CB8DE5A7BF9C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (23 from B788CB8DE5A7BF9C)
+- skipped_count: copy has higher skip count (3 from B788CB8DE5A7BF9C)

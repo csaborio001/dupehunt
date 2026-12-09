@@ -1,0 +1,25 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-12-03T04:03:15.111038+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/4a4790a469644b8d818fcc5c3c9de10f/cleanup_plan_20261203_040049.json
+Dry run: no
+Actions: 9
+Applied: 9
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Music.app playlist additions were attempted because --apply was used.
+
+Actions:
+- applied: add master 3E4A211C4A9D330A to Techno Alternative Progressive Music for group high-11 before removing copy B67A10EAB17F68F6 (track added to playlist; membership verified)
+- applied: add master 2949E71C0DA7080B to Techno Alternative Progressive Music for group high-12 before removing copy CAE0FD1EA7CB73D5 (track added to playlist; membership verified)
+- applied: add master DFC08122F5BAED6B to Techno Alternative Progressive Music for group high-40 before removing copy 5EF203142E6C1D5B (track added to playlist; membership verified)
+- applied: add master 167ACDAFF359DFD9 to Techno Alternative Progressive Music for group high-42 before removing copy D0C938D50FF60200 (track added to playlist; membership verified)
+- applied: add master A21ACEEFDA08C099 to Alkaline Trio Best Ones for group high-53 before removing copy EFB0D6F3C6ABDD26 (track added to playlist; membership verified)
+- applied: add master A21ACEEFDA08C099 to Techno Alternative Progressive Music for group high-53 before removing copy EFB0D6F3C6ABDD26 (track added to playlist; membership verified)
+- applied: add master 67EA825645DC32B5 to Techno Alternative Progressive Music for group cross-album-high-3 before removing copy 100E50DB66367D86 (track added to playlist; membership verified)
+- applied: add master 0179FAFB554443F9 to Blow Shit Up for group cross-album-high-13 before removing copy 76E6080E904F6BAD (track added to playlist; membership verified)
+- applied: add master 3DC74C3050C68EDB to Blow Shit Up for group cross-album-high-18 before removing copy D0B21CFECDB1AF4F (track added to playlist; membership verified)

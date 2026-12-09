@@ -1,0 +1,23 @@
+Dupe Hunt Plan Verification Summary
+===================================
+Generated at: 2026-12-08T13:50:27.555768+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/b699d508ee864029a488f0ecb9cc8945/cleanup_plan_20261208_135027.json
+Cleanup plan generated at: 2026-12-08T13:50:27.555435+00:00
+Status: blocked
+Dry run: yes
+Groups checked: 1
+Issues: 6
+Blockers: 4
+Warnings: 2
+
+Safety:
+- This is a read-only verification report.
+- No Music.app or file changes were made.
+
+Issues:
+- BLOCKER [global]: duplicate removal is not implemented
+- BLOCKER [global]: backup has not been verified
+- WARNING [global]: source scan had 2 track warnings/location errors
+- WARNING [global]: Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+- BLOCKER [high-1]: duplicate removal is not implemented
+- BLOCKER [high-1]: playlist preservation blocked: master missing from subscription playlist 'Sinister Sounds'; Music.app may deny additions

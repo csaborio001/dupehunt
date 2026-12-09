@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-02T22:47:47.964414+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/de0ed9c6b7bb4a8aa9ca36538e4d64b1/cleanup_plan_20261202_224437.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "F9E4C514C4C15902",
+      "copy_track_name": "Holding Her",
+      "copy_track_album": "This Revolution",
+      "copy_track_artist": "Alex Nackman",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Alex Nackman/This Revolution/Holding Her.mp3",
+      "master_track_persistent_id": "6B0AC92B8C1459EB",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,106 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-02T06:14:13.683571+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/eae8bf1221db4b3fb40657256ca3becf/duplicate_candidates_20261202_061413.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/eae8bf1221db4b3fb40657256ca3becf/duplicate_decisions_20261202_061413.json
+Dry run: yes
+Duplicate groups planned: 5
+Copies considered for later removal: 9
+Playlist migrations needed: 1
+Metadata preservation items: 2
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 5
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 1 top-level warnings
+- source scan had 11 playlist warnings
+- source scan had 39 track warnings/location errors
+
+[high-1] high
+Master: All I Need [7F0055DAABFF5BBA]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- All I Need [EBEA015F2B298615]
+Required editable playlist memberships before any future removal:
+- add master 7F0055DAABFF5BBA to Mellow Drama before removing copy EBEA015F2B298615
+Metadata preservation:
+- played_count: copy has higher play count (17 from EBEA015F2B298615)
+- skipped_count: copy has higher skip count (1 from EBEA015F2B298615)
+
+[high-2] high
+Master: Alone In Kyoto [D5C9D90E2DEEFDEC]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Alone In Kyoto [69857D352693C6F3]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-3] high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- Alpha Beta Gaga [40118E187C04EE26]
+- Alpha Beta Gaga [E9E99C6578D9A9DB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-4] high
+Master: Kelly, Watch The Stars! (album version) [F4663883B2B84A93]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Kelly Watch The Stars (edit) [618E2F3E8171C27D]
+- Kelly, Watch The Stars! (album version) [0BE57449E273656D]
+- Kelly, Watch The Stars! (album version) [6401B9AB20F4E5E1]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-7] high
+Master: <missing>
+Blockers:
+- no recommended master was selected
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+- no master selected because no candidate file could be verified on disk
+Would eventually remove:
+- Sexy Boy [12D20F4F9A96D403]
+- Sexy Boy [872FE6B089F0CC14]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

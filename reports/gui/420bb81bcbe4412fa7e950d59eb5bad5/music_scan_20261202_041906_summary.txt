@@ -1,0 +1,40 @@
+Dupe Hunt Phase 1 Scan Summary
+===================================
+Generated at: 2026-12-02T04:19:06.302732+00:00
+Music.app version: 1.7.2
+Tracks reported by Music.app: 55357
+Local file tracks reported by Music.app: 29715
+Non-local/cloud tracks included: yes
+Artist filter: Aes Dana
+Playlist filter: none
+Playlist seed tracks: 0
+Tracks scanned: 9
+Playlists reported by Music.app: 454
+Playlists scanned: 454
+Playlist cache source: none
+Playlist memberships attached to scanned tracks: 36
+
+Safety:
+- Read-only scan only
+- No deletion, modification, moving, renaming, downloading, or audio decoding performed
+
+Track classes:
+- fileTrack: 6
+- sharedTrack: 3
+
+Media kinds:
+- song: 9
+
+Cloud statuses:
+- matched: 2
+- unknown: 2
+- no longer available: 2
+- subscription: 1
+- error: 1
+- uploaded: 1
+
+Tracks with file locations: 6
+Tracks without file locations: 3
+Top-level warnings: 0
+Track warnings/location errors: 3
+Playlist warnings: 11

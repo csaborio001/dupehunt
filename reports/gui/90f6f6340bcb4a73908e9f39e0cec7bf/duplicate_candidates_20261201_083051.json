@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-01T08:30:51.959593+00:00",
+  "source_scan": "/Users/csaborio/code/dupe-hunt/reports/gui/90f6f6340bcb4a73908e9f39e0cec7bf/music_scan_20261201_083051.json",
+  "scan_generated_at": "2026-12-01T08:30:51.773933+00:00",
+  "artist_filter": "10,000 Maniacs",
+  "include_non_local": false,
+  "allow_trailing_number_duplicates": true,
+  "allow_different_albums": true,
+  "master_preference": "local",
+  "groups": [],
+  "playlist_filter": null,
+  "loose_title_matching": true,
+  "warnings": [
+    "source scan had 2 top-level warnings",
+    "source scan had 10 playlist warnings"
+  ]
+}

@@ -1,0 +1,47 @@
+Dupe Hunt Phase 1 Scan Summary
+===================================
+Generated at: 2026-12-07T22:39:56.264124+00:00
+Music.app version: 1.7.2
+Tracks reported by Music.app: 56015
+Local file tracks reported by Music.app: 33875
+Non-local/cloud tracks included: no
+Artist filter: none
+Playlist filter: Duplicate Mess
+Playlist seed tracks: 111
+Tracks scanned: 321
+Playlists reported by Music.app: 457
+Playlists scanned: 0
+Playlist cache source: none
+Playlist memberships attached to scanned tracks: 0
+
+Safety:
+- Read-only scan only
+- No deletion, modification, moving, renaming, downloading, or audio decoding performed
+
+Track classes:
+- fileTrack: 321
+
+Media kinds:
+- song: 321
+
+Cloud statuses:
+- duplicate: 111
+- unknown: 110
+- matched: 57
+- uploaded: 41
+- error: 2
+
+Tracks with file locations: 320
+Tracks without file locations: 1
+Top-level warnings: 0
+Track warnings/location errors: 0
+Playlist warnings: 0
+
+Stage timings (seconds; scan total includes the scan stages):
+- library_overview: 0.485
+- playlist_match_index: 0.889
+- playlist_candidate_metadata: 70.547
+- track_metadata: 74.730
+- playlist_metadata: 0.000
+- membership_attachment: 0.001
+- scan_total: 75.216

@@ -1,0 +1,9 @@
+{
+  "generated_at": "2026-12-04T11:05:29.755739+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/8f61d13d65ba401c9dcddd22a4401bc7/cleanup_plan_20261204_110312.json",
+  "dry_run": false,
+  "actions": [],
+  "warnings": [
+    "cleanup plan contains no playlist migrations to apply"
+  ]
+}

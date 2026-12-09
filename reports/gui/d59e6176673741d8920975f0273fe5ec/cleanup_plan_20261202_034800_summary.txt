@@ -1,0 +1,183 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-02T03:48:00.322977+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/d59e6176673741d8920975f0273fe5ec/duplicate_candidates_20261202_034800.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/d59e6176673741d8920975f0273fe5ec/duplicate_decisions_20261202_034800.json
+Dry run: yes
+Duplicate groups planned: 14
+Copies considered for later removal: 14
+Playlist migrations needed: 0
+Metadata preservation items: 0
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 14
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 8 track warnings/location errors
+
+[high-1] high
+Master: Bajo Un Cielo De Estrellas [C35F48508BF42B54]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Bajo Un Cielo De Estrellas [66F9FF145EBB271F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-2] high
+Master: Caminito Soleado [8D29F03C0F2DB09D]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Caminito Soleado [3500E341A676F21C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-3] high
+Master: Como Abrazo a Un Rencor [663A1E92F2929C4D]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Como Abrazo a Un Rencor [294FCBE05B9F17D7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-4] high
+Master: Con La Frente Marchita [E1C2BCC4460E8E65]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Con La Frente Marchita [517508B0CD86AB96]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-5] high
+Master: Corrientes Y Esmeralda [FA826D80BB95F921]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Corrientes Y Esmeralda [F9C3FD32C1D94CBA]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-6] high
+Master: De La Canilla [C2A209828BF59673]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- De La Canilla [9F2048CF8A4F7B01]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-7] high
+Master: Duelo Criollo [DCE18EBEB3CD4800]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Duelo Criollo [2ABE232617A976B2]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-8] high
+Master: Las Cuarenta [E57FBADC9EEE24FB]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Las Cuarenta [6AE4E0FBA0F31578]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-9] high
+Master: Mano A Mano [CD33940D6CAF006C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Mano A Mano [4F5D1B9BA83C2BE5]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-10] high
+Master: Naipe Marcado [EE650B5F48C2A4EE]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Naipe Marcado [91842E2E8D8785C3]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-11] high
+Master: Pa Lo Que Te Va A Durar [A04863211B1515E1]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Pa' Lo Que Te Va A Durar [1D3BEFE722F57CEA]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-12] high
+Master: Piropo [FAC414C1684ED03D]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Piropo [2A7EBE7436836E6F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-13] high
+Master: Pompas De Jabon [DEAC24EA2218629C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Pompas De Jabón [DD8C51A2D7F4CC27]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-14] high
+Master: Una Cancion Para La Magdalena [EF0826B007E7F76F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Una Canción Para La Magdalena [8B762A687AC5175F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

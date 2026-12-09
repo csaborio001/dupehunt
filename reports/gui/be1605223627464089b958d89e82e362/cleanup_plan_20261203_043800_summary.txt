@@ -1,0 +1,39 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-03T04:38:00.454778+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/be1605223627464089b958d89e82e362/duplicate_candidates_20261203_043800.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/be1605223627464089b958d89e82e362/duplicate_decisions_20261203_043800.json
+Dry run: yes
+Duplicate groups planned: 1
+Copies considered for later removal: 1
+Playlist migrations needed: 0
+Metadata preservation items: 1
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 1
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 11 playlist warnings
+
+[high-1] high
+Master: La Vie En Rose [FF58BC7D51CD691A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- La Vie En Rose [ACD7A0D21F70486D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (3 from ACD7A0D21F70486D)

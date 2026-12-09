@@ -1,0 +1,77 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-08T07:08:54.805651+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/8bc56836f8234b098c8be9666e6b8910/cleanup_plan_20261208_070724.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 58
+Applied: 58
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: My Baby Just Cares For Me [6DC57E79E89D4B4E] from group high-36 -> DupeHunt Review (track added to review playlist)
+- applied: All Good Things (Come To An End) [A2FD96D6BF8D4F9F] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Blind My Mind [C4A27B450B315BD0] from group cross-album-high-2 -> DupeHunt Review (track added to review playlist)
+- applied: Blind My Mind [7A3E3D7C47CFD526] from group cross-album-high-2 -> DupeHunt Review (track added to review playlist)
+- applied: Blow It All Away [C0ED7CBE588DA29B] from group cross-album-high-4 -> DupeHunt Review (track added to review playlist)
+- applied: Blue Eyed Boy [180CB49588AC32E3] from group cross-album-high-5 -> DupeHunt Review (track added to review playlist)
+- applied: Cheated Hearts [119E595930AD1292] from group cross-album-high-6 -> DupeHunt Review (track added to review playlist)
+- applied: Cheated Hearts [9E1558487062A910] from group cross-album-high-6 -> DupeHunt Review (track added to review playlist)
+- applied: Colour Me [F38077E28ADBBF75] from group cross-album-high-8 -> DupeHunt Review (track added to review playlist)
+- applied: Crazy Angel [F2D76D3D755716FB] from group cross-album-high-9 -> DupeHunt Review (track added to review playlist)
+- applied: Crazy Angel [F4140E79B3112649] from group cross-album-high-9 -> DupeHunt Review (track added to review playlist)
+- applied: Destiny [B7D0715632D22F58] from group cross-album-high-11 -> DupeHunt Review (track added to review playlist)
+- applied: Edge Of The Ocean [7A1ADF786B867A5D] from group cross-album-high-13 -> DupeHunt Review (track added to review playlist)
+- applied: Ever Fallen In Love [519433C0D4A61AA1] from group cross-album-high-14 -> DupeHunt Review (track added to review playlist)
+- applied: Foundations [756A8C96299EA662] from group cross-album-high-15 -> DupeHunt Review (track added to review playlist)
+- applied: Gold [97C2BFFD260C4DA9] from group cross-album-high-16 -> DupeHunt Review (track added to review playlist)
+- applied: Happy Sad [4A85770EC22E3DF6] from group cross-album-high-17 -> DupeHunt Review (track added to review playlist)
+- applied: Haunted [68901F15A1BC33F6] from group cross-album-high-18 -> DupeHunt Review (track added to review playlist)
+- applied: Hear Me Out [21878A99A591DC47] from group cross-album-high-19 -> DupeHunt Review (track added to review playlist)
+- applied: Hear Me Out [E2C3A73A20479849] from group cross-album-high-19 -> DupeHunt Review (track added to review playlist)
+- applied: Here Comes The Rain Again [2421145474734F03] from group cross-album-high-21 -> DupeHunt Review (track added to review playlist)
+- applied: Hotel Song [74D2AFCD31A561B2] from group cross-album-high-22 -> DupeHunt Review (track added to review playlist)
+- applied: Hypnotic [EE3414B6CA0CA80C] from group cross-album-high-23 -> DupeHunt Review (track added to review playlist)
+- applied: Incurable (Reprise) [DBF237B2C64C7C6B] from group cross-album-high-24 -> DupeHunt Review (track added to review playlist)
+- applied: Incurable (Reprise) [19D14A2875B8D355] from group cross-album-high-24 -> DupeHunt Review (track added to review playlist)
+- applied: Inside [EF3432C326FBAAF8] from group cross-album-high-26 -> DupeHunt Review (track added to review playlist)
+- applied: It's Good To Be In Love [6F1C653268F5411B] from group cross-album-high-27 -> DupeHunt Review (track added to review playlist)
+- applied: Kemikal Girl [0D37A2E25EB75363] from group cross-album-high-28 -> DupeHunt Review (track added to review playlist)
+- applied: Kemikal Girl [AE7F4D8CCC51AE85] from group cross-album-high-28 -> DupeHunt Review (track added to review playlist)
+- applied: Long & Lazy River [07928F3E9AA3F769] from group cross-album-high-30 -> DupeHunt Review (track added to review playlist)
+- applied: Long & Lazy River [F11CFF31DB5F19D5] from group cross-album-high-30 -> DupeHunt Review (track added to review playlist)
+- applied: Long & Lazy River [B70D90A94D9C9BF3] from group cross-album-high-30 -> DupeHunt Review (track added to review playlist)
+- applied: Make Them Wonder (Explicit) [295F59FF460D4D4D] from group cross-album-high-33 -> DupeHunt Review (track added to review playlist)
+- applied: More Than I Can [7A7980911FB43D51] from group cross-album-high-34 -> DupeHunt Review (track added to review playlist)
+- applied: More Than I Can [AFFD484601C01586] from group cross-album-high-34 -> DupeHunt Review (track added to review playlist)
+- applied: Never Let Me Down [26E32BCAC41D3C98] from group cross-album-high-37 -> DupeHunt Review (track added to review playlist)
+- applied: No Difference [EC5905CBF60A59AE] from group cross-album-high-38 -> DupeHunt Review (track added to review playlist)
+- applied: Planet [88E6E7D841092EEF] from group cross-album-high-39 -> DupeHunt Review (track added to review playlist)
+- applied: Promises Like Pie-Crust [4610F4348E56C2B9] from group cross-album-high-40 -> DupeHunt Review (track added to review playlist)
+- applied: Queen Of Apology [36157CEA308EF157] from group cross-album-high-41 -> DupeHunt Review (track added to review playlist)
+- applied: Queen Of Apology [49AA61407585A637] from group cross-album-high-41 -> DupeHunt Review (track added to review playlist)
+- applied: Roads [7140F89ECBFA0D82] from group cross-album-high-43 -> DupeHunt Review (track added to review playlist)
+- applied: Roads [ACC613A814E7CCA0] from group cross-album-high-43 -> DupeHunt Review (track added to review playlist)
+- applied: Secret Heart [9C9AD8F9E0F50799] from group cross-album-high-46 -> DupeHunt Review (track added to review playlist)
+- applied: Secret Heart [89187FD7088B2AA8] from group cross-album-high-46 -> DupeHunt Review (track added to review playlist)
+- applied: Skysong [8A0CA22E22A1B366] from group cross-album-high-48 -> DupeHunt Review (track added to review playlist)
+- applied: Skysong [091ACF54170D5A79] from group cross-album-high-48 -> DupeHunt Review (track added to review playlist)
+- applied: Spotlight [7A20090FC2016C09] from group cross-album-high-50 -> DupeHunt Review (track added to review playlist)
+- applied: State Of Mind [5AFF49414A9BBDAC] from group cross-album-high-51 -> DupeHunt Review (track added to review playlist)
+- applied: This Time [21DAF2CA9DC072CE] from group cross-album-high-52 -> DupeHunt Review (track added to review playlist)
+- applied: Transfer [4A2049CCE11E1F77] from group cross-album-high-53 -> DupeHunt Review (track added to review playlist)
+- applied: Travel In Time [3A100917AEEEE098] from group cross-album-high-54 -> DupeHunt Review (track added to review playlist)
+- applied: True Faith (Live Version) [1B0ED7C3A3387C1C] from group cross-album-high-55 -> DupeHunt Review (track added to review playlist)
+- applied: True Faith (Live Version) [522413F0272B3D53] from group cross-album-high-55 -> DupeHunt Review (track added to review playlist)
+- applied: True Faith [Live Studio Recording] [FAEFD1ADBEC6A0CB] from group cross-album-high-55 -> DupeHunt Review (track added to review playlist)
+- applied: Xanax [E3C3E2B6DCD9BF61] from group cross-album-high-58 -> DupeHunt Review (track added to review playlist)
+- applied: You're Not The Only One I Know [5AF7D2ED30F124C7] from group cross-album-high-59 -> DupeHunt Review (track added to review playlist)
+- applied: You're Not The Only One I Know [91D3285E5BBEDEF8] from group cross-album-high-59 -> DupeHunt Review (track added to review playlist)

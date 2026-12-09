@@ -1,0 +1,39 @@
+Dupe Hunt Phase 1 Scan Summary
+===================================
+Generated at: 2026-12-03T04:40:36.272441+00:00
+Music.app version: 1.7.2
+Tracks reported by Music.app: 55253
+Local file tracks reported by Music.app: 29647
+Non-local/cloud tracks included: yes
+Artist filter: All India Radio
+Playlist filter: none
+Playlist seed tracks: 0
+Tracks scanned: 255
+Playlists reported by Music.app: 454
+Playlists scanned: 454
+Playlist cache source: none
+Playlist memberships attached to scanned tracks: 1132
+
+Safety:
+- Read-only scan only
+- No deletion, modification, moving, renaming, downloading, or audio decoding performed
+
+Track classes:
+- fileTrack: 164
+- sharedTrack: 91
+
+Media kinds:
+- song: 255
+
+Cloud statuses:
+- matched: 133
+- subscription: 95
+- duplicate: 14
+- uploaded: 11
+- unknown: 2
+
+Tracks with file locations: 164
+Tracks without file locations: 91
+Top-level warnings: 0
+Track warnings/location errors: 91
+Playlist warnings: 11

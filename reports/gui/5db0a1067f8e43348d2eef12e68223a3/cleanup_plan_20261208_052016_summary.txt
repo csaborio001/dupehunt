@@ -1,0 +1,53 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-08T05:20:16.458837+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/5db0a1067f8e43348d2eef12e68223a3/duplicate_candidates_20261208_052016.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/5db0a1067f8e43348d2eef12e68223a3/duplicate_decisions_20261208_052016.json
+Dry run: yes
+Duplicate groups planned: 2
+Copies considered for later removal: 2
+Playlist migrations needed: 0
+Metadata preservation items: 0
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 2
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 2 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-1] high
+Master: Pleasant [7F16DFF35225556A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Pleasant (Live) [2C4E6235162DA00D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-2] high
+Master: Taxicab Messiah [E5AB4E852F5DEF7C]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Taxicab Messiah (Live) [EAF165BB33D964CC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

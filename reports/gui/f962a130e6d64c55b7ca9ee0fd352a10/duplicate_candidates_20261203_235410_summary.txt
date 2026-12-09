@@ -1,0 +1,336 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-03T23:54:10.084723+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/f962a130e6d64c55b7ca9ee0fd352a10/music_scan_20261203_235409.json
+Scan generated at: 2026-12-03T23:54:09.948555+00:00
+Artist filter: Amy Winehouse
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 15
+Tracks in duplicate groups: 33
+Extra copies beyond one per group: 18
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 1 top-level warnings
+- source scan had 11 playlist warnings
+- source scan had 23 track warnings/location errors
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'a song for you', 'artist': 'amy winehouse', 'album': 'Lioness: Hidden Treasures', 'albums': ['Lioness: Hidden Treasures'], 'duration_seconds': '269-271'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: A Song For You
+  persistent ID: 4EADE17ED430064E
+  album: Lioness: Hidden Treasures
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amy Winehouse/Lioness_ Hidden Treasures/12 A Song For You.mp3
+- copy: A Song for You
+  persistent ID: C6A1CBC107E1CD0A
+  album: Lioness: Hidden Treasures
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: Old Linner
+  location: <missing>
+
+[high-2] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'addicted', 'artist': 'amy winehouse', 'album': 'Back To Black', 'albums': ['Back To Black'], 'duration_seconds': '165'}
+- MASTER: Addicted
+  persistent ID: 0355B41F5E870C4F
+  album: Back To Black
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Back To Black/11 Addicted.m4a
+- copy: Addicted
+  persistent ID: 3300EA7056DD86A6
+  album: Back To Black
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114647; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amy Winehouse/Back To Black/11 Addicted.mp3
+
+[high-4] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'best friends right', 'artist': 'amy winehouse', 'album': 'Lioness: Hidden Treasures', 'albums': ['Lioness: Hidden Treasures'], 'duration_seconds': '176'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Best Friends, Right?
+  persistent ID: 7DE090AD777BDC53
+  album: Lioness: Hidden Treasures
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amy Winehouse/Lioness_ Hidden Treasures/10 Best Friends, Right_.mp3
+- copy: Best Friends, Right?
+  persistent ID: F96040EA5B5C912F
+  album: Lioness: Hidden Treasures
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-5] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'between the cheats', 'artist': 'amy winehouse', 'album': 'Lioness: Hidden Treasures', 'albums': ['Lioness: Hidden Treasures'], 'duration_seconds': '214'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Between The Cheats
+  persistent ID: 588CF080291031B3
+  album: Lioness: Hidden Treasures
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amy Winehouse/Lioness_ Hidden Treasures/02 Between The Cheats.mp3
+- copy: Between the Cheats
+  persistent ID: E94CAAE34DDD074A
+  album: Lioness: Hidden Treasures
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37660; reasons: unknown format family, 256 kbps, missing file path, favorited
+  editable playlists: Old Linner
+  location: <missing>
+
+[high-6] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'half time', 'artist': 'amy winehouse', 'album': 'Lioness: Hidden Treasures', 'albums': ['Lioness: Hidden Treasures'], 'duration_seconds': '231-234'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Half Time
+  persistent ID: 0035515684282390
+  album: Lioness: Hidden Treasures
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amy Winehouse/Lioness_ Hidden Treasures/08 Half Time.mp3
+- copy: Half Time
+  persistent ID: 9145C2645E3E765C
+  album: Lioness: Hidden Treasures
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: Old Linner
+  location: <missing>
+
+[high-10] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'me  mr jones', 'artist': 'amy winehouse', 'album': '<multiple>', 'albums': ['Back To Black', 'Back to Black'], 'duration_seconds': '153'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Me & Mr. Jones
+  persistent ID: 16CFBA044E6D57A8
+  album: Back To Black
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114647; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Back To Black/03 Me & Mr. Jones.mp3
+- copy: Me & Mr Jones
+  persistent ID: 83BD4C8F17C2F7AC
+  album: Back to Black
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-11] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'our day will come', 'artist': 'amy winehouse', 'album': 'Lioness: Hidden Treasures', 'albums': ['Lioness: Hidden Treasures'], 'duration_seconds': '169-170'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Our Day Will Come
+  persistent ID: 0A32563B15AD9F4C
+  album: Lioness: Hidden Treasures
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114647; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amy Winehouse/Lioness_ Hidden Treasures/01 Our Day Will Come.mp3
+- copy: Our Day Will Come
+  persistent ID: CD294257B1500E70
+  album: Lioness: Hidden Treasures
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: Old Linner
+  location: <missing>
+
+[high-12] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'tears dry', 'artist': 'amy winehouse', 'album': 'Lioness: Hidden Treasures', 'albums': ['Lioness: Hidden Treasures'], 'duration_seconds': '248-249'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Tears Dry
+  persistent ID: 7C423CF3C7192175
+  album: Lioness: Hidden Treasures
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amy Winehouse/Lioness_ Hidden Treasures/03 Tears Dry.mp3
+- copy: Tears Dry (Original Version)
+  persistent ID: 7D7387E583C793EF
+  album: Lioness: Hidden Treasures
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: Old Linner
+  location: <missing>
+
+[high-14] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'wake up alone', 'artist': 'amy winehouse', 'album': 'Back To Black', 'albums': ['Back To Black'], 'duration_seconds': '222'}
+- MASTER: Wake Up Alone
+  persistent ID: F8EFD75756D1D55F
+  album: Back To Black
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amy Winehouse/Back To Black/08 Wake Up Alone.m4a
+- copy: Wake Up Alone
+  persistent ID: 6DE3C795DB6EF282
+  album: Back To Black
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Back To Black/08 Wake Up Alone.mp3
+- copy: Wake Up Alone
+  persistent ID: D0AC4D3F6D6FF43C
+  album: Back To Black
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amy Winehouse/Back To Black/08 Wake Up Alone.mp3
+
+[high-16] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'wake up alone', 'artist': 'amy winehouse', 'album': 'Lioness: Hidden Treasures', 'albums': ['Lioness: Hidden Treasures'], 'duration_seconds': '264-266'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Wake Up Alone
+  persistent ID: DD8359DA07BB7F37
+  album: Lioness: Hidden Treasures
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amy Winehouse/Lioness_ Hidden Treasures/09 Wake Up Alone.mp3
+- copy: Wake Up Alone (Original Recording)
+  persistent ID: 8DE253E71A0C72BE
+  album: Lioness: Hidden Treasures
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: Old Linner
+  location: <missing>
+
+[high-17] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'will you still love me tomorrow', 'artist': 'amy winehouse', 'album': 'Lioness: Hidden Treasures', 'albums': ['Lioness: Hidden Treasures'], 'duration_seconds': '263'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Will You Still Love Me Tomorrow?
+  persistent ID: 17594D547BFD2FA7
+  album: Lioness: Hidden Treasures
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amy Winehouse/Lioness_ Hidden Treasures/04 Will You Still Love Me Tomorrow_.mp3
+- copy: Will You Still Love Me Tomorrow? (2011)
+  persistent ID: 5DC5D14016498C7D
+  album: Lioness: Hidden Treasures
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: Old Linner
+  location: <missing>
+
+[high-18] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'you know im no good', 'artist': 'amy winehouse', 'album': 'Back To Black', 'albums': ['Back To Black'], 'duration_seconds': '257'}
+- MASTER: You Know I'm No Good
+  persistent ID: 2DDC92E2BD1B7515
+  album: Back To Black
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Back To Black/02 You Know I'm No Good.m4a
+- copy: 02 You Know I'm No Good
+  persistent ID: 6AD8026F79CEEE1F
+  album: Back To Black
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114751; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Back To Black/02 You Know I'm No Good.mp3
+
+[cross-album-high-3] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'back to black', 'artist': 'amy winehouse', 'album': '<multiple>', 'albums': ['Back To Black', 'Back to Black (Deluxe Edition)'], 'duration_seconds': '241'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Back To Black
+  persistent ID: 9F24FB70E908BFA2
+  album: Back To Black
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114750; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track, favorited
+  editable playlists: C->P
+  location: /Volumes/Musique/iTunes/Music/Compilations/Back To Black/05 Back To Black.mp3
+- copy: Back To Black
+  persistent ID: 935A17CC2FDF490F
+  album: Back to Black (Deluxe Edition)
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-7] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'just friends', 'artist': 'amy winehouse', 'album': '<multiple>', 'albums': ['Back To Black', 'Party Mix'], 'duration_seconds': '192-193'}
+Warning: tracks are from different albums
+- MASTER: Just Friends
+  persistent ID: CB19C7A3D44AA036
+  album: Back To Black
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amy Winehouse/Back To Black/04 Just Friends.m4a
+- copy: Just Friends
+  persistent ID: F0DD8F6A49F22503
+  album: Party Mix
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Party Mix/Just Friends.mp3
+- copy: Just Friends
+  persistent ID: FCC07241BF49247D
+  album: Back To Black
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Back To Black/04 Just Friends.mp3
+- copy: Just Friends
+  persistent ID: 31EB4FBA9A53C04E
+  album: Back To Black
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Amy Winehouse/Back To Black/04 Just Friends.mp3
+
+[cross-album-high-13] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'valerie', 'artist': 'amy winehouse', 'album': '<multiple>', 'albums': ['Back To Black', 'Back to Black: B-Sides'], 'duration_seconds': '234'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Valerie
+  persistent ID: 5BA0AC0DB0AB5E68
+  album: Back To Black
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Back To Black/12 Valerie.mp3
+- copy: Valerie
+  persistent ID: FE5F006465C59F19
+  album: Back to Black: B-Sides
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: Old Linner
+  location: <missing>

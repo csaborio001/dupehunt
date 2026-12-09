@@ -1,0 +1,40 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-01T23:26:21.052412+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/3446b1fca10a48a8a98a41ef645cd3be/duplicate_candidates_20261201_232621.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/3446b1fca10a48a8a98a41ef645cd3be/duplicate_decisions_20261201_232621.json
+Dry run: yes
+Duplicate groups planned: 1
+Copies considered for later removal: 2
+Playlist migrations needed: 0
+Metadata preservation items: 0
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 1
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 11 playlist warnings
+
+[high-1] high
+Master: Danny, Dakota & the Wishing Well [93709FB44E97F711]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Danny, Dakota & the Wishing Well [009E0AF25792EEC0]
+- Danny, Dakota & the Wishing Well [A8D9AE4D21DA19A6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

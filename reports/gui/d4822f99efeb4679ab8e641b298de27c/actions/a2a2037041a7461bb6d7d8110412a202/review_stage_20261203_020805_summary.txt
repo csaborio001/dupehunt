@@ -1,0 +1,20 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-03T02:08:05.181963+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/d4822f99efeb4679ab8e641b298de27c/cleanup_plan_20261203_005510.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 1
+Applied: 1
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Usted Se Me Llevo La Vida [C1CA84C727F7A15F] from group high-1 -> DupeHunt Review (track added to review playlist)

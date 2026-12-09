@@ -1,0 +1,242 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T06:08:20.834025+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/f9869eeb22b8450ba5d2a93422472043/music_scan_20261207_060817.json
+Scan generated at: 2026-12-07T06:08:17.760900+00:00
+Artist filter: April's Motel Room
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 13
+Tracks in duplicate groups: 26
+Extra copies beyond one per group: 13
+Timing: matching_and_master_selection: 0.004s
+Timing: candidate_memberships: 3.062s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'black 14', 'artist': 'aprils motel room', 'album': 'black 14', 'albums': ['Black 14'], 'duration_seconds': '289'}
+- MASTER: Black 14
+  persistent ID: 2A7BC4999ADCAEFB
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113047; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/09 Black 14.mp3
+- copy: Black 14
+  persistent ID: 835D31D89303B4FA
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113047; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/09 Black 14 1.mp3
+
+[high-2] HIGH - same name, artist, album, and duration
+Key: {'name': 'california', 'artist': 'aprils motel room', 'album': 'black 14', 'albums': ['Black 14'], 'duration_seconds': '204'}
+- MASTER: California
+  persistent ID: 7BFA909AE65B8974
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/02 California 1.mp3
+- copy: California
+  persistent ID: 0E5F88F86907E608
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/02 California.mp3
+
+[high-3] HIGH - same name, artist, album, and duration
+Key: {'name': 'chrysanthemum', 'artist': 'aprils motel room', 'album': 'black 14', 'albums': ['Black 14'], 'duration_seconds': '240'}
+- MASTER: Chrysanthemum
+  persistent ID: 278EA5909A8FA632
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/12 Chrysanthemum.mp3
+- copy: Chrysanthemum
+  persistent ID: 357D2AE500027CFC
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/12 Chrysanthemum 1.mp3
+
+[high-4] HIGH - same name, artist, album, and duration
+Key: {'name': 'dharma', 'artist': 'aprils motel room', 'album': 'black 14', 'albums': ['Black 14'], 'duration_seconds': '208'}
+- MASTER: Dharma
+  persistent ID: B857C4E71D35E7FF
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/04 Dharma.mp3
+- copy: Dharma
+  persistent ID: 8AE27931AF527CEB
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/04 Dharma 1.mp3
+
+[high-5] HIGH - same name, artist, album, and duration
+Key: {'name': 'get down jerry', 'artist': 'aprils motel room', 'album': 'black 14', 'albums': ['Black 14'], 'duration_seconds': '261'}
+- MASTER: Get Down Jerry
+  persistent ID: 23F236C1252CDD0B
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/03 Get Down Jerry 1.mp3
+- copy: Get Down Jerry
+  persistent ID: AA0224A37E298A50
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/03 Get Down Jerry.mp3
+
+[high-6] HIGH - same name, artist, album, and duration
+Key: {'name': 'get her way', 'artist': 'aprils motel room', 'album': 'black 14', 'albums': ['Black 14'], 'duration_seconds': '206'}
+- MASTER: Get Her Way
+  persistent ID: 409F1CD628E9CD66
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/08 Get Her Way.mp3
+- copy: Get Her Way
+  persistent ID: D4EA1C7811BEE678
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/08 Get Her Way 1.mp3
+
+[high-7] HIGH - same name, artist, album, and duration
+Key: {'name': 'god', 'artist': 'aprils motel room', 'album': 'black 14', 'albums': ['Black 14'], 'duration_seconds': '257'}
+- MASTER: God
+  persistent ID: 3651623E9BFAA347
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/01 God 1.mp3
+- copy: God
+  persistent ID: 83ECD32A9C4BB218
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/01 God.mp3
+
+[high-8] HIGH - same name, artist, album, and duration
+Key: {'name': 'need', 'artist': 'aprils motel room', 'album': 'black 14', 'albums': ['Black 14'], 'duration_seconds': '212'}
+- MASTER: Need
+  persistent ID: 14162824CF2A0AF5
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/11 Need 1.mp3
+- copy: Need
+  persistent ID: 6B7F6460E6DF556B
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/11 Need.mp3
+
+[high-9] HIGH - same name, artist, album, and duration
+Key: {'name': 'nickell bag', 'artist': 'aprils motel room', 'album': 'black 14', 'albums': ['Black 14'], 'duration_seconds': '251'}
+- MASTER: Nickell Bag
+  persistent ID: 5A948B714C31EDA0
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/05 Nickell Bag.mp3
+- copy: Nickell Bag
+  persistent ID: 789E37BC6EB8F516
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/05 Nickell Bag 1.mp3
+
+[high-10] HIGH - same name, artist, album, and duration
+Key: {'name': 'paper courage', 'artist': 'aprils motel room', 'album': 'black 14', 'albums': ['Black 14'], 'duration_seconds': '334'}
+- MASTER: Paper Courage
+  persistent ID: A43264715A530A6F
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113048; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/10 Paper Courage 1.mp3
+- copy: Paper Courage
+  persistent ID: 58646A90CDF12FA4
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113048; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/10 Paper Courage.mp3
+
+[high-11] HIGH - same name, artist, album, and duration
+Key: {'name': 'rip', 'artist': 'aprils motel room', 'album': 'black 14', 'albums': ['Black 14'], 'duration_seconds': '45'}
+- MASTER: R.I.P.
+  persistent ID: 5C2A93ECE9EC2985
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113042; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/06 R.I.P. 1.mp3
+- copy: R.I.P.
+  persistent ID: 81E03A335CFF5586
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113042; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/06 R.I.P..mp3
+
+[high-12] HIGH - same name, artist, album, and duration
+Key: {'name': 'riverside', 'artist': 'aprils motel room', 'album': 'black 14', 'albums': ['Black 14'], 'duration_seconds': '244'}
+- MASTER: Riverside
+  persistent ID: 1A609E4420AF5F1A
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/07 Riverside.mp3
+- copy: Riverside
+  persistent ID: BB4CAD4757E70DC5
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/07 Riverside 1.mp3
+
+[high-13] HIGH - same name, artist, album, and duration
+Key: {'name': 'youme', 'artist': 'aprils motel room', 'album': 'black 14', 'albums': ['Black 14'], 'duration_seconds': '261'}
+- MASTER: You/Me
+  persistent ID: A4308180A65D4E2F
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/13 You_Me 1.mp3
+- copy: You/Me
+  persistent ID: B8FB66F8312172DF
+  album: Black 14
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/April's Motel Room/Black 14/13 You_Me.mp3

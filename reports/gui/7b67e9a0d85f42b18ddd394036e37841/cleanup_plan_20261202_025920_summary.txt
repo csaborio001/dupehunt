@@ -1,0 +1,51 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-02T02:59:20.859801+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/7b67e9a0d85f42b18ddd394036e37841/duplicate_candidates_20261202_025920.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/7b67e9a0d85f42b18ddd394036e37841/duplicate_decisions_20261202_025920.json
+Dry run: yes
+Duplicate groups planned: 2
+Copies considered for later removal: 3
+Playlist migrations needed: 0
+Metadata preservation items: 0
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 2
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 10 playlist warnings
+
+[high-1] high
+Master: Make You Feel My Love [8EAA74D7D0639C15]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Make You Feel My Love [273AF285892A6236]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-2] high
+Master: That's It, I Quit, I'm Moving On (Live) [C7A262A1B460BAA9]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- That's It, I Quit, I'm Moving On (Live) [CBF55A54510906C4]
+- That's It, I Quit, I'm Moving On (Live) [55E42FA42FED05B7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

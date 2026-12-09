@@ -1,0 +1,49 @@
+Dupe Hunt Phase 1 Scan Summary
+===================================
+Generated at: 2026-12-09T02:19:34.255325+00:00
+Music.app version: 1.7.2
+Tracks reported by Music.app: 53514
+Local file tracks reported by Music.app: 32127
+Non-local/cloud tracks included: yes
+Artist filter: none
+Playlist filter: Mellow Drama
+Playlist seed tracks: 1001
+Tracks scanned: 500
+Playlists reported by Music.app: 463
+Playlists scanned: 0
+Playlist cache source: none
+Playlist memberships attached to scanned tracks: 0
+
+Safety:
+- Read-only scan only
+- No deletion, modification, moving, renaming, downloading, or audio decoding performed
+
+Track classes:
+- sharedTrack: 259
+- fileTrack: 241
+
+Media kinds:
+- song: 500
+
+Cloud statuses:
+- matched: 218
+- subscription: 195
+- uploaded: 63
+- unknown: 15
+- no longer available: 5
+- duplicate: 3
+- removed: 1
+
+Tracks with file locations: 241
+Tracks without file locations: 259
+Top-level warnings: 1
+Track warnings/location errors: 259
+Playlist warnings: 0
+
+Stage timings (seconds; scan total includes the scan stages):
+- library_overview: 0.351
+- playlist_match_index: 1.222
+- track_metadata: 126.671
+- playlist_metadata: 0.000
+- membership_attachment: 0.005
+- scan_total: 127.028

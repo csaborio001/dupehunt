@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-12-01T23:46:03.582399+00:00",
+  "source_duplicate_report": "/Users/csaborio/code/dupe-hunt/reports/gui/fca464fcc76041a9adfbc1ca567a6057/duplicate_candidates_20261201_234603.json",
+  "duplicate_report_generated_at": "2026-12-01T23:46:03.581678+00:00",
+  "dry_run": true,
+  "decisions": [
+    {
+      "group_id": "high-1",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-2",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-3",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    }
+  ],
+  "unresolved_group_ids": [],
+  "invalid_group_ids": [],
+  "warnings": []
+}

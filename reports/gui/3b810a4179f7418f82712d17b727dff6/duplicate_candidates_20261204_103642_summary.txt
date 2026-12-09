@@ -1,0 +1,967 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-04T10:36:42.875827+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/3b810a4179f7418f82712d17b727dff6/music_scan_20261204_103642.json
+Scan generated at: 2026-12-04T10:36:42.721628+00:00
+Artist filter: Ana Torroja
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 37
+Tracks in duplicate groups: 116
+Extra copies beyond one per group: 79
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 10 playlist warnings
+- source scan had 12 track warnings/location errors
+
+[high-6] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'aire', 'artist': 'ana torroja', 'album': 'Me cuesta tanto olvidarte', 'albums': ['Me cuesta tanto olvidarte'], 'duration_seconds': '365'}
+- MASTER: Aire
+  persistent ID: 9E972C7F4D9B1476
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114655; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/12 Aire.mp3
+- copy: Aire
+  persistent ID: 512C44ACB7AFD1DC
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114655; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/12 Aire.mp3
+
+[high-7] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'ay que pesado', 'artist': 'ana torroja', 'album': '<multiple>', 'albums': ['Me Cuesta Tanto Olvidarte', 'Me cuesta tanto olvidarte'], 'duration_seconds': '224'}
+- MASTER: Ay Que Pesado
+  persistent ID: 16BC4248A1A5BAB8
+  album: Me Cuesta Tanto Olvidarte
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/07 Ay Que Pesado.m4a
+- copy: Ay Que Pesado
+  persistent ID: 9BD5B46A17E92080
+  album: Me Cuesta Tanto Olvidarte
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/07 Ay Que Pesado.m4a
+- copy: Ay Que Pesado
+  persistent ID: 84DB80AD7122AA67
+  album: Me Cuesta Tanto Olvidarte
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124001; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Me Cuesta Tanto Olvidarte/07 Ay Que Pesado 1.m4a
+- copy: Ay qué pesado
+  persistent ID: D1B961A38A57DEE7
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/07 Ay qué pesado.mp3
+- copy: Ay qué pesado
+  persistent ID: EBE81E55F966A9FD
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/07 Ay qué pesado.mp3
+
+[high-11] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'barco a venus', 'artist': 'ana torroja', 'album': 'Me cuesta tanto olvidarte', 'albums': ['Me cuesta tanto olvidarte'], 'duration_seconds': '219'}
+- MASTER: Barco a venus
+  persistent ID: 2DEAB6ADB7FC4565
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/10 Barco a venus.mp3
+- copy: Barco a venus
+  persistent ID: C448EDE9C15C0993
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/10 Barco a venus.mp3
+
+[high-12] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'busco algo barato', 'artist': 'ana torroja', 'album': 'Me cuesta tanto olvidarte', 'albums': ['Me cuesta tanto olvidarte'], 'duration_seconds': '263'}
+- MASTER: Busco algo barato
+  persistent ID: B209BEABD00CA5FC
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/09 Busco algo barato.mp3
+- copy: Busco algo barato
+  persistent ID: F64E293EE750C36D
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/09 Busco algo barato.mp3
+
+[high-13] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'cada historia', 'artist': 'ana torroja', 'album': 'Esencial', 'albums': ['Esencial'], 'duration_seconds': '284'}
+- MASTER: Cada historia (feat. Presuntos Implicados)
+  persistent ID: 78EACF6889C33DEF
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/16 Cada historia (feat. Presuntos Implicados).mp3
+- copy: Cada historia (feat. Presuntos Implicados)
+  persistent ID: 68B05E0A73A9AB30
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/16 Cada historia (feat. Presuntos Implicados).mp3
+
+[high-14] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'cada historia', 'artist': 'ana torroja', 'album': 'Esencial', 'albums': ['Esencial'], 'duration_seconds': '298'}
+- MASTER: Cada Historia (con Presuntos Implicados)
+  persistent ID: B4ED280FE368D8C1
+  album: Esencial
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-16 Cada Historia (con Presuntos Implicados).mp3
+- copy: Cada Historia (con Presuntos Implicados)
+  persistent ID: 553141E60EB85BD7
+  album: Esencial
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-16 Cada Historia (con Presuntos Implicados).mp3
+
+[high-16] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'como suenan las sirenas', 'artist': 'ana torroja', 'album': 'Esencial', 'albums': ['Esencial'], 'duration_seconds': '241-245'}
+- MASTER: Como sueñan las sirenas (Pumpin Doll's radio edit)
+  persistent ID: 724A6914DE60CEA2
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/17 Como sueñan las sirenas (Pumpin Doll's radio edit).mp3
+- copy: Como sueñan las sirenas
+  persistent ID: 6145A9283CF0FC32
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/05 Como sueñan las sirenas.mp3
+- copy: Como sueñan las sirenas
+  persistent ID: 6FB05E954CD59AB8
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/05 Como sueñan las sirenas.mp3
+- copy: Como sueñan las sirenas (Pumpin Doll's radio edit)
+  persistent ID: 73714F2CECC38C38
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/17 Como sueñan las sirenas (Pumpin Doll's radio edit).mp3
+
+[high-19] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'con solo un beso', 'artist': 'ana torroja', 'album': 'Frágil', 'albums': ['Frágil'], 'duration_seconds': '243-247'}
+- MASTER: Con sólo un beso
+  persistent ID: E1478D11F6F5186E
+  album: Frágil
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Frágil/01 Con sólo un beso.m4a
+- copy: Con Sólo un Beso (acústica)
+  persistent ID: C9CE889348852DCC
+  album: Frágil
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Frágil/14 Con Sólo un Beso (acústica).mp3
+- copy: Con sólo un beso
+  persistent ID: 2C761258964900B3
+  album: Frágil
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Frágil/01 Con sólo un beso.mp3
+
+[high-21] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'corazones', 'artist': 'ana torroja', 'album': 'Esencial', 'albums': ['Esencial'], 'duration_seconds': '235-236'}
+- MASTER: Corazones (feat. Miguel Bosé)
+  persistent ID: 9D19B8CC68A3B36A
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/07 Corazones (feat. Miguel Bosé).mp3
+- copy: Corazones (con Miguel Bosé)
+  persistent ID: 0462C50983FF6706
+  album: Esencial
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-07 Corazones (con Miguel Bosé).mp3
+- copy: Corazones (feat. Miguel Bosé)
+  persistent ID: ABA617245C5CC57C
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/07 Corazones (feat. Miguel Bosé).mp3
+
+[high-23] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'cruz de navajas', 'artist': 'ana torroja', 'album': 'Me cuesta tanto olvidarte', 'albums': ['Me cuesta tanto olvidarte'], 'duration_seconds': '309'}
+- MASTER: Cruz de navajas
+  persistent ID: 8390EE658957CBF6
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114653; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/11 Cruz de navajas.mp3
+- copy: Cruz de navajas
+  persistent ID: 0CEEBEBB21F47B3A
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114653; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/11 Cruz de navajas.mp3
+
+[high-24] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'cuatro dias', 'artist': 'ana torroja', 'album': 'Frágil', 'albums': ['Frágil'], 'duration_seconds': '164'}
+- MASTER: Cuatro dias
+  persistent ID: DD782167F696EC93
+  album: Frágil
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112723; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Frágil/10 Cuatro dias.mp3
+- copy: Cuatro dias
+  persistent ID: 037A584EE1B115EE
+  album: Frágil
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112723; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Frágil/10 Cuatro dias 1.mp3
+- copy: Cuatro dias
+  persistent ID: CDD053A27A566F76
+  album: Frágil
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112723; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Frágil/10 Cuatro dias 1.mp3
+
+[high-26] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'disculpa', 'artist': 'ana torroja', 'album': 'Conexión (En Vivo)', 'albums': ['Conexión (En Vivo)'], 'duration_seconds': '238'}
+- MASTER: Disculpa (En Vivo)
+  persistent ID: CEF01200BFF59C56
+  album: Conexión (En Vivo)
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Conexión (En Vivo)/04 Disculpa (En Vivo).mp3
+- copy: Disculpa (En Vivo)
+  persistent ID: E490D7F259B5886C
+  album: Conexión (En Vivo)
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Conexión (En Vivo)/1-04 Disculpa (En Vivo) 1.mp3
+
+[high-27] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'duele el amor', 'artist': 'ana torroja', 'album': 'Esencial', 'albums': ['Esencial'], 'duration_seconds': '275-277'}
+- MASTER: Duele El Amor
+  persistent ID: B4B25EDBE96585D8
+  album: Esencial
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-04 Duele El Amor.m4a
+- copy: Duele el amor (feat. Aleks Syntek)
+  persistent ID: FF75E42193CB99EC
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/04 Duele el amor (feat. Aleks Syntek).mp3
+- copy: Duele el amor (feat. Aleks Syntek)
+  persistent ID: A51D9862A83A495A
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/04 Duele el amor (feat. Aleks Syntek).mp3
+- copy: Duele El Amor
+  persistent ID: 88D320E7961C51AA
+  album: Esencial
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-04 Duele El Amor.mp3
+
+[high-30] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'el mapa de tu corazon', 'artist': 'ana torroja', 'album': 'Me cuesta tanto olvidarte', 'albums': ['Me cuesta tanto olvidarte'], 'duration_seconds': '255'}
+- MASTER: El mapa de tu corazón
+  persistent ID: 058764E1F93FBAA6
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/13 El mapa de tu corazón.mp3
+- copy: El mapa de tu corazón
+  persistent ID: 6CA05CBEA0E95CD8
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/13 El mapa de tu corazón.mp3
+
+[high-31] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'fragil', 'artist': 'ana torroja', 'album': 'Frágil', 'albums': ['Frágil'], 'duration_seconds': '228-229'}
+- MASTER: Frágil
+  persistent ID: 2D12EAA0703A66CF
+  album: Frágil
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Frágil/06 Frágil 1.mp3
+- copy: Frágil
+  persistent ID: 92C4BD21F034D13A
+  album: Frágil
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Frágil/06 Frágil.mp3
+- copy: Frágil
+  persistent ID: 08AC45A8B329DC13
+  album: Frágil
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Frágil/06 Frágil 1.mp3
+
+[high-33] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'hijo de la luna', 'artist': 'ana torroja', 'album': '<multiple>', 'albums': ['Me Cuesta Tanto Olvidarte', 'Me cuesta tanto olvidarte'], 'duration_seconds': '278'}
+- MASTER: Hijo de la Luna
+  persistent ID: B1E38F1975ADC945
+  album: Me Cuesta Tanto Olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/02 Hijo de la Luna.mp3
+- copy: Hijo de la luna
+  persistent ID: 43CCC808E5909312
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/02 Hijo de la luna 1.mp3
+
+[high-37] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'la fuerza del destino', 'artist': 'ana torroja', 'album': 'Me cuesta tanto olvidarte', 'albums': ['Me cuesta tanto olvidarte'], 'duration_seconds': '283'}
+- MASTER: La fuerza del destino
+  persistent ID: D52ABE3B92298ACB
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/06 La fuerza del destino.mp3
+- copy: La fuerza del destino
+  persistent ID: 75EEE8EFE9A23157
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/06 La fuerza del destino.mp3
+
+[high-41] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'los amantes', 'artist': 'ana torroja', 'album': '<multiple>', 'albums': ['Me Cuesta Tanto Olvidarte', 'Me cuesta tanto olvidarte'], 'duration_seconds': '252'}
+- MASTER: Los Amantes
+  persistent ID: A162F079250264EB
+  album: Me Cuesta Tanto Olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/01 Los Amantes.mp3
+- copy: Los amantes
+  persistent ID: A5A28A3B9F06D40C
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/01 Los Amantes.mp3
+
+[high-42] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'maquillaje', 'artist': 'ana torroja', 'album': 'Me cuesta tanto olvidarte', 'albums': ['Me cuesta tanto olvidarte'], 'duration_seconds': '218'}
+- MASTER: Maquillaje
+  persistent ID: 979CB4E504274177
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/04 Maquillaje.mp3
+- copy: Maquillaje
+  persistent ID: B8C23C40F48E6E64
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/04 Maquillaje.mp3
+
+[high-43] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'me cole en una fiesta', 'artist': 'ana torroja', 'album': 'Me cuesta tanto olvidarte', 'albums': ['Me cuesta tanto olvidarte'], 'duration_seconds': '218'}
+- MASTER: Me colé en una fiesta
+  persistent ID: 18276E3A30E2E9D9
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/05 Me colé en una fiesta.mp3
+- copy: Me colé en una fiesta
+  persistent ID: 20E58A49F98A9465
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/05 Me colé en una fiesta.mp3
+
+[high-44] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'menos mas', 'artist': 'ana torroja', 'album': 'Frágil', 'albums': ['Frágil'], 'duration_seconds': '188'}
+- MASTER: Menos, más
+  persistent ID: E457A6BB96FEB29E
+  album: Frágil
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Frágil/11 Menos, más 1.mp3
+- copy: Menos, más
+  persistent ID: CC17D90FCC3B47B3
+  album: Frágil
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Frágil/11 Menos, más.mp3
+- copy: Menos, más
+  persistent ID: 6DFC0F0FA7BDBFB2
+  album: Frágil
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Frágil/11 Menos, más 1.mp3
+- copy: Menos, más
+  persistent ID: 5A1089F33E62C2AB
+  album: Frágil
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Frágil/11 Menos, más 2.mp3
+
+[high-47] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'mes prieres', 'artist': 'ana torroja', 'album': 'Esencial', 'albums': ['Esencial'], 'duration_seconds': '223-225'}
+- MASTER: Mes Prières
+  persistent ID: 049BE13413E9417A
+  album: Esencial
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-09 Mes Prières.m4a
+- copy: Mes prieres
+  persistent ID: 3968AC4CF2846082
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/09 Mes prieres.mp3
+- copy: Mes prieres
+  persistent ID: A0E9C0D2CE469EDE
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/09 Mes prieres.mp3
+- copy: Mes Prières
+  persistent ID: 4B2BED7400D8EAE5
+  album: Esencial
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-09 Mes Prières.mp3
+
+[high-56] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'no me canso', 'artist': 'ana torroja', 'album': 'Esencial', 'albums': ['Esencial'], 'duration_seconds': '273-275'}
+- MASTER: No me canso (Inédito)
+  persistent ID: F53C680C0366FCAC
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/18 No me canso (Inédito).mp3
+- copy: No me canso (Inédito)
+  persistent ID: FE60D5659170D8B1
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/18 No me canso (Inédito).mp3
+- copy: No Me Canso
+  persistent ID: 2129A597C866ED46
+  album: Esencial
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-18 No Me Canso.mp3
+
+[high-61] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'qui a le droit', 'artist': 'ana torroja', 'album': 'Esencial', 'albums': ['Esencial'], 'duration_seconds': '223-225'}
+- MASTER: Qui a le droit (feat. Patrick Bruel)
+  persistent ID: CDF582A6050D1131
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/13 Qui a le droit (feat. Patrick Bruel).mp3
+- copy: Qui a le droit (feat. Patrick Bruel)
+  persistent ID: 79E32475F827E3AD
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/13 Qui a le droit (feat. Patrick Bruel).mp3
+- copy: Qui A Le Droit
+  persistent ID: 976282BF9C5E3420
+  album: Esencial
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-13 Qui A Le Droit.mp3
+
+[high-74] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'un ano mas', 'artist': 'ana torroja', 'album': 'Me cuesta tanto olvidarte', 'albums': ['Me cuesta tanto olvidarte'], 'duration_seconds': '312'}
+- MASTER: Un año más
+  persistent ID: 82F920F8EE041869
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114653; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/03 Un año más.mp3
+- copy: Un año más
+  persistent ID: 1F37B4E1BDC053B8
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114653; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/03 Un año más.mp3
+
+[cross-album-high-1] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'a contratiempo', 'artist': 'ana torroja', 'album': '<multiple>', 'albums': ['Esencial', 'Puntos Cardinales'], 'duration_seconds': '278-282'}
+Warning: tracks are from different albums
+- MASTER: A contratiempo
+  persistent ID: E3D41B08B5F561BC
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/01 A contratiempo.mp3
+- copy: A Contratiempo
+  persistent ID: E783DFF502D9A52F
+  album: Puntos Cardinales
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Puntos Cardinales/05 A Contratiempo.mp3
+- copy: A Contratiempo
+  persistent ID: 1CA84D540F571BC6
+  album: Puntos Cardinales
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Puntos Cardinales/05 A Contratiempo 1.mp3
+- copy: A contratiempo (bottomless)
+  persistent ID: B82A60C8052733C1
+  album: Puntos Cardinales
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Puntos Cardinales/05 A contratiempo (bottomless).mp3
+- copy: A contratiempo
+  persistent ID: B682E9D5EB314E2F
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/01 A contratiempo.mp3
+- copy: A Contratiempo
+  persistent ID: 65EE0B0A86DFD46B
+  album: Esencial
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-01 A Contratiempo.mp3
+
+[cross-album-high-34] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'hoy igual que ayer', 'artist': 'ana torroja', 'album': '<multiple>', 'albums': ['Esencial', 'Frágil'], 'duration_seconds': '234-237'}
+Warning: tracks are from different albums
+- MASTER: Hoy igual que ayer (feat. Saúl Hernández)
+  persistent ID: 4945DA8736EAB8FD
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/15 Hoy igual que ayer (feat. Saúl Hernández).mp3
+- copy: Hoy igual que ayer (feat. Saúl Hernández)
+  persistent ID: F3CFF0823C36A4B7
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/15 Hoy igual que ayer (feat. Saúl Hernández).mp3
+- copy: Hoy Igual Que Ayer (con Saul de Jaguares)
+  persistent ID: 93EB4ECF81BBB145
+  album: Esencial
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-15 Hoy Igual Que Ayer (con Saul de Jaguares).mp3
+- copy: Hoy igual que ayer
+  persistent ID: 82625560EC733A14
+  album: Frágil
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Frágil/09 Hoy igual que ayer.mp3
+
+[cross-album-high-38] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'libelula', 'artist': 'ana torroja', 'album': '<multiple>', 'albums': ['Esencial', 'Frágil'], 'duration_seconds': '221-223'}
+Warning: tracks are from different albums
+- MASTER: Libelula
+  persistent ID: 2F2F12782F073269
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/10 Libelula.mp3
+- copy: Libelula
+  persistent ID: D8DF83F5588610E2
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/10 Libelula.mp3
+- copy: Libélula
+  persistent ID: 100F3C05DB372216
+  album: Frágil
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Latino Lento
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Frágil/02 Libélula.mp3
+- copy: Libélula
+  persistent ID: EBACE9A7B786716C
+  album: Esencial
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-10 Libélula.mp3
+
+[cross-album-high-50] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'mujer contra mujer', 'artist': 'ana torroja', 'album': '<multiple>', 'albums': ['Conexión (En Vivo)', 'Me cuesta tanto olvidarte'], 'duration_seconds': '287'}
+Warning: tracks are from different albums
+- MASTER: Mujer contra mujer
+  persistent ID: FE1B6E9BC6C513E6
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/08 Mujer contra mujer.mp3
+- copy: Mujer Contra Mujer (En Vivo)
+  persistent ID: 0D48DE3F25E09DC8
+  album: Conexión (En Vivo)
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Conexión (En Vivo)/1-08 Mujer Contra Mujer (En Vivo).mp3
+- copy: Mujer contra mujer
+  persistent ID: 59D805632472C717
+  album: Me cuesta tanto olvidarte
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Me cuesta tanto olvidarte/08 Mujer contra mujer.mp3
+
+[cross-album-high-52] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'nada personal', 'artist': 'ana torroja', 'album': '<multiple>', 'albums': ['Ana Torroja - Esencial', 'Esencial'], 'duration_seconds': '190-193'}
+Warning: one or more local file tracks has no readable file path
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Nada Personal
+  persistent ID: 73D1210E258F8475
+  album: Esencial
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/Nada Personal.m4a
+- copy: Nada personal (Con Armando Manzanero)
+  persistent ID: FB18C8781921723E
+  album: Ana Torroja - Esencial
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Ana Torroja - Esencial/11 Nada personal (Con Armando Manzanero).mp3
+- copy: Nada Personal
+  persistent ID: 81CB8F6AB7021D89
+  album: Esencial
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/Nada Personal.mp3
+- copy: Nada Personal (con Armando Manzanero)
+  persistent ID: 1581C43FE359715A
+  album: Esencial
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-11 Nada Personal (con Armando Manzanero).mp3
+- copy: Nada Personal (con Armando Manzanero)
+  persistent ID: ED4FC1C30429B17F
+  album: Esencial
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 108007; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-58] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'partir', 'artist': 'ana torroja', 'album': '<multiple>', 'albums': ['Esencial', 'Puntos Cardinales'], 'duration_seconds': '197-200'}
+Warning: tracks are from different albums
+- MASTER: Partir
+  persistent ID: E9877A77B3B0605B
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/08 Partir.mp3
+- copy: Partir
+  persistent ID: BFAD045AEB4A0452
+  album: Puntos Cardinales
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Puntos Cardinales/02 Partir.mp3
+- copy: Partir
+  persistent ID: 1C6626823BC88D51
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/08 Partir.mp3
+- copy: Partir
+  persistent ID: 22A89A7A458CD075
+  album: Esencial
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-08 Partir.mp3
+
+[cross-album-high-63] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'quien dice', 'artist': 'ana torroja', 'album': '<multiple>', 'albums': ['Esencial', 'Frágil'], 'duration_seconds': '220-223'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Quién dice
+  persistent ID: 677BDA4D013FB99D
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/06 Quién dice.mp3
+- copy: Quién dice
+  persistent ID: 0AB226198DD7E96D
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/06 Quién dice.mp3
+- copy: Quién Dice
+  persistent ID: E0DD7674E4DF5EFB
+  album: Esencial
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-06 Quién Dice.mp3
+- copy: Quien Dice
+  persistent ID: 51A6462DC1543984
+  album: Frágil
+  kind: MPEG audio file; bit rate: 256; sample rate: <missing>
+  quality score: 57563; reasons: MP3/MPEG lossy format, 256 kbps, missing file path
+  editable playlists: Familia
+  location: <missing>
+
+[cross-album-high-66] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'solo por eso', 'artist': 'ana torroja', 'album': '<multiple>', 'albums': ['Esencial', 'Frágil'], 'duration_seconds': '254-256'}
+Warning: tracks are from different albums
+- MASTER: Solo por eso
+  persistent ID: 17674C4802FD935B
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/14 Solo por eso.mp3
+- copy: Solo por eso
+  persistent ID: F1C840E945D8E332
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114651; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/14 Solo por eso.mp3
+- copy: Sólo por eso
+  persistent ID: D3D6F8D3623D5E06
+  album: Frágil
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Frágil/07 Sólo por eso 2.mp3
+- copy: Sólo por eso
+  persistent ID: 9EC516311FC31AEE
+  album: Frágil
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Frágil/07 Sólo por eso.mp3
+- copy: Sólo por eso
+  persistent ID: BDA2C672945DB480
+  album: Frágil
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Frágil/07 Sólo por eso 2.mp3
+- copy: Solo Por Eso
+  persistent ID: 0B5814CCF290FDB8
+  album: Esencial
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-14 Solo Por Eso.mp3
+
+[cross-album-high-71] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'te he querido tanto', 'artist': 'ana torroja', 'album': '<multiple>', 'albums': ['Esencial', 'Puntos Cardinales'], 'duration_seconds': '245-247'}
+Warning: tracks are from different albums
+- MASTER: Te he querido tanto
+  persistent ID: 8BE1D6FCE40CD0EA
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/12 Te he querido tanto.mp3
+- copy: Te he querido tanto
+  persistent ID: 41498F1CD719D89E
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/12 Te he querido tanto.mp3
+- copy: Te He Querido Tanto
+  persistent ID: D7CCC6CDACE8D097
+  album: Puntos Cardinales
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Puntos Cardinales/08 Te He Querido Tanto.mp3
+- copy: Te He Querido Tanto
+  persistent ID: 7134F4FFF0707F6B
+  album: Esencial
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-12 Te He Querido Tanto.mp3
+
+[cross-album-high-75] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'veinte mariposas', 'artist': 'ana torroja', 'album': '<multiple>', 'albums': ['Esencial', 'Frágil'], 'duration_seconds': '182-184'}
+Warning: tracks are from different albums
+- MASTER: Veinte mariposas
+  persistent ID: 2A3006D6795E77BF
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/02 Veinte mariposas.mp3
+- copy: Veinte mariposas
+  persistent ID: 43FAF6B1F1A5A869
+  album: Esencial
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/02 Veinte mariposas.mp3
+- copy: Veinte mariposas
+  persistent ID: 87C68FCD596E99D2
+  album: Frágil
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112723; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Familia, Latino Lento
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Frágil/03 Veinte mariposas.mp3
+- copy: Veinte Mariposas
+  persistent ID: 5C3064EA2DD96837
+  album: Esencial
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-02 Veinte Mariposas.mp3
+
+[cross-album-high-78] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'ya fue', 'artist': 'ana torroja', 'album': '<multiple>', 'albums': ['Mil Razones', 'Ya Fue - Single'], 'duration_seconds': '228-232'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+Warning: no master selected because no candidate file could be verified on disk
+- copy: Ya Fue
+  persistent ID: 3D7F94E2203932C3
+  album: Mil Razones
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Latino Lento
+  location: <missing>
+- copy: Ya Fue
+  persistent ID: 2A4C5ED7ACE79F99
+  album: Ya Fue - Single
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-79] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'ya no te quiero', 'artist': 'ana torroja', 'album': '<multiple>', 'albums': ['Esencial', 'Pasajes de un Sueño'], 'duration_seconds': '277-280'}
+Warning: tracks are from different albums
+- MASTER: Ya No Te Quiero
+  persistent ID: 787AC89AAB053EC8
+  album: Esencial
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-03 Ya No Te Quiero.m4a
+- copy: Ya No Te Quiero
+  persistent ID: 5C3052C4195BC6C2
+  album: Esencial
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Esencial/1-03 Ya No Te Quiero.m4a
+- copy: Ya No Te Quiero
+  persistent ID: F2382E809B809680
+  album: Pasajes de un Sueño
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Familia
+  location: /Volumes/Musique/iTunes/Music/Ana Torroja/Pasajes de un Sueño/03 Ya No Te Quiero.mp3

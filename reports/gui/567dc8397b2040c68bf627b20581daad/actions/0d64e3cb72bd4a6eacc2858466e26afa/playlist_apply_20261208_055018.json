@@ -1,0 +1,488 @@
+{
+  "generated_at": "2026-12-08T05:50:18.365345+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/567dc8397b2040c68bf627b20581daad/cleanup_plan_20261208_053511.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "695DC43146047F45",
+      "source_copy_persistent_id": "009CA1A5D652C81F",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-3",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "9342E89814C09CDC",
+      "source_copy_persistent_id": "5192170AE88ACE17",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-7",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "BE0C4BE90BA3AABD",
+      "source_copy_persistent_id": "962FF4A354BA1318",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-10",
+      "playlist_name": "Relaxing",
+      "playlist_id": null,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "DE19660FB87AC63D",
+      "source_copy_persistent_id": "EE68EE32C1EC6422",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-12",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "D9E03582E2746F0E",
+      "source_copy_persistent_id": "CB83046945A6F1B7",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-13",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "80A2D56ADD4651BB",
+      "source_copy_persistent_id": "D5549B548A1954B4",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-16",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "F83AF5DCD83EE87F",
+      "source_copy_persistent_id": "66D053F9AB7F9EE0",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-17",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "0D54F522C02D02B1",
+      "source_copy_persistent_id": "8AC22CC9FD317EAE",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-19",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "3536FFDF6FCB5D5F",
+      "source_copy_persistent_id": "E8F1B853DB41C130",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-20",
+      "playlist_name": "AD01*",
+      "playlist_id": null,
+      "playlist_persistent_id": "3693AB8AF594545D",
+      "master_track_persistent_id": "08FDA22EC0BAABA8",
+      "source_copy_persistent_id": "6465A31F38EBED6B",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-21",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "507B38B6F8441C75",
+      "source_copy_persistent_id": "5B82A0336BE9713B",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-22",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "FB71903AE53FED58",
+      "source_copy_persistent_id": "114641A697F889F1",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-24",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "6BCCFB5AC04F6F48",
+      "source_copy_persistent_id": "0F77F876A5D4B222",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-27",
+      "playlist_name": "Old Linner",
+      "playlist_id": null,
+      "playlist_persistent_id": "9B368F50ADA61866",
+      "master_track_persistent_id": "553F8599F106C620",
+      "source_copy_persistent_id": "89CFF48113F50CEC",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-27",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "553F8599F106C620",
+      "source_copy_persistent_id": "B8EE6F63368F3E5D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-27",
+      "playlist_name": "Relaxing",
+      "playlist_id": null,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "553F8599F106C620",
+      "source_copy_persistent_id": "B8EE6F63368F3E5D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-30",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "DFE8B8253FE71968",
+      "source_copy_persistent_id": "6445B1965E717D6C",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-33",
+      "playlist_name": "Electrochill",
+      "playlist_id": null,
+      "playlist_persistent_id": "2E2058A6E7D1CA60",
+      "master_track_persistent_id": "E99619E08A3E5051",
+      "source_copy_persistent_id": "E3B88F1073863D99",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-37",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "44664C28AB1A9C3C",
+      "source_copy_persistent_id": "707D5D0C1A917A56",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-38",
+      "playlist_name": "Relaxing",
+      "playlist_id": null,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "A5D3FE21CB4FE9DD",
+      "source_copy_persistent_id": "C502EE43B60FCD36",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-40",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "F2522ED048574100",
+      "source_copy_persistent_id": "93A4FD9A8D336F90",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-42",
+      "playlist_name": "Relaxing",
+      "playlist_id": null,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "81037E11BC85A350",
+      "source_copy_persistent_id": "5EE0C242B58199A9",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-44",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "65F71999F96CE59E",
+      "source_copy_persistent_id": "B00AED9DDC38FCAA",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-46",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "66087DE054F4AE89",
+      "source_copy_persistent_id": "0CDCFA50D5A46766",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-48",
+      "playlist_name": "Relaxing",
+      "playlist_id": null,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "E3546BD932E80F29",
+      "source_copy_persistent_id": "12624B68D4C50471",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-49",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "5068ABA1F0DF2890",
+      "source_copy_persistent_id": "A94821F2891B069A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-50",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "6EED6D6C39A7D646",
+      "source_copy_persistent_id": "385EFD738708CBE7",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-53",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "A0710A3B36388690",
+      "source_copy_persistent_id": "3F782232EC0959C0",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-55",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "785579A7A45DFE64",
+      "source_copy_persistent_id": "290A9750045C0C63",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-59",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "D18C323823410CE7",
+      "source_copy_persistent_id": "E67AB79F97CB6580",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-61",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "694C5F60FFE08706",
+      "source_copy_persistent_id": "715937FF1FA3F8A9",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-64",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "18E7810026992888",
+      "source_copy_persistent_id": "4B62FEE208040107",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-65",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "5C74FB2C06C426F4",
+      "source_copy_persistent_id": "2FF1AF92BC48A178",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-66",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "33B203E34C35C24A",
+      "source_copy_persistent_id": "E975E540BBFB4500",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-67",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "6934FB67F53946E6",
+      "source_copy_persistent_id": "237BC34D05586A6B",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-70",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "88CCC253BE4E2CBB",
+      "source_copy_persistent_id": "50E3F06043321319",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-73",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "A15B8D318501F8CA",
+      "source_copy_persistent_id": "9AA7265EAC03DFD2",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-74",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "179030FA0B8EF1B3",
+      "source_copy_persistent_id": "D86342AF3A527A4A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-76",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "F4AE479FCC992D07",
+      "source_copy_persistent_id": "AB94F78012A75D9E",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-79",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "B18A1CAD2BB72912",
+      "source_copy_persistent_id": "C37C235DA6068BA8",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-79",
+      "playlist_name": "chill.out.brain",
+      "playlist_id": null,
+      "playlist_persistent_id": "1EF7634A94D20B4B",
+      "master_track_persistent_id": "B18A1CAD2BB72912",
+      "source_copy_persistent_id": "AF0BE579705E76C0",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-82",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "704410B82ABFB83D",
+      "source_copy_persistent_id": "98398F27A7315C90",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-84",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "E843D402725807E6",
+      "source_copy_persistent_id": "6310F3FE53D4DD93",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-85",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "9287E808EDA65B4D",
+      "source_copy_persistent_id": "B735688B71097E97",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-86",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "E644E976C01C6DB8",
+      "source_copy_persistent_id": "C3AE94E9EC99EB7E",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-87",
+      "playlist_name": "Relaxing",
+      "playlist_id": null,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "B58E644F04650FA3",
+      "source_copy_persistent_id": "654AA8452A266C3D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-88",
+      "playlist_name": "Relaxing",
+      "playlist_id": null,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "DF32797D20735336",
+      "source_copy_persistent_id": "44A8F91B528D43FF",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-trailing-number-1",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "A6AF3F815107A9AE",
+      "source_copy_persistent_id": "F68FDEFC536018B2",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

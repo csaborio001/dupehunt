@@ -1,0 +1,350 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-02T00:20:12.260233+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/b1ae35c9ea5d4e918ef2c9b9a628b670/duplicate_candidates_20261202_002012.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/b1ae35c9ea5d4e918ef2c9b9a628b670/duplicate_decisions_20261202_002012.json
+Dry run: yes
+Duplicate groups planned: 24
+Copies considered for later removal: 37
+Playlist migrations needed: 6
+Metadata preservation items: 12
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 24
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 12 track warnings/location errors
+
+[high-1] high
+Master: 17 Crimes [DE35BBE4AD0A18D3]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- 17 Crimes [938BBF8DF750F439]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-2] high
+Master: A Deep Slow Panic [950A7F150240F0D9]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- A Deep Slow Panic [06B0E84A514A3E76]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-3] high
+Master: Anxious [7B2A6AAD15CFBBF2]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Anxious [1AEAFE478869E1E4]
+Required editable playlist memberships before any future removal:
+- add master 7B2A6AAD15CFBBF2 to Blow Shit Up before removing copy 1AEAFE478869E1E4
+- add master 7B2A6AAD15CFBBF2 to Techno Alternative Progressive Music before removing copy 1AEAFE478869E1E4
+Metadata preservation:
+- played_count: copy has higher play count (56 from 1AEAFE478869E1E4)
+
+[high-4] high
+Master: Bleed Black [C5CB9A30253A44A5]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Bleed Black [83FA1A8E82C36FF4]
+- Bleed Black [AB1A4DF12B9E1078]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-6] high
+Master: ...But Home Is Nowhere [D217D12298B125E5]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- ...But Home Is Nowhere [0BEC0070A49549C0]
+- ...But Home Is Nowhere [B6041DAE156E19CA]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 0BEC0070A49549C0)
+
+[high-8] high
+Master: Dancing Through Sunday [5B439D192718CA69]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Dancing Through Sunday [A1600D9BAFC39843]
+- Dancing Through Sunday [1F007BA094C43BBE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (3 from A1600D9BAFC39843)
+- skipped_count: copy has higher skip count (1 from A1600D9BAFC39843)
+
+[high-10] high
+Master: Death of Seasons [84A945286FEA6213]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Death of Seasons [4F33A07192A5C6DA]
+- Death of Seasons [33C99D719C718E54]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-12] high
+Master: Heart Stops [3B288ACF860D28C9]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Heart Stops [0302328E1FA9D300]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-13] high
+Master: I Hope You Suffer [41A966ED2AFBC202]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- I Hope You Suffer [337CE67141520767]
+Required editable playlist memberships before any future removal:
+- add master 41A966ED2AFBC202 to Blow Shit Up before removing copy 337CE67141520767
+- add master 41A966ED2AFBC202 to Techno Alternative Progressive Music before removing copy 337CE67141520767
+Metadata preservation:
+- played_count: copy has higher play count (49 from 337CE67141520767)
+- skipped_count: copy has higher skip count (4 from 337CE67141520767)
+
+[high-14] high
+Master: Kiss and Control [B3602B823757153E]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Kiss and Control [32876C43FD76AB89]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-15] high
+Master: Miseria Cantare: The Beginning [49393C80ACD2F338]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Miseria Cantare: The Beginning [95FF02EFDF56F680]
+- Miseria Cantare: The Beginning [29DF0DC111DC2414]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-17] high
+Master: Paper Airplanes (Makeshift Wings) [CDE07474F4ABF50D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Paper Airplanes (Makeshift Wings) [4921879B786F49A1]
+- Paper Airplanes (Makeshift Wings) [6F194E8806E2E82A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-19] high
+Master: Prelude 12/21 [97E189EFAA21F6C5]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Prelude 12/21 [3F6C78A902714BAB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-20] high
+Master: Rabbits Are Roadkill On Route 37 [E075B2F2E49C20DA]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Rabbits Are Roadkill On Route 37 [E4C180D1EC71D2B1]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-21] high
+Master: Silver and Cold [44C8A71B02D920A7]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Silver and Cold [5AE2D70A8A413461]
+- Silver and Cold [75AAA81C63E5FAD5]
+- Silver and Cold [BF495C857437BEF6]
+Required editable playlist memberships before any future removal:
+- add master 44C8A71B02D920A7 to Blow Shit Up before removing copy 5AE2D70A8A413461
+- add master 44C8A71B02D920A7 to Techno Alternative Progressive Music before removing copy 75AAA81C63E5FAD5
+Metadata preservation:
+- played_count: copy has higher play count (41 from 5AE2D70A8A413461)
+- rating: copy has higher rating (100 from 5AE2D70A8A413461)
+- played_count: copy has higher play count (41 from 75AAA81C63E5FAD5)
+- rating: copy has higher rating (100 from 75AAA81C63E5FAD5)
+
+[high-24] high
+Master: Summer Shudder [14B71D52BB49252E]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Summer Shudder [2691E02256C3E878]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-25] high
+Master: The Great Disappointment [3F810E9DF0981E52]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- The Great Disappointment [1129E4D9EB4D308F]
+- The Great Disappointment [16E7432B07568ADC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-27] high
+Master: The Killing Lights [7978B1EDB57E67D9]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Killing Lights [46CCED015F6FA955]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-28] high
+Master: The Leaving Song [B8A4A562A3AD15BC]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- The Leaving Song [A261D7B9A21EFAC7]
+- The Leaving Song [49D2605D9F38A624]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-30] high
+Master: The Leaving Song Pt. II [C91606BD55766763]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- The Leaving Song Pt. II [0D663D2555375310]
+- The Leaving Song Pt. II [64EA9E52604A520C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 0D663D2555375310)
+
+[high-32] high
+Master: The_Hanging_Garden [EB23D280550CDE51]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The_Hanging_Garden [930AD6A5D679D913]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-33] high
+Master: This Celluloid Dream [3A6855EB6A40E654]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- This Celluloid Dream [CA05979CE0272996]
+- This Celluloid Dream [2116E37CC99854E0]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- skipped_count: copy has higher skip count (1 from CA05979CE0272996)
+
+[high-35] high
+Master: This Time Imperfect [6D3418ECC327ABEC]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- This Time Imperfect [F52615F4BD058302]
+- This Time Imperfect [5D787A41305A80EF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-37] high
+Master: Wild [70F699FBBC64563C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Wild [3300F570D788AFD1]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

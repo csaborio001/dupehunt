@@ -1,0 +1,132 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T06:47:51.513225+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/561e54f4043c4b7885442aacfd1447e4/music_scan_20261207_064748.json
+Scan generated at: 2026-12-07T06:47:48.356427+00:00
+Artist filter: none
+Playlist filter: Duplicate Mess
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 5
+Tracks in duplicate groups: 12
+Extra copies beyond one per group: 7
+Timing: matching_and_master_selection: 0.002s
+Timing: candidate_memberships: 3.125s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 5 track warnings/location errors
+
+[cross-album-high-1] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'corcovado', 'artist': 'the stan getz quartet', 'album': '<multiple>', 'albums': ['Getz Au Go-Go', 'Pink Martini Radio'], 'duration_seconds': '174'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Corcovado (Quiet Nights Of Quiet Stars)
+  persistent ID: 2FC914637CDC3981
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/01 Corcovado (Quiet Nights Of Quiet Stars).mp3
+- copy: Corcovado (Quiet Nights Of Quiet Stars)
+  persistent ID: B22DDF4F05024797
+  album: Getz Au Go-Go
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56924; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-2] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'entre dos tierras', 'artist': 'heroes del silencio', 'album': '<multiple>', 'albums': ['Héroes del Silencio: The Platinum Collection', 'Senderos De Traición - Edición Especial', 'Senderos de Traicion', 'The Platinum Collection'], 'duration_seconds': '365-368'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Entre Dos Tierras
+  persistent ID: 85DF7FC5C23D3FB7
+  album: Héroes del Silencio: The Platinum Collection
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124014; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Naco Rock
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-01 Entre dos tierras 1.m4a
+- copy: Entre Dos Tierras
+  persistent ID: B72CDD700B68BB4A
+  album: Senderos de Traicion
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113058; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track, rating 10
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Heroes del silencio/Senderos de Traicion/01 Entre Dos Tierras.mp3
+- copy: Entre dos tierras
+  persistent ID: 7A0929DA9F279318
+  album: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124014; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-01 Entre dos tierras 1.m4a
+- copy: Entre Dos Tierras
+  persistent ID: EF47DE83B891548B
+  album: Senderos De Traición - Edición Especial
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68014; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-5] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'if you cant smile and say yes', 'artist': 'nat king cole trio', 'album': '<multiple>', 'albums': ['Pink Martini Radio', 'Selection Of Nat King Cole Trio [Disc 1]'], 'duration_seconds': '186'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: If You Can't Smile And Say Yes
+  persistent ID: 91250ACE4790F341
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/1-13 If You Can't Smile And Say Yes.mp3
+- copy: If You Can't Smile And Say Yes
+  persistent ID: 07071F00F2427335
+  album: Selection Of Nat King Cole Trio [Disc 1]
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56924; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-6] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'it had to be you', 'artist': 'various artists', 'album': '<multiple>', 'albums': ['Lady Sings The Blues [Disc 1]', 'Pink Martini Radio'], 'duration_seconds': '169-170'}
+Warning: tracks are from different albums
+- MASTER: It Had To Be You
+  persistent ID: 95A7CDA07FDD8D1C
+  album: Lady Sings The Blues [Disc 1]
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: AD07*
+  location: /Volumes/Musique/iTunes/Music/Compilations/Lady Sings The Blues [Disc 1]/1-12 It Had To Be You.m4a
+- copy: It Had To Be You
+  persistent ID: E209DB1954131EA5
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/1-12 It Had To Be You.mp3
+
+[cross-album-high-7] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'peaceful night', 'artist': 'sterling', 'album': '<multiple>', 'albums': ['All India Radio Radio', 'Sterling'], 'duration_seconds': '418'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Peaceful Night
+  persistent ID: 735FB0EA5A18A806
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/03 Peaceful Night.mp3
+- copy: Peaceful Night
+  persistent ID: 4E620E1DE8C104A6
+  album: Sterling
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56930; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Relaxing
+  location: <missing>

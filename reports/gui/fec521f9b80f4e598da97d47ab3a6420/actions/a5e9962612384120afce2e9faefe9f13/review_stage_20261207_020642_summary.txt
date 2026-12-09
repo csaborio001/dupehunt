@@ -1,0 +1,20 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T02:06:42.981359+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/fec521f9b80f4e598da97d47ab3a6420/cleanup_plan_20261207_020542.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 1
+Applied: 0
+Already present: 0
+Skipped: 0
+Failed: 1
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- failed: Entre dos tierras [7A0929DA9F279318] from group high-1 -> DupeHunt Review (Error: Message not understood.)

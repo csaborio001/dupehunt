@@ -1,0 +1,1463 @@
+{
+  "generated_at": "2026-12-07T08:17:33.240587+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/37173c56306c4c2f9ab8299a8b5b01b4/cleanup_plan_20261207_081733.json",
+  "cleanup_plan_generated_at": "2026-12-07T08:17:33.234801+00:00",
+  "status": "blocked",
+  "dry_run": true,
+  "group_count": 62,
+  "issue_count": 290,
+  "blocker_count": 191,
+  "warning_count": 99,
+  "issues": [
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "backup has not been verified"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "source scan had 1482 track warnings/location errors"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data."
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-1",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-1",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-1",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-1",
+      "message": "01BF5E192AF4606C: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-1",
+      "message": "01BF5E192AF4606C: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-2",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-2",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-2",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-2",
+      "message": "40118E187C04EE26: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-2",
+      "message": "40118E187C04EE26: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-3",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-3",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-3",
+      "message": "A903F1465A4A836B: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-3",
+      "message": "A903F1465A4A836B: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-4",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-4",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-4",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-4",
+      "message": "13736F4D83EC75B1: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-4",
+      "message": "13736F4D83EC75B1: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-5",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-5",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-5",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-5",
+      "message": "0312A0A8AEC77F9C: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-5",
+      "message": "0312A0A8AEC77F9C: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-6",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-6",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-6",
+      "message": "4732CAFD783F1C72: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-6",
+      "message": "4732CAFD783F1C72: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-7",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-7",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-7",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-7",
+      "message": "EE3154621E521B6C: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-7",
+      "message": "EE3154621E521B6C: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-8",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-9",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-9",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-9",
+      "message": "5621E1EF65FC9D9E: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-9",
+      "message": "5621E1EF65FC9D9E: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-10",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-10",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-10",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-10",
+      "message": "65CD4C6973271E23: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-10",
+      "message": "65CD4C6973271E23: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-11",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-11",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-11",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-11",
+      "message": "D92E6DB72C1F09FE: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-11",
+      "message": "D92E6DB72C1F09FE: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-12",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-12",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-12",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-12",
+      "message": "7F17AAA25CAD3C60: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-12",
+      "message": "7F17AAA25CAD3C60: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-13",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-13",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-13",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-13",
+      "message": "A5335A9BF6179A99: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-13",
+      "message": "A5335A9BF6179A99: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-14",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-14",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-14",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-14",
+      "message": "6658CC3E10942075: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-14",
+      "message": "6658CC3E10942075: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-15",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-15",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-15",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-15",
+      "message": "641EABC50235CE57: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-15",
+      "message": "641EABC50235CE57: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-15",
+      "message": "A27EE0A0B0E24109: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-15",
+      "message": "A27EE0A0B0E24109: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-17",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-18",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-18",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-18",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-18",
+      "message": "4E1F6B631C5D28B5: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-18",
+      "message": "4E1F6B631C5D28B5: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-19",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-19",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-19",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-19",
+      "message": "C74B9041F4C22C0F: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-19",
+      "message": "C74B9041F4C22C0F: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-20",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-20",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-20",
+      "message": "38B411754EEC53D3: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-20",
+      "message": "38B411754EEC53D3: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-21",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-21",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-21",
+      "message": "4BA9CE24F1E23F95: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-21",
+      "message": "4BA9CE24F1E23F95: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-22",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-22",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-22",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-22",
+      "message": "0F15C689A8DC9203: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-22",
+      "message": "0F15C689A8DC9203: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-23",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-24",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-24",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-24",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-24",
+      "message": "C46CECB64BCD3E51: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-24",
+      "message": "C46CECB64BCD3E51: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-25",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-25",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-25",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-25",
+      "message": "017BC7325AC58999: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-25",
+      "message": "017BC7325AC58999: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-26",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-26",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-26",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-26",
+      "message": "598C4DB061FA30DA: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-26",
+      "message": "598C4DB061FA30DA: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-26",
+      "message": "78CFB5CC1EBB86F1: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-26",
+      "message": "78CFB5CC1EBB86F1: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-28",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-28",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-28",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-28",
+      "message": "906C7754FB5DE6AD: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-28",
+      "message": "906C7754FB5DE6AD: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-29",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-29",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-29",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-29",
+      "message": "09A3911A8A70B05F: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-29",
+      "message": "09A3911A8A70B05F: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-30",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-30",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-30",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-30",
+      "message": "D2AEB48CBB45E807: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-30",
+      "message": "D2AEB48CBB45E807: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-31",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-31",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-31",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-31",
+      "message": "6E1A61DB6C622201: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-31",
+      "message": "6E1A61DB6C622201: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-32",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-32",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-32",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-32",
+      "message": "B559EFF72960135E: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-32",
+      "message": "B559EFF72960135E: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-33",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-33",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-33",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-33",
+      "message": "BA0219BA484B74D7: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-33",
+      "message": "BA0219BA484B74D7: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-33",
+      "message": "EA4AEDD762B0A0F7: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-33",
+      "message": "EA4AEDD762B0A0F7: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-33",
+      "message": "8079AC18E6B3DD5B: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-33",
+      "message": "8079AC18E6B3DD5B: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-36",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-36",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-36",
+      "message": "D97BDAF299B628E5: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-36",
+      "message": "D97BDAF299B628E5: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-37",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-38",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-38",
+      "message": "one or more local file tracks has no readable file path"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-38",
+      "message": "one or more candidates were not eligible as master because the local file was not verified on disk"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-38",
+      "message": "ED4FC1C30429B17F: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-38",
+      "message": "ED4FC1C30429B17F: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-39",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-39",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-39",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-39",
+      "message": "7A15BB2252758BEA: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-39",
+      "message": "7A15BB2252758BEA: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-40",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-40",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-40",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-40",
+      "message": "D7575C3E7857722E: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-40",
+      "message": "D7575C3E7857722E: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-41",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-41",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-41",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-41",
+      "message": "235A348101036D5B: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-41",
+      "message": "235A348101036D5B: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-42",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-42",
+      "message": "playlist preservation blocked: master missing from subscription playlist 'Sinister Sounds'; Music.app may deny additions"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-42",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-42",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-42",
+      "message": "12D20F4F9A96D403: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-42",
+      "message": "12D20F4F9A96D403: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-43",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-43",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-43",
+      "message": "719E28420EBACA0D: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-43",
+      "message": "719E28420EBACA0D: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-44",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-45",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-45",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-45",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-45",
+      "message": "0AB70D3FF8B98724: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-45",
+      "message": "0AB70D3FF8B98724: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-46",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-46",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-46",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-46",
+      "message": "123D2D9899DE4681: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-46",
+      "message": "123D2D9899DE4681: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-47",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-47",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-47",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-47",
+      "message": "C50287DD1FD4BE9B: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-47",
+      "message": "C50287DD1FD4BE9B: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-48",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-48",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-48",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-48",
+      "message": "E2174F098A7E6E9A: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-48",
+      "message": "E2174F098A7E6E9A: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-49",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-49",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-49",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-49",
+      "message": "447B8AF6EA9E67E1: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-49",
+      "message": "447B8AF6EA9E67E1: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-50",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-50",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-50",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-50",
+      "message": "E5077F06A298C875: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-50",
+      "message": "E5077F06A298C875: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-51",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-51",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-51",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-51",
+      "message": "B711B26791056D4A: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-51",
+      "message": "B711B26791056D4A: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-52",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-52",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-52",
+      "message": "17A9058CC24232BD: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-52",
+      "message": "17A9058CC24232BD: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-53",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-54",
+      "message": "group has no master track"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-54",
+      "message": "no recommended master was selected"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-54",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-54",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-54",
+      "message": "no master selected because no candidate file could be verified on disk"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-54",
+      "message": "4A3368A2E736C1E4: no recommended master was selected"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-54",
+      "message": "4A3368A2E736C1E4: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-54",
+      "message": "4A3368A2E736C1E4: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-54",
+      "message": "8428A260D0BCF305: no recommended master was selected"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-54",
+      "message": "8428A260D0BCF305: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-54",
+      "message": "8428A260D0BCF305: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-55",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-56",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-56",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-56",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-56",
+      "message": "428FCDB027DBB705: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-56",
+      "message": "428FCDB027DBB705: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-57",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-57",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-57",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-57",
+      "message": "D43662C514FC64B7: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-57",
+      "message": "D43662C514FC64B7: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-58",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-58",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-58",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-58",
+      "message": "9A847DC396C12E83: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-58",
+      "message": "9A847DC396C12E83: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-59",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-59",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-59",
+      "message": "1AD12B790243728D: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-59",
+      "message": "1AD12B790243728D: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-59",
+      "message": "6A52248205E380C7: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-59",
+      "message": "6A52248205E380C7: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-61",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-61",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-61",
+      "message": "AD3D41DE179B3472: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-61",
+      "message": "AD3D41DE179B3472: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-62",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-62",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-62",
+      "message": "E4938808F2ADBAF6: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-62",
+      "message": "E4938808F2ADBAF6: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-63",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-63",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-63",
+      "message": "B558378A071D118F: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-63",
+      "message": "B558378A071D118F: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-64",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-64",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-64",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-64",
+      "message": "45FCDFCF5248740B: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-64",
+      "message": "45FCDFCF5248740B: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-65",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-65",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-65",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-65",
+      "message": "CA3A446278D9BC00: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-65",
+      "message": "CA3A446278D9BC00: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-66",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "high-66",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-66",
+      "message": "EE332BE498823626: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "high-66",
+      "message": "EE332BE498823626: copy has scan warnings"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "trailing-number-1",
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "warning",
+      "group_id": "trailing-number-1",
+      "message": "one or more tracks has scan warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": "trailing-number-1",
+      "message": "Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "trailing-number-1",
+      "message": "652F2F0F8A44D8E2: copy has no readable local file path"
+    },
+    {
+      "severity": "blocker",
+      "group_id": "trailing-number-1",
+      "message": "652F2F0F8A44D8E2: copy has scan warnings"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-08T12:16:09.697365+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/b6614667114c4e0f9f6faec903964e6d/duplicate_candidates_20261208_121609.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/b6614667114c4e0f9f6faec903964e6d/duplicate_decisions_20261208_121609.json
+Dry run: yes
+Duplicate groups planned: 1
+Copies considered for later removal: 1
+Playlist migrations needed: 0
+Metadata preservation items: 2
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 1
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 2 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-1] high
+Master: 1986 [AAC1845929F14E6A]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- 1986 [35F6DB73D3DADA69]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (25 from 35F6DB73D3DADA69)
+- skipped_count: copy has higher skip count (7 from 35F6DB73D3DADA69)

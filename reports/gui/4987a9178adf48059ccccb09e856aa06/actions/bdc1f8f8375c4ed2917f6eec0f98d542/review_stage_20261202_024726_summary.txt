@@ -1,0 +1,22 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-02T02:47:26.089347+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/4987a9178adf48059ccccb09e856aa06/cleanup_plan_20261202_023450.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 3
+Applied: 3
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Amber [7CF91051716C4689] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Love Song [1E5B259EA939CEAC] from group high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Dont Stay Home [1AA3493D86396989] from group cross-album-high-2 -> DupeHunt Review (track added to review playlist)

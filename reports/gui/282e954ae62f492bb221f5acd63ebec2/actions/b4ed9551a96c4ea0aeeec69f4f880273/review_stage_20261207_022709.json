@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-07T02:27:09.586452+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/282e954ae62f492bb221f5acd63ebec2/cleanup_plan_20261207_022354.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "50718FBAF24A60CE",
+      "copy_track_name": "While My Guitar Gently Weeps",
+      "copy_track_album": "Side by Side - Duets EP Vol. 1",
+      "copy_track_artist": "AM",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/AM/Side by Side - Duets EP Vol. 1/05 While My Guitar Gently Weeps.mp3",
+      "master_track_persistent_id": "21349AD1478FF9EC",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

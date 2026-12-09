@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-12-07T06:09:08.208796+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/ac35fdefa10b404e94222ddcacaca34c/cleanup_plan_20261207_060856.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "CD7CE180AEF7439A",
+      "copy_track_name": "Black Wave / Bad Vibrations",
+      "copy_track_album": "Neon Bible",
+      "copy_track_artist": "Arcade Fire",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Arcade Fire/Neon Bible/05 Black Wave _ Bad Vibrations 1.mp3",
+      "master_track_persistent_id": "65CB0FAAD976ED06",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-2",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "79E6E309D061BE78",
+      "copy_track_name": "No Cars Go",
+      "copy_track_album": "Neon Bible",
+      "copy_track_artist": "Arcade Fire",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Arcade Fire/Neon Bible/10 No Cars Go.mp3",
+      "master_track_persistent_id": "5518884A57BEC112",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-3",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "E446A4A3153BFF27",
+      "copy_track_name": "The Well And The Lighthouse",
+      "copy_track_album": "Neon Bible",
+      "copy_track_artist": "Arcade Fire",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Arcade Fire/Neon Bible/07 The Well And The Lighthouse.mp3",
+      "master_track_persistent_id": "1C02F8D742FFC4C1",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-4",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "03E271D5A9DA5C42",
+      "copy_track_name": "Windowsill",
+      "copy_track_album": "Neon Bible",
+      "copy_track_artist": "Arcade Fire",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Arcade Fire/Neon Bible/09 Windowsill.mp3",
+      "master_track_persistent_id": "31C4F058A0ABB8ED",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

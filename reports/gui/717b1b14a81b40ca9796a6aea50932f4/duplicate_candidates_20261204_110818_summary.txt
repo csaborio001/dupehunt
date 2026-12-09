@@ -1,0 +1,352 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-04T11:08:18.618914+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/717b1b14a81b40ca9796a6aea50932f4/music_scan_20261204_110818.json
+Scan generated at: 2026-12-04T11:08:18.473229+00:00
+Artist filter: Pet Shop Boys
+Playlist filter: none
+Non-local/cloud tracks included: no
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 16
+Tracks in duplicate groups: 38
+Extra copies beyond one per group: 22
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 1 top-level warnings
+- source scan had 9 playlist warnings
+
+[high-13] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'here', 'artist': 'pet shop boys', 'album': "Disco 3 (2 x 12'' Vinyl)", 'albums': ["Disco 3 (2 x 12'' Vinyl)"], 'duration_seconds': '373'}
+- MASTER: Here (PSB New Extended Mix)
+  persistent ID: 60726C11524B2A09
+  album: Disco 3 (2 x 12'' Vinyl)
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Disco 3 (2 x 12'' Vinyl)/04 Here (PSB New Extended Mix).mp3
+- copy: Here (PSB New Extended Dub)
+  persistent ID: 08AE7B039760615E
+  album: Disco 3 (2 x 12'' Vinyl)
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Disco 3 (2 x 12'' Vinyl)/05 Here (PSB New Extended Dub).mp3
+
+[cross-album-high-1] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'always on my mind', 'artist': 'pet shop boys', 'album': '<multiple>', 'albums': ['1987 - Actually (Further Listening 1987-1988)', "Always On My Mind (12'' Promo Vinyl)", 'Always On My Mind (CDM)', "Always On My Mind (Japan 7'' Vinyl)"], 'duration_seconds': '241-244'}
+Warning: tracks are from different albums
+- MASTER: Always On My Mind
+  persistent ID: 339A47EDE1AC1F1D
+  album: Always On My Mind (CDM)
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113446; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 80
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Always On My Mind (CDM)/03 Always On My Mind.mp3
+- copy: Always On My Mind (7" Instrumental)
+  persistent ID: 4DC379F11DA427CE
+  album: Always On My Mind (12'' Promo Vinyl)
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Always On My Mind (12'' Promo Vinyl)/02 Always On My Mind (7_ Instrumental).mp3
+- copy: Always On My Mind (Love Me Tender Version - Original Mix)
+  persistent ID: 0573BD90F1552852
+  album: Always On My Mind (Japan 7'' Vinyl)
+  kind: MPEG audio file; bit rate: 128; sample rate: 32000
+  quality score: 112603; reasons: MP3/MPEG lossy format, 128 kbps, 32000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Always On My Mind (Japan 7'' Vinyl)/01 Always On My Mind (Love Me Tender Version - Original Mix).mp3
+- copy: 09 - Always on my mind (demo version)
+  persistent ID: 84590E0752C83B5D
+  album: 1987 - Actually (Further Listening 1987-1988)
+  kind: MPEG audio file; bit rate: 115; sample rate: 32000
+  quality score: 112473; reasons: MP3/MPEG lossy format, 115 kbps, 32000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/1987 - Actually (Further Listening 1987-1988)/09 - Always on my mind (demo version).mp3
+
+[cross-album-high-4] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'bet shes not your girlfriend', 'artist': 'pet shop boys', 'album': '<multiple>', 'albums': ['1990 - Behaviour (Further Listening 1990-1991)', 'Behaviour [japanese bonus 3"cd)'], 'duration_seconds': '269-270'}
+Warning: tracks are from different albums
+- MASTER: Bet she's not your girlfriend
+  persistent ID: 65A88EC89A4EFB47
+  album: Behaviour [japanese bonus 3"cd)
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Behaviour [japanese bonus 3_cd)/02 Bet she's not your girlfriend.mp3
+- copy: 05 - Bet she's not your girlfriend
+  persistent ID: 4566B77CA8E15627
+  album: 1990 - Behaviour (Further Listening 1990-1991)
+  kind: MPEG audio file; bit rate: 109; sample rate: 32000
+  quality score: 112413; reasons: MP3/MPEG lossy format, 109 kbps, 32000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/1990 - Behaviour (Further Listening 1990-1991)/05 - Bet she's not your girlfriend.mp3
+
+[cross-album-high-7] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'domino dancing', 'artist': 'pet shop boys', 'album': '<multiple>', 'albums': ['Domino Dancing', 'Domino Dancing (CDM)', 'Domino dancing Single', 'Introspective'], 'duration_seconds': '461-464'}
+Warning: tracks are from different albums
+- MASTER: Domino Dancing
+  persistent ID: F6C623A8C22F4296
+  album: Introspective
+  kind: AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124016; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Introspective/1-03 Domino Dancing.m4a
+- copy: Domino dancing (Disco)
+  persistent ID: 8FF70F60573DB4A7
+  album: Domino dancing Single
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112728; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Domino dancing Single/01 Domino dancing (Disco).mp3
+- copy: Domino Dancing [Disco Mix]
+  persistent ID: 5A9D60F552008FCC
+  album: Domino Dancing
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112728; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Domino Dancing/01 Domino Dancing [Disco Mix].mp3
+- copy: Domino Dancing (Disco Mix)
+  persistent ID: A7C1DEBD8E16B419
+  album: Domino Dancing (CDM)
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112728; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Domino Dancing (CDM)/01 Domino Dancing (Disco Mix).mp3
+
+[cross-album-high-5] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'domino dancing', 'artist': 'pet shop boys', 'album': '<multiple>', 'albums': ['1988 - Introspective (Further Listening 1988-1989)', "Domino Dancing (Remix) (12'' Vinyl)"], 'duration_seconds': '288-293'}
+Warning: tracks are from different albums
+- MASTER: Domino Dancing (Demo Version)
+  persistent ID: 34B018F1990DEB21
+  album: Domino Dancing (Remix) (12'' Vinyl)
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Domino Dancing (Remix) (12'' Vinyl)/03 Domino Dancing (Demo Version).mp3
+- copy: 03 - Domino dancing (demo version)
+  persistent ID: A279DEAE0FC93924
+  album: 1988 - Introspective (Further Listening 1988-1989)
+  kind: MPEG audio file; bit rate: 131; sample rate: 32000
+  quality score: 112634; reasons: MP3/MPEG lossy format, 131 kbps, 32000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/1988 - Introspective (Further Listening 1988-1989)/03 - Domino dancing (demo version).mp3
+- copy: 04 - Domino dancing (alternative version)
+  persistent ID: 47B7405508F40156
+  album: 1988 - Introspective (Further Listening 1988-1989)
+  kind: MPEG audio file; bit rate: 99; sample rate: 32000
+  quality score: 112313; reasons: MP3/MPEG lossy format, 99 kbps, 32000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/1988 - Introspective (Further Listening 1988-1989)/04 - Domino dancing (alternative version).mp3
+
+[cross-album-high-11] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'don juan', 'artist': 'pet shop boys', 'album': '<multiple>', 'albums': ['1988 - Introspective (Further Listening 1988-1989)', 'Domino Dancing', 'Domino Dancing (CDM)'], 'duration_seconds': '455'}
+Warning: tracks are from different albums
+- MASTER: Don Juan (Disco Mix)
+  persistent ID: 2FF96FA5EC8942D7
+  album: Domino Dancing (CDM)
+  kind: MPEG audio file; bit rate: 217; sample rate: 44100
+  quality score: 113623; reasons: MP3/MPEG lossy format, 217 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Domino Dancing (CDM)/02 Don Juan (Disco Mix).mp3
+- copy: Don Juan [Disco Mix]
+  persistent ID: 60546BAB9BFDB588
+  album: Domino Dancing
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112768; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track, rating 40
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Domino Dancing/02 Don Juan [Disco Mix].mp3
+- copy: 07 - Don Juan (disco mix)
+  persistent ID: C3C753CDC37BFE67
+  album: 1988 - Introspective (Further Listening 1988-1989)
+  kind: MPEG audio file; bit rate: 109; sample rate: 32000
+  quality score: 112416; reasons: MP3/MPEG lossy format, 109 kbps, 32000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/1988 - Introspective (Further Listening 1988-1989)/07 - Don Juan (disco mix).mp3
+
+[cross-album-high-10] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'don juan', 'artist': 'pet shop boys', 'album': '<multiple>', 'albums': ['1988 - Introspective (Further Listening 1988-1989)', "Domino Dancing (Remix) (12'' Vinyl)"], 'duration_seconds': '262'}
+Warning: tracks are from different albums
+- MASTER: Don Juan (Demo Version)
+  persistent ID: 8ABDC982C4F17548
+  album: Domino Dancing (Remix) (12'' Vinyl)
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Domino Dancing (Remix) (12'' Vinyl)/02 Don Juan (Demo Version).mp3
+- copy: 02 - Don Juan (demo version)
+  persistent ID: 080596E730CCC027
+  album: 1988 - Introspective (Further Listening 1988-1989)
+  kind: MPEG audio file; bit rate: 116; sample rate: 32000
+  quality score: 112483; reasons: MP3/MPEG lossy format, 116 kbps, 32000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/1988 - Introspective (Further Listening 1988-1989)/02 - Don Juan (demo version).mp3
+
+[cross-album-high-14] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'i want to wake up', 'artist': 'pet shop boys', 'album': '<multiple>', 'albums': ['1987 - Actually', 'Actually'], 'duration_seconds': '309-310'}
+Warning: tracks are from different albums
+- MASTER: I Want To Wake Up
+  persistent ID: 49F5CC9B705896E0
+  album: Actually
+  kind: AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Actually/08 I Want To Wake Up.m4a
+- copy: I Want to Wake Up
+  persistent ID: E0CDC52EE0186426
+  album: 1987 - Actually
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/1987 - Actually/08 I Want to Wake Up.mp3
+
+[cross-album-high-15] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'i wouldnt normally do this kind of thing', 'artist': 'pet shop boys', 'album': '<multiple>', 'albums': ['1993 - Very', '1994 - Disco 2'], 'duration_seconds': '180-184'}
+Warning: tracks are from different albums
+- MASTER: I Wouldn't Normally Do This Kind of Thing [DJ Pierre Wild Pitch Mix]
+  persistent ID: EBD67B9B8DA18010
+  album: 1994 - Disco 2
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/1994 - Disco 2/03 I Wouldn't Normally Do This Kind of Thing [DJ Pierre Wild Pitch Mix].mp3
+- copy: I Wouldn't Normally Do This Kind of Thing
+  persistent ID: F356349370C091AB
+  album: 1993 - Very
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/1993 - Very/02 I Wouldn't Normally Do This Kind of Thing.mp3
+
+[cross-album-high-16] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'its alright', 'artist': 'pet shop boys', 'album': '<multiple>', 'albums': ['Discography:  The Complete Singles Collection', 'How Can You Expect To Be Taken Seriously? (US CDM)'], 'duration_seconds': '260-261'}
+Warning: tracks are from different albums
+- MASTER: It's Alright
+  persistent ID: 306CB206C39EB9FF
+  album: Discography:  The Complete Singles Collection
+  kind: MPEG audio file; bit rate: 221; sample rate: 44100
+  quality score: 113658; reasons: MP3/MPEG lossy format, 221 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Discography_  The Complete Singles Collection/12 It's Alright.mp3
+- copy: It's Alright (Trevor Horn Mix)
+  persistent ID: EF44D2EB2B251131
+  album: How Can You Expect To Be Taken Seriously? (US CDM)
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/How Can You Expect To Be Taken Seriously_ (US CDM)/04 It's Alright (Trevor Horn Mix).mp3
+
+[cross-album-high-17] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'nothing has been proved', 'artist': 'pet shop boys', 'album': '<multiple>', 'albums': ['1988 - Introspective (Further Listening 1988-1989)', '1989 - Wembley Arena (London UK)(08-07-89)'], 'duration_seconds': '292-293'}
+Warning: tracks are from different albums
+- MASTER: Nothing Has Been Proved
+  persistent ID: C5CEE34883003DB0
+  album: 1989 - Wembley Arena (London UK)(08-07-89)
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/1989 - Wembley Arena (London UK)(08-07-89)/09 Nothing Has Been Proved.mp3
+- copy: 09 - Nothing has been proved (demo for Dusty)
+  persistent ID: 8FF036E70359C450
+  album: 1988 - Introspective (Further Listening 1988-1989)
+  kind: MPEG audio file; bit rate: 111; sample rate: 32000
+  quality score: 112434; reasons: MP3/MPEG lossy format, 111 kbps, 32000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/1988 - Introspective (Further Listening 1988-1989)/09 - Nothing has been proved (demo for Dusty).mp3
+
+[cross-album-high-18] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'paninaro', 'artist': 'pet shop boys', 'album': '<multiple>', 'albums': ['1986 - Please (Further Listening 1984-1986)', 'Disco'], 'duration_seconds': '516-518'}
+Warning: tracks are from different albums
+- MASTER: Paninaro (Italian Remix)
+  persistent ID: 24FA9C2F036B9ADE
+  album: Disco
+  kind: AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124018; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Disco/04 Paninaro (Italian Remix).m4a
+- copy: Paninaro (Italian Remix)
+  persistent ID: 5C302F7CAEC724DB
+  album: 1986 - Please (Further Listening 1984-1986)
+  kind: MPEG audio file; bit rate: 206; sample rate: 44100
+  quality score: 113514; reasons: MP3/MPEG lossy format, 206 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/1986 - Please (Further Listening 1984-1986)/13 Paninaro (Italian Remix).mp3
+
+[cross-album-high-20] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'suburbia', 'artist': 'pet shop boys', 'album': '<multiple>', 'albums': ['1986 - Please (Further Listening 1984-1986)', 'Disco'], 'duration_seconds': '536-539'}
+Warning: tracks are from different albums
+- MASTER: Suburbia (The Full Horror)
+  persistent ID: F7FF24806DE9115E
+  album: Disco
+  kind: AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124019; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Disco/02 Suburbia (The Full Horror).m4a
+- copy: Suburbia (The Full Horror)
+  persistent ID: CCB972A98A94BC9D
+  album: 1986 - Please (Further Listening 1984-1986)
+  kind: MPEG audio file; bit rate: 208; sample rate: 44100
+  quality score: 113535; reasons: MP3/MPEG lossy format, 208 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/1986 - Please (Further Listening 1984-1986)/11 Suburbia (The Full Horror).mp3
+
+[cross-album-high-21] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'the sound of the atom splitting', 'artist': 'pet shop boys', 'album': '<multiple>', 'albums': ['Left To My Own Devices (CDM)', 'Left to my own devices'], 'duration_seconds': '219'}
+Warning: tracks are from different albums
+- MASTER: The Sound Of The Atom Splitting
+  persistent ID: 40EBEB35C1698FF3
+  album: Left To My Own Devices (CDM)
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Left To My Own Devices (CDM)/03 The Sound Of The Atom Splitting.mp3
+- copy: The sound of the atom splitting (Edit)
+  persistent ID: D3867287CBFEA534
+  album: Left to my own devices
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Left to my own devices/03 The sound of the atom splitting (Edit).mp3
+
+[cross-album-high-22] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'what keeps mankind alive', 'artist': 'pet shop boys', 'album': '<multiple>', 'albums': ['1988 - Introspective (Further Listening 1988-1989)', 'Can You Forgive Her [UK- CD2]'], 'duration_seconds': '206'}
+Warning: tracks are from different albums
+- MASTER: What Keeps Mankind Alive?
+  persistent ID: 9F926331DA8F9C65
+  album: Can You Forgive Her [UK- CD2]
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Can You Forgive Her [UK- CD2]/03 What Keeps Mankind Alive_.mp3
+- copy: 06 - What keeps mankind alive
+  persistent ID: 7779F1A1DDC53ABD
+  album: 1988 - Introspective (Further Listening 1988-1989)
+  kind: MPEG audio file; bit rate: 107; sample rate: 32000
+  quality score: 112392; reasons: MP3/MPEG lossy format, 107 kbps, 32000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/1988 - Introspective (Further Listening 1988-1989)/06 - What keeps mankind alive.mp3
+
+[cross-album-high-23] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'where the streets have no name', 'artist': 'pet shop boys', 'album': '<multiple>', 'albums': ['Discography:  The Complete Singles Collection', 'PopArt: The Hits [Disc 1]'], 'duration_seconds': '272'}
+Warning: tracks are from different albums
+- MASTER: Where The Streets Have No Name
+  persistent ID: 9290FB70F46703E4
+  album: PopArt: The Hits [Disc 1]
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/PopArt_ The Hits [Disc 1]/1-16 Where The Streets Have No Name.m4a
+- copy: Where The Streets Have No Name (I Can't Take My Eyes Off You)
+  persistent ID: D8134C74A4581642
+  album: Discography:  The Complete Singles Collection
+  kind: MPEG audio file; bit rate: 223; sample rate: 44100
+  quality score: 113678; reasons: MP3/MPEG lossy format, 223 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pet Shop Boys/Discography_  The Complete Singles Collection/15 Where The Streets Have No Name (I Can't Take My Eyes Off You).mp3

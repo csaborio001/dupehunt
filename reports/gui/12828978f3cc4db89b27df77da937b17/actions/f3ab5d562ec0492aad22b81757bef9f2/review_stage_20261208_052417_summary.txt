@@ -1,0 +1,29 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-08T05:24:17.852654+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/12828978f3cc4db89b27df77da937b17/cleanup_plan_20261208_052333.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 10
+Applied: 10
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Creature [76236A50C5CF4CB7] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Feathers [9C98EA5E1E4E3F18] from group high-2 -> DupeHunt Review (track added to review playlist)
+- applied: K [7309722AD2D7D01D] from group high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Layers [50E2DAAB519C9E63] from group high-4 -> DupeHunt Review (track added to review playlist)
+- applied: Mustard Seed [34E69BB7C6389567] from group high-5 -> DupeHunt Review (track added to review playlist)
+- applied: Pretty [A91CE2E837FB6A07] from group high-9 -> DupeHunt Review (track added to review playlist)
+- applied: S&M (a Love Song) [E470FE9312EFBA49] from group high-10 -> DupeHunt Review (track added to review playlist)
+- applied: Swanmate [E1A56E863973BD2D] from group high-11 -> DupeHunt Review (track added to review playlist)
+- applied: Trickster [3B7E156B373E4CFC] from group high-14 -> DupeHunt Review (track added to review playlist)
+- applied: Veteran [9D906FCFB4B69406] from group high-15 -> DupeHunt Review (track added to review playlist)

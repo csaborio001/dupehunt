@@ -1,0 +1,166 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-08T05:23:33.504648+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/12828978f3cc4db89b27df77da937b17/duplicate_candidates_20261208_052333.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/12828978f3cc4db89b27df77da937b17/duplicate_decisions_20261208_052333.json
+Dry run: yes
+Duplicate groups planned: 12
+Copies considered for later removal: 15
+Playlist migrations needed: 0
+Metadata preservation items: 15
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 12
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-1] high
+Master: Creature [0696E78190033713]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Creature [76236A50C5CF4CB7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 76236A50C5CF4CB7)
+- skipped_count: copy has higher skip count (1 from 76236A50C5CF4CB7)
+
+[high-2] high
+Master: Feathers [DD4305D125ECEC0D]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Feathers [9C98EA5E1E4E3F18]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (3 from 9C98EA5E1E4E3F18)
+- skipped_count: copy has higher skip count (2 from 9C98EA5E1E4E3F18)
+
+[high-3] high
+Master: K [C916D99DC49AE4BE]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- K [7309722AD2D7D01D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (5 from 7309722AD2D7D01D)
+
+[high-4] high
+Master: Layers [B68C19E42BE7B497]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Layers [50E2DAAB519C9E63]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from 50E2DAAB519C9E63)
+
+[high-5] high
+Master: Mustard Seed [78F1A7035D15DA3B]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Mustard Seed [34E69BB7C6389567]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from 34E69BB7C6389567)
+
+[high-6] high
+Master: Pleasant (Live) [539B4425F9ACA31A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Pleasant [7F16DFF35225556A]
+- Pleasant [06DCC3C15C7C4760]
+- Pleasant (Live) [2C4E6235162DA00D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (3 from 7F16DFF35225556A)
+- played_count: copy has higher play count (3 from 2C4E6235162DA00D)
+
+[high-9] high
+Master: Pretty [B00F2FD258931FC0]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Pretty [A91CE2E837FB6A07]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from A91CE2E837FB6A07)
+
+[high-10] high
+Master: S+M (A Love Song) [4E2EEACD37B178A9]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- S&M (a Love Song) [E470FE9312EFBA49]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (3 from E470FE9312EFBA49)
+
+[high-11] high
+Master: Swanmate [5FF25CA84A2F336C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Swanmate [E1A56E863973BD2D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from E1A56E863973BD2D)
+
+[high-12] high
+Master: Taxicab Messiah (Live) [CEDBA665B3FD15D3]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Taxicab Messiah [E5AB4E852F5DEF7C]
+- Taxicab Messiah [EBBB6828D6473117]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (3 from E5AB4E852F5DEF7C)
+
+[high-14] high
+Master: Trickster [BC8F436F98FB50C5]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Trickster [3B7E156B373E4CFC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 3B7E156B373E4CFC)
+
+[high-15] high
+Master: Veteran [44A7447E1D742FC7]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Veteran [9D906FCFB4B69406]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from 9D906FCFB4B69406)

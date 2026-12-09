@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-07T01:59:23.084188+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/c57bb54fcaf241fd9816e83976374937/cleanup_plan_20261207_015911.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "01B03B2801E16686",
+      "copy_track_name": "A Certain Romance",
+      "copy_track_album": "Whatever People Say I Am Thats What Im Not",
+      "copy_track_artist": "Arctic Monkeys",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am Thats What Im Not/12 A Certain Romance.mp3",
+      "master_track_persistent_id": "E5F193C54B5305A1",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

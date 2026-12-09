@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-03T10:27:56.297871+00:00",
+  "source_scan": "/Users/csaborio/code/dupe-hunt/reports/gui/4336340c574c476da1d75aa262167487/music_scan_20261203_102756.json",
+  "scan_generated_at": "2026-12-03T10:27:56.165070+00:00",
+  "artist_filter": "AM & Meiko",
+  "include_non_local": true,
+  "allow_trailing_number_duplicates": true,
+  "allow_different_albums": true,
+  "master_preference": "local",
+  "groups": [],
+  "playlist_filter": null,
+  "loose_title_matching": true,
+  "warnings": [
+    "source scan had 11 playlist warnings",
+    "source scan had 1 track warnings/location errors"
+  ]
+}

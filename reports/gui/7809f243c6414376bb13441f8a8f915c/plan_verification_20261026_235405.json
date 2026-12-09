@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-10-26T23:54:05.025067+00:00",
+  "source_cleanup_plan": "/Users/csaborio/Library/CloudStorage/OneDrive-Personal/ScorpioTek/DupeHunt/reports/gui/7809f243c6414376bb13441f8a8f915c/cleanup_plan_20261026_235405.json",
+  "cleanup_plan_generated_at": "2026-10-26T23:54:05.024894+00:00",
+  "status": "blocked",
+  "dry_run": true,
+  "group_count": 0,
+  "issue_count": 6,
+  "blocker_count": 2,
+  "warning_count": 4,
+  "issues": [
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "duplicate removal is not implemented"
+    },
+    {
+      "severity": "blocker",
+      "group_id": null,
+      "message": "backup has not been verified"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "source scan had 1 top-level warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "source scan had 9 playlist warnings"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "source scan had 7 track warnings/location errors"
+    },
+    {
+      "severity": "warning",
+      "group_id": null,
+      "message": "decision report accepted no duplicate groups; plan will contain no groups"
+    }
+  ]
+}

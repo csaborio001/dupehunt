@@ -1,0 +1,29 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T06:48:25.513163+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/561e54f4043c4b7885442aacfd1447e4/cleanup_plan_20261207_064751.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 1
+Dry run: no
+Actions: 7
+Applied: 7
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Warnings:
+- Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed.
+
+Actions:
+- applied: Corcovado (Quiet Nights Of Quiet Stars) [B22DDF4F05024797] from group cross-album-high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Entre Dos Tierras [B72CDD700B68BB4A] from group cross-album-high-2 -> DupeHunt Review (track added to review playlist)
+- applied: Entre dos tierras [7A0929DA9F279318] from group cross-album-high-2 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Entre Dos Tierras [EF47DE83B891548B] from group cross-album-high-2 -> DupeHunt Review (track added to review playlist)
+- applied: If You Can't Smile And Say Yes [07071F00F2427335] from group cross-album-high-5 -> DupeHunt Review (track added to review playlist)
+- applied: It Had To Be You [E209DB1954131EA5] from group cross-album-high-6 -> DupeHunt Review (track added to review playlist)
+- applied: Peaceful Night [4E620E1DE8C104A6] from group cross-album-high-7 -> DupeHunt Review (track added to review playlist)

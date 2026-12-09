@@ -1,0 +1,172 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-01T08:25:20.813324+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/8cc55f5db34b4188b17e05f0baf85f6f/duplicate_candidates_20261201_082520.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/8cc55f5db34b4188b17e05f0baf85f6f/duplicate_decisions_20261201_082520.json
+Dry run: yes
+Duplicate groups planned: 13
+Copies considered for later removal: 13
+Playlist migrations needed: 0
+Metadata preservation items: 0
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 13
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 1 top-level warnings
+- source scan had 10 playlist warnings
+
+[high-1] high
+Master: Candy Everybody Wants [E23737D4EA1E2739]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Candy Everybody Wants [FD9127A43CAD04FA]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-2] high
+Master: Circle Dream [5740C1CEBA9D5C19]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Circle Dream [6FA516965453221B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-3] high
+Master: Eden [65D8A5FA6918E5D5]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Eden [A1A55E4EB0CCF7FB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-4] high
+Master: Few and Far Between [5EB512F08D3A733B]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Few and Far Between [C31A176EBF3A73EE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-5] high
+Master: Gold Rush Brides [F23DD03E00E17069]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Gold Rush Brides [57469BA43ADEA2BE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-6] high
+Master: How You've Grown [DB5310D6D630FDE6]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- How You've Grown [3CB98F3BD68884AE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-7] high
+Master: If You Intend [1551BA80C24C0278]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- If You Intend [36621F415D5B90A6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-8] high
+Master: I'm Not the Man [83665A5E0DE4AC48]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- I'm Not the Man [7EEEDA6FA605FA8C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-9] high
+Master: Jezebel [3C50756BD132E3D9]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Jezebel [47B541BB41EC9263]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-10] high
+Master: Noah's Dove [EF6C51EBFF2F1233]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Noah's Dove [EF4373FEEF8ED20D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-11] high
+Master: Stockton Gala Days [ED904BA44A35DE9D]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Stockton Gala Days [073E6C0D5B184C6C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-12] high
+Master: These are Days [5FE5C0ADCBB5131F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- These are Days [BBAB057CA3E59908]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-13] high
+Master: Tolerance [468B84A9E89ED245]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Tolerance [35213209985FAD97]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

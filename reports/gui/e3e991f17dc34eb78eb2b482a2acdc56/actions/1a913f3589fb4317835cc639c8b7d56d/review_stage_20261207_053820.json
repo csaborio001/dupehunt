@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-07T05:38:20.441569+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/e3e991f17dc34eb78eb2b482a2acdc56/cleanup_plan_20261207_053811.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review - Shared File - Keep File",
+      "playlist_persistent_id": "4327B21AE45B808A",
+      "copy_track_persistent_id": "980FE56588A619C0",
+      "copy_track_name": "Walking In Limbo",
+      "copy_track_album": "Intelligent Music Favorites",
+      "copy_track_artist": "Angel Johnson",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Walking In Limbo.mp3",
+      "master_track_persistent_id": "F73CF086260570B2",
+      "status": "applied",
+      "message": "track added to review playlist; shared physical file: remove library entry only; KEEP FILE",
+      "shared_file": true
+    }
+  ],
+  "warnings": [
+    "Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed."
+  ]
+}

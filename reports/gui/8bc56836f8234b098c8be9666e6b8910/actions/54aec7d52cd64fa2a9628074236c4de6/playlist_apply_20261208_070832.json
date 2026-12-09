@@ -1,0 +1,488 @@
+{
+  "generated_at": "2026-12-08T07:08:32.534012+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/8bc56836f8234b098c8be9666e6b8910/cleanup_plan_20261208_070724.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "cross-album-high-1",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "E29359AC1AEA394B",
+      "source_copy_persistent_id": "A2FD96D6BF8D4F9F",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-2",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "8D49044512CE8FD7",
+      "source_copy_persistent_id": "7A3E3D7C47CFD526",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-4",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "CDD257BF7096D1F7",
+      "source_copy_persistent_id": "C0ED7CBE588DA29B",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-5",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "6E736B4CD911C8AB",
+      "source_copy_persistent_id": "180CB49588AC32E3",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-6",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "7D4C16B54441FB30",
+      "source_copy_persistent_id": "119E595930AD1292",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-6",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "7D4C16B54441FB30",
+      "source_copy_persistent_id": "9E1558487062A910",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-8",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "AC14475BE1EE8612",
+      "source_copy_persistent_id": "F38077E28ADBBF75",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-9",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "3C33DD59BDC0CF41",
+      "source_copy_persistent_id": "F4140E79B3112649",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-11",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "65E398924E499D41",
+      "source_copy_persistent_id": "B7D0715632D22F58",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-13",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "8AD4E4292243F336",
+      "source_copy_persistent_id": "7A1ADF786B867A5D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-14",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "688FDFDE08BC45E8",
+      "source_copy_persistent_id": "519433C0D4A61AA1",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-15",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "D46B754BB86096DB",
+      "source_copy_persistent_id": "756A8C96299EA662",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-16",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "31836D0E4DA8F66D",
+      "source_copy_persistent_id": "97C2BFFD260C4DA9",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-17",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "56391AB044EF3C79",
+      "source_copy_persistent_id": "4A85770EC22E3DF6",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-18",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "67AC62E6462F54F0",
+      "source_copy_persistent_id": "68901F15A1BC33F6",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-19",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "707FBB1F8B06F847",
+      "source_copy_persistent_id": "21878A99A591DC47",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-21",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "3A1479CD3823E2D1",
+      "source_copy_persistent_id": "2421145474734F03",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-22",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "D744FE0C29D05A8A",
+      "source_copy_persistent_id": "74D2AFCD31A561B2",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-23",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "67E0C21321A8A7B9",
+      "source_copy_persistent_id": "EE3414B6CA0CA80C",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-24",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "836E9DB39A5F2CBD",
+      "source_copy_persistent_id": "DBF237B2C64C7C6B",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-26",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "26220E96ED094EDD",
+      "source_copy_persistent_id": "EF3432C326FBAAF8",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-27",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "5027F7F756E268AF",
+      "source_copy_persistent_id": "6F1C653268F5411B",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-28",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "2D135C1FFF1E40D5",
+      "source_copy_persistent_id": "AE7F4D8CCC51AE85",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-30",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "D93D07AFC6CD8BF7",
+      "source_copy_persistent_id": "07928F3E9AA3F769",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-30",
+      "playlist_name": "Old Linner",
+      "playlist_id": null,
+      "playlist_persistent_id": "9B368F50ADA61866",
+      "master_track_persistent_id": "D93D07AFC6CD8BF7",
+      "source_copy_persistent_id": "F11CFF31DB5F19D5",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-30",
+      "playlist_name": "Dinner",
+      "playlist_id": null,
+      "playlist_persistent_id": "BB7DC242D8DECB25",
+      "master_track_persistent_id": "D93D07AFC6CD8BF7",
+      "source_copy_persistent_id": "F11CFF31DB5F19D5",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-33",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "8DD185AEF24FFC51",
+      "source_copy_persistent_id": "295F59FF460D4D4D",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-34",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "8F96E65B92E2912D",
+      "source_copy_persistent_id": "AFFD484601C01586",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-37",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "791CADB2C870BA7C",
+      "source_copy_persistent_id": "26E32BCAC41D3C98",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-38",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "5485488B3C545367",
+      "source_copy_persistent_id": "EC5905CBF60A59AE",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-39",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "FD70694781CD2C5A",
+      "source_copy_persistent_id": "88E6E7D841092EEF",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-40",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "697444665CBE9AD9",
+      "source_copy_persistent_id": "4610F4348E56C2B9",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-41",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "F56F3B9FE91CD4A3",
+      "source_copy_persistent_id": "36157CEA308EF157",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-43",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "92384E38BE95C231",
+      "source_copy_persistent_id": "ACC613A814E7CCA0",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-43",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "92384E38BE95C231",
+      "source_copy_persistent_id": "ACC613A814E7CCA0",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-43",
+      "playlist_name": "Bees",
+      "playlist_id": null,
+      "playlist_persistent_id": "4C25208E525883ED",
+      "master_track_persistent_id": "92384E38BE95C231",
+      "source_copy_persistent_id": "ACC613A814E7CCA0",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-46",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "C4DAAB393EB7A177",
+      "source_copy_persistent_id": "9C9AD8F9E0F50799",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-46",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "C4DAAB393EB7A177",
+      "source_copy_persistent_id": "89187FD7088B2AA8",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-48",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "7531537B26FA65CF",
+      "source_copy_persistent_id": "091ACF54170D5A79",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-50",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "0D3FD945916AB961",
+      "source_copy_persistent_id": "7A20090FC2016C09",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-51",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "B5500A060EB7C409",
+      "source_copy_persistent_id": "5AFF49414A9BBDAC",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-52",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "8FFF2149ED1E6B1B",
+      "source_copy_persistent_id": "21DAF2CA9DC072CE",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-53",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "047DE6DFE36732DE",
+      "source_copy_persistent_id": "4A2049CCE11E1F77",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-54",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "244DE25BCCAC5EC1",
+      "source_copy_persistent_id": "3A100917AEEEE098",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-54",
+      "playlist_name": "Techno Alternative Progressive Music",
+      "playlist_id": null,
+      "playlist_persistent_id": "D222336C947CD217",
+      "master_track_persistent_id": "244DE25BCCAC5EC1",
+      "source_copy_persistent_id": "3A100917AEEEE098",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-55",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "012FB87FCA92A87B",
+      "source_copy_persistent_id": "FAEFD1ADBEC6A0CB",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-58",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "F8CEC99EA05CD73A",
+      "source_copy_persistent_id": "E3C3E2B6DCD9BF61",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-59",
+      "playlist_name": "Find Dupes",
+      "playlist_id": null,
+      "playlist_persistent_id": "E6D62BF5CB25B5D3",
+      "master_track_persistent_id": "46954ECA6343C5AE",
+      "source_copy_persistent_id": "91D3285E5BBEDEF8",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,81 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T02:02:00.904391+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/5af71b87aad2400aac21b54be53aece0/music_scan_20261207_020157.json
+Scan generated at: 2026-12-07T02:01:57.953970+00:00
+Artist filter: Aterciopelados
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 2
+Tracks in duplicate groups: 7
+Extra copies beyond one per group: 5
+Timing: matching_and_master_selection: 0.003s
+Timing: candidate_memberships: 2.943s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 7 track warnings/location errors
+
+[high-4] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'juegale apuestale', 'artist': 'aterciopelados', 'album': 'Evolucion', 'albums': ['Evolucion'], 'duration_seconds': '173'}
+- MASTER: Juegale, Apuestale
+  persistent ID: 603D5792BD18B406
+  album: Evolucion
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Aterciopelados/Evolucion/Juegale, Apuestale.mp3
+- copy: Juegale, Apuestale
+  persistent ID: D2BEF0AE7D98EF21
+  album: Evolucion
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Aterciopelados/Evolucion/Juegale, Apuestale 2.mp3
+- copy: Juegale, Apuestale
+  persistent ID: AE21EC18514AE13E
+  album: Evolucion
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Aterciopelados/Evolucion/Juegale, Apuestale 1.mp3
+
+[cross-album-high-1] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'bolero falaz', 'artist': 'aterciopelados', 'album': '<multiple>', 'albums': ['20 Exitos Originales', 'Aterciopelados: Originales - 20 Exitos', 'Lo Esencial: Aterciopelados'], 'duration_seconds': '225-228'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Bolero Falaz
+  persistent ID: 589160B44DACB162
+  album: 20 Exitos Originales
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124089; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 80
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Aterciopelados/20 Exitos Originales/Bolero Falaz.m4a
+- copy: Bolero Falaz
+  persistent ID: BBB4FFA444D16C24
+  album: 20 Exitos Originales
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67648; reasons: AAC/M4A lossy format, 256 kbps, missing file path, rating 80
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Boléro Falaz
+  persistent ID: 624E3D1E81162AA6
+  album: Aterciopelados: Originales - 20 Exitos
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Naco Rock
+  location: <missing>
+- copy: Boléro Falaz
+  persistent ID: DD999A1C2AE47A2D
+  album: Lo Esencial: Aterciopelados
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Popo Party
+  location: <missing>

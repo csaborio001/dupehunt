@@ -1,0 +1,1238 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-08T13:36:07.148305+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/ff7ddcfc29a946818a497566bbff0377/music_scan_20261208_133603.json
+Scan generated at: 2026-12-08T13:36:03.842382+00:00
+Artist filter: none
+Playlist filter: Little by Little
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 65
+Tracks in duplicate groups: 135
+Extra copies beyond one per group: 70
+Timing: matching_and_master_selection: 0.033s
+Timing: candidate_memberships: 3.177s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 601 track warnings/location errors
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'adios', 'artist': 'gustavo cerati', 'album': 'ahi vamos', 'albums': ['Ahi Vamos', 'Ahí Vamos'], 'duration_seconds': '234'}
+Warning: one or more tracks has scan warnings
+- MASTER: Adiós
+  persistent ID: 8C1895B980103044
+  album: Ahi Vamos
+  kind: MPEG audio file; bit rate: 232; sample rate: 44100
+  quality score: 113767; reasons: MP3/MPEG lossy format, 232 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Gustavo Cerati/Ahi Vamos/05 Adiós.mp3
+- copy: Adiós
+  persistent ID: 9E73EF14588EE556
+  album: Ahí Vamos
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Naco Rock
+  location: <missing>
+- copy: Adios
+  persistent ID: 193CA7FA7D846F7F
+  album: Ahi Vamos
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Gustavo Cerati/Ahi Vamos/Adios.mp3
+
+[high-3] HIGH - same name, artist, album, and duration
+Key: {'name': 'andromeda', 'artist': 'gorillaz', 'album': 'andromeda feat dram bonobo remix  single', 'albums': ['Andromeda (feat. DRAM) [Bonobo Remix] - Single'], 'duration_seconds': '316'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Andromeda (feat. DRAM) [Bonobo Remix]
+  persistent ID: CDD06FFACB4563F1
+  album: Andromeda (feat. DRAM) [Bonobo Remix] - Single
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Andromeda (feat. DRAM) [Bonobo Remix]
+  persistent ID: 5DFA72065EE23E73
+  album: Andromeda (feat. DRAM) [Bonobo Remix] - Single
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-4] HIGH - same name, artist, album, and duration
+Key: {'name': 'bad boyfriend', 'artist': 'garbage', 'album': 'absolute garbage', 'albums': ['Absolute Garbage'], 'duration_seconds': '305'}
+- MASTER: Bad Boyfriend
+  persistent ID: 5EECAD38DAB04A4B
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 191; sample rate: 44100
+  quality score: 113458; reasons: MP3/MPEG lossy format, 191 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/31 Bad Boyfriend.mp3
+- copy: Bad Boyfriend (Garbage Remix)
+  persistent ID: BFFF17D117BFCB51
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 191; sample rate: 44100
+  quality score: 113458; reasons: MP3/MPEG lossy format, 191 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/13 Bad Boyfriend (Garbage Remix).mp3
+
+[high-5] HIGH - same name, artist, album, and duration
+Key: {'name': 'brazil', 'artist': 'gold panda', 'album': 'brazil  single', 'albums': ['Brazil - Single'], 'duration_seconds': '347'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Brazil
+  persistent ID: 3E5CF35C4A026893
+  album: Brazil - Single
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Brazil
+  persistent ID: 465BCEA036F5CB24
+  album: Brazil - Single
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-6] HIGH - same name, artist, album, and duration
+Key: {'name': 'cactus', 'artist': 'gustavo cerati', 'album': 'fuerza natural', 'albums': ['Fuerza Natural'], 'duration_seconds': '235'}
+Warning: one or more tracks has scan warnings
+- MASTER: Cáctus
+  persistent ID: 11A0BA71875B33F4
+  album: Fuerza Natural
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Gustavo Cerati/Fuerza Natural/08 Cáctus.mp3
+- copy: Cactus
+  persistent ID: 2855CB867C22D069
+  album: Fuerza Natural
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Naco Rock
+  location: <missing>
+
+[high-7] HIGH - same name, artist, album, and duration
+Key: {'name': 'cali pachanguero', 'artist': 'varios artistas', 'album': 'codiscos goldthe sound of colombia', 'albums': ['Codiscos Gold…The Sound Of Colombia'], 'duration_seconds': '288'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Cali Pachanguero
+  persistent ID: 46FBEB7588104ACA
+  album: Codiscos Gold…The Sound Of Colombia
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: latinopte
+  location: <missing>
+- copy: Cali Pachanguero
+  persistent ID: 6B7355FC2C173841
+  album: Codiscos Gold…The Sound Of Colombia
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: latinopte
+  location: <missing>
+- copy: Cali Pachanguero
+  persistent ID: CBD7ADAC55F6C2DD
+  album: Codiscos Gold…The Sound Of Colombia
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: latinopte
+  location: <missing>
+
+[high-9] HIGH - same name, artist, album, and duration
+Key: {'name': 'cherry lips', 'artist': 'garbage', 'album': 'absolute garbage', 'albums': ['Absolute Garbage'], 'duration_seconds': '193'}
+- MASTER: Cherry Lips
+  persistent ID: 5327B8EB3DCEFD30
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 216; sample rate: 44100
+  quality score: 113706; reasons: MP3/MPEG lossy format, 216 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/13 Cherry Lips.mp3
+- copy: Cherry Lips (Go Baby Go)
+  persistent ID: 7DC2E71B53BDA2A1
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 216; sample rate: 44100
+  quality score: 113706; reasons: MP3/MPEG lossy format, 216 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/13 Cherry Lips (Go Baby Go).mp3
+
+[high-10] HIGH - same name, artist, album, and duration
+Key: {'name': 'cherry lips', 'artist': 'garbage', 'album': 'beautiful garbage', 'albums': ['Beautiful Garbage'], 'duration_seconds': '192-194'}
+Warning: one or more tracks has scan warnings
+- MASTER: Cherry Lips (Go Baby Go!)
+  persistent ID: 1C0B9C59AD5A779A
+  album: Beautiful Garbage
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Beautiful Garbage/07 Cherry Lips (Go Baby Go!).m4a
+- copy: Cherry Lips
+  persistent ID: 3EECB11375AEC8C7
+  album: Beautiful Garbage
+  kind: <missing>; bit rate: 192; sample rate: <missing>
+  quality score: 36920; reasons: unknown format family, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-11] HIGH - same name, artist, album, and duration
+Key: {'name': 'conteo regresivo', 'artist': 'gilberto santa rosa', 'album': 'el caballero de la salsa  la historia tropical', 'albums': ['El Caballero De La Salsa - La Historia Tropical', 'El Caballero de la Salsa - La Historia Tropical'], 'duration_seconds': '267'}
+Warning: one or more tracks has scan warnings
+- MASTER: Conteo Regresivo
+  persistent ID: F79C36E961B226F2
+  album: El Caballero De La Salsa - La Historia Tropical
+  kind: AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Familia, Salsa
+  location: /Volumes/Musique/iTunes/Music/Gilberto Santa Rosa/El Caballero De La Salsa - La Historia Tropical/Conteo Regresivo.m4a
+- copy: Conteo Regresivo (Versión Salsa)
+  persistent ID: CED6C3750A777BB7
+  album: El Caballero de la Salsa - La Historia Tropical
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: latinopte
+  location: <missing>
+
+[high-12] HIGH - same name, artist, album, and duration
+Key: {'name': 'cosas imposibles', 'artist': 'gustavo cerati', 'album': 'siempre es hoy', 'albums': ['Siempre Es Hoy'], 'duration_seconds': '308'}
+Warning: one or more tracks has scan warnings
+- MASTER: Cosas Imposibles
+  persistent ID: 8AAC151EAAA8859D
+  album: Siempre Es Hoy
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Gustavo Cerati/Siempre Es Hoy/01 Cosas Imposibles.mp3
+- copy: Cosas Imposibles
+  persistent ID: EDC34E6EEF8654F8
+  album: Siempre Es Hoy
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56927; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-13] HIGH - same name, artist, album, and duration
+Key: {'name': 'cuando se acaba el amor', 'artist': 'guillermo davila', 'album': 'acceso vip', 'albums': ['Acceso VIP'], 'duration_seconds': '256'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Cuando Se Acaba el Amor
+  persistent ID: C1F62BAC4414FC2B
+  album: Acceso VIP
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Radio Plancha
+  location: <missing>
+- copy: Cuando Se Acaba el Amor
+  persistent ID: E08ED4ECB371E449
+  album: Acceso VIP
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-14] HIGH - same name, artist, album, and duration
+Key: {'name': 'dem gone', 'artist': 'universal message', 'album': 'universal message vol 3', 'albums': ['Universal Message Vol. 3'], 'duration_seconds': '234'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Dem Gone
+  persistent ID: 547F6D38D288CE17
+  album: Universal Message Vol. 3
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Fiesta Rasta
+  location: <missing>
+- copy: Dem Gone
+  persistent ID: DD25D6493631CFEB
+  album: Universal Message Vol. 3
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Fiesta Rasta, Reggae Roots
+  location: <missing>
+
+[high-15] HIGH - same name, artist, album, and duration
+Key: {'name': 'dont cross the tracks', 'artist': 'ghost mcgrady', 'album': 'not tonite', 'albums': ['Not Tonite'], 'duration_seconds': '97'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Don't Cross the Tracks
+  persistent ID: 4163F8A2A93BF6D8
+  album: Not Tonite
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68004; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Don't Cross the Tracks
+  persistent ID: FA59DF65E014F6C5
+  album: Not Tonite
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68004; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-16] HIGH - same name, artist, album, and duration
+Key: {'name': 'dont let the sun go down on me', 'artist': 'george michael', 'album': 'twenty five', 'albums': ['Twenty Five'], 'duration_seconds': '348'}
+Warning: one or more tracks has scan warnings
+- MASTER: Don't Let The Sun Go Down On Me [Elton John]
+  persistent ID: 6C5BFBC1F2FAAA01
+  album: Twenty Five
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/George Michael/Twenty Five/2-08 Don't Let The Sun Go Down On Me [Elton John].mp3
+- copy: Don't Let the Sun Go Down On Me (with Elton John) [With Elton John]
+  persistent ID: 47AF6AC2BEA63592
+  album: Twenty Five
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Dinner, Old Linner
+  location: <missing>
+
+[high-17] HIGH - same name, artist, album, and duration
+Key: {'name': 'emenius sleepus', 'artist': 'green day', 'album': 'dookie', 'albums': ['Dookie'], 'duration_seconds': '104'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: Emenius Sleepus
+  persistent ID: 595260C09BD5E62F
+  album: Dookie
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112722; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Green Day/Dookie/12 Emenius Sleepus.mp3
+- copy: Emenius Sleepus
+  persistent ID: BAD65889D93F752B
+  album: Dookie
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 106722; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-18] HIGH - same name, artist, album, and duration
+Key: {'name': 'engana', 'artist': 'gustavo cerati', 'album': 'bocanada', 'albums': ['Bocanada'], 'duration_seconds': '252'}
+- MASTER: Engana
+  persistent ID: 546EAA7644D15A87
+  album: Bocanada
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Gustavo Cerati/Bocanada/Engana.m4a
+- copy: Engaña
+  persistent ID: A7804120D0206750
+  album: Bocanada
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Naco Rock
+  location: /Volumes/Musique/iTunes/Music/Gustavo Cerati/Bocanada/02 Engaña.mp3
+
+[high-19] HIGH - same name, artist, album, and duration
+Key: {'name': 'firth of fifth', 'artist': 'genesis', 'album': 'selling england by the pound 2007 stereo mix', 'albums': ['Selling England By the Pound (2007 Stereo Mix)'], 'duration_seconds': '571'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Firth of Fifth (2007 Stereo Mix)
+  persistent ID: 457F31AAEA913030
+  album: Selling England By the Pound (2007 Stereo Mix)
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68021; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Firth of Fifth (2007 Stereo Mix)
+  persistent ID: 0DFE1D6718C5B309
+  album: Selling England By the Pound (2007 Stereo Mix)
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68021; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-20] HIGH - same name, artist, album, and duration
+Key: {'name': 'hearts a mess', 'artist': 'gotye', 'album': 'like drawing blood', 'albums': ['Like Drawing Blood'], 'duration_seconds': '366'}
+Warning: one or more tracks has scan warnings
+- MASTER: Hearts a Mess
+  persistent ID: A589F05C40301C05
+  album: Like Drawing Blood
+  kind: MPEG audio file; bit rate: 320; sample rate: 48000
+  quality score: 114694; reasons: MP3/MPEG lossy format, 320 kbps, 48000 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Gotye/Like Drawing Blood/03 Hearts a Mess.mp3
+- copy: Heart's a Mess
+  persistent ID: 2C4B2C62E728A0C1
+  album: Like Drawing Blood
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68014; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Véngase pa'cá
+  location: <missing>
+
+[high-21] HIGH - same name, artist, album, and duration
+Key: {'name': 'humility', 'artist': 'gorillaz', 'album': 'humility feat george benson remixes  single', 'albums': ['Humility (feat. George Benson) [Remixes] - Single'], 'duration_seconds': '275'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Humility (feat. George Benson) [DJ Koze Remix]
+  persistent ID: AF9C6E08CEC13858
+  album: Humility (feat. George Benson) [Remixes] - Single
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Humility (feat. George Benson) [DJ Koze Remix]
+  persistent ID: 5A64BC741D25B3A1
+  album: Humility (feat. George Benson) [Remixes] - Single
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-22] HIGH - same name, artist, album, and duration
+Key: {'name': 'i fell in love', 'artist': 'gidge', 'album': 'autumn bells', 'albums': ['Autumn Bells'], 'duration_seconds': '386'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: I Fell In Love
+  persistent ID: C14272A4D9F01CA3
+  album: Autumn Bells
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68014; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: I Fell In Love
+  persistent ID: A4C34E23AF1838E2
+  album: Autumn Bells
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68014; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-23] HIGH - same name, artist, album, and duration
+Key: {'name': 'i think im paranoid', 'artist': 'garbage', 'album': 'absolute garbage', 'albums': ['Absolute Garbage'], 'duration_seconds': '266'}
+- MASTER: I Think I'm Paranoid
+  persistent ID: 8EDC47F907FC8A55
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 191; sample rate: 44100
+  quality score: 113457; reasons: MP3/MPEG lossy format, 191 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/27 I Think I'm Paranoid.mp3
+- copy: I Think I'm Paranoid (Chrystal Method)
+  persistent ID: 1E2549DB0DAE0B42
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 191; sample rate: 44100
+  quality score: 113457; reasons: MP3/MPEG lossy format, 191 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/09 I Think I'm Paranoid (Chrystal Method).mp3
+
+[high-24] HIGH - same name, artist, album, and duration
+Key: {'name': 'i will survive', 'artist': 'gloria gaynor', 'album': 'the silver collection gloria gaynor', 'albums': ['The Silver Collection: Gloria Gaynor'], 'duration_seconds': '477'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: I Will Survive
+  persistent ID: 0C4C72A4C8D6076F
+  album: The Silver Collection: Gloria Gaynor
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68019; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Disco, Gay Party, Gay time, Popo Party
+  location: <missing>
+- copy: I Will Survive
+  persistent ID: F4A629E4B91F8591
+  album: The Silver Collection: Gloria Gaynor
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68019; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-25] HIGH - same name, artist, album, and duration
+Key: {'name': 'id have you anytime', 'artist': 'george harrison', 'album': 'all things must pass 50th anniversary super deluxe', 'albums': ['All Things Must Pass (50th Anniversary) [Super Deluxe]'], 'duration_seconds': '178'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: I'd Have You Anytime (2020 Mix)
+  persistent ID: B520C7F2EBABDC56
+  album: All Things Must Pass (50th Anniversary) [Super Deluxe]
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: I'd Have You Anytime (2020 Mix)
+  persistent ID: BEECF8BA92E23B86
+  album: All Things Must Pass (50th Anniversary) [Super Deluxe]
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-26] HIGH - same name, artist, album, and duration
+Key: {'name': 'ill never know', 'artist': 'various artists', 'album': 'she will have her way the songs of tim  neil finn', 'albums': ['She Will Have Her Way: The Songs of Tim & Neil Finn'], 'duration_seconds': '185-187'}
+- MASTER: I'll Never Know
+  persistent ID: B6E76FAEAEA90899
+  album: She Will Have Her Way: The Songs of Tim & Neil Finn
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/She Will Have Her Way_ The Songs of Tim & Neil Finn/1-03 I'll Never Know.mp3
+- copy: I'll Never Know
+  persistent ID: D36605999C57DC2B
+  album: She Will Have Her Way: The Songs of Tim & Neil Finn
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/She Will Have Her Way_ The Songs of Tim & Neil Finn/2-03 I'll Never Know.mp3
+
+[high-27] HIGH - same name, artist, album, and duration
+Key: {'name': 'in the end', 'artist': 'green day', 'album': 'dookie', 'albums': ['Dookie'], 'duration_seconds': '106'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: In the End
+  persistent ID: 59495946E83E31B9
+  album: Dookie
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112722; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Green Day/Dookie/13 In the End.mp3
+- copy: In the End
+  persistent ID: B5AB4C766D5491B2
+  album: Dookie
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 106722; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-28] HIGH - same name, artist, album, and duration
+Key: {'name': 'its all over but the crying', 'artist': 'garbage', 'album': 'absolute garbage', 'albums': ['Absolute Garbage'], 'duration_seconds': '229'}
+- MASTER: It's All Over But The Crying
+  persistent ID: 609C2DB4580CAEBD
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 200; sample rate: 44100
+  quality score: 113546; reasons: MP3/MPEG lossy format, 200 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/18 It's All Over But The Crying.mp3
+- copy: It's All Over But The Crying (Remix)
+  persistent ID: 6626B0EAD0DB2BF0
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 200; sample rate: 44100
+  quality score: 113546; reasons: MP3/MPEG lossy format, 200 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/18 It's All Over But The Crying (Remix).mp3
+
+[high-29] HIGH - same name, artist, album, and duration
+Key: {'name': 'ive been thinking about you', 'artist': 'ganesh', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '199'}
+- MASTER: I've Been Thinking About You (Passo Dopo Passo)
+  persistent ID: C8DCE4DCB067B9E9
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Various Artists/Intelligent Music Favorites/10 I've Been Thinking About You (Passo Dopo Passo).mp3
+- copy: I've Been Thinking About You (Passo Dopo Passo)
+  persistent ID: C041976E60686DAB
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/10 I've Been Thinking About You (Passo Dopo Passo).mp3
+
+[high-30] HIGH - same name, artist, album, and duration
+Key: {'name': 'je msuis fait tout petit', 'artist': 'various artists', 'album': 'french cafe', 'albums': ['French Café'], 'duration_seconds': '236-240'}
+- MASTER: Je M'Suis Fait Tout Petit
+  persistent ID: E33BF1CA13093AF6
+  album: French Café
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/French Café/05 Je M'Suis Fait Tout Petit.m4a
+- copy: Je M'Suis Fait Tout Petit
+  persistent ID: 7ED985996A6B195A
+  album: French Café
+  kind: MPEG audio file; bit rate: 148; sample rate: 44100
+  quality score: 112925; reasons: MP3/MPEG lossy format, 148 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/French Café/05 Je M'Suis Fait Tout Petit.mp3
+
+[high-31] HIGH - same name, artist, album, and duration
+Key: {'name': 'just the two of us', 'artist': 'grover washington jr', 'album': 'anthology', 'albums': ['Anthology'], 'duration_seconds': '438'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Just the Two of Us (feat. Bill Withers)
+  persistent ID: A91B73284BABAFE6
+  album: Anthology
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68016; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Just the Two of Us (feat. Bill Withers)
+  persistent ID: 53955BE57EEC22A2
+  album: Anthology
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68016; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-32] HIGH - same name, artist, album, and duration
+Key: {'name': 'kissing a fool', 'artist': 'george michael', 'album': 'faith', 'albums': ['Faith                         '], 'duration_seconds': '276-281'}
+- MASTER: Kissing A Fool
+  persistent ID: A7F899C6330CC89E
+  album: Faith                         
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/George Michael/Faith/Kissing A Fool.m4a
+- copy: Kissing A Fool
+  persistent ID: 845745FF923A49EB
+  album: Faith                         
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/George Michael/Faith/Kissing A Fool.mp3
+
+[high-33] HIGH - same name, artist, album, and duration
+Key: {'name': 'la agarro bajando', 'artist': 'gilberto santa rosa', 'album': 'el caballero de la salsa  la historia tropical', 'albums': ['El Caballero De La Salsa - La Historia Tropical', 'El Caballero de la Salsa - La Historia Tropical'], 'duration_seconds': '255-256'}
+Warning: one or more tracks has scan warnings
+- MASTER: La Agarro Bajando
+  persistent ID: F2005A65707D0505
+  album: El Caballero De La Salsa - La Historia Tropical
+  kind: AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Familia, Salsa
+  location: /Volumes/Musique/iTunes/Music/Gilberto Santa Rosa/El Caballero De La Salsa - La Historia Tropical/La Agarro Bajando.m4a
+- copy: La Agarró Bajando
+  persistent ID: 2B5636CCC7095109
+  album: El Caballero de la Salsa - La Historia Tropical
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: latinopte
+  location: <missing>
+
+[high-34] HIGH - same name, artist, album, and duration
+Key: {'name': 'la piragua', 'artist': 'various artists', 'album': 'cumbia cumbia 1  2', 'albums': ['Cumbia Cumbia 1 & 2'], 'duration_seconds': '206'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: La Piragua
+  persistent ID: 874C2A44E9D7939E
+  album: Cumbia Cumbia 1 & 2
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: latinopte
+  location: <missing>
+- copy: La Piragua
+  persistent ID: C6818F74778566AC
+  album: Cumbia Cumbia 1 & 2
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: latinopte
+  location: <missing>
+
+[high-35] HIGH - same name, artist, album, and duration
+Key: {'name': 'lago en el cielo', 'artist': 'gustavo cerati', 'album': 'ahi vamos', 'albums': ['Ahi Vamos'], 'duration_seconds': '309'}
+- MASTER: Lago en el Cielo 
+  persistent ID: 46A266BD908A81A4
+  album: Ahi Vamos
+  kind: MPEG audio file; bit rate: 267; sample rate: 44100
+  quality score: 114121; reasons: MP3/MPEG lossy format, 267 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Gustavo Cerati/Ahi Vamos/07 Lago en el Cielo.mp3
+- copy: Lago En El Cielo
+  persistent ID: 42B9CC164AFDEB35
+  album: Ahi Vamos
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Gustavo Cerati/Ahi Vamos/Lago En El Cielo.mp3
+
+[high-36] HIGH - same name, artist, album, and duration
+Key: {'name': 'les aleas de lhiver', 'artist': 'various artists', 'album': 'putumayo presents  acoustic france', 'albums': ['Putumayo Presents - Acoustic France'], 'duration_seconds': '151-155'}
+- MASTER: Les Aléas de l'Hiver
+  persistent ID: 21CA9FBA2BF49A80
+  album: Putumayo Presents - Acoustic France
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Putumayo Presents - Acoustic France/07 Les Aléas de l'Hiver.m4a
+- copy: Les Aléas de l'Hiver
+  persistent ID: 9DC45BC261FB64D8
+  album: Putumayo Presents - Acoustic France
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114006; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Putumayo Presents - Acoustic France/07 Les Aléas de l'Hiver.mp3
+
+[high-37] HIGH - same name, artist, album, and duration
+Key: {'name': 'lit', 'artist': 'gidge', 'album': 'lnlnn', 'albums': ['Lnlnn'], 'duration_seconds': '362'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Lit
+  persistent ID: DDBD5A34BFD22A55
+  album: Lnlnn
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Lit
+  persistent ID: C7EA10D1704FF7DF
+  album: Lnlnn
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-38] HIGH - same name, artist, album, and duration
+Key: {'name': 'mad world', 'artist': 'various artists', 'album': 'dead like me  the tv soundtrack', 'albums': ['Dead Like Me - The TV Soundtrack'], 'duration_seconds': '186-190'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Mad World
+  persistent ID: 9FD0500CCE9BE086
+  album: Dead Like Me - The TV Soundtrack
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67566; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Mad World
+  persistent ID: F265311B41C6F1FA
+  album: Dead Like Me - The TV Soundtrack
+  kind: AAC audio file; bit rate: 192; sample rate: <missing>
+  quality score: 66926; reasons: AAC/M4A lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-39] HIGH - same name, artist, album, and duration
+Key: {'name': 'milk', 'artist': 'garbage', 'album': 'absolute garbage', 'albums': ['Absolute Garbage'], 'duration_seconds': '271'}
+- MASTER: Milk
+  persistent ID: 69FBF1ED211DB271
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 164; sample rate: 44100
+  quality score: 113186; reasons: MP3/MPEG lossy format, 164 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/23 Milk.mp3
+- copy: Milk (Massive Attack)
+  persistent ID: 1B64556170BCA25E
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 164; sample rate: 44100
+  quality score: 113186; reasons: MP3/MPEG lossy format, 164 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/05 Milk (Massive Attack).mp3
+
+[high-40] HIGH - same name, artist, album, and duration
+Key: {'name': 'naci para esto', 'artist': 'gustavo cerati', 'album': 'siempre es hoy', 'albums': ['Siempre Es Hoy'], 'duration_seconds': '190'}
+- MASTER: Nací Para Esto
+  persistent ID: E45BFE55AF6A6077
+  album: Siempre Es Hoy
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Gustavo Cerati/Siempre Es Hoy/04 Nací Para Esto.m4a
+- copy: Naci Para Esto
+  persistent ID: D922EDD7BEC0D37A
+  album: Siempre Es Hoy
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Gustavo Cerati/Siempre Es Hoy/04 Naci Para Esto.m4a
+- copy: Nací Para Esto
+  persistent ID: 95F3BD370AEAFAC7
+  album: Siempre Es Hoy
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Gustavo Cerati/Siempre Es Hoy/04 Nací Para Esto.mp3
+
+[high-42] HIGH - same name, artist, album, and duration
+Key: {'name': 'numbers', 'artist': 'great northern', 'album': 'remind me where the light is', 'albums': ['Remind Me Where The Light Is'], 'duration_seconds': '292'}
+Warning: one or more tracks has scan warnings
+- MASTER: Numbers
+  persistent ID: 5C375C6871E78C10
+  album: Remind Me Where The Light Is
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Great Northern/Remind Me Where The Light Is/10 Numbers.mp3
+- copy: Numbers
+  persistent ID: B75DB7C7A4A35512
+  album: Remind Me Where The Light Is
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56927; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-43] HIGH - same name, artist, album, and duration
+Key: {'name': 'on melancholy hill', 'artist': 'gorillaz', 'album': 'on melancholy hill  ep', 'albums': ['On Melancholy Hill - EP'], 'duration_seconds': '233'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: On Melancholy Hill
+  persistent ID: F2E11CFA291F208E
+  album: On Melancholy Hill - EP
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: On Melancholy Hill
+  persistent ID: 4C53AAC0D1A52006
+  album: On Melancholy Hill - EP
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-44] HIGH - same name, artist, album, and duration
+Key: {'name': 'parlay', 'artist': 'galcher lustwerk', 'album': 'parlay  ep', 'albums': ['Parlay - EP'], 'duration_seconds': '407'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Parlay
+  persistent ID: 8E14623745BCFCAE
+  album: Parlay - EP
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68015; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Parlay
+  persistent ID: 85B653FEBBC1BEA2
+  album: Parlay - EP
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68015; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-45] HIGH - same name, artist, album, and duration
+Key: {'name': 'push it', 'artist': 'garbage', 'album': 'absolute garbage', 'albums': ['Absolute Garbage'], 'duration_seconds': '323'}
+- MASTER: Push It
+  persistent ID: 3D4BE95BFAFF2E39
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 205; sample rate: 44100
+  quality score: 113599; reasons: MP3/MPEG lossy format, 205 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/30 Push It.mp3
+- copy: Push It (Boom Boom Satellites)
+  persistent ID: DC4187ECE6960BC2
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 205; sample rate: 44100
+  quality score: 113539; reasons: MP3/MPEG lossy format, 205 kbps, 44100 Hz, has local file path, preferred local track, rating 40
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/12 Push It (Boom Boom Satellites).mp3
+
+[high-46] HIGH - same name, artist, album, and duration
+Key: {'name': 'queer', 'artist': 'garbage', 'album': 'absolute garbage', 'albums': ['Absolute Garbage'], 'duration_seconds': '305'}
+- MASTER: Queer
+  persistent ID: FDD493E301F5C19B
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 202; sample rate: 44100
+  quality score: 113568; reasons: MP3/MPEG lossy format, 202 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/26 Queer.mp3
+- copy: Queer (Rabbit In The Moon)
+  persistent ID: E3852A12C2337904
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 202; sample rate: 44100
+  quality score: 113568; reasons: MP3/MPEG lossy format, 202 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/08 Queer (Rabbit In The Moon).mp3
+
+[high-47] HIGH - same name, artist, album, and duration
+Key: {'name': 'queer', 'artist': 'garbage', 'album': 'garbage 20th anniversary super deluxe edition remastered', 'albums': ['Garbage (20th Anniversary Super Deluxe Edition) [Remastered]', 'Garbage 20th Anniversary Super Deluxe Edition (Remastered)'], 'duration_seconds': '276'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Queer
+  persistent ID: 7F2BC270AF3AB813
+  album: Garbage 20th Anniversary Super Deluxe Edition (Remastered)
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Queer
+  persistent ID: 5D3C042A3BBDF731
+  album: Garbage (20th Anniversary Super Deluxe Edition) [Remastered]
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-48] HIGH - same name, artist, album, and duration
+Key: {'name': 'quitters raga', 'artist': 'gold panda', 'album': 'companion', 'albums': ['Companion'], 'duration_seconds': '118'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Quitter's Raga
+  persistent ID: C01D2AAD6A04EFCB
+  album: Companion
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68005; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Quitter's Raga
+  persistent ID: 885FCADDFDBB6A91
+  album: Companion
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68005; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-49] HIGH - same name, artist, album, and duration
+Key: {'name': 'road to somewhere', 'artist': 'goldfrapp', 'album': 'seventh tree', 'albums': ['Seventh Tree'], 'duration_seconds': '232-234'}
+- MASTER: Road To Somewhere
+  persistent ID: 357761926E2582F0
+  album: Seventh Tree
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Goldfrapp/Seventh Tree/04 Road To Somewhere.m4a
+- copy: Road To Somewhere
+  persistent ID: 9C465770AB50800B
+  album: Seventh Tree
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Goldfrapp/Seventh Tree/04 Road To Somewhere.mp3
+
+[high-50] HIGH - same name, artist, album, and duration
+Key: {'name': 'solid rock', 'artist': 'various artists', 'album': 'aussie summer bbq songs', 'albums': ['Aussie Summer BBQ Songs'], 'duration_seconds': '275'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Solid Rock
+  persistent ID: C767B926309C9F44
+  album: Aussie Summer BBQ Songs
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Solid Rock
+  persistent ID: 304B4217978C00B9
+  album: Aussie Summer BBQ Songs
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-51] HIGH - same name, artist, album, and duration
+Key: {'name': 'somebody that i used to know', 'artist': 'gotye', 'album': 'somebody that i used to know remixes feat kimbra', 'albums': ['Somebody That I Used to Know (Remixes) [feat. Kimbra]'], 'duration_seconds': '295'}
+- MASTER: Somebody That I Used to Know (Dan Aux Remix)
+  persistent ID: 47E633FBCE104CAE
+  album: Somebody That I Used to Know (Remixes) [feat. Kimbra]
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Gotye/Somebody That I Used to Know (Remixes) [feat. Kimbra]/08 Somebody That I Used to Know (Dan Aux Remix).mp3
+- copy: Somebody That I Used to Know (Bibio Remix)
+  persistent ID: 29B0B151955A49BF
+  album: Somebody That I Used to Know (Remixes) [feat. Kimbra]
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Gotye/Somebody That I Used to Know (Remixes) [feat. Kimbra]/02 Somebody That I Used to Know (Bibio Remix).mp3
+
+[high-52] HIGH - same name, artist, album, and duration
+Key: {'name': 'sounds of then', 'artist': 'ganggajang', 'album': 'ganggajang', 'albums': ['GANGgajang'], 'duration_seconds': '232'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Sounds Of Then (This Is Australia)
+  persistent ID: F29BFDF621743895
+  album: GANGgajang
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: 2021_09, All Mixed Tapes Static, Oz Songs
+  location: <missing>
+- copy: Sounds Of Then (This Is Australia)
+  persistent ID: 207FF24DB50D010B
+  album: GANGgajang
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-53] HIGH - same name, artist, album, and duration
+Key: {'name': 'special', 'artist': 'garbage', 'album': 'absolute garbage', 'albums': ['Absolute Garbage'], 'duration_seconds': '316'}
+- MASTER: Special
+  persistent ID: 955180C0E657866E
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 215; sample rate: 44100
+  quality score: 113699; reasons: MP3/MPEG lossy format, 215 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/21 Special.mp3
+- copy: Special (Brothers In Rhythym)
+  persistent ID: A106E49F78CE2319
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 215; sample rate: 44100
+  quality score: 113699; reasons: MP3/MPEG lossy format, 215 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/03 Special (Brothers In Rhythym).mp3
+
+[high-54] HIGH - same name, artist, album, and duration
+Key: {'name': 'stanley', 'artist': 'various artists', 'album': 'amal', 'albums': ['Amal'], 'duration_seconds': '163'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Stanley
+  persistent ID: BEB23DE3C6B958AA
+  album: Amal
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Stanley
+  persistent ID: 42E310EB0E7D213D
+  album: Amal
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-55] HIGH - same name, artist, album, and duration
+Key: {'name': 'strict machine', 'artist': 'goldfrapp', 'album': 'we are glitter', 'albums': ['We Are Glitter'], 'duration_seconds': '390'}
+- MASTER: Strict Machine (We Are Glitter Mix)
+  persistent ID: 14B5872EC8A86CA4
+  album: We Are Glitter
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124114; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Goldfrapp/We Are Glitter/Strict Machine (We Are Glitter Mix).m4a
+- copy: Strict Machine (We Are Glitter Mix) (Bonus Track)
+  persistent ID: 678852EC9D6BB3DE
+  album: We Are Glitter
+  kind: MPEG audio file; bit rate: 189; sample rate: 44100
+  quality score: 113340; reasons: MP3/MPEG lossy format, 189 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Goldfrapp/We Are Glitter/12 Strict Machine (We Are Glitter Mix) (Bonus Track).mp3
+
+[high-56] HIGH - same name, artist, album, and duration
+Key: {'name': 'stupid girl', 'artist': 'garbage', 'album': 'absolute garbage', 'albums': ['Absolute Garbage'], 'duration_seconds': '227'}
+- MASTER: Stupid Girl
+  persistent ID: 32EB00BFCA2F9D51
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 223; sample rate: 44100
+  quality score: 113777; reasons: MP3/MPEG lossy format, 223 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/28 Stupid Girl.mp3
+- copy: Stupid Girl (Todd Terry)
+  persistent ID: 1B0BE429DC8BA3D4
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 223; sample rate: 44100
+  quality score: 113777; reasons: MP3/MPEG lossy format, 223 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/10 Stupid Girl (Todd Terry).mp3
+
+[high-57] HIGH - same name, artist, album, and duration
+Key: {'name': 'survive it', 'artist': 'ghostpoet', 'album': 'peanut butter blues and melancholy jam', 'albums': ['Peanut Butter Blues and Melancholy Jam'], 'duration_seconds': '263'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Survive It
+  persistent ID: C34D63E352730742
+  album: Peanut Butter Blues and Melancholy Jam
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Survive It
+  persistent ID: A70C8BD9132CB08A
+  album: Peanut Butter Blues and Melancholy Jam
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-58] HIGH - same name, artist, album, and duration
+Key: {'name': 'this is not real love', 'artist': 'george michael', 'album': 'twenty five', 'albums': ['Twenty Five'], 'duration_seconds': '296'}
+Warning: one or more tracks has scan warnings
+- MASTER: This Is Not Real Love [Ft. Mutya]
+  persistent ID: D1FA752D0F53CE25
+  album: Twenty Five
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: 2021_08, All Mixed Tapes Static
+  location: /Volumes/Musique/iTunes/Music/George Michael/Twenty Five/2-14 This Is Not Real Love [Ft. Mutya].mp3
+- copy: This Is Not Real Love (feat. Mutya) [feat. Mutya]
+  persistent ID: 62C343775B01ABF9
+  album: Twenty Five
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Dinner, Old Linner
+  location: <missing>
+
+[high-59] HIGH - same name, artist, album, and duration
+Key: {'name': 'ticker tape', 'artist': 'gorillaz', 'album': 'humanz deluxe', 'albums': ['Humanz (Deluxe)'], 'duration_seconds': '269'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Ticker Tape (feat. Carly Simon & Kali Uchis)
+  persistent ID: B6C8792ED9E35C69
+  album: Humanz (Deluxe)
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Ticker Tape (feat. Carly Simon & Kali Uchis)
+  persistent ID: 1E9F49CF5A8B578D
+  album: Humanz (Deluxe)
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-60] HIGH - same name, artist, album, and duration
+Key: {'name': 'time eater', 'artist': 'gold panda', 'album': 'good luck and do your best', 'albums': ['Good Luck and Do Your Best'], 'duration_seconds': '293'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Time Eater
+  persistent ID: EF393FCF5B219E46
+  album: Good Luck and Do Your Best
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Time Eater
+  persistent ID: AC4C57BDC60BD1F0
+  album: Good Luck and Do Your Best
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-61] HIGH - same name, artist, album, and duration
+Key: {'name': 'un peu apres minuit', 'artist': 'ginger ale', 'album': 'daggers drawn', 'albums': ['Daggers Drawn', 'Daggers drawn'], 'duration_seconds': '260'}
+Warning: one or more tracks has scan warnings
+- MASTER: Un Peu Après Minuit
+  persistent ID: C79FE94748DB6F64
+  album: Daggers Drawn
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ginger Ale/Daggers Drawn/07 Un Peu Après Minuit.mp3
+- copy: Un pèu aprés minuit
+  persistent ID: 5A26BBB0A8B59EB9
+  album: Daggers drawn
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ginger Ale/Daggers Drawn/07 Un pèu aprés minuit.mp3
+- copy: Un Peu Après Minuit
+  persistent ID: EA96F917FCCC9745
+  album: Daggers Drawn
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56926; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-63] HIGH - same name, artist, album, and duration
+Key: {'name': 'underneath the weeping willow', 'artist': 'grandaddy', 'album': 'the sophtware slump', 'albums': ['The Sophtware Slump'], 'duration_seconds': '157-160'}
+Warning: one or more tracks has scan warnings
+- MASTER: Underneath The Weeping Willow
+  persistent ID: C786FBDE3CABD2A2
+  album: The Sophtware Slump
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Sophtware Slump/06 Underneath The Weeping Willow.m4a
+- copy: Underneath The Weeping Willow
+  persistent ID: EBAA8EBD05BE92C6
+  album: The Sophtware Slump
+  kind: AAC audio file; bit rate: 191; sample rate: <missing>
+  quality score: 66916; reasons: AAC/M4A lossy format, 191 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-64] HIGH - same name, artist, album, and duration
+Key: {'name': 'vow', 'artist': 'garbage', 'album': 'garbage 20th anniversary super deluxe edition remastered', 'albums': ['Garbage (20th Anniversary Super Deluxe Edition) [Remastered]', 'Garbage 20th Anniversary Super Deluxe Edition (Remastered)'], 'duration_seconds': '270'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Vow
+  persistent ID: CAD75CC54397B4CE
+  album: Garbage 20th Anniversary Super Deluxe Edition (Remastered)
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Garbage, Spotify Daily Mix
+  location: <missing>
+- copy: Vow
+  persistent ID: 8A6B8B367F4DA9A9
+  album: Garbage (20th Anniversary Super Deluxe Edition) [Remastered]
+  kind: <missing>; bit rate: 256; sample rate: <missing>
+  quality score: 37560; reasons: unknown format family, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-65] HIGH - same name, artist, album, and duration
+Key: {'name': 'warned you', 'artist': 'good morning', 'album': 'shawcross', 'albums': ['Shawcross'], 'duration_seconds': '136'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Warned You
+  persistent ID: 92E23AAFAB4ACE8D
+  album: Shawcross
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68005; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Warned You
+  persistent ID: 675149F520EC197E
+  album: Shawcross
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68005; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-66] HIGH - same name, artist, album, and duration
+Key: {'name': 'when i come around', 'artist': 'green day', 'album': 'dookie', 'albums': ['Dookie'], 'duration_seconds': '178'}
+Warning: one or more tracks has scan warnings
+- MASTER: When I Come Around
+  persistent ID: 01C376B7DC94079B
+  album: Dookie
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112723; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Green Day/Dookie/10 When I Come Around.mp3
+- copy: When I Come Around
+  persistent ID: A14C0635F5D8C8AD
+  album: Dookie
+  kind: MPEG audio file; bit rate: 128; sample rate: <missing>
+  quality score: 56282; reasons: MP3/MPEG lossy format, 128 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-67] HIGH - same name, artist, album, and duration
+Key: {'name': 'wiyathul', 'artist': 'various artists', 'album': 'sounds of the planet  womad 2009', 'albums': ['Sounds of the Planet - Womad 2009'], 'duration_seconds': '355'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Wiyathul
+  persistent ID: FEAD560262071171
+  album: Sounds of the Planet - Womad 2009
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Coffee + Chill
+  location: <missing>
+- copy: Wiyathul
+  persistent ID: 2DBD3D36142C4482
+  album: Sounds of the Planet - Womad 2009
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Coffee + Chill
+  location: <missing>
+
+[high-69] HIGH - same name, artist, album, and duration
+Key: {'name': 'you look so fine', 'artist': 'garbage', 'album': 'version 20', 'albums': ['Version 2.0'], 'duration_seconds': '324-328'}
+Warning: one or more tracks has scan warnings
+- MASTER: You Look So Fine
+  persistent ID: 6D346CDE06F7F7E8
+  album: Version 2.0
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Version 2.0/12 You Look So Fine.m4a
+- copy: You Look So Fine
+  persistent ID: 6DE3369BCD20C9F0
+  album: Version 2.0
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67571; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: You Look So Fine
+  persistent ID: BA7BF25F2E12C57D
+  album: Version 2.0
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67570; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: Best Albums, Mellow Drama
+  location: <missing>
+
+[high-68] HIGH - same name, artist, album, and duration
+Key: {'name': 'you look so fine', 'artist': 'garbage', 'album': 'absolute garbage', 'albums': ['Absolute Garbage'], 'duration_seconds': '219'}
+- MASTER: You Look So Fine
+  persistent ID: BDAC72F190F85126
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 188; sample rate: 44100
+  quality score: 113426; reasons: MP3/MPEG lossy format, 188 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/29 You Look So Fine.mp3
+- copy: You Look So Fine (Fun Lovin' Criminals)
+  persistent ID: 7FD6E86B0DAF281E
+  album: Absolute Garbage
+  kind: MPEG audio file; bit rate: 188; sample rate: 44100
+  quality score: 113426; reasons: MP3/MPEG lossy format, 188 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Garbage/Absolute Garbage/11 You Look So Fine (Fun Lovin' Criminals).mp3

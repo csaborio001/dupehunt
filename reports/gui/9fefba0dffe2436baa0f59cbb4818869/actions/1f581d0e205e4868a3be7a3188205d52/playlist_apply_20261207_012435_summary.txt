@@ -1,0 +1,18 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-12-07T01:24:35.517823+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/9fefba0dffe2436baa0f59cbb4818869/cleanup_plan_20261207_012353.json
+Dry run: no
+Actions: 2
+Applied: 2
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Music.app playlist additions were attempted because --apply was used.
+
+Actions:
+- applied: add master 33D0E5EF77115BA3 to C->P for group high-6 before removing copy 24B36129952ACCDE (track added to playlist; membership verified)
+- applied: add master 5224D49BF365025F to Mellow Drama for group high-10 before removing copy 6BA996EF9C5A1C20 (track added to playlist; membership verified)

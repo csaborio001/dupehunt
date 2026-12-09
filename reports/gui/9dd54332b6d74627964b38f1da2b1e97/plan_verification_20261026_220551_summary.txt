@@ -1,0 +1,30 @@
+Dupe Hunt Plan Verification Summary
+===================================
+Generated at: 2026-10-26T22:05:51.994099+00:00
+Source cleanup plan: /Users/csaborio/Library/CloudStorage/OneDrive-Personal/ScorpioTek/DupeHunt/reports/gui/9dd54332b6d74627964b38f1da2b1e97/cleanup_plan_20261026_220551.json
+Cleanup plan generated at: 2026-10-26T22:05:51.993595+00:00
+Status: blocked
+Dry run: yes
+Groups checked: 2
+Issues: 13
+Blockers: 6
+Warnings: 7
+
+Safety:
+- This is a read-only verification report.
+- No Music.app or file changes were made.
+
+Issues:
+- BLOCKER [global]: duplicate removal is not implemented
+- BLOCKER [global]: backup has not been verified
+- WARNING [global]: source scan had 2 top-level warnings
+- WARNING [global]: source scan had 11 playlist warnings
+- WARNING [global]: source scan had 2 track warnings/location errors
+- BLOCKER [high-1]: duplicate removal is not implemented
+- BLOCKER [cross-album-high-2]: duplicate removal is not implemented
+- WARNING [cross-album-high-2]: one or more local file tracks has no readable file path
+- WARNING [cross-album-high-2]: one or more tracks has scan warnings
+- WARNING [cross-album-high-2]: tracks are from different albums
+- WARNING [cross-album-high-2]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [cross-album-high-2]: 3316192D3F0ECD8A: copy has no readable local file path
+- BLOCKER [cross-album-high-2]: 3316192D3F0ECD8A: copy has scan warnings

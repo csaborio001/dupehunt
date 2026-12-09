@@ -1,0 +1,37 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-04T05:17:54.093769+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/f962a130e6d64c55b7ca9ee0fd352a10/cleanup_plan_20261203_235410.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 18
+Applied: 13
+Already present: 0
+Skipped: 0
+Failed: 5
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- failed: A Song for You [C6A1CBC107E1CD0A] from group high-1 -> DupeHunt Review (execution error: Error: Error: expected exactly one track for persistent ID C6A1CBC107E1CD0A (-2700))
+- applied: Addicted [3300EA7056DD86A6] from group high-2 -> DupeHunt Review (track added to review playlist)
+- failed: Best Friends, Right? [F96040EA5B5C912F] from group high-4 -> DupeHunt Review (execution error: Error: Error: expected exactly one track for persistent ID F96040EA5B5C912F (-2700))
+- failed: Between the Cheats [E94CAAE34DDD074A] from group high-5 -> DupeHunt Review (execution error: Error: Error: expected exactly one track for persistent ID E94CAAE34DDD074A (-2700))
+- failed: Half Time [9145C2645E3E765C] from group high-6 -> DupeHunt Review (execution error: Error: Error: expected exactly one track for persistent ID 9145C2645E3E765C (-2700))
+- applied: Me & Mr Jones [83BD4C8F17C2F7AC] from group high-10 -> DupeHunt Review (track added to review playlist)
+- failed: Our Day Will Come [CD294257B1500E70] from group high-11 -> DupeHunt Review (execution error: Error: Error: expected exactly one track for persistent ID CD294257B1500E70 (-2700))
+- applied: Tears Dry (Original Version) [7D7387E583C793EF] from group high-12 -> DupeHunt Review (track added to review playlist)
+- applied: Wake Up Alone [6DE3C795DB6EF282] from group high-14 -> DupeHunt Review (track added to review playlist)
+- applied: Wake Up Alone [D0AC4D3F6D6FF43C] from group high-14 -> DupeHunt Review (track added to review playlist)
+- applied: Wake Up Alone (Original Recording) [8DE253E71A0C72BE] from group high-16 -> DupeHunt Review (track added to review playlist)
+- applied: Will You Still Love Me Tomorrow? (2011) [5DC5D14016498C7D] from group high-17 -> DupeHunt Review (track added to review playlist)
+- applied: 02 You Know I'm No Good [6AD8026F79CEEE1F] from group high-18 -> DupeHunt Review (track added to review playlist)
+- applied: Back To Black [935A17CC2FDF490F] from group cross-album-high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Just Friends [F0DD8F6A49F22503] from group cross-album-high-7 -> DupeHunt Review (track added to review playlist)
+- applied: Just Friends [FCC07241BF49247D] from group cross-album-high-7 -> DupeHunt Review (track added to review playlist)
+- applied: Just Friends [31EB4FBA9A53C04E] from group cross-album-high-7 -> DupeHunt Review (track added to review playlist)
+- applied: Valerie [FE5F006465C59F19] from group cross-album-high-13 -> DupeHunt Review (track added to review playlist)

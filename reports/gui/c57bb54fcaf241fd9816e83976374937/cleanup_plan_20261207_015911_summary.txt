@@ -1,0 +1,40 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T01:59:11.809353+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/c57bb54fcaf241fd9816e83976374937/duplicate_candidates_20261207_015911.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/c57bb54fcaf241fd9816e83976374937/duplicate_decisions_20261207_015911.json
+Dry run: yes
+Duplicate groups planned: 1
+Copies considered for later removal: 1
+Playlist migrations needed: 0
+Metadata preservation items: 0
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 1
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 8 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-1] high
+Master: A Certain Romance [E5F193C54B5305A1]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- A Certain Romance [01B03B2801E16686]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

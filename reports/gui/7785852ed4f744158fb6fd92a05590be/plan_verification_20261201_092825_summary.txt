@@ -1,0 +1,35 @@
+Dupe Hunt Plan Verification Summary
+===================================
+Generated at: 2026-12-01T09:28:25.033245+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/7785852ed4f744158fb6fd92a05590be/cleanup_plan_20261201_092825.json
+Cleanup plan generated at: 2026-12-01T09:28:25.032753+00:00
+Status: blocked
+Dry run: yes
+Groups checked: 2
+Issues: 18
+Blockers: 11
+Warnings: 7
+
+Safety:
+- This is a read-only verification report.
+- No Music.app or file changes were made.
+
+Issues:
+- BLOCKER [global]: duplicate removal is not implemented
+- BLOCKER [global]: backup has not been verified
+- WARNING [global]: source scan had 11 playlist warnings
+- WARNING [global]: source scan had 4 track warnings/location errors
+- BLOCKER [high-1]: duplicate removal is not implemented
+- BLOCKER [high-3]: group has no master track
+- BLOCKER [high-3]: no recommended master was selected
+- BLOCKER [high-3]: duplicate removal is not implemented
+- WARNING [high-3]: one or more local file tracks has no readable file path
+- WARNING [high-3]: one or more tracks has scan warnings
+- WARNING [high-3]: one or more local file paths does not exist on disk
+- WARNING [high-3]: one or more candidates were not eligible as master because the local file was not verified on disk
+- WARNING [high-3]: no master selected because no candidate file could be verified on disk
+- BLOCKER [high-3]: 9381D6746DD69CF1: no recommended master was selected
+- BLOCKER [high-3]: 9381D6746DD69CF1: copy has no readable local file path
+- BLOCKER [high-3]: 9381D6746DD69CF1: copy has scan warnings
+- BLOCKER [high-3]: A70E8E19E31B1D1E: no recommended master was selected
+- BLOCKER [high-3]: A70E8E19E31B1D1E: copy has scan warnings

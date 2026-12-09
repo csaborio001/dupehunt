@@ -1,0 +1,2802 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T06:27:30.036206+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/0217fe22ce13400d9b467121044ef657/music_scan_20261207_062727.json
+Scan generated at: 2026-12-07T06:27:27.077208+00:00
+Artist filter: none
+Playlist filter: Duplicate Mess
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 155
+Tracks in duplicate groups: 328
+Extra copies beyond one per group: 173
+Timing: matching_and_master_selection: 0.040s
+Timing: candidate_memberships: 2.864s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 93 track warnings/location errors
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': '1967 como', 'artist': 'luis miguel', 'album': 'romance', 'albums': ['Romance'], 'duration_seconds': '195'}
+- MASTER: 1967 Como
+  persistent ID: 4248832686FA68E4
+  album: Romance
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Luis Miguel/Romance/12 1967 Como.mp3
+- copy: 1967 Como
+  persistent ID: 4832CF544E2F1E11
+  album: Romance
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Luis Miguel/Romance/1967 Como.mp3
+
+[high-2] HIGH - same name, artist, album, and duration
+Key: {'name': '30000 feet', 'artist': 'assemblage 23', 'album': 'storm', 'albums': ['Storm'], 'duration_seconds': '195'}
+- MASTER: 30.000 Feet
+  persistent ID: 124779960A5BD21E
+  album: Storm
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114007; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Assemblage 23/Storm/30.000 Feet.mp3
+- copy: 30.000 Feet
+  persistent ID: 97A1B0BA3F6EF07F
+  album: Storm
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114007; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Assemblage 23/Storm/30.000 Feet 1.mp3
+
+[high-5] HIGH - same name, artist, album, and duration
+Key: {'name': '6 underground', 'artist': 'sneaker pimps', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '232'}
+- MASTER: 6 Underground (Nellee Hooper Edit)
+  persistent ID: 7850DCDB18FD73CE
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/6 Underground (Nellee Hooper Edit).mp3
+- copy: 6 Underground (Nellee Hooper Edit)
+  persistent ID: A7B6054DB5D5C48C
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/6 Underground (Nellee Hooper Edit).mp3
+
+[high-6] HIGH - same name, artist, album, and duration
+Key: {'name': 'a man and a woman', 'artist': 'various artists', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '268'}
+- MASTER: A Man And A Woman
+  persistent ID: 13DD8E9AAFF5649A
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Various Artists/Intelligent Music Favorites/A Man And A Woman.mp3
+- copy: A Man And A Woman
+  persistent ID: 0288F2166548ECE1
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/A Man And A Woman.mp3
+
+[high-7] HIGH - same name, artist, album, and duration
+Key: {'name': 'a wish', 'artist': 'ashes divide', 'album': 'keep telling myself its alright', 'albums': ["Keep Telling Myself It's Alright"], 'duration_seconds': '173-176'}
+- MASTER: A Wish
+  persistent ID: 1DFE63062545D86D
+  album: Keep Telling Myself It's Alright
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124107; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/07 A Wish.m4a
+- copy: A Wish
+  persistent ID: 47B57822B641E531
+  album: Keep Telling Myself It's Alright
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113044; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/07 A Wish.mp3
+
+[high-8] HIGH - same name, artist, album, and duration
+Key: {'name': 'almost lover', 'artist': 'a fine frenzy', 'album': 'one cell in the sea', 'albums': ['One Cell In The Sea'], 'duration_seconds': '269'}
+- MASTER: Almost Lover
+  persistent ID: 1DC4D8E1F3312395
+  album: One Cell In The Sea
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Fine Frenzy/One Cell In The Sea/Almost Lover.m4a
+- copy: Almost Lover
+  persistent ID: 683C52CA98CEA64C
+  album: One Cell In The Sea
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Fine Frenzy/One Cell In The Sea/Almost Lover.mp3
+
+[high-9] HIGH - same name, artist, album, and duration
+Key: {'name': 'and then you', 'artist': 'greg laswell', 'album': 'three flights from alto nido', 'albums': ['Three Flights From Alto Nido'], 'duration_seconds': '210'}
+- MASTER: And Then You
+  persistent ID: 4BF7D139B84B09C6
+  album: Three Flights From Alto Nido
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Adult Alternative
+  location: /Volumes/Musique/iTunes/Music/Greg Laswell/Three Flights From Alto Nido/And Then You.m4a
+- copy: And Then You
+  persistent ID: 053F581A787CFA95
+  album: Three Flights From Alto Nido
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Greg Laswell/Three Flights From Alto Nido/And Then You.mp3
+
+[high-10] HIGH - same name, artist, album, and duration
+Key: {'name': 'back seat', 'artist': 'atlas genius', 'album': 'through the glass single', 'albums': ['Through The Glass (Single)'], 'duration_seconds': '185-186'}
+- MASTER: Back Seat
+  persistent ID: 118704D0F774FADC
+  album: Through The Glass (Single)
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Atlas Genius/Through The Glass (Single)/Back Seat.m4a
+- copy: Back Seat
+  persistent ID: 6912A2A53F1593E6
+  album: Through The Glass (Single)
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Atlas Genius/Through The Glass (Single)/Back Seat.mp3
+
+[high-11] HIGH - same name, artist, album, and duration
+Key: {'name': 'be yourself', 'artist': 'audioslave', 'album': 'out of exile', 'albums': ['Out Of Exile'], 'duration_seconds': '279'}
+- MASTER: Be Yourself
+  persistent ID: 00CB755CC4E57D9C
+  album: Out Of Exile
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Audioslave/Out Of Exile/03 Be Yourself.m4a
+- copy: Be Yourself
+  persistent ID: DD0DFC16A24DB75E
+  album: Out Of Exile
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113467; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Audioslave/Out Of Exile/03 Be Yourself.mp3
+
+[high-13] HIGH - same name, artist, album, and duration
+Key: {'name': 'bendita tu luz', 'artist': 'mana', 'album': 'arde el cielo', 'albums': ['Arde El Cielo', 'Arde el cielo'], 'duration_seconds': '256'}
+Warning: one or more tracks has scan warnings
+- MASTER: Bendita tu luz [En vivo]
+  persistent ID: AA83AA565A256D12
+  album: Arde el cielo
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Maná/Arde el cielo/04 Bendita tu luz [En vivo].mp3
+- copy: Bendita tu luz [En vivo]
+  persistent ID: 09CC121E891D575C
+  album: Arde el cielo
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Familia
+  location: /Volumes/Musique/iTunes/Music/Maná/Arde el cielo/Bendita tu luz [En vivo].mp3
+- copy: Bendita tu luz [En vivo]
+  persistent ID: 4125ED3001B8DA32
+  album: Arde El Cielo
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56929; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Bendita Tu Luz (Live)
+  persistent ID: 69F1E9D59D742012
+  album: Arde El Cielo
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56926; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Familia
+  location: <missing>
+
+[high-16] HIGH - same name, artist, album, and duration
+Key: {'name': 'big boy', 'artist': 'balam acab', 'album': 'see birds  ep', 'albums': ['See Birds - EP'], 'duration_seconds': '271'}
+- MASTER: Big Boy
+  persistent ID: 7383CCBCF12A73AC
+  album: See Birds - EP
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Balam Acab/See Birds - EP/Big Boy.m4a
+- copy: Big Boy
+  persistent ID: 17BAD98992D06D02
+  album: See Birds - EP
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Balam Acab/See Birds - EP/Big Boy.m4a
+
+[high-17] HIGH - same name, artist, album, and duration
+Key: {'name': 'blue drag', 'artist': 'gaucho', 'album': 'live at djangofest sf', 'albums': ['Live At DjangoFest SF'], 'duration_seconds': '358'}
+- MASTER: Blue Drag
+  persistent ID: AAB395007E20ED4C
+  album: Live At DjangoFest SF
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Live At DjangoFest SF/Blue Drag 1.mp3
+- copy: Blue Drag
+  persistent ID: 3CD54E3082484610
+  album: Live At DjangoFest SF
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Live At DjangoFest SF/Blue Drag.mp3
+
+[high-18] HIGH - same name, artist, album, and duration
+Key: {'name': 'blues from brother george jackson', 'artist': 'archie shepp', 'album': 'verve remixed 2', 'albums': ['Verve Remixed 2'], 'duration_seconds': '311'}
+- MASTER: Blues From Brother George Jackson (Mondo Grosso Next Wave Mix)
+  persistent ID: BB823D0628359A6F
+  album: Verve Remixed 2
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Verve Remixed 2/06 Blues From Brother George Jackson (Mondo Grosso Next Wave Mix).mp3
+- copy: Blues From Brother George Jackson (Mondo Grosso Next Wave Mix)
+  persistent ID: 5FF1C3EDFE78ED66
+  album: Verve Remixed 2
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Verve Remixed 2/06 Blues From Brother George Jackson (Mondo Grosso Next Wave Mix).mp3
+
+[high-19] HIGH - same name, artist, album, and duration
+Key: {'name': 'breaking', 'artist': 'various artists', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '275'}
+- MASTER: Breaking
+  persistent ID: C9D1861EE88FEF84
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Breaking.mp3
+- copy: Breaking
+  persistent ID: ED53FFD600CC6934
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Breaking.mp3
+
+[high-20] HIGH - same name, artist, album, and duration
+Key: {'name': 'burbujas de amor', 'artist': 'juan luis guerra', 'album': 'romance rosa', 'albums': ['Romance Rosa'], 'duration_seconds': '248'}
+Warning: one or more tracks has scan warnings
+- MASTER: Burbujas De Amor (Spanish)
+  persistent ID: B345DF3598A0C16A
+  album: Romance Rosa
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Juan Luis Guerra/Romance Rosa/Burbujas De Amor (Spanish) 1.mp3
+- copy: Burbujas De Amor [Spanish Version]
+  persistent ID: 4CF84AED5E40DC4F
+  album: Romance Rosa
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56925; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Burbujas De Amor (Spanish)
+  persistent ID: C898E44CF5D78307
+  album: Romance Rosa
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Juan Luis Guerra/Romance Rosa/Burbujas De Amor (Spanish).mp3
+
+[high-22] HIGH - same name, artist, album, and duration
+Key: {'name': 'can you stop the rain', 'artist': 'les sabler', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '301'}
+- MASTER: Can You Stop The Rain
+  persistent ID: D5139A29D43DAF59
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Can You Stop The Rain.mp3
+- copy: Can You Stop The Rain
+  persistent ID: 179BACBE1AB1F65D
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Can You Stop The Rain.mp3
+
+[high-23] HIGH - same name, artist, album, and duration
+Key: {'name': 'cant help falling in love', 'artist': 'ingrid michaelson', 'album': 'be ok', 'albums': ['Be Ok'], 'duration_seconds': '194'}
+- MASTER: Can't Help Falling In Love
+  persistent ID: 36208884A255144B
+  album: Be Ok
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Adult Alternative
+  location: /Volumes/Musique/iTunes/Music/Ingrid Michaelson/Be Ok/Can't Help Falling In Love.m4a
+- copy: Can't Help Falling In Love
+  persistent ID: 382E2A4E9B768A17
+  album: Be Ok
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ingrid Michaelson/Be Ok/Can't Help Falling In Love.mp3
+
+[high-24] HIGH - same name, artist, album, and duration
+Key: {'name': 'cant take that away from me', 'artist': 'mel torme', 'album': 'pink martini radio', 'albums': ['Pink Martini Radio'], 'duration_seconds': '184'}
+- MASTER: Can't Take That Away From Me
+  persistent ID: 7C13E92FDC991A87
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/Can't Take That Away From Me 1.mp3
+- copy: Can't Take That Away From Me
+  persistent ID: 338D0825381A91A6
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/Can't Take That Away From Me.mp3
+
+[high-25] HIGH - same name, artist, album, and duration
+Key: {'name': 'carry me away', 'artist': 'various artists', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '316'}
+- MASTER: Carry Me Away (Original Club Mix)
+  persistent ID: F0E9C95C64D6AF23
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Carry Me Away (Original Club Mix).mp3
+- copy: Carry Me Away (Original Club Mix)
+  persistent ID: D6A582B24591F286
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Various Artists/Intelligent Music Favorites/Carry Me Away (Original Club Mix).mp3
+
+[high-26] HIGH - same name, artist, album, and duration
+Key: {'name': 'change the world', 'artist': 'various artists', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '195'}
+Warning: one or more tracks has scan warnings
+- MASTER: Change The World (Stella Mix)
+  persistent ID: 1BAC42688FF178AF
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Change The World (Stella Mix).mp3
+- copy: Change The World (Stella Mix)
+  persistent ID: 6FC707CDD2094196
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Change The World (Stella Mix).mp3
+- copy: Change The World (Stella Mix)
+  persistent ID: 9A9A435B5336B1F9
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: <missing>
+  quality score: 56283; reasons: MP3/MPEG lossy format, 128 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-28] HIGH - same name, artist, album, and duration
+Key: {'name': 'crazy', 'artist': 'various artists', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '261'}
+- MASTER: Crazy
+  persistent ID: F73EC6E07B7C05F0
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Crazy.mp3
+- copy: Crazy
+  persistent ID: B3238A39F32E491D
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Crazy.mp3
+
+[high-29] HIGH - same name, artist, album, and duration
+Key: {'name': 'creep', 'artist': 'the pretenders', 'album': 'mellow drama', 'albums': ['Mellow Drama'], 'duration_seconds': '243'}
+- MASTER: Creep (Live)
+  persistent ID: 90555F24ACC592CD
+  album: Mellow Drama
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113466; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Mellow Drama/3-18 Creep (Live).mp3
+- copy: Creep (Live)
+  persistent ID: 2AF66EAB79A0EE1C
+  album: Mellow Drama
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Mellow Drama/Creep (Live).mp3
+
+[high-30] HIGH - same name, artist, album, and duration
+Key: {'name': 'cuando me enamoro', 'artist': 'enrique iglesias', 'album': 'euphoria', 'albums': ['Euphoria'], 'duration_seconds': '202'}
+- MASTER: Cuando Me Enamoro
+  persistent ID: 5B8C1FA54AF42F59
+  album: Euphoria
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Familia
+  location: /Volumes/Musique/iTunes/Music/Enrique Iglesias/Euphoria/Cuando Me Enamoro.mp3
+- copy: Cuando Me Enamoro
+  persistent ID: E12CD3EF6C4852AA
+  album: Euphoria
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Enrique Iglesias/Euphoria/Cuando Me Enamoro 1.mp3
+
+[high-31] HIGH - same name, artist, album, and duration
+Key: {'name': 'culpable o no', 'artist': 'luis miguel', 'album': 'busca una mujer', 'albums': ['Busca Una Mujer'], 'duration_seconds': '237'}
+Warning: one or more tracks has scan warnings
+- MASTER: Culpable O No
+  persistent ID: AFBF9A9F6D502E1C
+  album: Busca Una Mujer
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Luis Miguel/Busca Una Mujer/Culpable O No 1.mp3
+- copy: Culpable O No (Mienteme Como Siempre)
+  persistent ID: 04154870ABB38041
+  album: Busca Una Mujer
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56925; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Familia
+  location: <missing>
+- copy: Culpable O No
+  persistent ID: 0D288DAF6A68F8C4
+  album: Busca Una Mujer
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Luis Miguel/Busca Una Mujer/Culpable O No.mp3
+
+[high-33] HIGH - same name, artist, album, and duration
+Key: {'name': 'days go by', 'artist': 'dirty vegas', 'album': 'dirty vegas', 'albums': ['Dirty Vegas'], 'duration_seconds': '164'}
+- MASTER: Days Go By (Acoustic)
+  persistent ID: 4C94D4062BE5D084
+  album: Dirty Vegas
+  kind: MPEG audio file; bit rate: 224; sample rate: 44100
+  quality score: 113685; reasons: MP3/MPEG lossy format, 224 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Mellow Drama
+  location: /Volumes/Musique/iTunes/Music/Dirty Vegas/Dirty Vegas/12 Days Go By (Acoustic).mp3
+- copy: Days Go By (Acoustic)
+  persistent ID: 0172A36D3137FC6F
+  album: Dirty Vegas
+  kind: MPEG audio file; bit rate: 224; sample rate: 44100
+  quality score: 113685; reasons: MP3/MPEG lossy format, 224 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Dirty Vegas/Dirty Vegas/12 Days Go By (Acoustic).mp3
+
+[high-34] HIGH - same name, artist, album, and duration
+Key: {'name': 'defamed', 'artist': 'ashes divide', 'album': 'keep telling myself its alright', 'albums': ["Keep Telling Myself It's Alright"], 'duration_seconds': '219'}
+- MASTER: Defamed
+  persistent ID: 8F724199213E7801
+  album: Keep Telling Myself It's Alright
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/05 Defamed.m4a
+- copy: Defamed
+  persistent ID: 09DE534C3281641C
+  album: Keep Telling Myself It's Alright
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/05 Defamed.mp3
+
+[high-35] HIGH - same name, artist, album, and duration
+Key: {'name': 'denial waits', 'artist': 'ashes divide', 'album': 'keep telling myself its alright', 'albums': ["Keep Telling Myself It's Alright"], 'duration_seconds': '216-217'}
+- MASTER: Denial Waits
+  persistent ID: D3DDA6D9398337D3
+  album: Keep Telling Myself It's Alright
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/02 Denial Waits.m4a
+- copy: Denial Waits
+  persistent ID: 1E1EDCEE92CAC04A
+  album: Keep Telling Myself It's Alright
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/02 Denial Waits.mp3
+
+[high-36] HIGH - same name, artist, album, and duration
+Key: {'name': 'denial waits', 'artist': 'ashes divide', 'album': 'keep telling myself its alright', 'albums': ["Keep Telling Myself It's Alright"], 'duration_seconds': '249'}
+- MASTER: Denial Waits (Danny Lohner Remix)
+  persistent ID: 76F56B86C1C9C307
+  album: Keep Telling Myself It's Alright
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/12 Denial Waits (Danny Lohner Remix).m4a
+- copy: Denial Waits (Danny Lohner Remix)
+  persistent ID: 90176CFAB618A2A5
+  album: Keep Telling Myself It's Alright
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/12 Denial Waits (Danny Lohner Remix).mp3
+
+[high-37] HIGH - same name, artist, album, and duration
+Key: {'name': 'desafinado', 'artist': 'stan getz', 'album': 'getz plays jobim the girl from ipanema', 'albums': ['Getz Plays Jobim: The Girl From Ipanema'], 'duration_seconds': '252-256'}
+Warning: one or more tracks has scan warnings
+- MASTER: Desafinado
+  persistent ID: DA184566A8AD53A2
+  album: Getz Plays Jobim: The Girl From Ipanema
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Getz Plays Jobim_ The Girl From Ipanema/Desafinado 1.mp3
+- copy: Desafinado
+  persistent ID: 327A086BEB8D2A3C
+  album: Getz Plays Jobim: The Girl From Ipanema
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56929; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Desafinado
+  persistent ID: 44D576E982D894C6
+  album: Getz Plays Jobim: The Girl From Ipanema
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Getz Plays Jobim_ The Girl From Ipanema/09 Desafinado 1.mp3
+
+[high-39] HIGH - same name, artist, album, and duration
+Key: {'name': 'dia que puedas', 'artist': 'emmanuel', 'album': 'intimamenteemmanuel', 'albums': ['Intimamente...Emmanuel'], 'duration_seconds': '249'}
+- MASTER: Dia Que Puedas
+  persistent ID: AD6556153FDABDD5
+  album: Intimamente...Emmanuel
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Emmanuel/Intimamente...Emmanuel/Dia Que Puedas 1.mp3
+- copy: Dia Que Puedas
+  persistent ID: 60F4E8D3D7D9B7F9
+  album: Intimamente...Emmanuel
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Emmanuel/Intimamente...Emmanuel/Dia Que Puedas.mp3
+
+[high-40] HIGH - same name, artist, album, and duration
+Key: {'name': 'diario de viaje', 'artist': 'federico aubele', 'album': 'pink martini radio', 'albums': ['Pink Martini Radio'], 'duration_seconds': '268'}
+Warning: one or more tracks has scan warnings
+- MASTER: Diario De Viaje
+  persistent ID: CBEAE2352BDC4413
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/06 Diario De Viaje.mp3
+- copy: Diario De Viaje
+  persistent ID: 225AF5F090C72316
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/Diario De Viaje.mp3
+- copy: Diario De Viaje
+  persistent ID: 26A159F9E843F91B
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56926; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-42] HIGH - same name, artist, album, and duration
+Key: {'name': 'edge of the ocean', 'artist': 'ivy', 'album': 'all india radio radio', 'albums': ['All India Radio Radio'], 'duration_seconds': '249'}
+- MASTER: Edge Of The Ocean (feat. Ivy)
+  persistent ID: 7A57B952D195B8E2
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Edge Of The Ocean (feat. Ivy).mp3
+- copy: Edge Of The Ocean (feat. Ivy)
+  persistent ID: 0FBC677997ED6D6B
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Edge Of The Ocean (feat. Ivy) 1.mp3
+
+[high-43] HIGH - same name, artist, album, and duration
+Key: {'name': 'elevator', 'artist': 'cafe del mar', 'album': 'vol 11', 'albums': ['Vol. 11'], 'duration_seconds': '297'}
+- MASTER: Elevator
+  persistent ID: 1D81C0B9413F8549
+  album: Vol. 11
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Vol. 11/07 Elevator 1.mp3
+- copy: Elevator
+  persistent ID: 0EE3891BB88520D8
+  album: Vol. 11
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Vol. 11/07 Elevator.mp3
+
+[high-44] HIGH - same name, artist, album, and duration
+Key: {'name': 'enemies', 'artist': 'ashes divide', 'album': 'keep telling myself its alright', 'albums': ["Keep Telling Myself It's Alright"], 'duration_seconds': '198-200'}
+- MASTER: Enemies
+  persistent ID: 1F707DAF810B6355
+  album: Keep Telling Myself It's Alright
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/06 Enemies.m4a
+- copy: Enemies
+  persistent ID: 1C517562B7025C6D
+  album: Keep Telling Myself It's Alright
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/06 Enemies.mp3
+
+[high-45] HIGH - same name, artist, album, and duration
+Key: {'name': 'enigmatic encounter', 'artist': 'atb', 'album': 'two worlds', 'albums': ['Two Worlds'], 'duration_seconds': '279'}
+- MASTER: Enigmatic Encounter
+  persistent ID: 3536FFDF6FCB5D5F
+  album: Two Worlds
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/ATB/Two Worlds/07 Enigmatic Encounter.m4a
+- copy: Enigmatic Encounter
+  persistent ID: 5C98AB5B27FADEC8
+  album: Two Worlds
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Enigmatic Encounter
+  location: /Volumes/Musique/iTunes/Music/ATB/Two Worlds/07 Enigmatic Encounter.mp3
+
+[high-46] HIGH - same name, artist, album, and duration
+Key: {'name': 'enjoy the silence', 'artist': 'ashaw feat mayr f', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '248'}
+- MASTER: Enjoy The Silence
+  persistent ID: D73625CAD82856BD
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Enjoy The Silence.mp3
+- copy: Enjoy The Silence
+  persistent ID: 6D9C01BFD5F7C64A
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Enjoy The Silence.mp3
+
+[high-47] HIGH - same name, artist, album, and duration
+Key: {'name': 'enjoy the silence', 'artist': 'depeche mode', 'album': 'the singles 8698', 'albums': ['The Singles 86>98'], 'duration_seconds': '255-257'}
+- MASTER: Enjoy The Silence (Revamped)
+  persistent ID: E1B734595EFE8AE5
+  album: The Singles 86>98
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Depeche Mode/The Singles 86_98/Enjoy The Silence (Revamped).m4a
+- copy: Enjoy The Silence (Revamped)
+  persistent ID: 2B30917A3EA07353
+  album: The Singles 86>98
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Depeche Mode/The Singles 86_98/Enjoy The Silence (Revamped).mp3
+
+[high-48] HIGH - same name, artist, album, and duration
+Key: {'name': 'entre dos tierras', 'artist': 'heroes del silencio', 'album': 'the platinum collection', 'albums': ['The Platinum Collection'], 'duration_seconds': '365-368'}
+- MASTER: Entre dos tierras
+  persistent ID: 7A0929DA9F279318
+  album: The Platinum Collection
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124014; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-01 Entre dos tierras 1.m4a
+- copy: Entre dos tierras
+  persistent ID: 0FF85BF51ECDDF59
+  album: The Platinum Collection
+  kind: MPEG audio file; bit rate: 247; sample rate: 44100
+  quality score: 113922; reasons: MP3/MPEG lossy format, 247 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Héroes del Silencio/The Platinum Collection/1-01 Entre dos tierras.mp3
+
+[high-49] HIGH - same name, artist, album, and duration
+Key: {'name': 'esta triste guitarra', 'artist': 'pepe aguilar', 'album': 'bso destilando amor', 'albums': ['B.S.O. Destilando Amor'], 'duration_seconds': '271'}
+- MASTER: Esta Triste Guitarra
+  persistent ID: 0AE72B5284CB981F
+  album: B.S.O. Destilando Amor
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pepe Aguilar Y Gaviota/B.S.O. Destilando Amor/Esta Triste Guitarra 1.mp3
+- copy: Esta Triste Guitarra
+  persistent ID: 729A77440EF07C7F
+  album: B.S.O. Destilando Amor
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pepe Aguilar/B.S.O. Destilando Amor/10 Esta Triste Guitarra.mp3
+
+[high-50] HIGH - same name, artist, album, and duration
+Key: {'name': 'everything is alright', 'artist': 'four tet', 'album': 'all india radio radio', 'albums': ['All India Radio Radio'], 'duration_seconds': '152'}
+- MASTER: Everything Is Alright
+  persistent ID: CCE76B5FB19F20A8
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Everything Is Alright.mp3
+- copy: Everything Is Alright
+  persistent ID: 98F58813B8E1FB5A
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Everything Is Alright 1.mp3
+
+[high-52] HIGH - same name, artist, album, and duration
+Key: {'name': 'fences', 'artist': 'phoenix', 'album': 'wolfgang amadeus phoenix', 'albums': ['Wolfgang Amadeus Phoenix'], 'duration_seconds': '225'}
+- MASTER: Fences
+  persistent ID: E2F5A19B473C4859
+  album: Wolfgang Amadeus Phoenix
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114730; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track, rating 80
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Phoenix/Wolfgang Amadeus Phoenix/03 Fences.mp3
+- copy: Fences
+  persistent ID: 4FFE78FFF27D3223
+  album: Wolfgang Amadeus Phoenix
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114725; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track, rating 80
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/倀栀漀攀渀椀硸/Wolfgang Amadeus Phoenix/03 Fences.mp3
+
+[high-54] HIGH - same name, artist, album, and duration
+Key: {'name': 'fingers in the factories', 'artist': 'editors', 'album': 'the back room', 'albums': ['The Back Room'], 'duration_seconds': '254'}
+- MASTER: Fingers In The Factories
+  persistent ID: 9C2C31BB218B3D79
+  album: The Back Room
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Editors/The Back Room/Fingers In The Factories.m4a
+- copy: Fingers In The Factories
+  persistent ID: 032B2015C2540823
+  album: The Back Room
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Editors/The Back Room/Fingers In The Factories.m4a
+
+[high-55] HIGH - same name, artist, album, and duration
+Key: {'name': 'fleur blanche', 'artist': 'orsten', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '244'}
+- MASTER: Fleur Blanche
+  persistent ID: D6D5027EB365F20F
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Fleur Blanche.mp3
+- copy: Fleur Blanche
+  persistent ID: 131CB09F55432ED5
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Fleur Blanche.mp3
+
+[high-56] HIGH - same name, artist, album, and duration
+Key: {'name': 'forever can be', 'artist': 'ashes divide', 'album': 'keep telling myself its alright', 'albums': ["Keep Telling Myself It's Alright"], 'duration_seconds': '289-292'}
+- MASTER: Forever Can Be
+  persistent ID: 19B21610A02914B6
+  album: Keep Telling Myself It's Alright
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124111; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/04 Forever Can Be.m4a
+- copy: Forever Can Be
+  persistent ID: 67EC08CD3892F680
+  album: Keep Telling Myself It's Alright
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/04 Forever Can Be.mp3
+
+[high-57] HIGH - same name, artist, album, and duration
+Key: {'name': 'forever live and die', 'artist': 'orchestral manoeuvres in the dark', 'album': 'the best of omd', 'albums': ['The Best Of OMD'], 'duration_seconds': '215'}
+Warning: one or more tracks has scan warnings
+- MASTER: Forever Live And Die
+  persistent ID: B185AE0CC5995BB8
+  album: The Best Of OMD
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Orchestral Manoeuvres In The Dark/The Best Of OMD/13 Forever Live And Die.m4a
+- copy: Forever Live And Die
+  persistent ID: 04FBFB6239DAFE04
+  album: The Best Of OMD
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67567; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Forever Live And Die
+  persistent ID: C0F4904ADB2189B8
+  album: The Best Of OMD
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Best Of O.M.D_/13 (Forever) Live And Die.m4a
+
+[high-59] HIGH - same name, artist, album, and duration
+Key: {'name': 'golden dawn', 'artist': 'art in manila', 'album': 'set the woods on fire', 'albums': ['Set The Woods On Fire'], 'duration_seconds': '254'}
+- MASTER: Golden Dawn
+  persistent ID: 25D4DBE2F0AEC9BB
+  album: Set The Woods On Fire
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124050; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 40
+  editable playlists: Mellow Drama
+  location: /Volumes/Musique/iTunes/Music/Compilations/Set The Woods On Fire/06 Golden Dawn.m4a
+- copy: Golden Dawn
+  persistent ID: 4B7744E8BF8086B2
+  album: Set The Woods On Fire
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Set The Woods On Fire/06 Golden Dawn.m4a
+
+[high-60] HIGH - same name, artist, album, and duration
+Key: {'name': 'gordita', 'artist': 'shakira', 'album': 'sale el sol', 'albums': ['Sale El Sol'], 'duration_seconds': '205'}
+Warning: one or more tracks has scan warnings
+- MASTER: Gordita
+  persistent ID: 6341A38C6B91BB1F
+  album: Sale El Sol
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Shakira/Sale El Sol/04 Gordita.m4a
+- copy: Gordita
+  persistent ID: 57B80EF98182E4B2
+  album: Sale El Sol
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Shakira/Sale El Sol/04 Gordita 1.m4a
+- copy: Gordita
+  persistent ID: 92AA4B7B944CAE23
+  album: Sale El Sol
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67567; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-62] HIGH - same name, artist, album, and duration
+Key: {'name': 'ground', 'artist': 'assemblage 23', 'album': 'storm', 'albums': ['Storm'], 'duration_seconds': '306'}
+- MASTER: Ground
+  persistent ID: 04FC1AE0B5DFFF4F
+  album: Storm
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Assemblage 23/Storm/03 Ground.m4a
+- copy: Ground
+  persistent ID: 891DE24C5ABEE8EB
+  album: Storm
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114010; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Assemblage 23/Storm/03 Ground.mp3
+
+[high-63] HIGH - same name, artist, album, and duration
+Key: {'name': 'harissa', 'artist': 'ten madison', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '355'}
+- MASTER: Harissa
+  persistent ID: B11E4E8CD2FCCD84
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Harissa.mp3
+- copy: Harissa
+  persistent ID: 29E5EF4183931058
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Harissa.mp3
+
+[high-64] HIGH - same name, artist, album, and duration
+Key: {'name': 'how about you', 'artist': 'frank sinatra', 'album': 'pink martini radio', 'albums': ['Pink Martini Radio'], 'duration_seconds': '166'}
+- MASTER: How About You?
+  persistent ID: CDC3B0D9C5D68017
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/15 How About You_.mp3
+- copy: How About You?
+  persistent ID: 6521588A6F44F019
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/How About You_.mp3
+
+[high-65] HIGH - same name, artist, album, and duration
+Key: {'name': 'how does it feel', 'artist': 'nat king cole', 'album': 'pink martini radio', 'albums': ['Pink Martini Radio'], 'duration_seconds': '176'}
+- MASTER: How Does It Feel
+  persistent ID: F50AFAEEB41AC629
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/How Does It Feel 1.mp3
+- copy: How Does It Feel
+  persistent ID: 894DCD8F9498BAAE
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/How Does It Feel.mp3
+
+[high-66] HIGH - same name, artist, album, and duration
+Key: {'name': 'i cant give you anything but', 'artist': 'sophie milman', 'album': 'pink martini radio', 'albums': ['Pink Martini Radio'], 'duration_seconds': '205'}
+- MASTER: I Can't Give You Anything But
+  persistent ID: 692A3911D3A0D811
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/I Can't Give You Anything But 1.mp3
+- copy: I Can't Give You Anything But
+  persistent ID: FDF8860F0BF76C62
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/I Can't Give You Anything But.mp3
+
+[high-67] HIGH - same name, artist, album, and duration
+Key: {'name': 'i cant stop loving you', 'artist': 'frank sinatra  count basie', 'album': 'pink martini radio', 'albums': ['Pink Martini Radio'], 'duration_seconds': '182'}
+- MASTER: I Can't Stop Loving You
+  persistent ID: DE9D49E7EF0501AA
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/I Can't Stop Loving You 1.mp3
+- copy: I Can't Stop Loving You
+  persistent ID: 8FA0D93FB68B0834
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/I Can't Stop Loving You.mp3
+
+[high-68] HIGH - same name, artist, album, and duration
+Key: {'name': 'i didnt know about you', 'artist': 'maxine sullivan', 'album': 'pink martini radio', 'albums': ['Pink Martini Radio'], 'duration_seconds': '243'}
+- MASTER: I Didn't Know About You
+  persistent ID: C32791497C26A262
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/I Didn't Know About You.mp3
+- copy: I Didn't Know About You
+  persistent ID: 90FCCBF116B50DED
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/I Didn't Know About You 1.mp3
+
+[high-69] HIGH - same name, artist, album, and duration
+Key: {'name': 'i feel pretty', 'artist': 'sarah vaughan', 'album': 'pink martini radio', 'albums': ['Pink Martini Radio'], 'duration_seconds': '147'}
+- MASTER: I Feel Pretty (Live)
+  persistent ID: E6E1DF33F1AB06B0
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/1-01 I Feel Pretty (Live).mp3
+- copy: I Feel Pretty (Live)
+  persistent ID: B14860B197E5BDBB
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/I Feel Pretty (Live).mp3
+
+[high-70] HIGH - same name, artist, album, and duration
+Key: {'name': 'i love you', 'artist': 'fapy lafertin quintet', 'album': 'pink martini radio', 'albums': ['Pink Martini Radio'], 'duration_seconds': '266'}
+- MASTER: I Love You
+  persistent ID: 269AEC70F5C97129
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/I Love You.m4a
+- copy: I Love You
+  persistent ID: 7E53965C91DC8606
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/I Love You.mp3
+
+[high-71] HIGH - same name, artist, album, and duration
+Key: {'name': 'i shall be released', 'artist': 'jeff buckley', 'album': 'live at sine legacy edition', 'albums': ['Live At Sin-e: Legacy Edition'], 'duration_seconds': '321'}
+- MASTER: I Shall Be Released (Live 1993)
+  persistent ID: D9CA44932B25D684
+  album: Live At Sin-e: Legacy Edition
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Jeff Buckley/Live At Sin-e_ Legacy Edition/I Shall Be Released (Live 1993).m4a
+- copy: I Shall Be Released (Live 1993)
+  persistent ID: CB59B150A4C029F9
+  album: Live At Sin-e: Legacy Edition
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Jeff Buckley/Live At Sin-e_ Legacy Edition/2-13 I Shall Be Released (Live 1993).m4a
+
+[high-72] HIGH - same name, artist, album, and duration
+Key: {'name': 'i wish you love', 'artist': 'nat king cole', 'album': 'the very best of nat king cole', 'albums': ['The Very Best Of Nat King Cole'], 'duration_seconds': '175'}
+- MASTER: I Wish You Love [Live]
+  persistent ID: F5A547A9C0F03532
+  album: The Very Best Of Nat King Cole
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Very Best Of Nat King Cole/28 I Wish You Love [Live] 1.mp3
+- copy: I Wish You Love [Live]
+  persistent ID: 97F15355C6C327EC
+  album: The Very Best Of Nat King Cole
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Very Best Of Nat King Cole/I Wish You Love [Live] 1.mp3
+
+[high-73] HIGH - same name, artist, album, and duration
+Key: {'name': 'i wont dance', 'artist': 'frank sinatra', 'album': 'sinatrabasie', 'albums': ['Sinatra-Basie'], 'duration_seconds': '248'}
+- MASTER: I Won't Dance
+  persistent ID: 99F505D04B67FE77
+  album: Sinatra-Basie
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Sinatra-Basie/I Won't Dance.mp3
+- copy: I Won't Dance
+  persistent ID: 3C37B261909455DE
+  album: Sinatra-Basie
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Sinatra-Basie/10 I Won't Dance.mp3
+
+[high-74] HIGH - same name, artist, album, and duration
+Key: {'name': 'if you leave me now', 'artist': 'ive mendes', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '230'}
+- MASTER: If You Leave Me Now
+  persistent ID: 9AC93271C31A2E30
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/If You Leave Me Now.mp3
+- copy: If You Leave Me Now
+  persistent ID: 259CE92AB408C701
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/If You Leave Me Now.mp3
+
+[high-75] HIGH - same name, artist, album, and duration
+Key: {'name': 'im gonna sit right down and write myself a letter', 'artist': 'frank sinatra  count basie', 'album': 'pink martini radio', 'albums': ['Pink Martini Radio'], 'duration_seconds': '156'}
+- MASTER: I'm Gonna Sit Right Down And Write Myself A Letter
+  persistent ID: 5CFE6FAEF55CBAB5
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/I'm Gonna Sit Right Down And Write Myself A Letter.mp3
+- copy: I'm Gonna Sit Right Down And Write Myself A Letter
+  persistent ID: 139350D335C5A69A
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/I'm Gonna Sit Right Down And Write Myself A Letter 1.mp3
+
+[high-76] HIGH - same name, artist, album, and duration
+Key: {'name': 'iris', 'artist': 'the goo goo dolls', 'album': 'dizzy up the girl', 'albums': ['Dizzy Up The Girl'], 'duration_seconds': '290'}
+- MASTER: Iris
+  persistent ID: 2A713051BF765845
+  album: Dizzy Up The Girl
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: College Music, Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/The Goo Goo Dolls/Dizzy Up The Girl/14 Iris.m4a
+- copy: Iris
+  persistent ID: 04913649639C161E
+  album: Dizzy Up The Girl
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/The Goo Goo Dolls/Dizzy Up The Girl/14 Iris.m4a
+
+[high-77] HIGH - same name, artist, album, and duration
+Key: {'name': 'is you is or is you aint my baby', 'artist': 'louis jordan', 'album': 'pink martini radio', 'albums': ['Pink Martini Radio'], 'duration_seconds': '200'}
+- MASTER: Is You Is Or Is You Ain't My Baby
+  persistent ID: C5859BBBE69793FB
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/06 Is You Is Or Is You Ain't My Baby.mp3
+- copy: Is You Is Or Is You Ain't My Baby
+  persistent ID: DB89A229362E7888
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/Is You Is Or Is You Ain't My Baby.mp3
+
+[high-78] HIGH - same name, artist, album, and duration
+Key: {'name': 'its all true', 'artist': 'tracey thorn', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '219'}
+- MASTER: It's All True (Escort Extended Remix)
+  persistent ID: FE4FBF0FA83BAAB2
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/It's All True (Escort Extended Remix).mp3
+- copy: It's All True (Escort Extended Remix)
+  persistent ID: DD95CB15A5A18ED6
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/It's All True (Escort Extended Remix).mp3
+
+[high-79] HIGH - same name, artist, album, and duration
+Key: {'name': 'joy to the world', 'artist': 't tauri', 'album': 'all india radio', 'albums': ['All India Radio '], 'duration_seconds': '276'}
+- MASTER: Joy To The World (No Felt Mix)
+  persistent ID: B4D4D0AB5A05E984
+  album: All India Radio 
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio/Joy To The World (No Felt Mix).mp3
+- copy: Joy To The World (No Felt Mix)
+  persistent ID: 86ABEC923C320CFB
+  album: All India Radio 
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio/Joy To The World (No Felt Mix) 1.mp3
+
+[high-80] HIGH - same name, artist, album, and duration
+Key: {'name': 'just an engine', 'artist': 'ula', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '243'}
+- MASTER: Just An Engine
+  persistent ID: B04056CF161A6D52
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Just An Engine.mp3
+- copy: Just An Engine
+  persistent ID: ADACC0FA997217C6
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Just An Engine.mp3
+
+[high-81] HIGH - same name, artist, album, and duration
+Key: {'name': 'just cant get enough', 'artist': 'depeche mode', 'album': 'the singles 8185', 'albums': ['The Singles 81>85'], 'duration_seconds': '222-224'}
+- MASTER: Just Can't Get Enough (Digitally Remastered)
+  persistent ID: F55CD08FD0DC3539
+  album: The Singles 81>85
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Depeche Mode/The Singles 81_85/Just Can't Get Enough (Digitally Remastered).m4a
+- copy: Just Can't Get Enough (Digitally Remastered)
+  persistent ID: 109B3DAC0C24B744
+  album: The Singles 81>85
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Depeche Mode/The Singles 81_85/Just Can't Get Enough (Digitally Remastered).mp3
+
+[high-82] HIGH - same name, artist, album, and duration
+Key: {'name': 'keep you kimi', 'artist': 'hird feat yukimi nagano', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '389'}
+- MASTER: Keep You Kimi
+  persistent ID: 68C0893F270593CC
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112727; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Keep You Kimi.mp3
+- copy: Keep You Kimi
+  persistent ID: 03D4C83EA4E663E5
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112727; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Various Artists/Intelligent Music Favorites/Keep You Kimi.mp3
+
+[high-83] HIGH - same name, artist, album, and duration
+Key: {'name': 'la cosa mas bella', 'artist': 'eros ramazzotti', 'album': 'e2', 'albums': ['E2'], 'duration_seconds': '264'}
+- MASTER: La Cosa Mas Bella (Producido Por John Shanks)
+  persistent ID: BE0D3F73A8A05C7E
+  album: E2
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Eros Ramazzotti/E2/2-08 La Cosa Mas Bella (Producido Por John Shanks).mp3
+- copy: La Cosa Mas Bella (Producido Por John Shanks)
+  persistent ID: 578672D2F9E5A02B
+  album: E2
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Eros Ramazzotti/E2/La Cosa Mas Bella (Producido Por John Shanks).mp3
+
+[high-84] HIGH - same name, artist, album, and duration
+Key: {'name': 'la playa', 'artist': 'la oreja de van gogh', 'album': 'en directo lo que te conte mientras te hacias la dormida', 'albums': ['En Directo: Lo Que Te Conte Mientras Te Hacias La Dormida'], 'duration_seconds': '393'}
+- MASTER: La Playa (Live)
+  persistent ID: 74E8DCD835905B45
+  album: En Directo: Lo Que Te Conte Mientras Te Hacias La Dormida
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/La Oreja De Van Gogh/En Directo_ Lo Que Te Conte Mientras Te Hacias La Dormida/16 La Playa (Live).mp3
+- copy: La Playa (Live)
+  persistent ID: 7D1F29D9619FEB22
+  album: En Directo: Lo Que Te Conte Mientras Te Hacias La Dormida
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/La Oreja De Van Gogh/En Directo_ Lo Que Te Conte Mientras Te Hacias La Dormida/La Playa (Live).mp3
+
+[high-85] HIGH - same name, artist, album, and duration
+Key: {'name': 'lamour avec toi', 'artist': 'various artists', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '243'}
+- MASTER: L'amour Avec Toi
+  persistent ID: 65075F76F7D3018B
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/L'amour Avec Toi.mp3
+- copy: L'amour Avec Toi
+  persistent ID: 04483281BA1EF859
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Various Artists/Intelligent Music Favorites/L'amour Avec Toi.mp3
+
+[high-86] HIGH - same name, artist, album, and duration
+Key: {'name': 'learnin the blues', 'artist': 'frank sinatra', 'album': 'sinatrabasie', 'albums': ['Sinatra-Basie'], 'duration_seconds': '184'}
+- MASTER: Learnin' The Blues
+  persistent ID: E2C5B1299FE4FE05
+  album: Sinatra-Basie
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Sinatra-Basie/Learnin' The Blues.mp3
+- copy: Learnin' The Blues
+  persistent ID: 450C37C186A648B7
+  album: Sinatra-Basie
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Sinatra-Basie/08 Learnin' The Blues.mp3
+
+[high-87] HIGH - same name, artist, album, and duration
+Key: {'name': 'limehouse blues', 'artist': 'gaucho', 'album': 'live at djangofest sf', 'albums': ['Live At DjangoFest SF'], 'duration_seconds': '218'}
+- MASTER: Limehouse Blues
+  persistent ID: 646924B428AEB1BB
+  album: Live At DjangoFest SF
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Live At DjangoFest SF/Limehouse Blues 1.mp3
+- copy: Limehouse Blues
+  persistent ID: C3E73AC712D0B597
+  album: Live At DjangoFest SF
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Live At DjangoFest SF/Limehouse Blues.mp3
+
+[high-88] HIGH - same name, artist, album, and duration
+Key: {'name': 'lost  defeated', 'artist': 'sarah blasko', 'album': 'as day follows night', 'albums': ['As Day Follows Night'], 'duration_seconds': '214'}
+Warning: one or more tracks has scan warnings
+- MASTER: Lost & Defeated
+  persistent ID: F97620B316960957
+  album: As Day Follows Night
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Sarah Blasko/As Day Follows Night/Lost & Defeated 1.m4a
+- copy: Lost & Defeated
+  persistent ID: 8DEE354551525CC5
+  album: As Day Follows Night
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Sarah Blasko/As Day Follows Night/09 Lost & Defeated.mp3
+- copy: Lost & Defeated
+  persistent ID: CB8863B75D968648
+  album: As Day Follows Night
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56925; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-90] HIGH - same name, artist, album, and duration
+Key: {'name': 'manifique', 'artist': 'rouge rouge', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '283'}
+- MASTER: Manifique
+  persistent ID: F6360B79F2873580
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Manifique.mp3
+- copy: Manifique
+  persistent ID: 2A0C2034691482C5
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Manifique.mp3
+
+[high-91] HIGH - same name, artist, album, and duration
+Key: {'name': 'mariposa traicionera', 'artist': 'mana', 'album': 'revolucion de amor', 'albums': ['Revolucion De Amor'], 'duration_seconds': '263'}
+- MASTER: Mariposa Traicionera
+  persistent ID: D511C27FDB01E67E
+  album: Revolucion De Amor
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Familia
+  location: /Volumes/Musique/iTunes/Music/Mana/Revolucion De Amor/Mariposa Traicionera 1.mp3
+- copy: Mariposa Traicionera
+  persistent ID: 558D43670EE1E9EA
+  album: Revolucion De Amor
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Mana/Revolucion De Amor/Mariposa Traicionera.mp3
+
+[high-92] HIGH - same name, artist, album, and duration
+Key: {'name': 'maybe', 'artist': 'ingrid michaelson', 'album': 'everybody', 'albums': ['Everybody'], 'duration_seconds': '194'}
+- MASTER: Maybe
+  persistent ID: FD84E165BF05B94A
+  album: Everybody
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124108; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: Adult Alternative
+  location: /Volumes/Musique/iTunes/Music/Ingrid Michaelson/Everybody/Maybe.m4a
+- copy: Maybe
+  persistent ID: 9735226E4812271A
+  album: Everybody
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113465; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ingrid Michaelson/Everybody/Maybe.mp3
+
+[high-93] HIGH - same name, artist, album, and duration
+Key: {'name': 'menilmontant', 'artist': 'romane', 'album': 'pink martini radio', 'albums': ['Pink Martini Radio'], 'duration_seconds': '253'}
+- MASTER: Menilmontant
+  persistent ID: C90B2E55F947BD00
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/Menilmontant 1.mp3
+- copy: Menilmontant
+  persistent ID: 38B45F11CAED6280
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/Menilmontant.mp3
+
+[high-94] HIGH - same name, artist, album, and duration
+Key: {'name': 'mfapl', 'artist': 'neuroticfish', 'album': 'no instruments', 'albums': ['No Instruments'], 'duration_seconds': '260'}
+Warning: one or more tracks has scan warnings
+- MASTER: M.F.A.P.L.
+  persistent ID: 7EB385382E7E39F9
+  album: No Instruments
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Neuroticfish/No Instruments/M.F.A.P.L. 1.m4a
+- copy: Mfapl
+  persistent ID: 9851BDA1C77B7982
+  album: No Instruments
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67569; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: M.F.A.P.L.
+  persistent ID: E6A181695EF2B2E7
+  album: No Instruments
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Neuroticfish/No Instruments/M.F.A.P.L..m4a
+
+[high-96] HIGH - same name, artist, album, and duration
+Key: {'name': 'mi credo', 'artist': 'tiziano ferro', 'album': 'nadie esta solo', 'albums': ['Nadie Esta Solo'], 'duration_seconds': '312'}
+- MASTER: Mi Credo
+  persistent ID: 8BB0084EE26E5ABF
+  album: Nadie Esta Solo
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Tiziano Ferro/Nadie Esta Solo/Mi Credo 1.mp3
+- copy: Mi Credo
+  persistent ID: 88D7CFE5880BFCA9
+  album: Nadie Esta Solo
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Tiziano Ferro/Nadie Esta Solo/Mi Credo.mp3
+
+[high-97] HIGH - same name, artist, album, and duration
+Key: {'name': 'mistral gagnant', 'artist': 'lara fabian', 'album': 'pink martini radio', 'albums': ['Pink Martini Radio'], 'duration_seconds': '251'}
+- MASTER: Mistral Gagnant (Live)
+  persistent ID: DECCA1E25CD5D91A
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/09 Mistral Gagnant (Live).mp3
+- copy: Mistral Gagnant (Live)
+  persistent ID: 92719C5579F1C201
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/Mistral Gagnant (Live).mp3
+
+[high-98] HIGH - same name, artist, album, and duration
+Key: {'name': 'monday  paracetamol', 'artist': 'ulrich schnauss', 'album': 'a strangely isolated place', 'albums': ['A Strangely Isolated Place'], 'duration_seconds': '477'}
+- MASTER: Monday - Paracetamol
+  persistent ID: 66087DE054F4AE89
+  album: A Strangely Isolated Place
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113372; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/A Strangely Isolated Place/Monday - Paracetamol 2.mp3
+- copy: Monday - Paracetamol
+  persistent ID: 47B97B5C984FAA22
+  album: A Strangely Isolated Place
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113372; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ulrich Schnauss/A Strangely Isolated Place/Monday - Paracetamol.mp3
+
+[high-99] HIGH - same name, artist, album, and duration
+Key: {'name': 'mr wendal', 'artist': 'arrested development', 'album': '3 years 5 months and 2 days in the life of ', 'albums': ['3 Years, 5 Months And 2 Days In The Life Of ....'], 'duration_seconds': '248'}
+- MASTER: Mr. Wendal
+  persistent ID: D1AF46BE0A3737AD
+  album: 3 Years, 5 Months And 2 Days In The Life Of ....
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arrested Development/3 Years, 5 Months And 2 Days In The Life Of ..._/Mr. Wendal.mp3
+- copy: Mr. Wendal
+  persistent ID: 5C1AA404174795F6
+  album: 3 Years, 5 Months And 2 Days In The Life Of ....
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: 90s Dance
+  location: /Volumes/Musique/iTunes/Music/Arrested Development/3 Years, 5 Months And 2 Days In The Life Of ..._/Mr. Wendal.mp3
+
+[high-100] HIGH - same name, artist, album, and duration
+Key: {'name': 'muy dentro de mi', 'artist': 'marc anthony', 'album': 'sigo siendo yo', 'albums': ['Sigo Siendo Yo'], 'duration_seconds': '357'}
+- MASTER: Muy Dentro De Mi (You Sang To Me) (Spanish Version)
+  persistent ID: B10DAFBA5F8F5631
+  album: Sigo Siendo Yo
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Marc Anthony/Sigo Siendo Yo/Muy Dentro De Mi (You Sang To Me) (Spanish Version) 1.mp3
+- copy: Muy Dentro De Mi (You Sang To Me) (Spanish Version)
+  persistent ID: 5E48A726DDCCBE0C
+  album: Sigo Siendo Yo
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Marc Anthony/Sigo Siendo Yo/Muy Dentro De Mi (You Sang To Me) (Spanish Version).mp3
+
+[high-101] HIGH - same name, artist, album, and duration
+Key: {'name': 'my kind of girl', 'artist': 'frank sinatra', 'album': 'sinatrabasie', 'albums': ['Sinatra-Basie'], 'duration_seconds': '278'}
+- MASTER: My Kind Of Girl
+  persistent ID: 90D09E4D21C1171B
+  album: Sinatra-Basie
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Sinatra-Basie/My Kind Of Girl 1.mp3
+- copy: My Kind Of Girl
+  persistent ID: 8D447BA1D43541A1
+  album: Sinatra-Basie
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Sinatra-Basie/05 My Kind Of Girl 1.mp3
+
+[high-102] HIGH - same name, artist, album, and duration
+Key: {'name': 'nightfly', 'artist': 'blank and jones', 'album': 'dj culture', 'albums': ['DJ Culture'], 'duration_seconds': '334'}
+- MASTER: Nightfly (Break Reprise)
+  persistent ID: D905DAA67B6CF8C4
+  album: DJ Culture
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Blank and Jones/DJ Culture/10 Nightfly (Break Reprise) 1.mp3
+- copy: Nightfly (Break Reprise)
+  persistent ID: CEAA2AF4EBDFDECD
+  album: DJ Culture
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Blank and Jones/DJ Culture/10 Nightfly (Break Reprise) 2.mp3
+
+[high-103] HIGH - same name, artist, album, and duration
+Key: {'name': 'no turning back', 'artist': 'sarah blasko', 'album': 'as day follows night', 'albums': ['As Day Follows Night'], 'duration_seconds': '242'}
+Warning: one or more tracks has scan warnings
+- MASTER: No Turning Back
+  persistent ID: 6BC3136CD4BC3466
+  album: As Day Follows Night
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Sarah Blasko/As Day Follows Night/08 No Turning Back.m4a
+- copy: No Turning Back
+  persistent ID: 74D2C985F53DEDC7
+  album: As Day Follows Night
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Sarah Blasko/As Day Follows Night/08 No Turning Back.m4a
+- copy: No Turning Back
+  persistent ID: A4537CFFAE326CB7
+  album: As Day Follows Night
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56925; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-105] HIGH - same name, artist, album, and duration
+Key: {'name': 'no vergo ni voy', 'artist': 'julio iglesias', 'album': 'emociones', 'albums': ['Emociones'], 'duration_seconds': '208'}
+- MASTER: No Vergo Ni Voy
+  persistent ID: DD7F3492D12E9921
+  album: Emociones
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Julio Iglesias/Emociones/No Vergo Ni Voy.mp3
+- copy: No Vergo Ni Voy
+  persistent ID: C3F0A961A66EF62A
+  album: Emociones
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Julio Iglesias/Emociones/No Vergo Ni Voy 1.mp3
+
+[high-106] HIGH - same name, artist, album, and duration
+Key: {'name': 'obsecion', 'artist': 'aventura', 'album': 'bachatahits 2003', 'albums': ['Bachatahits 2003'], 'duration_seconds': '254'}
+- MASTER: Obsecion
+  persistent ID: 937BFDF995B80BDA
+  album: Bachatahits 2003
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Aventura/Bachatahits 2003/Obsecion.mp3
+- copy: Obsecion
+  persistent ID: 5A6628BE3F270C06
+  album: Bachatahits 2003
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Aventura/Bachatahits 2003/Obsecion 2.mp3
+
+[high-107] HIGH - same name, artist, album, and duration
+Key: {'name': 'on your porch', 'artist': 'the format', 'album': 'interventions  lullabies', 'albums': ['Interventions & Lullabies'], 'duration_seconds': '312'}
+- MASTER: On Your Porch
+  persistent ID: 85ADE183CF1BE95C
+  album: Interventions & Lullabies
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Adult Alternative
+  location: /Volumes/Musique/iTunes/Music/The Format/Interventions & Lullabies/On Your Porch.m4a
+- copy: On Your Porch
+  persistent ID: 2A017F6D93668C35
+  album: Interventions & Lullabies
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/The Format/Interventions & Lullabies/On Your Porch.mp3
+
+[high-108] HIGH - same name, artist, album, and duration
+Key: {'name': 'para vivir', 'artist': 'pablo milanes and victor manuel', 'album': 'en blanco y negro', 'albums': ['En Blanco Y Negro'], 'duration_seconds': '278'}
+- MASTER: Para Vivir
+  persistent ID: 7B8FA0C195425D4C
+  album: En Blanco Y Negro
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pablo Milanés and Victor Manuel/En Blanco Y Negro/11 Para Vivir 1.mp3
+- copy: Para Vivir
+  persistent ID: 73EB19283325855B
+  album: En Blanco Y Negro
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pablo Milanés and Victor Manuel/En Blanco Y Negro/11 Para Vivir.mp3
+
+[high-109] HIGH - same name, artist, album, and duration
+Key: {'name': 'para vivir', 'artist': 'various artists', 'album': 'en vivo desde colombia', 'albums': ['En Vivo Desde Colombia'], 'duration_seconds': '239'}
+- MASTER: Para Vivir
+  persistent ID: 15228C8F57EF894F
+  album: En Vivo Desde Colombia
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Various Artists/En Vivo Desde Colombia/1-08 Para Vivir.mp3
+- copy: Para Vivir
+  persistent ID: B29330EC8ABC07CA
+  album: En Vivo Desde Colombia
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Various Artists/En Vivo Desde Colombia/1-08 Para Vivir 1.mp3
+
+[high-111] HIGH - same name, artist, album, and duration
+Key: {'name': 'psycho girls  psycow boys', 'artist': 'solal feat sam bush and melonie cannon', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '275'}
+- MASTER: Psycho Girls & Psycow Boys (Haaksman & Haaksman Remix)
+  persistent ID: 22613178E555E70C
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Psycho Girls & Psycow Boys (Haaksman & Haaksman Remix).mp3
+- copy: Psycho Girls & Psycow Boys (Haaksman & Haaksman Remix)
+  persistent ID: 2901CCD66BDC7354
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Psycho Girls & Psycow Boys (Haaksman & Haaksman Remix).mp3
+
+[high-112] HIGH - same name, artist, album, and duration
+Key: {'name': 'que duro es llorar asi', 'artist': 'los bukis', 'album': '35 aniversario componente 2', 'albums': ['35 Aniversario [Componente 2]'], 'duration_seconds': '221'}
+- MASTER: Que Duro Es Llorar Asi
+  persistent ID: 2152AC09DE899EC0
+  album: 35 Aniversario [Componente 2]
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Los Bukis/35 Aniversario [Componente 2]/Que Duro Es Llorar Asi.mp3
+- copy: Que Duro Es Llorar Asi
+  persistent ID: 2A0A90D7DA2E1149
+  album: 35 Aniversario [Componente 2]
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Los Bukis/35 Aniversario [Componente 2]/13 Que Duro Es Llorar Asi.mp3
+
+[high-113] HIGH - same name, artist, album, and duration
+Key: {'name': 'que le vaya bien', 'artist': 'los bukis', 'album': 'por siempre los numero 1', 'albums': ['Por Siempre... Los Numero 1'], 'duration_seconds': '228'}
+- MASTER: Que Le Vaya Bien
+  persistent ID: 7B5B25F9DD8EB55E
+  album: Por Siempre... Los Numero 1
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Los Bukis/Por Siempre... Los Numero 1/Que Le Vaya Bien.mp3
+- copy: Que Le Vaya Bien
+  persistent ID: 789A3ECBA5BA7E52
+  album: Por Siempre... Los Numero 1
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Los Bukis/Por Siempre... Los Numero 1/Que Le Vaya Bien 1.mp3
+
+[high-114] HIGH - same name, artist, album, and duration
+Key: {'name': 'relax', 'artist': 'tone', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '218'}
+- MASTER: Relax
+  persistent ID: 0EC69A134DD936AE
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Relax.mp3
+- copy: Relax
+  persistent ID: 3783676E3173D192
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Relax.mp3
+
+[high-115] HIGH - same name, artist, album, and duration
+Key: {'name': 'ritual', 'artist': 'ashes divide', 'album': 'keep telling myself its alright', 'albums': ["Keep Telling Myself It's Alright"], 'duration_seconds': '236-238'}
+- MASTER: Ritual
+  persistent ID: 96EE24CBDB6018DF
+  album: Keep Telling Myself It's Alright
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124109; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/08 Ritual.m4a
+- copy: Ritual
+  persistent ID: 137810B98BE9EC2A
+  album: Keep Telling Myself It's Alright
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/08 Ritual.mp3
+
+[high-116] HIGH - same name, artist, album, and duration
+Key: {'name': 'running', 'artist': 'eliane elias', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '231'}
+- MASTER: Running
+  persistent ID: F4B144FA03815A85
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Running.mp3
+- copy: Running
+  persistent ID: F94EF9F5A1C94F71
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Running.mp3
+
+[high-117] HIGH - same name, artist, album, and duration
+Key: {'name': 'sad song', 'artist': 'au revoire simone', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '239'}
+- MASTER: Sad Song
+  persistent ID: E72BD16436EEFE91
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112824; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Sad Song.mp3
+- copy: Sad Song
+  persistent ID: C0892B881E483B89
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Sad Song.mp3
+
+[high-118] HIGH - same name, artist, album, and duration
+Key: {'name': 'salvation dear', 'artist': 'greg laswell', 'album': 'how the day sounds', 'albums': ['How The Day Sounds'], 'duration_seconds': '197'}
+- MASTER: Salvation Dear
+  persistent ID: 555B824B2D362E0B
+  album: How The Day Sounds
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Adult Alternative
+  location: /Volumes/Musique/iTunes/Music/Greg Laswell/How The Day Sounds/Salvation Dear.m4a
+- copy: Salvation Dear
+  persistent ID: A8827B17274636E4
+  album: How The Day Sounds
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Greg Laswell/How The Day Sounds/Salvation Dear.mp3
+
+[high-120] HIGH - same name, artist, album, and duration
+Key: {'name': 'schwarze sonne', 'artist': 'e nomine', 'album': 'remixes', 'albums': ['Remixes'], 'duration_seconds': '450'}
+- MASTER: Schwarze Sonne
+  persistent ID: 6B8D13067D514AAA
+  album: Remixes
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/E Nomine/Remixes/04 Schwarze Sonne.mp3
+- copy: Schwarze Sonne
+  persistent ID: E39E9F7983C1FE0E
+  album: Remixes
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/E Nomine/Remixes/04 Schwarze Sonne.mp3
+
+[high-121] HIGH - same name, artist, album, and duration
+Key: {'name': 'semntimientos', 'artist': 'tango', 'album': 'neotango', 'albums': ['Neotango'], 'duration_seconds': '271'}
+- MASTER: Semntimientos
+  persistent ID: C089BBF9DE2B51F3
+  album: Neotango
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113467; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: C->P
+  location: /Volumes/Musique/iTunes/Music/Tango/Neotango/Semntimientos 1.mp3
+- copy: Semntimientos
+  persistent ID: 3A3AE7D70F83D6DD
+  album: Neotango
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113467; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Tango/Neotango/Semntimientos.mp3
+
+[high-122] HIGH - same name, artist, album, and duration
+Key: {'name': 'send someone away', 'artist': 'embee ft jose gonzalez', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '222'}
+- MASTER: Send Someone Away
+  persistent ID: EA0C9EDCC9A434C2
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Send Someone Away.mp3
+- copy: Send Someone Away
+  persistent ID: 935E0D4C80A447EC
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Various Artists/Intelligent Music Favorites/Send Someone Away.mp3
+
+[high-123] HIGH - same name, artist, album, and duration
+Key: {'name': 'shadows', 'artist': 'au revoir simone', 'album': 'still night still light', 'albums': ['Still Night, Still Light'], 'duration_seconds': '243'}
+- MASTER: Shadows
+  persistent ID: 6EDC1C053434B828
+  album: Still Night, Still Light
+  kind: Purchased AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Au Revoir Simone/Still Night, Still Light/02 Shadows.m4a
+- copy: Shadows
+  persistent ID: 48B68C37E0787312
+  album: Still Night, Still Light
+  kind: Purchased AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Au Revoir Simone/Still Night, Still Light/02 Shadows.m4a
+
+[high-124] HIGH - same name, artist, album, and duration
+Key: {'name': 'shape of my heart', 'artist': 'various artists', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '357'}
+- MASTER: Shape Of My Heart
+  persistent ID: 0286CFB57D7F4DC8
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Shape Of My Heart.mp3
+- copy: Shape Of My Heart
+  persistent ID: 83381AA113AEB6DB
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Shape Of My Heart.mp3
+
+[high-125] HIGH - same name, artist, album, and duration
+Key: {'name': 'shine on you crazy diamond', 'artist': 'pink floyd', 'album': 'pulse', 'albums': ['Pulse'], 'duration_seconds': '813-815'}
+Warning: one or more tracks has scan warnings
+- MASTER: Shine On You Crazy Diamond
+  persistent ID: 5E07BD612BF2195A
+  album: Pulse
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112734; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pink Floyd/Pulse/1-01 Shine On You Crazy Diamond.mp3
+- copy: Shine On You Crazy Diamond
+  persistent ID: AEA373F4C2EEBE1C
+  album: Pulse
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112734; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pink Floyd/Pulse/Shine On You Crazy Diamond.mp3
+- copy: 01 - Shine On You Crazy Diamond
+  persistent ID: DC98DFFF8B19DC76
+  album: Pulse
+  kind: MPEG audio file; bit rate: 128; sample rate: <missing>
+  quality score: 56293; reasons: MP3/MPEG lossy format, 128 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-127] HIGH - same name, artist, album, and duration
+Key: {'name': 'si la ves', 'artist': 'franco de vita', 'album': 'mil y una historias en vivo', 'albums': ['Mil Y Una Historias (En Vivo)'], 'duration_seconds': '263'}
+- MASTER: Si La Ves (Live)
+  persistent ID: ADACEB20B6B3B875
+  album: Mil Y Una Historias (En Vivo)
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Franco De Vita/Mil Y Una Historias (En Vivo)/Si La Ves (Live) 1.mp3
+- copy: Si La Ves (Live)
+  persistent ID: 831D8232E610E37A
+  album: Mil Y Una Historias (En Vivo)
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Franco De Vita/Mil Y Una Historias (En Vivo)/Si La Ves (Live).mp3
+
+[high-129] HIGH - same name, artist, album, and duration
+Key: {'name': 'slowly', 'artist': 'max sedgley', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '320'}
+- MASTER: Slowly
+  persistent ID: BC718E191F34DE43
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Slowly.mp3
+- copy: Slowly
+  persistent ID: 8CBCFBADE75AB38B
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Slowly.mp3
+
+[high-130] HIGH - same name, artist, album, and duration
+Key: {'name': 'so long', 'artist': 'ingrid michaelson', 'album': 'everybody', 'albums': ['Everybody'], 'duration_seconds': '193-194'}
+- MASTER: So Long
+  persistent ID: BD5B4712CC84F037
+  album: Everybody
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124047; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 40
+  editable playlists: Adult Alternative
+  location: /Volumes/Musique/iTunes/Music/Ingrid Michaelson/Everybody/So Long.m4a
+- copy: So Long
+  persistent ID: 78F0366B37C40103
+  album: Everybody
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113405; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 40
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ingrid Michaelson/Everybody/So Long.mp3
+
+[high-131] HIGH - same name, artist, album, and duration
+Key: {'name': 'soldier', 'artist': 'gavin degraw', 'album': 'sweeter', 'albums': ['Sweeter'], 'duration_seconds': '211-212'}
+- MASTER: Soldier
+  persistent ID: 859A76E1FD6B9B92
+  album: Sweeter
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Gavin DeGraw/Sweeter/Soldier.m4a
+- copy: Soldier
+  persistent ID: 063FA93315840C98
+  album: Sweeter
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Gavin DeGraw/Sweeter/Soldier.mp3
+
+[high-132] HIGH - same name, artist, album, and duration
+Key: {'name': 'sort of', 'artist': 'ingrid michaelson', 'album': 'everybody', 'albums': ['Everybody'], 'duration_seconds': '201-202'}
+- MASTER: Sort Of
+  persistent ID: 0BB8C7F42EF835C6
+  album: Everybody
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124048; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 40
+  editable playlists: Adult Alternative
+  location: /Volumes/Musique/iTunes/Music/Ingrid Michaelson/Everybody/Sort Of.m4a
+- copy: Sort Of
+  persistent ID: C6BA0A3239887A99
+  album: Everybody
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113405; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 40
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ingrid Michaelson/Everybody/Sort Of.mp3
+
+[high-133] HIGH - same name, artist, album, and duration
+Key: {'name': 'sous le ciel de paris', 'artist': 'toots thielemans', 'album': 'chez toots', 'albums': ['Chez Toots'], 'duration_seconds': '164'}
+Warning: one or more tracks has scan warnings
+- MASTER: Sous Le Ciel De Paris
+  persistent ID: 922BE28889240D85
+  album: Chez Toots
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Toots Thielemans/Chez Toots/Sous Le Ciel De Paris.mp3
+- copy: Sous Le Ciel De Paris
+  persistent ID: 1C34811C5194AAD2
+  album: Chez Toots
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Toots Thielemans/Chez Toots/01 Sous Le Ciel De Paris.mp3
+- copy: Sous Le Ciel De Paris (Live)
+  persistent ID: A64863F468E26955
+  album: Chez Toots
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56923; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-135] HIGH - same name, artist, album, and duration
+Key: {'name': 'star dust', 'artist': 'frank sinatra jr', 'album': 'pink martini radio', 'albums': ['Pink Martini Radio'], 'duration_seconds': '178'}
+- MASTER: Star Dust
+  persistent ID: 7238268ED8815FA1
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/22 Star Dust.mp3
+- copy: Star Dust
+  persistent ID: 7C4EB64CC232092D
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/Star Dust.mp3
+
+[high-136] HIGH - same name, artist, album, and duration
+Key: {'name': 'stardust', 'artist': 'glen gray and the casa loma orchestra', 'album': 'boneyard shuffle', 'albums': ['Boneyard Shuffle'], 'duration_seconds': '186'}
+- MASTER: Stardust
+  persistent ID: 7BCB9C885A17B30D
+  album: Boneyard Shuffle
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Boneyard Shuffle/Stardust 1.mp3
+- copy: Stardust
+  persistent ID: 0054BF394B36D6C2
+  album: Boneyard Shuffle
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Boneyard Shuffle/Stardust.mp3
+
+[high-137] HIGH - same name, artist, album, and duration
+Key: {'name': 'stripped away', 'artist': 'ashes divide', 'album': 'keep telling myself its alright', 'albums': ["Keep Telling Myself It's Alright"], 'duration_seconds': '223-225'}
+- MASTER: Stripped Away
+  persistent ID: 2CE7C1209D9AC3CB
+  album: Keep Telling Myself It's Alright
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124108; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, favorited
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/01 Stripped Away.m4a
+- copy: Stripped Away
+  persistent ID: D074E1404780D785
+  album: Keep Telling Myself It's Alright
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/01 Stripped Away.mp3
+
+[high-138] HIGH - same name, artist, album, and duration
+Key: {'name': 'sword', 'artist': 'ashes divide', 'album': 'keep telling myself its alright', 'albums': ["Keep Telling Myself It's Alright"], 'duration_seconds': '214'}
+- MASTER: Sword (Danny Lohner Remix)
+  persistent ID: 58B256EBF0AC310F
+  album: Keep Telling Myself It's Alright
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/12 Sword (Danny Lohner Remix).m4a
+- copy: Sword (Danny Lohner Remix)
+  persistent ID: BD3F45DC65FD4340
+  album: Keep Telling Myself It's Alright
+  kind: MPEG audio file; bit rate: 221; sample rate: 44100
+  quality score: 113656; reasons: MP3/MPEG lossy format, 221 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/12 Sword (Danny Lohner Remix).mp3
+
+[high-139] HIGH - same name, artist, album, and duration
+Key: {'name': 'sword', 'artist': 'ashes divide', 'album': 'keep telling myself its alright', 'albums': ["Keep Telling Myself It's Alright"], 'duration_seconds': '389-390'}
+- MASTER: Sword
+  persistent ID: 230E0932913FB46C
+  album: Keep Telling Myself It's Alright
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124015; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/11 Sword.m4a
+- copy: Sword
+  persistent ID: 2B7D772F3AD4F850
+  album: Keep Telling Myself It's Alright
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/11 Sword.mp3
+
+[high-140] HIGH - same name, artist, album, and duration
+Key: {'name': 'symptoms', 'artist': 'atlas genius', 'album': 'through the glass single', 'albums': ['Through The Glass (Single)'], 'duration_seconds': '199-200'}
+- MASTER: Symptoms
+  persistent ID: 7B3A99F874089E99
+  album: Through The Glass (Single)
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Atlas Genius/Through The Glass (Single)/Symptoms.m4a
+- copy: Symptoms
+  persistent ID: DB38558A3BB5A0AF
+  album: Through The Glass (Single)
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Atlas Genius/Through The Glass (Single)/Symptoms.mp3
+
+[high-141] HIGH - same name, artist, album, and duration
+Key: {'name': 'take my breath away', 'artist': 'javier de galloy', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '231'}
+- MASTER: Take My Breath Away
+  persistent ID: 6C8927B97031900C
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Take My Breath Away.mp3
+- copy: Take My Breath Away
+  persistent ID: 4257C8DD201CEBAA
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Take My Breath Away.mp3
+
+[high-142] HIGH - same name, artist, album, and duration
+Key: {'name': 'the mambo craze', 'artist': 'dephazz', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '250'}
+- MASTER: The Mambo Craze
+  persistent ID: F8F39E89FDDD519E
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/The Mambo Craze.mp3
+- copy: The Mambo Craze
+  persistent ID: 98CB51AED56981E2
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/The Mambo Craze.mp3
+
+[high-143] HIGH - same name, artist, album, and duration
+Key: {'name': 'the miracle of illusion', 'artist': 'jens gad', 'album': 'all india radio radio', 'albums': ['All India Radio Radio'], 'duration_seconds': '216'}
+- MASTER: The Miracle Of Illusion
+  persistent ID: 369BD3DB3BB14D70
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/The Miracle Of Illusion.mp3
+- copy: The Miracle Of Illusion
+  persistent ID: 01A3A9A1C6589FFD
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/The Miracle Of Illusion 1.mp3
+
+[high-144] HIGH - same name, artist, album, and duration
+Key: {'name': 'the one i love', 'artist': 'frank sinatra  tommy dorsey', 'album': 'pink martini radio', 'albums': ['Pink Martini Radio'], 'duration_seconds': '215'}
+- MASTER: The One I Love (Belongs To Somebody Else)
+  persistent ID: D677451B71645246
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/The One I Love (Belongs To Somebody Else) 1.mp3
+- copy: The One I Love (Belongs To Somebody Else)
+  persistent ID: 7DC15C855D107B94
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/The One I Love (Belongs To Somebody Else).mp3
+
+[high-145] HIGH - same name, artist, album, and duration
+Key: {'name': 'the prey', 'artist': 'ashes divide', 'album': 'keep telling myself its alright', 'albums': ["Keep Telling Myself It's Alright"], 'duration_seconds': '267-269'}
+- MASTER: The Prey
+  persistent ID: C00C3E2A2D1E02A2
+  album: Keep Telling Myself It's Alright
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/10 The Prey.m4a
+- copy: The Prey
+  persistent ID: E55E288F4EFA1BBF
+  album: Keep Telling Myself It's Alright
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/10 The Prey.mp3
+
+[high-146] HIGH - same name, artist, album, and duration
+Key: {'name': 'the servant', 'artist': 'cocosuma', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '291'}
+- MASTER: The Servant
+  persistent ID: BB862B6E3E19F795
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/The Servant.mp3
+- copy: The Servant
+  persistent ID: EE179A13DB28A6E5
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/The Servant.mp3
+
+[high-147] HIGH - same name, artist, album, and duration
+Key: {'name': 'the stone', 'artist': 'ashes divide', 'album': 'keep telling myself its alright', 'albums': ["Keep Telling Myself It's Alright"], 'duration_seconds': '229-231'}
+- MASTER: The Stone
+  persistent ID: B80B2093234819AE
+  album: Keep Telling Myself It's Alright
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/09 The Stone.m4a
+- copy: The Stone
+  persistent ID: C8163DD275018617
+  album: Keep Telling Myself It's Alright
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ashes Divide/Keep Telling Myself It's Alright/09 The Stone.mp3
+
+[high-148] HIGH - same name, artist, album, and duration
+Key: {'name': 'the sweet escape', 'artist': 'gwen stefani', 'album': 'the sweet escape', 'albums': ['The Sweet Escape'], 'duration_seconds': '246'}
+- MASTER: The Sweet Escape
+  persistent ID: 21D4CFA5D18FCE48
+  album: The Sweet Escape
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Sweet Escape/The Sweet Escape.mp3
+- copy: The Sweet Escape
+  persistent ID: 953D8809E7D7748E
+  album: The Sweet Escape
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Sweet Escape/02 The Sweet Escape.mp3
+
+[high-149] HIGH - same name, artist, album, and duration
+Key: {'name': 'these foolish things', 'artist': 'mary coughlan', 'album': 'mary coughlan sings billie holiday', 'albums': ['Mary Coughlan Sings Billie Holiday'], 'duration_seconds': '239'}
+- MASTER: These Foolish Things
+  persistent ID: EC4C92BEF148FF05
+  album: Mary Coughlan Sings Billie Holiday
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Mary Coughlan Sings Billie Holiday/These Foolish Things 1.mp3
+- copy: These Foolish Things
+  persistent ID: 1ADC9601A08A1500
+  album: Mary Coughlan Sings Billie Holiday
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Mary Coughlan Sings Billie Holiday/1-01 These Foolish Things 1.mp3
+
+[high-150] HIGH - same name, artist, album, and duration
+Key: {'name': 'thieves like us', 'artist': 'moi caprice', 'album': 'you cant say no forever', 'albums': ["You Can't Say No Forever"], 'duration_seconds': '378'}
+Warning: one or more tracks has scan warnings
+- MASTER: Thieves Like Us
+  persistent ID: 0C25B6F4CBFDE141
+  album: You Can't Say No Forever
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Moi Caprice/You Can't Say No Forever/08 Thieves Like Us.m4a
+- copy: Thieves Like Us
+  persistent ID: 1C55A89503B419CF
+  album: You Can't Say No Forever
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/You Can't Say No Forever/08 Thieves Like Us.m4a
+- copy: Thieves Like Us
+  persistent ID: E0CB52AD98CA04DB
+  album: You Can't Say No Forever
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67572; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: Techno Alternative Progressive Music
+  location: <missing>
+
+[high-152] HIGH - same name, artist, album, and duration
+Key: {'name': 'this lullabye', 'artist': 'esthero', 'album': 'pink martini radio', 'albums': ['Pink Martini Radio'], 'duration_seconds': '331'}
+- MASTER: This Lullabye
+  persistent ID: E33EF914746D184F
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/This Lullabye 1.mp3
+- copy: This Lullabye
+  persistent ID: 442752C5AC311778
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/This Lullabye.mp3
+
+[high-153] HIGH - same name, artist, album, and duration
+Key: {'name': 'time of our lives', 'artist': 'paul van dyk', 'album': 'all india radio radio', 'albums': ['All India Radio Radio'], 'duration_seconds': '263'}
+- MASTER: Time Of Our Lives
+  persistent ID: 9B750BB5E3CB259F
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113407; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 40
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Time Of Our Lives 1.mp3
+- copy: Time Of Our Lives
+  persistent ID: AD4C8D599ABF8E82
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Time Of Our Lives.mp3
+
+[high-154] HIGH - same name, artist, album, and duration
+Key: {'name': 'toda la vida', 'artist': 'emmanuel', 'album': 'serie platino', 'albums': ['Serie Platino'], 'duration_seconds': '290'}
+- MASTER: Toda La Vida (Tutta La Vita)
+  persistent ID: FB6447B57AB7A4F3
+  album: Serie Platino
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Familia
+  location: /Volumes/Musique/iTunes/Music/Emmanuel/Serie Platino/Toda La Vida (Tutta La Vita).mp3
+- copy: Toda La Vida (Tutta La Vita)
+  persistent ID: 2053787A2648ECFB
+  album: Serie Platino
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Emmanuel/Serie Platino/Toda La Vida (Tutta La Vita) 1.mp3
+
+[high-155] HIGH - same name, artist, album, and duration
+Key: {'name': 'too darn hot', 'artist': 'stacey kent', 'album': 'pink martini radio', 'albums': ['Pink Martini Radio'], 'duration_seconds': '209'}
+- MASTER: Too Darn Hot
+  persistent ID: 82D87E3F38EC7D0B
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/Too Darn Hot 1.mp3
+- copy: Too Darn Hot
+  persistent ID: 1AF7146E5192A1E2
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/Too Darn Hot.mp3
+
+[high-156] HIGH - same name, artist, album, and duration
+Key: {'name': 'train song', 'artist': 'feist and ben gibbard', 'album': 'dark was the night', 'albums': ['Dark Was The Night'], 'duration_seconds': '182-183'}
+- MASTER: Train Song
+  persistent ID: 9565263D62487BCD
+  album: Dark Was The Night
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Feist And Ben Gibbard/Dark Was The Night/Train Song.m4a
+- copy: Train Song
+  persistent ID: 5487F4A2109C1579
+  album: Dark Was The Night
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Feist And Ben Gibbard/Dark Was The Night/Train Song.mp3
+
+[high-157] HIGH - same name, artist, album, and duration
+Key: {'name': 'trip to india', 'artist': 'various artists', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '371'}
+- MASTER: Trip To India
+  persistent ID: A8BB7E5B9C8E5BFF
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Various Artists/Intelligent Music Favorites/Trip To India.mp3
+- copy: Trip To India
+  persistent ID: A20D34FD73C55AD3
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Trip To India.mp3
+
+[high-158] HIGH - same name, artist, album, and duration
+Key: {'name': 'try', 'artist': 'smith  mighty', 'album': 'all india radio radio', 'albums': ['All India Radio Radio'], 'duration_seconds': '258'}
+- MASTER: Try
+  persistent ID: 4872892732D59B96
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Try.mp3
+- copy: Try
+  persistent ID: 168DBCE69C714810
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Try 1.mp3
+
+[high-159] HIGH - same name, artist, album, and duration
+Key: {'name': 'tu con el', 'artist': 'los iracundos', 'album': '20 exitos originales', 'albums': ['20 Exitos Originales'], 'duration_seconds': '263'}
+- MASTER: Tu Con ...El
+  persistent ID: 4FD26EDBE27D76AB
+  album: 20 Exitos Originales
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Los Iracundos/20 Exitos Originales/Tu Con ...El 1.mp3
+- copy: Tu Con ...El
+  persistent ID: 2F9619FA01360CE4
+  album: 20 Exitos Originales
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Los Iracundos/20 Exitos Originales/Tu Con ...El.mp3
+
+[high-160] HIGH - same name, artist, album, and duration
+Key: {'name': 'tu de que vas', 'artist': 'franco de vita', 'album': 'mil y una historias en vivo', 'albums': ['Mil Y Una Historias (En Vivo)'], 'duration_seconds': '278'}
+- MASTER: Tu De Que Vas (Live)
+  persistent ID: 69107E905D2A790A
+  album: Mil Y Una Historias (En Vivo)
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Familia
+  location: /Volumes/Musique/iTunes/Music/Franco De Vita/Mil Y Una Historias (En Vivo)/Tu De Que Vas (Live) 1.mp3
+- copy: Tu De Que Vas (Live)
+  persistent ID: 38C07AFBF35D1829
+  album: Mil Y Una Historias (En Vivo)
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Franco De Vita/Mil Y Una Historias (En Vivo)/Tu De Que Vas (Live).mp3
+
+[high-161] HIGH - same name, artist, album, and duration
+Key: {'name': 'tu y yo', 'artist': 'emmanuel', 'album': 'historias de toda la vida los exitos', 'albums': ['Historias De Toda La Vida: Los Exitos'], 'duration_seconds': '231'}
+Warning: one or more tracks has scan warnings
+- MASTER: Tu Y Yo
+  persistent ID: 9DCA231846C4A71C
+  album: Historias De Toda La Vida: Los Exitos
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Emmanuel/Historias De Toda La Vida_ Los Exitos/Tu Y Yo.mp3
+- copy: Tu Y Yo
+  persistent ID: 2903C027C3D4BCD2
+  album: Historias De Toda La Vida: Los Exitos
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Emmanuel/Historias De Toda La Vida_ Los Exitos/07 Tu Y Yo.mp3
+- copy: Tu Y Yo
+  persistent ID: 9ECF05AF082F2F11
+  album: Historias De Toda La Vida: Los Exitos
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56925; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-163] HIGH - same name, artist, album, and duration
+Key: {'name': 'un gato en la oscuridad', 'artist': 'roberto carlos', 'album': 'un gato en la oscuridad', 'albums': ['Un Gato En La Oscuridad'], 'duration_seconds': '249'}
+Warning: one or more tracks has scan warnings
+- MASTER: Un Gato En La Oscuridad
+  persistent ID: 8D4A0CEB0F3D1067
+  album: Un Gato En La Oscuridad
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Familia
+  location: /Volumes/Musique/iTunes/Music/Roberto Carlos/Un Gato En La Oscuridad/Un Gato En La Oscuridad.mp3
+- copy: Un Gato En La Oscuridad
+  persistent ID: 310E68FE4C0EC812
+  album: Un Gato En La Oscuridad
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Roberto Carlos/Un Gato En La Oscuridad/01 Un Gato En La Oscuridad.mp3
+- copy: Un Gato En La Oscuridad [Un Gato En Blu]
+  persistent ID: 9501D4B635EEC71C
+  album: Un Gato En La Oscuridad
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56926; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Familia
+  location: <missing>
+
+[high-165] HIGH - same name, artist, album, and duration
+Key: {'name': 'unbroken promise', 'artist': 'erick baker', 'album': 'holding the pieces in place', 'albums': ['Holding The Pieces In Place'], 'duration_seconds': '224'}
+- MASTER: Unbroken Promise
+  persistent ID: 4F28C6C6D03C692E
+  album: Holding The Pieces In Place
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Erick Baker/Holding The Pieces In Place/Unbroken Promise.m4a
+- copy: Unbroken Promise
+  persistent ID: 875B6C811F431B57
+  album: Holding The Pieces In Place
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Erick Baker/Holding The Pieces In Place/Unbroken Promise.mp3
+
+[high-166] HIGH - same name, artist, album, and duration
+Key: {'name': 'until im there', 'artist': 'tiger lou', 'album': 'the loyal', 'albums': ['The Loyal'], 'duration_seconds': '251'}
+- MASTER: Until I'm There
+  persistent ID: EFE5A4C080640D1F
+  album: The Loyal
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Tiger Lou/The Loyal/05 Until I'm There.mp3
+- copy: Until I'm There
+  persistent ID: AD47AF930A8D6755
+  album: The Loyal
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Tiger Lou/The Loyal/05 Until I'm There.mp3
+
+[high-167] HIGH - same name, artist, album, and duration
+Key: {'name': 'vuelve', 'artist': 'ricky martin', 'album': 'black and white tour live', 'albums': ['Black And White Tour (Live)'], 'duration_seconds': '307'}
+- MASTER: Vuelve (Live)
+  persistent ID: 37B10D75A585F8C6
+  album: Black And White Tour (Live)
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Familia
+  location: /Volumes/Musique/iTunes/Music/Ricky Martin/Black And White Tour (Live)/Vuelve (Live) 1.mp3
+- copy: Vuelve (Live)
+  persistent ID: 818B8C9AB50D73EF
+  album: Black And White Tour (Live)
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Ricky Martin/Black And White Tour (Live)/Vuelve (Live).mp3
+
+[high-168] HIGH - same name, artist, album, and duration
+Key: {'name': 'wake up with me', 'artist': 'gabrielle aplin', 'album': 'english rain', 'albums': ['English Rain'], 'duration_seconds': '204-206'}
+- MASTER: Wake Up With Me
+  persistent ID: 3106A46A63041327
+  album: English Rain
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Adult Alternative
+  location: /Volumes/Musique/iTunes/Music/Gabrielle Aplin/English Rain/Wake Up With Me.m4a
+- copy: Wake Up With Me
+  persistent ID: 9B87A0AFA2728AC5
+  album: English Rain
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Gabrielle Aplin/English Rain/Wake Up With Me.mp3
+
+[high-169] HIGH - same name, artist, album, and duration
+Key: {'name': 'walk', 'artist': 'pantera', 'album': 'vulgar display of power', 'albums': ['Vulgar Display Of Power'], 'duration_seconds': '315'}
+- MASTER: Walk
+  persistent ID: F86580D98A3E4583
+  album: Vulgar Display Of Power
+  kind: AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pantera/Vulgar Display Of Power/03 Walk 1.m4a
+- copy: Walk
+  persistent ID: 7A4D34AC671E1DA6
+  album: Vulgar Display Of Power
+  kind: AAC audio file; bit rate: 64; sample rate: 22050
+  quality score: 121862; reasons: AAC/M4A lossy format, 64 kbps, 22050 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pantera/Vulgar Display Of Power/Walk.m4a
+
+[high-170] HIGH - same name, artist, album, and duration
+Key: {'name': 'what a day', 'artist': 'greg laswell', 'album': 'how the day sounds', 'albums': ['How The Day Sounds'], 'duration_seconds': '309-310'}
+- MASTER: What A Day
+  persistent ID: B177B23EA07F9E26
+  album: How The Day Sounds
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Greg Laswell/How The Day Sounds/What A Day.m4a
+- copy: What A Day
+  persistent ID: 42263574B268AB50
+  album: How The Day Sounds
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Greg Laswell/How The Day Sounds/What A Day.mp3
+
+[high-171] HIGH - same name, artist, album, and duration
+Key: {'name': 'what a wonderful world', 'artist': 'tony bennett  kd lang', 'album': 'a wonderful world', 'albums': ['A Wonderful World'], 'duration_seconds': '204'}
+- MASTER: What A Wonderful World
+  persistent ID: BAAAAF21A0B76EF1
+  album: A Wonderful World
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Tony Bennett & K.D. Lang/A Wonderful World/What A Wonderful World 1.mp3
+- copy: What A Wonderful World
+  persistent ID: 963A4717186A31E3
+  album: A Wonderful World
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Tony Bennett & K.D. Lang/A Wonderful World/What A Wonderful World.mp3
+
+[high-172] HIGH - same name, artist, album, and duration
+Key: {'name': 'what do you want from me', 'artist': 'pink floyd', 'album': 'pulse', 'albums': ['Pulse'], 'duration_seconds': '249'}
+Warning: one or more tracks has scan warnings
+- MASTER: What Do You Want From Me?
+  persistent ID: 585C4E8033AB17C1
+  album: Pulse
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pink Floyd/Pulse/1-03 What Do You Want From Me_.mp3
+- copy: 03 - What Do You Want From Me
+  persistent ID: 2EBDA0ACD67E5D5C
+  album: Pulse
+  kind: MPEG audio file; bit rate: 128; sample rate: <missing>
+  quality score: 56283; reasons: MP3/MPEG lossy format, 128 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: What Do You Want From Me?
+  persistent ID: C4C675BF195AD61A
+  album: Pulse
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pink Floyd/Pulse/What Do You Want From Me_.mp3
+
+[high-174] HIGH - same name, artist, album, and duration
+Key: {'name': 'when my anger starts to cry', 'artist': 'various artists', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '240'}
+- MASTER: When My Anger Starts To Cry
+  persistent ID: 3F71E70A006DB275
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Various Artists/Intelligent Music Favorites/When My Anger Starts To Cry.mp3
+- copy: When My Anger Starts To Cry
+  persistent ID: 3D3347E10D257D98
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/When My Anger Starts To Cry.mp3
+
+[high-175] HIGH - same name, artist, album, and duration
+Key: {'name': 'while my guitar gently weeps', 'artist': 'am', 'album': 'side by side  duets ep vol 1', 'albums': ['Side by Side - Duets EP Vol. 1'], 'duration_seconds': '223'}
+- MASTER: While My Guitar Gently Weeps
+  persistent ID: 21349AD1478FF9EC
+  album: Side by Side - Duets EP Vol. 1
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/AM/Side by Side - Duets EP Vol. 1/05 While My Guitar Gently Weeps.m4a
+- copy: While My Guitar Gently Weeps
+  persistent ID: 50718FBAF24A60CE
+  album: Side by Side - Duets EP Vol. 1
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AM/Side by Side - Duets EP Vol. 1/05 While My Guitar Gently Weeps.mp3
+
+[high-176] HIGH - same name, artist, album, and duration
+Key: {'name': 'wishful thinking', 'artist': 'various artists', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '244'}
+- MASTER: Wishful Thinking
+  persistent ID: 782C03C8FE250E89
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Various Artists/Intelligent Music Favorites/Wishful Thinking.mp3
+- copy: Wishful Thinking
+  persistent ID: 1F792992DFB9206F
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Wishful Thinking.mp3
+
+[high-177] HIGH - same name, artist, album, and duration
+Key: {'name': 'yo la amo', 'artist': 'pepe aguilar', 'album': 'dos idolos', 'albums': ['Dos Idolos'], 'duration_seconds': '258'}
+- MASTER: Yo La Amo
+  persistent ID: F39AB356C1BA0A0C
+  album: Dos Idolos
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Familia
+  location: /Volumes/Musique/iTunes/Music/Pepe Aguilar/Dos Idolos/Yo La Amo 1.mp3
+- copy: Yo La Amo
+  persistent ID: E900C236F3135E69
+  album: Dos Idolos
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Pepe Aguilar/Dos Idolos/Yo La Amo.mp3
+
+[high-178] HIGH - same name, artist, album, and duration
+Key: {'name': 'you mean so much to me', 'artist': 'various artists', 'album': 'circle records sampler', 'albums': ['Circle Records Sampler'], 'duration_seconds': '161'}
+- MASTER: You Mean So Much To Me
+  persistent ID: D8B838053AD9D6FA
+  album: Circle Records Sampler
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Circle Records Sampler/10 You Mean So Much To Me.mp3
+- copy: You Mean So Much To Me
+  persistent ID: 2BEF979D1FFD5B4D
+  album: Circle Records Sampler
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Circle Records Sampler/10 You Mean So Much To Me 1.mp3
+
+[high-179] HIGH - same name, artist, album, and duration
+Key: {'name': 'you stepped out of a dream', 'artist': 'nat king cole', 'album': 'pink martini radio', 'albums': ['Pink Martini Radio'], 'duration_seconds': '157'}
+- MASTER: You Stepped Out Of A Dream
+  persistent ID: E21FCD5F3C87625D
+  album: Pink Martini Radio
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/20 You Stepped Out Of A Dream.m4a
+- copy: You Stepped Out Of A Dream
+  persistent ID: 2F9A78F887E5E628
+  album: Pink Martini Radio
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: AD05*
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/You Stepped Out Of A Dream.m4a
+
+[high-180] HIGH - same name, artist, album, and duration
+Key: {'name': 'zen meditation', 'artist': 'various artists', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '353'}
+- MASTER: Zen Meditation
+  persistent ID: 70A3B1EA1A2CD2AC
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Zen Meditation.mp3
+- copy: Zen Meditation
+  persistent ID: 751451C570F2C5D7
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Various Artists/Intelligent Music Favorites/Zen Meditation.mp3
+
+[high-181] HIGH - same name, artist, album, and duration
+Key: {'name': 'белыи снег', 'artist': 'lexxus', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '224'}
+- MASTER: Белый Снег
+  persistent ID: B80B37FA6A54A8F0
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Белый Снег.mp3
+- copy: Белый Снег
+  persistent ID: 502B837C7CC4364D
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Белый Снег.mp3

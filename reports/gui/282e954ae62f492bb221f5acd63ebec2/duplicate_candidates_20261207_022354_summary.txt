@@ -1,0 +1,41 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T02:23:54.163795+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/282e954ae62f492bb221f5acd63ebec2/music_scan_20261207_022351.json
+Scan generated at: 2026-12-07T02:23:51.217255+00:00
+Artist filter: AM
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 1
+Tracks in duplicate groups: 2
+Extra copies beyond one per group: 1
+Timing: matching_and_master_selection: 0.002s
+Timing: candidate_memberships: 2.938s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 2 track warnings/location errors
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'while my guitar gently weeps', 'artist': 'am', 'album': 'Side by Side - Duets EP Vol. 1', 'albums': ['Side by Side - Duets EP Vol. 1'], 'duration_seconds': '223'}
+- MASTER: While My Guitar Gently Weeps
+  persistent ID: 21349AD1478FF9EC
+  album: Side by Side - Duets EP Vol. 1
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/AM/Side by Side - Duets EP Vol. 1/05 While My Guitar Gently Weeps.m4a
+- copy: While My Guitar Gently Weeps
+  persistent ID: 50718FBAF24A60CE
+  album: Side by Side - Duets EP Vol. 1
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/AM/Side by Side - Duets EP Vol. 1/05 While My Guitar Gently Weeps.mp3

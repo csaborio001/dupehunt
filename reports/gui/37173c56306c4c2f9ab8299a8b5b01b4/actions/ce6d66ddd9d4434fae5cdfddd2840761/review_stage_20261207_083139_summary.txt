@@ -1,0 +1,87 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T08:31:39.223782+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/37173c56306c4c2f9ab8299a8b5b01b4/cleanup_plan_20261207_081733.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 68
+Applied: 64
+Already present: 0
+Skipped: 3
+Failed: 1
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: All On My Mind (Acoustic) [01BF5E192AF4606C] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Alpha Beta Gaga [40118E187C04EE26] from group high-2 -> DupeHunt Review (track added to review playlist)
+- applied: Amarte Ati [A903F1465A4A836B] from group high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Aria e memoria [13736F4D83EC75B1] from group high-4 -> DupeHunt Review (track added to review playlist)
+- applied: Baby (feat. Dam-Funk) [0312A0A8AEC77F9C] from group high-5 -> DupeHunt Review (track added to review playlist)
+- applied: Bad Bad Love [4732CAFD783F1C72] from group high-6 -> DupeHunt Review (track added to review playlist)
+- applied: Big in Japan [EE3154621E521B6C] from group high-7 -> DupeHunt Review (track added to review playlist)
+- applied: Binary (Album Mix) [5744052DEE78CF95] from group high-8 -> DupeHunt Review (track added to review playlist)
+- applied: Bleed Black [5621E1EF65FC9D9E] from group high-9 -> DupeHunt Review (track added to review playlist)
+- applied: Car Ride [65CD4C6973271E23] from group high-10 -> DupeHunt Review (track added to review playlist)
+- applied: Check the Rhime [D92E6DB72C1F09FE] from group high-11 -> DupeHunt Review (track added to review playlist)
+- applied: Dance on the Mountain [7F17AAA25CAD3C60] from group high-12 -> DupeHunt Review (track added to review playlist)
+- applied: Deltitnu [A5335A9BF6179A99] from group high-13 -> DupeHunt Review (track added to review playlist)
+- applied: Desafinado [6658CC3E10942075] from group high-14 -> DupeHunt Review (track added to review playlist)
+- applied: Désolée [641EABC50235CE57] from group high-15 -> DupeHunt Review (track added to review playlist)
+- applied: Désolée [A27EE0A0B0E24109] from group high-15 -> DupeHunt Review (track added to review playlist)
+- applied: Document (Ultimate-Gloom-Mix By Echo Image) [17CFD09A58DF4B8A] from group high-17 -> DupeHunt Review (track added to review playlist)
+- applied: Fade Away [4E1F6B631C5D28B5] from group high-18 -> DupeHunt Review (track added to review playlist)
+- applied: Fake [C74B9041F4C22C0F] from group high-19 -> DupeHunt Review (track added to review playlist)
+- applied: Girl's Not Grey [38B411754EEC53D3] from group high-20 -> DupeHunt Review (track added to review playlist)
+- applied: HeyYou [4BA9CE24F1E23F95] from group high-21 -> DupeHunt Review (track added to review playlist)
+- applied: Highway to Hell [0F15C689A8DC9203] from group high-22 -> DupeHunt Review (track added to review playlist)
+- applied: I Gave It All [C399A8D8D6548FC6] from group high-23 -> DupeHunt Review (track added to review playlist)
+- applied: Independent [C46CECB64BCD3E51] from group high-24 -> DupeHunt Review (track added to review playlist)
+- applied: Ja Nam [017BC7325AC58999] from group high-25 -> DupeHunt Review (track added to review playlist)
+- applied: Knock on Wood (1985 7" Remix) [598C4DB061FA30DA] from group high-26 -> DupeHunt Review (track added to review playlist)
+- applied: Knock on Wood (1985 7" Remix) [78CFB5CC1EBB86F1] from group high-26 -> DupeHunt Review (track added to review playlist)
+- applied: La Fille Au Prisunic [906C7754FB5DE6AD] from group high-28 -> DupeHunt Review (track added to review playlist)
+- applied: Let's Get Away From It All [09A3911A8A70B05F] from group high-29 -> DupeHunt Review (track added to review playlist)
+- applied: L'herbe Tendre [D2AEB48CBB45E807] from group high-30 -> DupeHunt Review (track added to review playlist)
+- applied: Living the Classics [6E1A61DB6C622201] from group high-31 -> DupeHunt Review (track added to review playlist)
+- applied: Lo Que Acecha [B559EFF72960135E] from group high-32 -> DupeHunt Review (track added to review playlist)
+- applied: Luna (Spanish Version) [BA0219BA484B74D7] from group high-33 -> DupeHunt Review (track added to review playlist)
+- applied: Luna (Spanish Version) [EA4AEDD762B0A0F7] from group high-33 -> DupeHunt Review (track added to review playlist)
+- applied: Luna [8079AC18E6B3DD5B] from group high-33 -> DupeHunt Review (track added to review playlist)
+- applied: Luna De Plata [D97BDAF299B628E5] from group high-36 -> DupeHunt Review (track added to review playlist)
+- applied: Mourn (edit) [F7E2ED6B03818AFF] from group high-37 -> DupeHunt Review (track added to review playlist)
+- failed: Nada Personal (con Armando Manzanero) [ED4FC1C30429B17F] from group high-38 -> DupeHunt Review (Error: Message not understood.)
+- applied: One Crowded Hour [7A15BB2252758BEA] from group high-39 -> DupeHunt Review (track added to review playlist)
+- applied: Pasilda [D7575C3E7857722E] from group high-40 -> DupeHunt Review (track added to review playlist)
+- applied: Peace = Illusion [235A348101036D5B] from group high-41 -> DupeHunt Review (track added to review playlist)
+- skipped: Sexy Boy [12D20F4F9A96D403] from group high-42 -> DupeHunt Review (playlist preservation blocked: master missing from subscription playlist 'Sinister Sounds'; Music.app may deny additions)
+- applied: Silver And Cold [719E28420EBACA0D] from group high-43 -> DupeHunt Review (track added to review playlist)
+- applied: Sleeping Beauty (Live Acoustic) [C390359626FCFBC5] from group high-44 -> DupeHunt Review (track added to review playlist)
+- applied: Slow Down [0AB70D3FF8B98724] from group high-45 -> DupeHunt Review (track added to review playlist)
+- applied: Sound & Color [123D2D9899DE4681] from group high-46 -> DupeHunt Review (track added to review playlist)
+- applied: Spirit Of The Valley [C50287DD1FD4BE9B] from group high-47 -> DupeHunt Review (track added to review playlist)
+- applied: Spring Arrives [E2174F098A7E6E9A] from group high-48 -> DupeHunt Review (track added to review playlist)
+- applied: Suite Bergamasque: III. Clair de Lune. Andante Très Expressif [447B8AF6EA9E67E1] from group high-49 -> DupeHunt Review (track added to review playlist)
+- applied: Taking A Chance On Love [E5077F06A298C875] from group high-50 -> DupeHunt Review (track added to review playlist)
+- applied: The Facts [B711B26791056D4A] from group high-51 -> DupeHunt Review (track added to review playlist)
+- applied: The Hanging Garden [17A9058CC24232BD] from group high-52 -> DupeHunt Review (track added to review playlist)
+- applied: The Hollow (Constantly Consuming Mix) [490280F013612D41] from group high-53 -> DupeHunt Review (track added to review playlist)
+- skipped: The Killing Moon (feat. Ian McCulloch) [MTV Unplugged] [4A3368A2E736C1E4] from group high-54 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- skipped: The Killing Moon (feat. Ian McCulloch) [MTV Unplugged] [8428A260D0BCF305] from group high-54 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- applied: The Minnow & The Trout [4CAA8B12E167064F] from group high-55 -> DupeHunt Review (track added to review playlist)
+- applied: Thursday [428FCDB027DBB705] from group high-56 -> DupeHunt Review (track added to review playlist)
+- applied: Time To Forget It [D43662C514FC64B7] from group high-57 -> DupeHunt Review (track added to review playlist)
+- applied: Tokyo Ghost Story [9A847DC396C12E83] from group high-58 -> DupeHunt Review (track added to review playlist)
+- applied: Tú Me Amas (Sabor Locura) (Con Ketama) [1AD12B790243728D] from group high-59 -> DupeHunt Review (track added to review playlist)
+- applied: Tú Me Amas (Sabor Locura) (Con Ketama) [6A52248205E380C7] from group high-59 -> DupeHunt Review (track added to review playlist)
+- applied: Turn Up the Radio [AD3D41DE179B3472] from group high-61 -> DupeHunt Review (track added to review playlist)
+- applied: Umbrella [E4938808F2ADBAF6] from group high-62 -> DupeHunt Review (track added to review playlist)
+- applied: Usted Se Me Llevó la Vida [B558378A071D118F] from group high-63 -> DupeHunt Review (track added to review playlist)
+- applied: Way I Feel [45FCDFCF5248740B] from group high-64 -> DupeHunt Review (track added to review playlist)
+- applied: When the Sun Comes Up [CA3A446278D9BC00] from group high-65 -> DupeHunt Review (track added to review playlist)
+- applied: Where's The Soul [EE332BE498823626] from group high-66 -> DupeHunt Review (track added to review playlist)
+- applied: In-Game 1 [652F2F0F8A44D8E2] from group trailing-number-1 -> DupeHunt Review (track added to review playlist)

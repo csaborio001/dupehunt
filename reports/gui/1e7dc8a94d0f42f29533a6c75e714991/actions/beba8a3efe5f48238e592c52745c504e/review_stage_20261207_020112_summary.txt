@@ -1,0 +1,26 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T02:01:12.031996+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/1e7dc8a94d0f42f29533a6c75e714991/cleanup_plan_20261207_020052.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 4
+Dry run: no
+Actions: 4
+Applied: 4
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Warnings:
+- Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed.
+
+Actions:
+- applied: Nada Personal (a Dueto Con Ana Torroja) [7E39CBCB17DCF581] from group high-1 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Nada Personal (a Dueto Con Ana Torroja) [E26A5F9E91D28A81] from group high-1 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Nada Personal (a Dueto Con Ana Torroja) [457550BF5D0D4A7B] from group high-1 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Nada Personal (a Dueto Con Ana Torroja) [56736D2417B1C2CE] from group high-1 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)

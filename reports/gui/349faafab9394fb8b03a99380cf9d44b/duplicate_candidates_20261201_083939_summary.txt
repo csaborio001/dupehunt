@@ -1,0 +1,243 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-01T08:39:39.874727+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/349faafab9394fb8b03a99380cf9d44b/music_scan_20261201_083939.json
+Scan generated at: 2026-12-01T08:39:39.710763+00:00
+Artist filter: 10,000 Maniacs
+Playlist filter: none
+Non-local/cloud tracks included: no
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 13
+Tracks in duplicate groups: 26
+Extra copies beyond one per group: 13
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 10 playlist warnings
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'candy everybody wants', 'artist': '10000 maniacs', 'album': 'Our Time in Eden', 'albums': ['Our Time in Eden'], 'duration_seconds': '188'}
+- MASTER: Candy Everybody Wants
+  persistent ID: E23737D4EA1E2739
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113044; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/09 Candy Everybody Wants.mp3
+- copy: Candy Everybody Wants
+  persistent ID: FD9127A43CAD04FA
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113044; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/09 Candy Everybody Wants.mp3
+
+[high-2] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'circle dream', 'artist': '10000 maniacs', 'album': 'Our Time in Eden', 'albums': ['Our Time in Eden'], 'duration_seconds': '207'}
+- MASTER: Circle Dream
+  persistent ID: 5740C1CEBA9D5C19
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/11 Circle Dream.mp3
+- copy: Circle Dream
+  persistent ID: 6FA516965453221B
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/11 Circle Dream.mp3
+
+[high-3] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'eden', 'artist': '10000 maniacs', 'album': 'Our Time in Eden', 'albums': ['Our Time in Eden'], 'duration_seconds': '249'}
+- MASTER: Eden
+  persistent ID: 65D8A5FA6918E5D5
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/03 Eden.mp3
+- copy: Eden
+  persistent ID: A1A55E4EB0CCF7FB
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/03 Eden.mp3
+
+[high-4] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'few and far between', 'artist': '10000 maniacs', 'album': 'Our Time in Eden', 'albums': ['Our Time in Eden'], 'duration_seconds': '196'}
+- MASTER: Few and Far Between
+  persistent ID: 5EB512F08D3A733B
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113044; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/04 Few and Far Between.mp3
+- copy: Few and Far Between
+  persistent ID: C31A176EBF3A73EE
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113044; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/04 Few and Far Between.mp3
+
+[high-5] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'gold rush brides', 'artist': '10000 maniacs', 'album': 'Our Time in Eden', 'albums': ['Our Time in Eden'], 'duration_seconds': '206'}
+- MASTER: Gold Rush Brides
+  persistent ID: F23DD03E00E17069
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/06 Gold Rush Brides.mp3
+- copy: Gold Rush Brides
+  persistent ID: 57469BA43ADEA2BE
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/06 Gold Rush Brides.mp3
+
+[high-6] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'how youve grown', 'artist': '10000 maniacs', 'album': 'Our Time in Eden', 'albums': ['Our Time in Eden'], 'duration_seconds': '222'}
+- MASTER: How You've Grown
+  persistent ID: DB5310D6D630FDE6
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/08 How You've Grown.mp3
+- copy: How You've Grown
+  persistent ID: 3CB98F3BD68884AE
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/08 How You've Grown.mp3
+
+[high-7] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'if you intend', 'artist': '10000 maniacs', 'album': 'Our Time in Eden', 'albums': ['Our Time in Eden'], 'duration_seconds': '185'}
+- MASTER: If You Intend
+  persistent ID: 1551BA80C24C0278
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113044; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/12 If You Intend.mp3
+- copy: If You Intend
+  persistent ID: 36621F415D5B90A6
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113044; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/12 If You Intend.mp3
+
+[high-8] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'im not the man', 'artist': '10000 maniacs', 'album': 'Our Time in Eden', 'albums': ['Our Time in Eden'], 'duration_seconds': '205'}
+- MASTER: I'm Not the Man
+  persistent ID: 83665A5E0DE4AC48
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/13 I'm Not the Man.mp3
+- copy: I'm Not the Man
+  persistent ID: 7EEEDA6FA605FA8C
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/13 I'm Not the Man.mp3
+
+[high-9] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'jezebel', 'artist': '10000 maniacs', 'album': 'Our Time in Eden', 'albums': ['Our Time in Eden'], 'duration_seconds': '243'}
+- MASTER: Jezebel
+  persistent ID: 3C50756BD132E3D9
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/07 Jezebel.mp3
+- copy: Jezebel
+  persistent ID: 47B541BB41EC9263
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/07 Jezebel.mp3
+
+[high-10] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'noahs dove', 'artist': '10000 maniacs', 'album': 'Our Time in Eden', 'albums': ['Our Time in Eden'], 'duration_seconds': '272'}
+- MASTER: Noah's Dove
+  persistent ID: EF6C51EBFF2F1233
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/01 Noah's Dove.mp3
+- copy: Noah's Dove
+  persistent ID: EF4373FEEF8ED20D
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/01 Noah's Dove.mp3
+
+[high-11] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'stockton gala days', 'artist': '10000 maniacs', 'album': 'Our Time in Eden', 'albums': ['Our Time in Eden'], 'duration_seconds': '262'}
+- MASTER: Stockton Gala Days
+  persistent ID: ED904BA44A35DE9D
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/05 Stockton Gala Days.mp3
+- copy: Stockton Gala Days
+  persistent ID: 073E6C0D5B184C6C
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/05 Stockton Gala Days.mp3
+
+[high-12] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'these are days', 'artist': '10000 maniacs', 'album': 'Our Time in Eden', 'albums': ['Our Time in Eden'], 'duration_seconds': '223'}
+- MASTER: These are Days
+  persistent ID: 5FE5C0ADCBB5131F
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Alternamellow, Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/02 These are Days.mp3
+- copy: These are Days
+  persistent ID: BBAB057CA3E59908
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113045; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/02 These are Days.mp3
+
+[high-13] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'tolerance', 'artist': '10000 maniacs', 'album': 'Our Time in Eden', 'albums': ['Our Time in Eden'], 'duration_seconds': '256'}
+- MASTER: Tolerance
+  persistent ID: 468B84A9E89ED245
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/10 Tolerance.mp3
+- copy: Tolerance
+  persistent ID: 35213209985FAD97
+  album: Our Time in Eden
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113046; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/10 Tolerance.mp3

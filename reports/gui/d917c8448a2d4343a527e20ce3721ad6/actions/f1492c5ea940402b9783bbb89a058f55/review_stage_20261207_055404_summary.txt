@@ -1,0 +1,24 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T05:54:04.791519+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/d917c8448a2d4343a527e20ce3721ad6/cleanup_plan_20261207_054311.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 1
+Dry run: no
+Actions: 2
+Applied: 2
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Warnings:
+- Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed.
+
+Actions:
+- applied: Breathe (2AM) (Live) [6BCCB576E9C3249D] from group high-1 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Breathe (2 AM) [7F6C01B1AD055157] from group high-2 -> DupeHunt Review (track added to review playlist)

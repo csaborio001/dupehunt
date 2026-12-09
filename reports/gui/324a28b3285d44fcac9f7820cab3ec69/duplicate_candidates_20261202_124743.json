@@ -1,0 +1,255 @@
+{
+  "generated_at": "2026-12-02T12:47:43.882636+00:00",
+  "source_scan": "/Users/csaborio/code/dupe-hunt/reports/gui/324a28b3285d44fcac9f7820cab3ec69/music_scan_20261202_124743.json",
+  "scan_generated_at": "2026-12-02T12:47:43.733131+00:00",
+  "artist_filter": "Alejandra Guzman",
+  "include_non_local": true,
+  "allow_trailing_number_duplicates": true,
+  "allow_different_albums": true,
+  "master_preference": "local",
+  "groups": [
+    {
+      "group_id": "high-6",
+      "confidence": "high",
+      "reason": "same name, artist, and duration; albums may differ",
+      "key": {
+        "name": "mirala miralo",
+        "artist": "alejandra guzman",
+        "album": "Reina De Corazones: La Historia",
+        "albums": [
+          "Reina De Corazones: La Historia"
+        ],
+        "duration_seconds": "243"
+      },
+      "tracks": [
+        {
+          "track": {
+            "persistent_id": "DD21C98066A96AD0",
+            "database_id": 97891,
+            "object_id": 202292,
+            "index": 839,
+            "track_class": "fileTrack",
+            "name": "Mirala, Miralo",
+            "artist": "Alejandra Guzman",
+            "album": "Reina De Corazones: La Historia",
+            "album_artist": "",
+            "composer": "",
+            "genre": "Rock",
+            "year": 0,
+            "track_number": 0,
+            "track_count": 0,
+            "disc_number": 0,
+            "disc_count": 0,
+            "duration": 243.4080047607422,
+            "time": "4:03",
+            "bit_rate": 192,
+            "sample_rate": 44100,
+            "size": 5991380,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "matched",
+            "location": "/Volumes/Musique/iTunes/Music/Alejandra Guzman/Reina De Corazones_ La Historia/Mirala, Miralo.mp3",
+            "date_added": "2016-06-12T10:03:09.000Z",
+            "modification_date": "2018-10-11T10:14:22.000Z",
+            "release_date": null,
+            "played_count": 1,
+            "played_date": "2019-02-07T01:01:16.000Z",
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "Rockorollos",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265621,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387863,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429850,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 113366,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "192 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": true
+        },
+        {
+          "track": {
+            "persistent_id": "93FBBE86AC53C5C7",
+            "database_id": 180179,
+            "object_id": 235765,
+            "index": 843,
+            "track_class": "fileTrack",
+            "name": "Mirala, Miralo",
+            "artist": "Alejandra Guzman",
+            "album": "Reina De Corazones: La Historia",
+            "album_artist": "",
+            "composer": "",
+            "genre": "Rock",
+            "year": 0,
+            "track_number": 0,
+            "track_count": 0,
+            "disc_number": 0,
+            "disc_count": 0,
+            "duration": 243.4080047607422,
+            "time": "4:03",
+            "bit_rate": 192,
+            "sample_rate": 44100,
+            "size": 5991380,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "duplicate",
+            "location": "/Volumes/Musique/iTunes/Music/Alejandra Guzman/Reina De Corazones_ La Historia/Mirala, Miralo 1.mp3",
+            "date_added": "2026-12-02T00:15:29.000Z",
+            "modification_date": "2018-10-11T10:14:22.000Z",
+            "release_date": null,
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "",
+            "work": "Rockorollos",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265621,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387863,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429850,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 113366,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "192 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": false
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "playlist_filter": null,
+  "loose_title_matching": true,
+  "warnings": [
+    "source scan had 11 playlist warnings",
+    "source scan had 9 track warnings/location errors"
+  ]
+}

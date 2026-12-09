@@ -1,0 +1,43 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T07:15:15.152930+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/0a68f99471154bac8adf627ab7e1e2f4/music_scan_20261207_071512.json
+Scan generated at: 2026-12-07T07:15:12.053637+00:00
+Artist filter: Wumpscut
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 1
+Tracks in duplicate groups: 2
+Extra copies beyond one per group: 1
+Timing: matching_and_master_selection: 0.002s
+Timing: candidate_memberships: 3.093s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 1 track warnings/location errors
+
+[cross-album-high-1] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'hang him higher', 'artist': 'wumpscut', 'album': '<multiple>', 'albums': ['Preferential Tribe', 'Preferential Tribe [Disc 2]'], 'duration_seconds': '364'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Hang Him Higher (First Instrumental)
+  persistent ID: EDA1A3E8E71F530C
+  album: Preferential Tribe [Disc 2]
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124014; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Wumpscut/Preferential Tribe [Disc 2]/Hang Him Higher (First Instrumental).m4a
+- copy: Hang Him Higher (Instrumental)
+  persistent ID: 74FADBD0D97FC90B
+  album: Preferential Tribe
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67573; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>

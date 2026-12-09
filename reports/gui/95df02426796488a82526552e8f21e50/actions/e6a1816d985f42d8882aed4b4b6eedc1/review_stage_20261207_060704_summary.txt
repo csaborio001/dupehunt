@@ -1,0 +1,20 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T06:07:04.071288+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/95df02426796488a82526552e8f21e50/cleanup_plan_20261207_060652.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 1
+Applied: 1
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Satellite Heart [07E9887EF7EC4FAD] from group high-1 -> DupeHunt Review (track added to review playlist)

@@ -1,0 +1,445 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-01T22:22:25.885865+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/4af068530bdf44d090f10d0247e7ee5a/duplicate_candidates_20261201_222225.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/4af068530bdf44d090f10d0247e7ee5a/duplicate_decisions_20261201_222225.json
+Dry run: yes
+Duplicate groups planned: 34
+Copies considered for later removal: 50
+Playlist migrations needed: 1
+Metadata preservation items: 8
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 34
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 10 playlist warnings
+- source scan had 32 track warnings/location errors
+
+[high-1] high
+Master: Breсa (Live) [0C59129CCD9771D0]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Breсa (Live) [EC8726A4FCDF1D3E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-2] high
+Master: Judith - (renholder remix) [1667708429D77BAA]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Judith - (renholder remix) [11087F892F9BFA86]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- skipped_count: copy has higher skip count (1 from 11087F892F9BFA86)
+
+[high-3] high
+Master: Magdalena (Live) [FD126051E6D14CF9]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Magdalena (Live) [458F1303DFE29F91]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-4] high
+Master: Magdalena (Live) [7568A8DF97420C5F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Magdalena (Live) [41E2E4D20554FEE6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-5] high
+Master: Magdalena [502A34E22ACB4FE8]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Magdalena [50C0299C54E319AA]
+- Magdalena [CA2C28AAB415F105]
+- Magdalena [09BAAC323E9455B6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from 50C0299C54E319AA)
+
+[high-8] high
+Master: Orestes (Acoustic Demo) [49C74C39B2080F54]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Orestes (Acoustic Demo) [8B671A13D7858F31]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-9] high
+Master: Orestes (Live) [49A7E8A070C70125]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Orestes (Live) [6CB673CD8ABBA145]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-10] high
+Master: Outsider - (frosted yogurt remix) [8CE11C5BD45010A5]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Outsider - (frosted yogurt remix) [501B8E5CECBF8E6E]
+- Outsider - (frosted yogurt remix) [29F075F03DEBAD80]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-12] high
+Master: Outsider - (apocalypse remix) [8BB71E970A76BF59]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Outsider - (apocalypse remix) [F0F2A66CEBD60939]
+- Outsider - (apocalypse remix) [88E2AC74D9F3E99B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-14] high
+Master: Over (Alternate Vinyl Mix) [D841C0243F5AAFEE]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Over (Alternate Vinyl Mix) [9596657414153888]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-15] high
+Master: Passive [67244D2DBC2E75B4]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Passive [5235B017EDCBE9FF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-16] high
+Master: Peace Love and Understanding [4218901361CFF29C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Peace Love and Understanding [5416F4CE9C20731B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-17] high
+Master: (What's So Funny 'Bout) Peace, Love, and Understanding [09669B5F974A9490]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- (What's So Funny 'Bout) Peace, Love, and Understanding [1F7E3C30160BAB16]
+- (What's So Funny 'Bout) Peace, Love, and Understanding [085EAAD4EC97B546]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-19] high
+Master: Rose (Live) [99CBBB6114501091]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Rose (Live) [D64C52056C94F4B9]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-20] high
+Master: Sleeping Beauty (Live) [AD75C442E2862007]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sleeping Beauty (Live) [0694D8993E1434D4]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-21] high
+Master: Sleeping Beauty (Extended Vinyl Intro Mix) [9C811D3A8BC4B315]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sleeping Beauty (Extended Vinyl Intro Mix) [717A9592118CBCC4]
+- Sleeping Beauty (Live Acoustic) [AD13E8C409C84A90]
+- Sleeping Beauty (Live Acoustic) [25A332A6CAD6B216]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-24] high
+Master: The Hollow (The Bunk Mix) [70913362143EE800]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Hollow (The Bunk Mix) [EBF6BE5197CF7D97]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-25] high
+Master: The Hollow (Constantly Consuming Mix) [6D627E6E9815C592]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Hollow (Constantly Consuming Mix) [B5B0290E668FDBC5]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-26] high
+Master: The Hollow (The Bunk Mix) [2C71C6832CD2CA9A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Hollow (The Bunk Mix) [4AB1798976C4A70D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-27] high
+Master: The Hollow (2001 Mix) [397CE055136C59A5]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Hollow (2001 Mix) [32C2B9703A9DFAB8]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-28] high
+Master: The Hollow (Live) [F4DA653ADC49A274]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Hollow (Live) [1222BF0F8222F456]
+- The Hollow (Constantly Consuming Mix) [A103C22B6C4EA8BC]
+- The Hollow (Constantly Consuming Mix) [3D9BF05CE7CF2CFA]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-31] high
+Master: The Hollow (Live Acoustic) [31D817F97CDCE874]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Hollow (Live Acoustic) [849E4AA5E056A3D6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-32] high
+Master: The Hollow [614070215EA0B79C]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- The Hollow [6109050ECCAE3071]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- skipped_count: copy has higher skip count (1 from 6109050ECCAE3071)
+- comment: copy has a distinct comment ('by Ps1Gh0sT' from 6109050ECCAE3071)
+
+[high-33] high
+Master: The Noose (Live) [555C1ECFEA75A088]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Noose (Live) [9C280DB6149B4435]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-34] high
+Master: The Outsider (Frosted Yogurt Mix) [93BDF6F20E8647AB]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Outsider (Frosted Yogurt Mix) [C4177D4DC36CBDA6]
+- The Outsider (Frosted Yogurt Mix) [C05958E53462CEE5]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-36] high
+Master: The Outsider (Apocalypse Mix) [516007967BF83C08]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Outsider (Apocalypse Mix) [D6B27603470F15BA]
+- The Outsider (Apocalypse Mix) [E7A27199C89F21B1]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-38] high
+Master: Thinking Of You (Live) [29677154DE873DA6]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Thinking Of You (Live) [74C7F082FCCD1EC7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-39] high
+Master: Thomas (Live) [E8D826245314B6BB]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Thomas (Live) [186D280B41882D38]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-40] high
+Master: Thomas [FD6348B271499C83]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Thomas [EE440CD46F822A99]
+- Thomas [178B147490C6769D]
+- Thomas [C0EB7387FF66C45B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from EE440CD46F822A99)
+- skipped_count: copy has higher skip count (1 from EE440CD46F822A99)
+
+[high-43] high
+Master: Vanishing [BF013A7767962E9C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Vanishing [BA3605B40CFA8419]
+- Vanishing [A510C79963D6FF7E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- skipped_count: copy has higher skip count (4 from BA3605B40CFA8419)
+
+[high-45] high
+Master: Weak and Powerless (Tilling My Grave Mix) [20DE54A04FF634CC]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Weak and Powerless (Tilling My Grave Mix) [B6E1FFCEA8577136]
+- Weak and Powerless (Tilling My Grave Mix) [23B3F6383E56B42F]
+Required editable playlist memberships before any future removal:
+- add master 20DE54A04FF634CC to Techno Alternative Progressive Music before removing copy B6E1FFCEA8577136
+Metadata preservation:
+- played_count: copy has higher play count (5 from B6E1FFCEA8577136)
+
+[high-47] high
+Master: Weak And Powerless (Tilling My Grave Mix) [66CB31C224E23BA2]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Weak And Powerless (Tilling My Grave Mix) [6CA08FF9B3B168D6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-48] high
+Master: Weak and Powerless [4532489EAA029E21]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Weak and Powerless [329D7A435C4D6843]
+- Weak and Powerless [9107B796B4415CAF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-50] high
+Master: What's Going on [3B4BF45F3BCC7B9A]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- What's Going on [0E8009E137AB227D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

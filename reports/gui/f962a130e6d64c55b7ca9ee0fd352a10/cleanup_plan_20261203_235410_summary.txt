@@ -1,0 +1,256 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-03T23:54:10.091764+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/f962a130e6d64c55b7ca9ee0fd352a10/duplicate_candidates_20261203_235410.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/f962a130e6d64c55b7ca9ee0fd352a10/duplicate_decisions_20261203_235410.json
+Dry run: yes
+Duplicate groups planned: 15
+Copies considered for later removal: 18
+Playlist migrations needed: 9
+Metadata preservation items: 22
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 15
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 1 top-level warnings
+- source scan had 11 playlist warnings
+- source scan had 23 track warnings/location errors
+
+[high-1] high
+Master: A Song For You [4EADE17ED430064E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- A Song for You [C6A1CBC107E1CD0A]
+Required editable playlist memberships before any future removal:
+- add master 4EADE17ED430064E to Old Linner before removing copy C6A1CBC107E1CD0A
+Metadata preservation:
+- played_count: copy has higher play count (26 from C6A1CBC107E1CD0A)
+- skipped_count: copy has higher skip count (1 from C6A1CBC107E1CD0A)
+
+[high-2] high
+Master: Addicted [0355B41F5E870C4F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Addicted [3300EA7056DD86A6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-4] high
+Master: Best Friends, Right? [7DE090AD777BDC53]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Best Friends, Right? [F96040EA5B5C912F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from F96040EA5B5C912F)
+
+[high-5] high
+Master: Between The Cheats [588CF080291031B3]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Between the Cheats [E94CAAE34DDD074A]
+Required editable playlist memberships before any future removal:
+- add master 588CF080291031B3 to Old Linner before removing copy E94CAAE34DDD074A
+Metadata preservation:
+- played_count: copy has higher play count (35 from E94CAAE34DDD074A)
+- skipped_count: copy has higher skip count (1 from E94CAAE34DDD074A)
+- favorited: copy is favorited and master is not (True from E94CAAE34DDD074A)
+
+[high-6] high
+Master: Half Time [0035515684282390]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Half Time [9145C2645E3E765C]
+Required editable playlist memberships before any future removal:
+- add master 0035515684282390 to Old Linner before removing copy 9145C2645E3E765C
+Metadata preservation:
+- played_count: copy has higher play count (30 from 9145C2645E3E765C)
+
+[high-10] high
+Master: Me & Mr. Jones [16CFBA044E6D57A8]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Me & Mr Jones [83BD4C8F17C2F7AC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (13 from 83BD4C8F17C2F7AC)
+- skipped_count: copy has higher skip count (3 from 83BD4C8F17C2F7AC)
+
+[high-11] high
+Master: Our Day Will Come [0A32563B15AD9F4C]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Our Day Will Come [CD294257B1500E70]
+Required editable playlist memberships before any future removal:
+- add master 0A32563B15AD9F4C to Old Linner before removing copy CD294257B1500E70
+Metadata preservation:
+- played_count: copy has higher play count (30 from CD294257B1500E70)
+- skipped_count: copy has higher skip count (3 from CD294257B1500E70)
+
+[high-12] high
+Master: Tears Dry [7C423CF3C7192175]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Tears Dry (Original Version) [7D7387E583C793EF]
+Required editable playlist memberships before any future removal:
+- add master 7C423CF3C7192175 to Old Linner before removing copy 7D7387E583C793EF
+Metadata preservation:
+- played_count: copy has higher play count (29 from 7D7387E583C793EF)
+- skipped_count: copy has higher skip count (4 from 7D7387E583C793EF)
+
+[high-14] high
+Master: Wake Up Alone [F8EFD75756D1D55F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Wake Up Alone [6DE3C795DB6EF282]
+- Wake Up Alone [D0AC4D3F6D6FF43C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (31 from 6DE3C795DB6EF282)
+
+[high-16] high
+Master: Wake Up Alone [DD8359DA07BB7F37]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Wake Up Alone (Original Recording) [8DE253E71A0C72BE]
+Required editable playlist memberships before any future removal:
+- add master DD8359DA07BB7F37 to Old Linner before removing copy 8DE253E71A0C72BE
+Metadata preservation:
+- played_count: copy has higher play count (27 from 8DE253E71A0C72BE)
+
+[high-17] high
+Master: Will You Still Love Me Tomorrow? [17594D547BFD2FA7]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Will You Still Love Me Tomorrow? (2011) [5DC5D14016498C7D]
+Required editable playlist memberships before any future removal:
+- add master 17594D547BFD2FA7 to Old Linner before removing copy 5DC5D14016498C7D
+Metadata preservation:
+- played_count: copy has higher play count (28 from 5DC5D14016498C7D)
+- skipped_count: copy has higher skip count (4 from 5DC5D14016498C7D)
+
+[high-18] high
+Master: You Know I'm No Good [2DDC92E2BD1B7515]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- 02 You Know I'm No Good [6AD8026F79CEEE1F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- rating: copy has higher rating (100 from 6AD8026F79CEEE1F)
+
+[cross-album-high-3] cross-album-high
+Master: Back To Black [9F24FB70E908BFA2]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Back To Black [935A17CC2FDF490F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-7] cross-album-high
+Master: Just Friends [CB19C7A3D44AA036]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Just Friends [F0DD8F6A49F22503]
+- Just Friends [FCC07241BF49247D]
+- Just Friends [31EB4FBA9A53C04E]
+Required editable playlist memberships before any future removal:
+- add master CB19C7A3D44AA036 to Techno Alternative Progressive Music before removing copy FCC07241BF49247D
+Metadata preservation:
+- played_count: copy has higher play count (1 from F0DD8F6A49F22503)
+- comment: copy has a distinct comment ('Recorded with SweetFM Compilation' from F0DD8F6A49F22503)
+- played_count: copy has higher play count (32 from FCC07241BF49247D)
+- skipped_count: copy has higher skip count (4 from FCC07241BF49247D)
+
+[cross-album-high-13] cross-album-high
+Master: Valerie [5BA0AC0DB0AB5E68]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Valerie [FE5F006465C59F19]
+Required editable playlist memberships before any future removal:
+- add master 5BA0AC0DB0AB5E68 to Old Linner before removing copy FE5F006465C59F19
+Metadata preservation:
+- none

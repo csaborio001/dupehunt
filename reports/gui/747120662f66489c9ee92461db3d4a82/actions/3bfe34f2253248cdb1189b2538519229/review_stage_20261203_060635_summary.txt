@@ -1,0 +1,77 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-03T06:06:35.433042+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/747120662f66489c9ee92461db3d4a82/cleanup_plan_20261203_044036.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 58
+Applied: 50
+Already present: 0
+Skipped: 8
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Asphixciate [27FE682F7C245D9B] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Can You Hear the Sound [51AD91669071757E] from group high-4 -> DupeHunt Review (track added to review playlist)
+- applied: Endless Night [20DEA3FD8991177B] from group high-7 -> DupeHunt Review (track added to review playlist)
+- applied: Fall [B2A54565C98C8AAB] from group high-11 -> DupeHunt Review (track added to review playlist)
+- applied: Far Away (radio edit) [E5ACC246AE11FF9B] from group high-12 -> DupeHunt Review (track added to review playlist)
+- applied: Far Away [E4E7D9272B869BEF] from group high-13 -> DupeHunt Review (track added to review playlist)
+- applied: Fuzzy [5867DA8027E991DB] from group high-19 -> DupeHunt Review (track added to review playlist)
+- applied: Ghost Song (Long Version) [5B26BD184EF2047D] from group high-20 -> DupeHunt Review (track added to review playlist)
+- applied: Let Me Remain [8710CA01ACBA1BFE] from group high-27 -> DupeHunt Review (track added to review playlist)
+- applied: Morning Drops [36944DDEA70434D7] from group high-30 -> DupeHunt Review (track added to review playlist)
+- applied: Morning Drops II [F935350C8B61B48D] from group high-31 -> DupeHunt Review (track added to review playlist)
+- applied: Night [F10F781CA8AF23DF] from group high-32 -> DupeHunt Review (track added to review playlist)
+- applied: Persist [DA28DF057945B5FC] from group high-36 -> DupeHunt Review (track added to review playlist)
+- applied: Stage (2014 Mix) [2A2C842E52F0BD46] from group high-41 -> DupeHunt Review (track added to review playlist)
+- applied: The Bomb [861B5F70BD34A6DA] from group high-42 -> DupeHunt Review (track added to review playlist)
+- applied: The Bomb [B867FDC9691C30DD] from group high-42 -> DupeHunt Review (track added to review playlist)
+- applied: The Bomb (feat Steve Kilbey) [2A29DB86DAA42209] from group high-42 -> DupeHunt Review (track added to review playlist)
+- applied: The Bomb (feat Steve Kilbey) [2DDC73B341872176] from group high-42 -> DupeHunt Review (track added to review playlist)
+- applied: The End Or Near [8C42992C8B0F855A] from group high-48 -> DupeHunt Review (track added to review playlist)
+- applied: Bollywood Nights (Remix) [0C44911F07C252D6] from group cross-album-high-2 -> DupeHunt Review (track added to review playlist)
+- applied: Brave [1AB6F552DBEA4B3F] from group cross-album-high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Chameleon (2014 Remix) [A54E3C5EE69A4388] from group cross-album-high-5 -> DupeHunt Review (track added to review playlist)
+- applied: Chameleon [BBE761AC2CAB319A] from group cross-album-high-5 -> DupeHunt Review (track added to review playlist)
+- skipped: Endless Night (2014 Remix) [E749311992686A67] from group cross-album-high-8 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- skipped: Endless Night (Early Mix) [A6AFD9F99DC5D050] from group cross-album-high-8 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- applied: Evening Star [CBF0DCE7F2F6CC6C] from group cross-album-high-10 -> DupeHunt Review (track added to review playlist)
+- applied: Four Three [96311902C722CCC8] from group cross-album-high-14 -> DupeHunt Review (track added to review playlist)
+- applied: Four Three [33A821859FB1CAC7] from group cross-album-high-14 -> DupeHunt Review (track added to review playlist)
+- applied: Four Three [59C47C9FC5D78E47] from group cross-album-high-14 -> DupeHunt Review (track added to review playlist)
+- applied: Four Three [B89D539522CB034C] from group cross-album-high-14 -> DupeHunt Review (track added to review playlist)
+- applied: Fraudulent [C7A00F61D02E5E43] from group cross-album-high-18 -> DupeHunt Review (track added to review playlist)
+- applied: Hotel Madras (Remix) [64ABD228440EAA8D] from group cross-album-high-21 -> DupeHunt Review (track added to review playlist)
+- applied: How Many, for How Long (Morphodic Bliss mix) [4BFA064DE5733B2F] from group cross-album-high-22 -> DupeHunt Review (track added to review playlist)
+- applied: How Many, for How Long (Morphodic Bliss mix) [52B4CE917B14E222] from group cross-album-high-22 -> DupeHunt Review (track added to review playlist)
+- applied: How Many, for How Long (Morphodic Bliss mix) [BABC6113CEAB3E37] from group cross-album-high-22 -> DupeHunt Review (track added to review playlist)
+- applied: How Many, for How Long (Morphodic Bliss mix) [498BE936CFA5CA76] from group cross-album-high-22 -> DupeHunt Review (track added to review playlist)
+- applied: How Many, For How Long (Morphodic Bliss Mix) [DBCFF758998BAFB7] from group cross-album-high-22 -> DupeHunt Review (track added to review playlist)
+- applied: Lo Fi Groovy [AB69ADC4B1C9F708] from group cross-album-high-28 -> DupeHunt Review (track added to review playlist)
+- applied: Lo Fi Groovy [E6F077F847F78B32] from group cross-album-high-28 -> DupeHunt Review (track added to review playlist)
+- applied: Open Sky Experiment (ST-244 remix) [01BF658DF9028D0C] from group cross-album-high-33 -> DupeHunt Review (track added to review playlist)
+- applied: Open Sky Experiment (LoFi HipHop Mix) [E7B3A1FC127050A8] from group cross-album-high-34 -> DupeHunt Review (track added to review playlist)
+- applied: Permanent Revolutions (Don Meers remix) [3715C3621CF8A8A0] from group cross-album-high-35 -> DupeHunt Review (track added to review playlist)
+- applied: Quiet Ambient (Early Version feat Chloe Hall) [B38DEE2F8DDB69EE] from group cross-album-high-37 -> DupeHunt Review (track added to review playlist)
+- applied: Song In C [9039A7883B8E1E38] from group cross-album-high-38 -> DupeHunt Review (track added to review playlist)
+- applied: Song In C [0961957D88066DBD] from group cross-album-high-38 -> DupeHunt Review (track added to review playlist)
+- skipped: Speed (Demo 12 April 2017) [C5C46560393B886B] from group cross-album-high-40 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- skipped: Speed [952BAFBEE975A9A0] from group cross-album-high-40 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- skipped: The Edge of Infinity (Early Version) [0AF252902AA1FED1] from group cross-album-high-46 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- skipped: The Edge of Infinity [E75CCFB7D6C91D59] from group cross-album-high-46 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- skipped: The End Or Near (2014 Remix) [7DC66619B17AA96F] from group cross-album-high-47 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- skipped: The End or Near (The Bomb Mix) [14D718EC94B9405F] from group cross-album-high-47 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- applied: The Final Frontier [6A242EF03FD6EAEA] from group cross-album-high-49 -> DupeHunt Review (track added to review playlist)
+- applied: The Quiet Ambient [176B2C0F68D4E172] from group cross-album-high-50 -> DupeHunt Review (track added to review playlist)
+- applied: The Quiet Ambient [76BBD7AE896861CE] from group cross-album-high-50 -> DupeHunt Review (track added to review playlist)
+- applied: Tijuana Dream [531EB065727AC104] from group cross-album-high-52 -> DupeHunt Review (track added to review playlist)
+- applied: Waukaringa [FA5F2F3834CA679D] from group cross-album-high-53 -> DupeHunt Review (track added to review playlist)
+- applied: Whistle [BB45DA9716553C01] from group cross-album-high-54 -> DupeHunt Review (track added to review playlist)
+- applied: Whistle [133E84A5263F6210] from group cross-album-high-54 -> DupeHunt Review (track added to review playlist)

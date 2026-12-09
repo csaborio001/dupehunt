@@ -1,0 +1,21 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-08T13:19:08.493401+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/31d5a93aa14b4ddbaee481291f8ad291/music_scan_20261208_131908.json
+Scan generated at: 2026-12-08T13:19:08.463339+00:00
+Artist filter: none
+Playlist filter: Duplicate Mess
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 0
+Tracks in duplicate groups: 0
+Extra copies beyond one per group: 0
+Timing: matching_and_master_selection: 0.000s
+Timing: candidate_memberships: 0.000s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed

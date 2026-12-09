@@ -1,0 +1,46 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-01T23:26:21.051584+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/3446b1fca10a48a8a98a41ef645cd3be/music_scan_20261201_232620.json
+Scan generated at: 2026-12-01T23:26:20.911661+00:00
+Artist filter: A Silent Film
+Playlist filter: none
+Non-local/cloud tracks included: no
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 1
+Tracks in duplicate groups: 3
+Extra copies beyond one per group: 2
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 11 playlist warnings
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'danny dakota  the wishing well', 'artist': 'a silent film', 'album': 'sand  snow deluxe edition', 'albums': ['Sand & Snow (Deluxe Edition)'], 'duration_seconds': '285'}
+- MASTER: Danny, Dakota & the Wishing Well
+  persistent ID: 93709FB44E97F711
+  album: Sand & Snow (Deluxe Edition)
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Silent Film/Sand & Snow (Deluxe Edition)/03 Danny, Dakota & the Wishing Well.mp3
+- copy: Danny, Dakota & the Wishing Well
+  persistent ID: 009E0AF25792EEC0
+  album: Sand & Snow (Deluxe Edition)
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Silent Film/Sand & Snow (Deluxe Edition)/03 Danny, Dakota & the Wishing Well 1.mp3
+- copy: Danny, Dakota & the Wishing Well
+  persistent ID: A8D9AE4D21DA19A6
+  album: Sand & Snow (Deluxe Edition)
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/A Silent Film/Sand & Snow (Deluxe Edition)/03 Danny, Dakota & the Wishing Well 2.mp3

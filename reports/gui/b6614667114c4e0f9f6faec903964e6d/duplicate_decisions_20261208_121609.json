@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-08T12:16:09.697172+00:00",
+  "source_duplicate_report": "/Users/csaborio/code/dupe-hunt/reports/gui/b6614667114c4e0f9f6faec903964e6d/duplicate_candidates_20261208_121609.json",
+  "duplicate_report_generated_at": "2026-12-08T12:16:09.695996+00:00",
+  "dry_run": true,
+  "decisions": [
+    {
+      "group_id": "high-1",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    }
+  ],
+  "unresolved_group_ids": [],
+  "invalid_group_ids": [],
+  "warnings": []
+}

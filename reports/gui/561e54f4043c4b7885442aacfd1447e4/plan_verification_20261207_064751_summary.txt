@@ -1,0 +1,43 @@
+Dupe Hunt Plan Verification Summary
+===================================
+Generated at: 2026-12-07T06:47:51.515724+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/561e54f4043c4b7885442aacfd1447e4/cleanup_plan_20261207_064751.json
+Cleanup plan generated at: 2026-12-07T06:47:51.514815+00:00
+Status: blocked
+Dry run: yes
+Groups checked: 5
+Issues: 26
+Blockers: 15
+Warnings: 11
+
+Safety:
+- This is a read-only verification report.
+- No Music.app or file changes were made.
+
+Issues:
+- BLOCKER [global]: duplicate removal is not implemented
+- BLOCKER [global]: backup has not been verified
+- WARNING [global]: source scan had 5 track warnings/location errors
+- WARNING [global]: Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+- BLOCKER [cross-album-high-1]: duplicate removal is not implemented
+- WARNING [cross-album-high-1]: one or more tracks has scan warnings
+- WARNING [cross-album-high-1]: tracks are from different albums
+- BLOCKER [cross-album-high-1]: B22DDF4F05024797: copy has no readable local file path
+- BLOCKER [cross-album-high-1]: B22DDF4F05024797: copy has scan warnings
+- BLOCKER [cross-album-high-2]: duplicate removal is not implemented
+- WARNING [cross-album-high-2]: one or more tracks has scan warnings
+- WARNING [cross-album-high-2]: tracks are from different albums
+- BLOCKER [cross-album-high-2]: EF47DE83B891548B: copy has no readable local file path
+- BLOCKER [cross-album-high-2]: EF47DE83B891548B: copy has scan warnings
+- BLOCKER [cross-album-high-5]: duplicate removal is not implemented
+- WARNING [cross-album-high-5]: one or more tracks has scan warnings
+- WARNING [cross-album-high-5]: tracks are from different albums
+- BLOCKER [cross-album-high-5]: 07071F00F2427335: copy has no readable local file path
+- BLOCKER [cross-album-high-5]: 07071F00F2427335: copy has scan warnings
+- BLOCKER [cross-album-high-6]: duplicate removal is not implemented
+- WARNING [cross-album-high-6]: tracks are from different albums
+- BLOCKER [cross-album-high-7]: duplicate removal is not implemented
+- WARNING [cross-album-high-7]: one or more tracks has scan warnings
+- WARNING [cross-album-high-7]: tracks are from different albums
+- BLOCKER [cross-album-high-7]: 4E620E1DE8C104A6: copy has no readable local file path
+- BLOCKER [cross-album-high-7]: 4E620E1DE8C104A6: copy has scan warnings

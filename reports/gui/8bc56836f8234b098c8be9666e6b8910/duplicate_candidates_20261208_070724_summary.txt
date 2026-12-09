@@ -1,0 +1,902 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-08T07:07:24.365416+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/8bc56836f8234b098c8be9666e6b8910/music_scan_20261208_070721.json
+Scan generated at: 2026-12-08T07:07:21.004342+00:00
+Artist filter: none
+Playlist filter: Find Dupes
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 42
+Tracks in duplicate groups: 100
+Extra copies beyond one per group: 58
+Timing: matching_and_master_selection: 0.007s
+Timing: candidate_memberships: 3.317s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 14 track warnings/location errors
+
+[high-36] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'my baby just cares for me', 'artist': 'nina simone', 'album': 'Chicks with Guitars', 'albums': ['Chicks with Guitars'], 'duration_seconds': '217'}
+- MASTER: My Baby Just Cares For Me
+  persistent ID: A6CDA327CC22EBCA
+  album: Chicks with Guitars
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124108; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/12 My Baby Just Cares For Me.m4a
+- copy: My Baby Just Cares For Me
+  persistent ID: 6DC57E79E89D4B4E
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/12 My Baby Just Cares For Me.MP3
+
+[cross-album-high-1] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'all good things', 'artist': 'nelly furtado', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Loose'], 'duration_seconds': '341'}
+Warning: tracks are from different albums
+- MASTER: All Good Things (Come To An End)
+  persistent ID: E29359AC1AEA394B
+  album: Loose
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Loose/13 All Good Things (Come To An End).mp3
+- copy: All Good Things (Come To An End)
+  persistent ID: A2FD96D6BF8D4F9F
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/All Good Things (Come To An End).mp3
+
+[cross-album-high-2] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'blind my mind', 'artist': 'flunk', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Morning Star'], 'duration_seconds': '277-279'}
+Warning: tracks are from different albums
+- MASTER: Blind My Mind
+  persistent ID: 8D49044512CE8FD7
+  album: Morning Star
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Relaxing, Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Morning Star/07 Blind My Mind.m4a
+- copy: Blind My Mind
+  persistent ID: C4A27B450B315BD0
+  album: Morning Star
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114652; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Flunk/Morning Star/07 Blind My Mind.mp3
+- copy: Blind My Mind
+  persistent ID: 7A3E3D7C47CFD526
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Blind My Mind.mp3
+
+[cross-album-high-4] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'blow it all away', 'artist': 'sia', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Lady Croissant [Live]'], 'duration_seconds': '281'}
+Warning: tracks are from different albums
+- MASTER: Blow It All Away
+  persistent ID: CDD257BF7096D1F7
+  album: Lady Croissant [Live]
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Lady Croissant [Live]/04 Blow It All Away.mp3
+- copy: Blow It All Away
+  persistent ID: C0ED7CBE588DA29B
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Blow It All Away.mp3
+
+[cross-album-high-5] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'blue eyed boy', 'artist': 'kosheen', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Kokopelli'], 'duration_seconds': '290'}
+Warning: tracks are from different albums
+- MASTER: Blue Eyed Boy
+  persistent ID: 6E736B4CD911C8AB
+  album: Kokopelli
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Kokopelli/05 Blue Eyed Boy.mp3
+- copy: Blue Eyed Boy
+  persistent ID: 180CB49588AC32E3
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Blue Eyed Boy.mp3
+
+[cross-album-high-6] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'cheated hearts', 'artist': 'yeah yeah yeahs', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Show Your Bones', 'Show Your Bones (Rough Sequence)'], 'duration_seconds': '238'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Cheated Hearts
+  persistent ID: 7D4C16B54441FB30
+  album: Show Your Bones
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112764; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track, rating 40
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Show Your Bones/06 Cheated Hearts.mp3
+- copy: Cheated Hearts
+  persistent ID: 119E595930AD1292
+  album: Show Your Bones (Rough Sequence)
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56925; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Techno Alternative Progressive Music
+  location: <missing>
+- copy: Cheated Hearts
+  persistent ID: 9E1558487062A910
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Cheated Hearts.mp3
+
+[cross-album-high-8] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'colour me', 'artist': 'dot allison', 'album': '<multiple>', 'albums': ['Afterglow', 'Chicks with Guitars'], 'duration_seconds': '272-273'}
+Warning: tracks are from different albums
+- MASTER: Colour Me
+  persistent ID: AC14475BE1EE8612
+  album: Afterglow
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Dot Allison/Afterglow/Colour Me.m4a
+- copy: Colour Me
+  persistent ID: F38077E28ADBBF75
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Colour Me.mp3
+
+[cross-album-high-9] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'crazy angel', 'artist': 'kill hannah', 'album': '<multiple>', 'albums': ['Chicks with Guitars', "Until There's Nothing Left Of Us", 'Until There`s Nothing Left Of Us'], 'duration_seconds': '232'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Crazy Angel
+  persistent ID: 3C33DD59BDC0CF41
+  album: Until There's Nothing Left Of Us
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Until There's Nothing Left Of Us/08 Crazy Angel.mp3
+- copy: Crazy Angel
+  persistent ID: F2D76D3D755716FB
+  album: Until There`s Nothing Left Of Us
+  kind: MPEG audio file; bit rate: 252; sample rate: <missing>
+  quality score: 57527; reasons: MP3/MPEG lossy format, 252 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Crazy Angel
+  persistent ID: F4140E79B3112649
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Crazy Angel.mp3
+
+[cross-album-high-11] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'destiny', 'artist': 'sia', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Lady Croissant'], 'duration_seconds': '235'}
+Warning: tracks are from different albums
+- MASTER: Destiny (Live)
+  persistent ID: 65E398924E499D41
+  album: Lady Croissant
+  kind: MPEG audio file; bit rate: 194; sample rate: 44100
+  quality score: 113386; reasons: MP3/MPEG lossy format, 194 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Sia/Lady Croissant/03 Destiny (Live).mp3
+- copy: Destiny
+  persistent ID: B7D0715632D22F58
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Destiny.mp3
+
+[cross-album-high-13] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'edge of the ocean', 'artist': 'ivy', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Long Distance'], 'duration_seconds': '266'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Edge Of The Ocean
+  persistent ID: 8AD4E4292243F336
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Edge Of The Ocean.mp3
+- copy: Edge Of The Ocean
+  persistent ID: 7A1ADF786B867A5D
+  album: Long Distance
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56926; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Techno Alternative Progressive Music
+  location: <missing>
+
+[cross-album-high-14] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'ever fallen in love', 'artist': 'nouvelle vague', 'album': '<multiple>', 'albums': ['Bande À Part', 'Chicks with Guitars'], 'duration_seconds': '200'}
+Warning: tracks are from different albums
+- MASTER: Ever Fallen In Love
+  persistent ID: 688FDFDE08BC45E8
+  album: Bande À Part
+  kind: MPEG audio file; bit rate: 237; sample rate: 44100
+  quality score: 113816; reasons: MP3/MPEG lossy format, 237 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Bande À Part/02 Ever Fallen In Love.mp3
+- copy: Ever Fallen In Love
+  persistent ID: 519433C0D4A61AA1
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 237; sample rate: 44100
+  quality score: 113816; reasons: MP3/MPEG lossy format, 237 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/24 Ever Fallen In Love.mp3
+
+[cross-album-high-15] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'foundations', 'artist': 'kate nash', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Made Of Bricks'], 'duration_seconds': '246'}
+Warning: tracks are from different albums
+- MASTER: Foundations
+  persistent ID: D46B754BB86096DB
+  album: Made Of Bricks
+  kind: MPEG audio file; bit rate: 259; sample rate: 44100
+  quality score: 114038; reasons: MP3/MPEG lossy format, 259 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Made Of Bricks/02 Foundations.mp3
+- copy: Foundations
+  persistent ID: 756A8C96299EA662
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 259; sample rate: 44100
+  quality score: 114038; reasons: MP3/MPEG lossy format, 259 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/32 Foundations.mp3
+
+[cross-album-high-16] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'gold', 'artist': 'klee', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Jelängerjelieber'], 'duration_seconds': '237'}
+Warning: tracks are from different albums
+- MASTER: Gold
+  persistent ID: 31836D0E4DA8F66D
+  album: Jelängerjelieber
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Jelängerjelieber/04 Gold.mp3
+- copy: Gold
+  persistent ID: 97C2BFFD260C4DA9
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Gold.mp3
+
+[cross-album-high-17] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'happy sad', 'artist': 'gemma hayes', 'album': '<multiple>', 'albums': ['Chicks with Guitars', "The Roads Don't Love You"], 'duration_seconds': '261'}
+Warning: tracks are from different albums
+- MASTER: Happy Sad
+  persistent ID: 56391AB044EF3C79
+  album: The Roads Don't Love You
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Roads Don't Love You/03 Happy Sad.m4a
+- copy: Happy Sad
+  persistent ID: 4A85770EC22E3DF6
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Happy Sad.mp3
+
+[cross-album-high-18] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'haunted', 'artist': 'tina dico', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Far'], 'duration_seconds': '212'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Haunted
+  persistent ID: 67AC62E6462F54F0
+  album: Far
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Far/04 Haunted.mp3
+- copy: Haunted
+  persistent ID: 68901F15A1BC33F6
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: <missing>
+  quality score: 56283; reasons: MP3/MPEG lossy format, 128 kbps, missing file path
+  editable playlists: Find Dupes
+  location: <missing>
+
+[cross-album-high-19] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'hear me out', 'artist': 'frou frou', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Details'], 'duration_seconds': '259'}
+Warning: tracks are from different albums
+- MASTER: Hear Me Out
+  persistent ID: 707FBB1F8B06F847
+  album: Details
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Frou Frou/Details/Hear Me Out.m4a
+- copy: Hear Me Out
+  persistent ID: 21878A99A591DC47
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Hear Me Out.mp3
+- copy: Hear Me Out
+  persistent ID: E2C3A73A20479849
+  album: Details
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Frou Frou/Details/Hear Me Out.mp3
+
+[cross-album-high-21] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'here comes the rain again', 'artist': 'alex parks', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Introduction'], 'duration_seconds': '200'}
+Warning: tracks are from different albums
+- MASTER: Here Comes The Rain Again
+  persistent ID: 3A1479CD3823E2D1
+  album: Introduction
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124068; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 60
+  editable playlists: Covers from 80s, Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Alex Parks/Introduction/10 Here Comes The Rain Again.m4a
+- copy: Here Comes The Rain Again
+  persistent ID: 2421145474734F03
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Here Comes The Rain Again.mp3
+
+[cross-album-high-22] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'hotel song', 'artist': 'regina spektor', 'album': '<multiple>', 'albums': ['Begin To Hope', 'Chicks with Guitars'], 'duration_seconds': '206'}
+Warning: tracks are from different albums
+- MASTER: Hotel Song
+  persistent ID: D744FE0C29D05A8A
+  album: Begin To Hope
+  kind: MPEG audio file; bit rate: 193; sample rate: 44100
+  quality score: 113376; reasons: MP3/MPEG lossy format, 193 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Regina Spektor/Begin To Hope/06 Hotel Song.mp3
+- copy: Hotel Song
+  persistent ID: 74D2AFCD31A561B2
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 193; sample rate: 44100
+  quality score: 113375; reasons: MP3/MPEG lossy format, 193 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/43 Hotel Song.mp3
+
+[cross-album-high-23] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'hypnotic', 'artist': 'holly valance', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'State Of Mind'], 'duration_seconds': '157'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Hypnotic
+  persistent ID: 67E0C21321A8A7B9
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Hypnotic.mp3
+- copy: Hypnotic
+  persistent ID: EE3414B6CA0CA80C
+  album: State Of Mind
+  kind: MPEG audio file; bit rate: 128; sample rate: <missing>
+  quality score: 56283; reasons: MP3/MPEG lossy format, 128 kbps, missing file path
+  editable playlists: Techno Alternative Progressive Music
+  location: <missing>
+
+[cross-album-high-24] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'incurable', 'artist': 'piano magic', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Part Monster', 'Part-Monster'], 'duration_seconds': '284-285'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Incurable (Reprise)
+  persistent ID: 836E9DB39A5F2CBD
+  album: Part-Monster
+  kind: MPEG audio file; bit rate: 185; sample rate: 44100
+  quality score: 113297; reasons: MP3/MPEG lossy format, 185 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Part-Monster/03 Incurable (Reprise).mp3
+- copy: Incurable (Reprise)
+  persistent ID: DBF237B2C64C7C6B
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 185; sample rate: 44100
+  quality score: 113297; reasons: MP3/MPEG lossy format, 185 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/45 Incurable (Reprise).mp3
+- copy: Incurable (Reprise)
+  persistent ID: 19D14A2875B8D355
+  album: Part Monster
+  kind: MPEG audio file; bit rate: 206; sample rate: <missing>
+  quality score: 57067; reasons: MP3/MPEG lossy format, 206 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-26] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'inside', 'artist': 'collide', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Some Kind Of Strange'], 'duration_seconds': '250'}
+Warning: tracks are from different albums
+- MASTER: Inside
+  persistent ID: 26220E96ED094EDD
+  album: Some Kind Of Strange
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: More, Techno Alternative Progressive Music, Trip Hop
+  location: /Volumes/Musique/iTunes/Music/Compilations/Some Kind Of Strange/06 Inside.m4a
+- copy: Inside
+  persistent ID: EF3432C326FBAAF8
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Inside.mp3
+
+[cross-album-high-27] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'its good to be in love', 'artist': 'frou frou', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Details'], 'duration_seconds': '279'}
+Warning: tracks are from different albums
+- MASTER: It's Good to Be in Love
+  persistent ID: 5027F7F756E268AF
+  album: Details
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124050; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 40
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Frou Frou/Details/03 It's Good to Be in Love.m4a
+- copy: It's Good To Be In Love
+  persistent ID: 6F1C653268F5411B
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/It's Good To Be In Love.mp3
+
+[cross-album-high-28] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'kemikal girl', 'artist': 'flunk', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Morning Star'], 'duration_seconds': '183-186'}
+Warning: tracks are from different albums
+- MASTER: Kemikal Girl
+  persistent ID: 2D135C1FFF1E40D5
+  album: Morning Star
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Morning Star/13 Kemikal Girl.m4a
+- copy: Kemikal Girl
+  persistent ID: 0D37A2E25EB75363
+  album: Morning Star
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Flunk/Morning Star/13 Kemikal Girl.mp3
+- copy: Kemikal Girl
+  persistent ID: AE7F4D8CCC51AE85
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112723; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Kemikal Girl.mp3
+
+[cross-album-high-30] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'long  lazy river', 'artist': 'nellie mckay', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Pink Martini Radio', 'Pretty Little Head'], 'duration_seconds': '227-229'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Long & Lazy River
+  persistent ID: D93D07AFC6CD8BF7
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/Long & Lazy River.mp3
+- copy: Long & Lazy River
+  persistent ID: 07928F3E9AA3F769
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Long & Lazy River.mp3
+- copy: Long & Lazy River
+  persistent ID: F11CFF31DB5F19D5
+  album: Pretty Little Head
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56925; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Dinner, Old Linner
+  location: <missing>
+- copy: Long & Lazy River
+  persistent ID: B70D90A94D9C9BF3
+  album: Pretty Little Head
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67568; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-33] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'make them wonder', 'artist': 'lily holbrook', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Everything Was Beautiful And Nothing Hurt'], 'duration_seconds': '205'}
+Warning: tracks are from different albums
+- MASTER: Make Them Wonder
+  persistent ID: 8DD185AEF24FFC51
+  album: Everything Was Beautiful And Nothing Hurt
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Everything Was Beautiful And Nothing Hurt/03 Make Them Wonder.mp3
+- copy: Make Them Wonder (Explicit)
+  persistent ID: 295F59FF460D4D4D
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Make Them Wonder (Explicit).mp3
+
+[cross-album-high-34] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'more than i can', 'artist': 'jane jensen', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Comic Book Whore'], 'duration_seconds': '239'}
+Warning: tracks are from different albums
+- MASTER: More Than I Can
+  persistent ID: 8F96E65B92E2912D
+  album: Comic Book Whore
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112744; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track, rating 20
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Comic Book Whore/01 More Than I Can 1.mp3
+- copy: More Than I Can
+  persistent ID: 7A7980911FB43D51
+  album: Comic Book Whore
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Comic Book Whore/01 More Than I Can.mp3
+- copy: More Than I Can
+  persistent ID: AFFD484601C01586
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/More Than I Can.mp3
+
+[cross-album-high-37] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'never let me down', 'artist': 'various artists', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Gothic Divas Presents Switchblade Symphony, Tre Lux & New Skin'], 'duration_seconds': '267'}
+Warning: tracks are from different albums
+- MASTER: Never Let Me Down
+  persistent ID: 791CADB2C870BA7C
+  album: Gothic Divas Presents Switchblade Symphony, Tre Lux & New Skin
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Gothic Divas Presents Switchblade Symphony, Tre Lux & New Skin/05 Never Let Me Down.mp3
+- copy: Never Let Me Down
+  persistent ID: 26E32BCAC41D3C98
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Never Let Me Down.mp3
+
+[cross-album-high-38] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'no difference', 'artist': 'everything but the girl', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Temperamental'], 'duration_seconds': '266-267'}
+Warning: tracks are from different albums
+- MASTER: No Difference
+  persistent ID: 5485488B3C545367
+  album: Temperamental
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Temperamental/09 No Difference.m4a
+- copy: No Difference
+  persistent ID: EC5905CBF60A59AE
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/No Difference.mp3
+
+[cross-album-high-39] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'planet', 'artist': 'kemopetrol', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Teleport'], 'duration_seconds': '212'}
+Warning: tracks are from different albums
+- MASTER: Planet
+  persistent ID: FD70694781CD2C5A
+  album: Teleport
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Teleport/02 Planet.mp3
+- copy: Planet
+  persistent ID: 88E6E7D841092EEF
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Planet.mp3
+
+[cross-album-high-40] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'promises like piecrust', 'artist': 'carla bruni', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'No Promises'], 'duration_seconds': '153'}
+Warning: tracks are from different albums
+- MASTER: Promises Like Pie-Crust
+  persistent ID: 697444665CBE9AD9
+  album: No Promises
+  kind: MPEG audio file; bit rate: 251; sample rate: 44100
+  quality score: 113955; reasons: MP3/MPEG lossy format, 251 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Carla Bruni/No Promises/05 Promises Like Pie-Crust.mp3
+- copy: Promises Like Pie-Crust
+  persistent ID: 4610F4348E56C2B9
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/05 Promises Like Pie-Crust.mp3
+
+[cross-album-high-41] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'queen of apology', 'artist': 'the sounds', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Dying To Say This To You', 'Dying to Say This to You (Bonus Track Version)'], 'duration_seconds': '187'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Queen Of Apology
+  persistent ID: F56F3B9FE91CD4A3
+  album: Dying To Say This To You
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Dying To Say This To You/02 Queen Of Apology.mp3
+- copy: Queen Of Apology
+  persistent ID: 36157CEA308EF157
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Queen Of Apology.mp3
+- copy: Queen Of Apology
+  persistent ID: 49AA61407585A637
+  album: Dying to Say This to You (Bonus Track Version)
+  kind: MPEG audio file; bit rate: 128; sample rate: <missing>
+  quality score: 56286; reasons: MP3/MPEG lossy format, 128 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-43] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'roads', 'artist': 'portishead', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Dummy', 'Melody Nelson'], 'duration_seconds': '302-306'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Roads
+  persistent ID: 92384E38BE95C231
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Roads.mp3
+- copy: Roads
+  persistent ID: 7140F89ECBFA0D82
+  album: Melody Nelson
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56927; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Roads
+  persistent ID: ACC613A814E7CCA0
+  album: Dummy
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 57027; reasons: MP3/MPEG lossy format, 192 kbps, missing file path, rating 100
+  editable playlists: Bees, Mellow Drama, Techno Alternative Progressive Music
+  location: <missing>
+
+[cross-album-high-46] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'secret heart', 'artist': 'feist', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Let It Die'], 'duration_seconds': '229-230'}
+Warning: tracks are from different albums
+- MASTER: Secret Heart
+  persistent ID: C4DAAB393EB7A177
+  album: Let It Die
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Feist/Let It Die/09 Secret Heart.m4a
+- copy: Secret Heart
+  persistent ID: 9C9AD8F9E0F50799
+  album: Let It Die
+  kind: MPEG audio file; bit rate: 186; sample rate: 44100
+  quality score: 113306; reasons: MP3/MPEG lossy format, 186 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Feist/Let It Die/09 Secret Heart.mp3
+- copy: Secret Heart
+  persistent ID: 89187FD7088B2AA8
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Secret Heart.mp3
+
+[cross-album-high-48] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'skysong', 'artist': 'flunk', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Morning Star'], 'duration_seconds': '227-229'}
+Warning: tracks are from different albums
+- MASTER: Skysong
+  persistent ID: 7531537B26FA65CF
+  album: Morning Star
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124048; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 40
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Morning Star/09 Skysong.m4a
+- copy: Skysong
+  persistent ID: 8A0CA22E22A1B366
+  album: Morning Star
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Flunk/Morning Star/09 Skysong.mp3
+- copy: Skysong
+  persistent ID: 091ACF54170D5A79
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Skysong.mp3
+
+[cross-album-high-50] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'spotlight', 'artist': 'sixpence none the richer', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'The Best of the Early Years'], 'duration_seconds': '233'}
+Warning: tracks are from different albums
+- MASTER: Spotlight
+  persistent ID: 0D3FD945916AB961
+  album: The Best of the Early Years
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Best of the Early Years/09 Spotlight.mp3
+- copy: Spotlight
+  persistent ID: 7A20090FC2016C09
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Spotlight.mp3
+
+[cross-album-high-51] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'state of mind', 'artist': 'holly valance', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'State Of Mind'], 'duration_seconds': '200'}
+Warning: tracks are from different albums
+- MASTER: State Of Mind
+  persistent ID: B5500A060EB7C409
+  album: State Of Mind
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/State Of Mind/02 State Of Mind.mp3
+- copy: State Of Mind
+  persistent ID: 5AFF49414A9BBDAC
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/State Of Mind.mp3
+
+[cross-album-high-52] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'this time', 'artist': 'olive', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Extra Virgin'], 'duration_seconds': '284'}
+Warning: tracks are from different albums
+- MASTER: This Time
+  persistent ID: 8FFF2149ED1E6B1B
+  album: Extra Virgin
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Extra Virgin/02 This Time.mp3
+- copy: This Time
+  persistent ID: 21DAF2CA9DC072CE
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/This Time.mp3
+
+[cross-album-high-53] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'transfer', 'artist': 'collide', 'album': '<multiple>', 'albums': ['Chasing The Ghost', 'Chicks with Guitars'], 'duration_seconds': '238'}
+Warning: tracks are from different albums
+- MASTER: Transfer
+  persistent ID: 047DE6DFE36732DE
+  album: Chasing The Ghost
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124049; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 40
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chasing The Ghost/01 Transfer.m4a
+- copy: Transfer
+  persistent ID: 4A2049CCE11E1F77
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Transfer.mp3
+
+[cross-album-high-54] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'travel in time', 'artist': 'kate havnevik', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Melankton'], 'duration_seconds': '277'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Travel In Time
+  persistent ID: 244DE25BCCAC5EC1
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Travel In Time.mp3
+- copy: Travel In Time
+  persistent ID: 3A100917AEEEE098
+  album: Melankton
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67569; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: Mellow Drama, Techno Alternative Progressive Music
+  location: <missing>
+
+[cross-album-high-55] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'true faith', 'artist': 'flunk', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Morning Star', 'Purchased Music'], 'duration_seconds': '281-283'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: True Faith [Live Studio Recording]
+  persistent ID: 012FB87FCA92A87B
+  album: Morning Star
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124070; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 60
+  editable playlists: Mellow Covers, Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Morning Star/08 True Faith [Live Studio Recording].m4a
+- copy: True Faith (Live Version)
+  persistent ID: 1B0ED7C3A3387C1C
+  album: Purchased Music
+  kind: AAC audio file; bit rate: 128; sample rate: <missing>
+  quality score: 66284; reasons: AAC/M4A lossy format, 128 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: True Faith (Live Version)
+  persistent ID: 522413F0272B3D53
+  album: Purchased Music
+  kind: Protected AAC audio file; bit rate: 128; sample rate: 44100
+  quality score: 122725; reasons: AAC/M4A lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Purchased Music/08 True Faith (Live Version).m4p
+- copy: True Faith [Live Studio Recording]
+  persistent ID: FAEFD1ADBEC6A0CB
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/True Faith [Live Studio Recording].mp3
+
+[cross-album-high-58] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'xanax', 'artist': 'maria taylor', 'album': '<multiple>', 'albums': ['11:11', 'Chicks with Guitars'], 'duration_seconds': '342'}
+Warning: tracks are from different albums
+- MASTER: Xanax
+  persistent ID: F8CEC99EA05CD73A
+  album: 11:11
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Maria Taylor/11_11/07 Xanax.mp3
+- copy: Xanax
+  persistent ID: E3C3E2B6DCD9BF61
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/Xanax.mp3
+
+[cross-album-high-59] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'youre not the only one i know', 'artist': 'the sundays', 'album': '<multiple>', 'albums': ['Chicks with Guitars', 'Mellow-Drama', 'Reading, Writing And Arithmetic'], 'duration_seconds': '230-232'}
+Warning: tracks are from different albums
+- MASTER: You're Not The Only One I Know
+  persistent ID: 46954ECA6343C5AE
+  album: Reading, Writing And Arithmetic
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Reading, Writing And Arithmetic/06 You're Not The Only One I Know.m4a
+- copy: You're Not The Only One I Know
+  persistent ID: 5AF7D2ED30F124C7
+  album: Mellow-Drama
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Mellow-Drama/You're Not The Only One I Know.mp3
+- copy: You're Not The Only One I Know
+  persistent ID: 91D3285E5BBEDEF8
+  album: Chicks with Guitars
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Chicks with Guitars/You're Not The Only One I Know.mp3

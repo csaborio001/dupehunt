@@ -1,0 +1,40 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-02T12:42:14.757608+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/138acef0cf35445185cd66456add6a87/music_scan_20261202_124214.json
+Scan generated at: 2026-12-02T12:42:14.611007+00:00
+Artist filter: Alejandra Guzman
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 1
+Tracks in duplicate groups: 2
+Extra copies beyond one per group: 1
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 9 track warnings/location errors
+
+[high-6] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'mirala miralo', 'artist': 'alejandra guzman', 'album': 'Reina De Corazones: La Historia', 'albums': ['Reina De Corazones: La Historia'], 'duration_seconds': '243'}
+- MASTER: Mirala, Miralo
+  persistent ID: DD21C98066A96AD0
+  album: Reina De Corazones: La Historia
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alejandra Guzman/Reina De Corazones_ La Historia/Mirala, Miralo.mp3
+- copy: Mirala, Miralo
+  persistent ID: 93FBBE86AC53C5C7
+  album: Reina De Corazones: La Historia
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alejandra Guzman/Reina De Corazones_ La Historia/Mirala, Miralo 1.mp3

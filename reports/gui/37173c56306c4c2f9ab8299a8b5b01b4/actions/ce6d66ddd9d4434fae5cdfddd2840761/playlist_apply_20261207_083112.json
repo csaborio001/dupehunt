@@ -1,0 +1,118 @@
+{
+  "generated_at": "2026-12-07T08:31:12.944517+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/37173c56306c4c2f9ab8299a8b5b01b4/cleanup_plan_20261207_081733.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "high-15",
+      "playlist_name": "Familia",
+      "playlist_id": null,
+      "playlist_persistent_id": "4F373B2F3A934E03",
+      "master_track_persistent_id": "54EBC7F061BD7CA7",
+      "source_copy_persistent_id": "A27EE0A0B0E24109",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-15",
+      "playlist_name": "French Songs",
+      "playlist_id": null,
+      "playlist_persistent_id": "E8A17DDB85511E4C",
+      "master_track_persistent_id": "54EBC7F061BD7CA7",
+      "source_copy_persistent_id": "A27EE0A0B0E24109",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-23",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "DBD52D426F78E694",
+      "source_copy_persistent_id": "C399A8D8D6548FC6",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-26",
+      "playlist_name": "Disco",
+      "playlist_id": null,
+      "playlist_persistent_id": "1FFD19FC758320A0",
+      "master_track_persistent_id": "E2F938F1B3EB2742",
+      "source_copy_persistent_id": "78CFB5CC1EBB86F1",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-33",
+      "playlist_name": "Old Linner",
+      "playlist_id": null,
+      "playlist_persistent_id": "9B368F50ADA61866",
+      "master_track_persistent_id": "8A14948EBAC9A3CA",
+      "source_copy_persistent_id": "BA0219BA484B74D7",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-33",
+      "playlist_name": "C->P",
+      "playlist_id": null,
+      "playlist_persistent_id": "7C929900C034BD9A",
+      "master_track_persistent_id": "8A14948EBAC9A3CA",
+      "source_copy_persistent_id": "BA0219BA484B74D7",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-33",
+      "playlist_name": "Dinner",
+      "playlist_id": null,
+      "playlist_persistent_id": "BB7DC242D8DECB25",
+      "master_track_persistent_id": "8A14948EBAC9A3CA",
+      "source_copy_persistent_id": "BA0219BA484B74D7",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-61",
+      "playlist_name": "Male 80s",
+      "playlist_id": null,
+      "playlist_persistent_id": "DCAF59E57057C149",
+      "master_track_persistent_id": "11F332D40EFFD1EC",
+      "source_copy_persistent_id": "AD3D41DE179B3472",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-61",
+      "playlist_name": "Rock 80s",
+      "playlist_id": null,
+      "playlist_persistent_id": "6992D6C9EB3902C5",
+      "master_track_persistent_id": "11F332D40EFFD1EC",
+      "source_copy_persistent_id": "AD3D41DE179B3472",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-63",
+      "playlist_name": "Familia",
+      "playlist_id": null,
+      "playlist_persistent_id": "4F373B2F3A934E03",
+      "master_track_persistent_id": "D1E2B67C615E614E",
+      "source_copy_persistent_id": "B558378A071D118F",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "trailing-number-1",
+      "playlist_name": "Coding",
+      "playlist_id": null,
+      "playlist_persistent_id": "ECAACA43CD5B37A2",
+      "master_track_persistent_id": "2CE669A45D16402D",
+      "source_copy_persistent_id": "652F2F0F8A44D8E2",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

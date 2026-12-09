@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-03T02:08:05.181963+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/d4822f99efeb4679ab8e641b298de27c/cleanup_plan_20261203_005510.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "C1CA84C727F7A15F",
+      "copy_track_name": "Usted Se Me Llevo La Vida",
+      "copy_track_album": "Alexandre Pires",
+      "copy_track_artist": "Alexandre Pires",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Alexandre Pires/Alexandre Pires/Usted Se Me Llevo La Vida.mp3",
+      "master_track_persistent_id": "D1E2B67C615E614E",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

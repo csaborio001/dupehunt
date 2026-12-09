@@ -1,0 +1,18 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-12-03T02:38:46.977873+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/97c16fd9ea2d4eabba4f8c67a30f3d38/cleanup_plan_20261203_023108.json
+Dry run: no
+Actions: 2
+Applied: 2
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Music.app playlist additions were attempted because --apply was used.
+
+Actions:
+- applied: add master F0881581BEAFF4C4 to Grunge Goes Mellow for group high-1 before removing copy 60A48F9B31D54157 (track added to playlist; membership verified)
+- applied: add master F0881581BEAFF4C4 to Techno Alternative Progressive Music for group high-1 before removing copy 60A48F9B31D54157 (track added to playlist; membership verified)

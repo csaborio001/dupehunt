@@ -1,0 +1,64 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-12-08T05:50:18.365345+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/567dc8397b2040c68bf627b20581daad/cleanup_plan_20261208_053511.json
+Dry run: no
+Actions: 48
+Applied: 48
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Music.app playlist additions were attempted because --apply was used.
+
+Actions:
+- applied: add master 695DC43146047F45 to Find Dupes for group cross-album-high-1 before removing copy 009CA1A5D652C81F (track added to playlist; membership verified)
+- applied: add master 9342E89814C09CDC to Find Dupes for group cross-album-high-3 before removing copy 5192170AE88ACE17 (track added to playlist; membership verified)
+- applied: add master BE0C4BE90BA3AABD to Find Dupes for group cross-album-high-7 before removing copy 962FF4A354BA1318 (track added to playlist; membership verified)
+- applied: add master DE19660FB87AC63D to Relaxing for group cross-album-high-10 before removing copy EE68EE32C1EC6422 (track added to playlist; membership verified)
+- applied: add master D9E03582E2746F0E to Find Dupes for group cross-album-high-12 before removing copy CB83046945A6F1B7 (track added to playlist; membership verified)
+- applied: add master 80A2D56ADD4651BB to Find Dupes for group cross-album-high-13 before removing copy D5549B548A1954B4 (track added to playlist; membership verified)
+- applied: add master F83AF5DCD83EE87F to Find Dupes for group cross-album-high-16 before removing copy 66D053F9AB7F9EE0 (track added to playlist; membership verified)
+- applied: add master 0D54F522C02D02B1 to Find Dupes for group cross-album-high-17 before removing copy 8AC22CC9FD317EAE (track added to playlist; membership verified)
+- applied: add master 3536FFDF6FCB5D5F to Find Dupes for group cross-album-high-19 before removing copy E8F1B853DB41C130 (track added to playlist; membership verified)
+- applied: add master 08FDA22EC0BAABA8 to AD01* for group cross-album-high-20 before removing copy 6465A31F38EBED6B (track added to playlist; membership verified)
+- applied: add master 507B38B6F8441C75 to Find Dupes for group cross-album-high-21 before removing copy 5B82A0336BE9713B (track added to playlist; membership verified)
+- applied: add master FB71903AE53FED58 to Find Dupes for group cross-album-high-22 before removing copy 114641A697F889F1 (track added to playlist; membership verified)
+- applied: add master 6BCCFB5AC04F6F48 to Find Dupes for group cross-album-high-24 before removing copy 0F77F876A5D4B222 (track added to playlist; membership verified)
+- applied: add master 553F8599F106C620 to Old Linner for group cross-album-high-27 before removing copy 89CFF48113F50CEC (track added to playlist; membership verified)
+- applied: add master 553F8599F106C620 to Mellow Drama for group cross-album-high-27 before removing copy B8EE6F63368F3E5D (track added to playlist; membership verified)
+- applied: add master 553F8599F106C620 to Relaxing for group cross-album-high-27 before removing copy B8EE6F63368F3E5D (track added to playlist; membership verified)
+- applied: add master DFE8B8253FE71968 to Find Dupes for group cross-album-high-30 before removing copy 6445B1965E717D6C (track added to playlist; membership verified)
+- applied: add master E99619E08A3E5051 to Electrochill for group cross-album-high-33 before removing copy E3B88F1073863D99 (track added to playlist; membership verified)
+- applied: add master 44664C28AB1A9C3C to Find Dupes for group cross-album-high-37 before removing copy 707D5D0C1A917A56 (track added to playlist; membership verified)
+- applied: add master A5D3FE21CB4FE9DD to Relaxing for group cross-album-high-38 before removing copy C502EE43B60FCD36 (track added to playlist; membership verified)
+- applied: add master F2522ED048574100 to Find Dupes for group cross-album-high-40 before removing copy 93A4FD9A8D336F90 (track added to playlist; membership verified)
+- applied: add master 81037E11BC85A350 to Relaxing for group cross-album-high-42 before removing copy 5EE0C242B58199A9 (track added to playlist; membership verified)
+- applied: add master 65F71999F96CE59E to Find Dupes for group cross-album-high-44 before removing copy B00AED9DDC38FCAA (track added to playlist; membership verified)
+- applied: add master 66087DE054F4AE89 to Find Dupes for group cross-album-high-46 before removing copy 0CDCFA50D5A46766 (track added to playlist; membership verified)
+- applied: add master E3546BD932E80F29 to Relaxing for group cross-album-high-48 before removing copy 12624B68D4C50471 (track added to playlist; membership verified)
+- applied: add master 5068ABA1F0DF2890 to Find Dupes for group cross-album-high-49 before removing copy A94821F2891B069A (track added to playlist; membership verified)
+- applied: add master 6EED6D6C39A7D646 to Find Dupes for group cross-album-high-50 before removing copy 385EFD738708CBE7 (track added to playlist; membership verified)
+- applied: add master A0710A3B36388690 to Find Dupes for group cross-album-high-53 before removing copy 3F782232EC0959C0 (track added to playlist; membership verified)
+- applied: add master 785579A7A45DFE64 to Find Dupes for group cross-album-high-55 before removing copy 290A9750045C0C63 (track added to playlist; membership verified)
+- applied: add master D18C323823410CE7 to Find Dupes for group cross-album-high-59 before removing copy E67AB79F97CB6580 (track added to playlist; membership verified)
+- applied: add master 694C5F60FFE08706 to Find Dupes for group cross-album-high-61 before removing copy 715937FF1FA3F8A9 (track added to playlist; membership verified)
+- applied: add master 18E7810026992888 to Find Dupes for group cross-album-high-64 before removing copy 4B62FEE208040107 (track added to playlist; membership verified)
+- applied: add master 5C74FB2C06C426F4 to Find Dupes for group cross-album-high-65 before removing copy 2FF1AF92BC48A178 (track added to playlist; membership verified)
+- applied: add master 33B203E34C35C24A to Find Dupes for group cross-album-high-66 before removing copy E975E540BBFB4500 (track added to playlist; membership verified)
+- applied: add master 6934FB67F53946E6 to Find Dupes for group cross-album-high-67 before removing copy 237BC34D05586A6B (track added to playlist; membership verified)
+- applied: add master 88CCC253BE4E2CBB to Find Dupes for group cross-album-high-70 before removing copy 50E3F06043321319 (track added to playlist; membership verified)
+- applied: add master A15B8D318501F8CA to Find Dupes for group cross-album-high-73 before removing copy 9AA7265EAC03DFD2 (track added to playlist; membership verified)
+- applied: add master 179030FA0B8EF1B3 to Find Dupes for group cross-album-high-74 before removing copy D86342AF3A527A4A (track added to playlist; membership verified)
+- applied: add master F4AE479FCC992D07 to Find Dupes for group cross-album-high-76 before removing copy AB94F78012A75D9E (track added to playlist; membership verified)
+- applied: add master B18A1CAD2BB72912 to Find Dupes for group cross-album-high-79 before removing copy C37C235DA6068BA8 (track added to playlist; membership verified)
+- applied: add master B18A1CAD2BB72912 to chill.out.brain for group cross-album-high-79 before removing copy AF0BE579705E76C0 (track added to playlist; membership verified)
+- applied: add master 704410B82ABFB83D to Find Dupes for group cross-album-high-82 before removing copy 98398F27A7315C90 (track added to playlist; membership verified)
+- applied: add master E843D402725807E6 to Find Dupes for group cross-album-high-84 before removing copy 6310F3FE53D4DD93 (track added to playlist; membership verified)
+- applied: add master 9287E808EDA65B4D to Find Dupes for group cross-album-high-85 before removing copy B735688B71097E97 (track added to playlist; membership verified)
+- applied: add master E644E976C01C6DB8 to Find Dupes for group cross-album-high-86 before removing copy C3AE94E9EC99EB7E (track added to playlist; membership verified)
+- applied: add master B58E644F04650FA3 to Relaxing for group cross-album-high-87 before removing copy 654AA8452A266C3D (track added to playlist; membership verified)
+- applied: add master DF32797D20735336 to Relaxing for group cross-album-high-88 before removing copy 44A8F91B528D43FF (track added to playlist; membership verified)
+- applied: add master A6AF3F815107A9AE to Find Dupes for group cross-album-trailing-number-1 before removing copy F68FDEFC536018B2 (track added to playlist; membership verified)

@@ -1,0 +1,2379 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T22:41:27.655931+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/0b8698868b6744e38e648464cc7b044f/music_scan_20261207_224123.json
+Scan generated at: 2026-12-07T22:41:23.769132+00:00
+Artist filter: none
+Playlist filter: Duplicate Mess
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 79
+Tracks in duplicate groups: 301
+Extra copies beyond one per group: 222
+Timing: matching_and_master_selection: 0.026s
+Timing: candidate_memberships: 3.823s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 16 track warnings/location errors
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'adagio of spartacus and phrygi', 'artist': 'khachaturian', 'album': 'classical chillout platinum', 'albums': ['Classical Chillout Platinum'], 'duration_seconds': '314'}
+- MASTER: Adagio of Spartacus and Phrygi
+  persistent ID: 235B34272FA1F13E
+  album: Classical Chillout Platinum
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum/55 Adagio of Spartacus and Phrygi.mp3
+- copy: Adagio of Spartacus and Phrygi
+  persistent ID: 455A4A42F7891536
+  album: Classical Chillout Platinum
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum/55 Adagio of Spartacus and Phrygi 1.mp3
+- copy: Adagio of Spartacus and Phrygi
+  persistent ID: 842A7D8E4D1B0DD2
+  album: Classical Chillout Platinum
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum/55 Adagio of Spartacus and Phrygi 2.mp3
+
+[high-3] HIGH - same name, artist, album, and duration
+Key: {'name': 'addio del passato', 'artist': 'lara fabian', 'album': 'en toute intimite', 'albums': ['En Toute Intimité'], 'duration_seconds': '328'}
+- MASTER: Addio Del Passato
+  persistent ID: 321155C51FD08AC6
+  album: En Toute Intimité
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/En Toute Intimité/08 Addio Del Passato 1.mp3
+- copy: Addio Del Passato
+  persistent ID: 61D38FC0F682B42A
+  album: En Toute Intimité
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/En Toute Intimité/Addio Del Passato.mp3
+- copy: Addio Del Passato
+  persistent ID: 983A7264A21CBDF4
+  album: En Toute Intimité
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/En Toute Intimité/Addio Del Passato 2.mp3
+- copy: Addio Del Passato
+  persistent ID: 9B4EC5C10AEAB5C0
+  album: En Toute Intimité
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/En Toute Intimité/08 Addio Del Passato.mp3
+
+[high-6] HIGH - same name, artist, album, and duration
+Key: {'name': 'any other name', 'artist': 'thomas newman', 'album': 'classical chillout platinum', 'albums': ['Classical Chillout Platinum'], 'duration_seconds': '230'}
+- MASTER: Any Other Name
+  persistent ID: B3FD5547C69EC3BF
+  album: Classical Chillout Platinum
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum/104 Any Other Name 2.mp3
+- copy: Any Other Name
+  persistent ID: 054610B61B4E06FB
+  album: Classical Chillout Platinum
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum/104 Any Other Name.mp3
+- copy: Any Other Name
+  persistent ID: A78986F3F866B85F
+  album: Classical Chillout Platinum
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum/104 Any Other Name 1.mp3
+
+[high-8] HIGH - same name, artist, album, and duration
+Key: {'name': 'baba oreilly', 'artist': 'blue man group', 'album': 'tapm', 'albums': ['TAPM'], 'duration_seconds': '327'}
+- MASTER: Baba O'Reilly
+  persistent ID: 7AA4EF6FD501F31A
+  album: TAPM
+  kind: AAC audio file; bit rate: 160; sample rate: 44100
+  quality score: 123047; reasons: AAC/M4A lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/TAPM/Baba O'Reilly.m4a
+- copy: Baba O'Reilly
+  persistent ID: 56EE9DAD4E3E4783
+  album: TAPM
+  kind: AAC audio file; bit rate: 160; sample rate: 44100
+  quality score: 123047; reasons: AAC/M4A lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/TAPM/Baba O'Reilly 2.m4a
+- copy: Baba O'Reilly
+  persistent ID: F6A239A4235215AD
+  album: TAPM
+  kind: AAC audio file; bit rate: 160; sample rate: 44100
+  quality score: 123047; reasons: AAC/M4A lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/TAPM/Baba O'Reilly 1.m4a
+
+[high-10] HIGH - same name, artist, album, and duration
+Key: {'name': 'blood milk  sky', 'artist': 'rabbit in the moon', 'album': 'the rabbit in the moon remixes vol 1', 'albums': ['The Rabbit In The Moon Remixes, Vol. 1'], 'duration_seconds': '411'}
+- MASTER: Blood, Milk & Sky (Subterranean Mix)
+  persistent ID: 254BC433FB660028
+  album: The Rabbit In The Moon Remixes, Vol. 1
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Rabbit In The Moon Remixes, Vol. 1/08 Blood, Milk & Sky (Subterranean Mix).mp3
+- copy: Blood, Milk & Sky (Subterranean Mix)
+  persistent ID: 60E0A787DB031786
+  album: The Rabbit In The Moon Remixes, Vol. 1
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Rabbit In The Moon Remixes, Vol. 1/08 Blood, Milk & Sky (Subterranean Mix) 1.mp3
+- copy: Blood, Milk & Sky (Subterranean Mix)
+  persistent ID: C4A56614E99813C7
+  album: The Rabbit In The Moon Remixes, Vol. 1
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Rabbit In The Moon Remixes, Vol. 1/08 Blood, Milk & Sky (Subterranean Mix) 2.mp3
+
+[high-12] HIGH - same name, artist, album, and duration
+Key: {'name': 'burned with desire', 'artist': 'armin van buuren', 'album': 'enigma radio', 'albums': ['Enigma Radio'], 'duration_seconds': '423'}
+- MASTER: Burned With Desire (Chill Out Mix)
+  persistent ID: E3D0526E3CFCD7EF
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Burned With Desire (Chill Out Mix) 1.mp3
+- copy: Burned With Desire (Chill Out Mix)
+  persistent ID: 21E8940D75439877
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Burned With Desire (Chill Out Mix) 2.mp3
+- copy: Burned With Desire (Chill Out Mix)
+  persistent ID: A64CD76F7CD4C42F
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Burned With Desire (Chill Out Mix).mp3
+
+[high-14] HIGH - same name, artist, album, and duration
+Key: {'name': 'cause i love you no more', 'artist': 'cafe del mar', 'album': 'cafe del mar vol 13 disc 1', 'albums': ['Café Del Mar, Vol. 13 [Disc 1]'], 'duration_seconds': '283'}
+- MASTER: Cause I Love You No More (Alster Lounge Chill Out Vocal Mix)
+  persistent ID: F0A697CE2F166D0A
+  album: Café Del Mar, Vol. 13 [Disc 1]
+  kind: MPEG audio file; bit rate: 190; sample rate: 44100
+  quality score: 113347; reasons: MP3/MPEG lossy format, 190 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Café Del Mar, Vol. 13 [Disc 1]/1-07 Cause I Love You No More (Alster Lounge Chill Out Vocal Mix).mp3
+- copy: Cause I Love You No More (Alster Lounge Chill Out Vocal Mix)
+  persistent ID: 8A4CBDF85F8E735C
+  album: Café Del Mar, Vol. 13 [Disc 1]
+  kind: MPEG audio file; bit rate: 190; sample rate: 44100
+  quality score: 113347; reasons: MP3/MPEG lossy format, 190 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Café Del Mar, Vol. 13 [Disc 1]/1-07 Cause I Love You No More (Alster Lounge Chill Out Vocal Mix).mp3
+- copy: Cause I Love You No More (Alster Lounge Chill Out Vocal Mix)
+  persistent ID: EB167787ACBD4C28
+  album: Café Del Mar, Vol. 13 [Disc 1]
+  kind: MPEG audio file; bit rate: 190; sample rate: 44100
+  quality score: 113347; reasons: MP3/MPEG lossy format, 190 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Café Del Mar, Vol. 13 [Disc 1]/1-07 Cause I Love You No More (Alster Lounge Chill Out Vocal Mix) 1.mp3
+
+[high-16] HIGH - same name, artist, album, and duration
+Key: {'name': 'chut', 'artist': 'adrienne pauly', 'album': 'franchute', 'albums': ['Franchute'], 'duration_seconds': '193'}
+- MASTER: Chut
+  persistent ID: 8A954B056EF803B4
+  album: Franchute
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113044; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Franchute/Chut.mp3
+- copy: Chut
+  persistent ID: 08242E4F6CE6EA99
+  album: Franchute
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113044; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Franchute/Chut 2.mp3
+- copy: Chut
+  persistent ID: 296AC1E7CC57EBCF
+  album: Franchute
+  kind: MPEG audio file; bit rate: 160; sample rate: 44100
+  quality score: 113044; reasons: MP3/MPEG lossy format, 160 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Franchute/Chut 1.mp3
+
+[high-18] HIGH - same name, artist, album, and duration
+Key: {'name': 'corre dijo la tortuga', 'artist': 'joaquin sabina', 'album': 'entre todas las mujeres', 'albums': ['Entre Todas Las Mujeres'], 'duration_seconds': '269'}
+- MASTER: Corre, Dijo La Tortuga
+  persistent ID: 8EA09E91F6A939B5
+  album: Entre Todas Las Mujeres
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114009; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Entre Todas Las Mujeres/05 Corre, Dijo La Tortuga.mp3
+- copy: Corre, Dijo La Tortuga
+  persistent ID: 55FC8B43089EF648
+  album: Entre Todas Las Mujeres
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114009; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Entre Todas Las Mujeres/05 Corre, Dijo La Tortuga 1.mp3
+- copy: Corre, Dijo La Tortuga
+  persistent ID: 682173BF6288056A
+  album: Entre Todas Las Mujeres
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 114009; reasons: MP3/MPEG lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Entre Todas Las Mujeres/05 Corre, Dijo La Tortuga 2.mp3
+
+[high-20] HIGH - same name, artist, album, and duration
+Key: {'name': 'corre dijo la tortuga', 'artist': 'varios artistas', 'album': ' entre todas las mujeres voces de mujer cantan a joaquin sabina', 'albums': ['... Entre Todas Las Mujeres, Voces De Mujer Cantan a Joaquín Sabina'], 'duration_seconds': '269'}
+- MASTER: Corre, Dijo La Tortuga
+  persistent ID: A0B897450613F48A
+  album: ... Entre Todas Las Mujeres, Voces De Mujer Cantan a Joaquín Sabina
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/_.. Entre Todas Las Mujeres, Voces De Mujer Cantan a Joaquín Sabina/05 Corre, Dijo La Tortuga 1.m4a
+- copy: Corre, Dijo La Tortuga
+  persistent ID: 8CDE2100A4C4C334
+  album: ... Entre Todas Las Mujeres, Voces De Mujer Cantan a Joaquín Sabina
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/_.. Entre Todas Las Mujeres, Voces De Mujer Cantan a Joaquín Sabina/05 Corre, Dijo La Tortuga 2.m4a
+- copy: Corre, Dijo La Tortuga
+  persistent ID: 91204A77CE7E43C1
+  album: ... Entre Todas Las Mujeres, Voces De Mujer Cantan a Joaquín Sabina
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/_.. Entre Todas Las Mujeres, Voces De Mujer Cantan a Joaquín Sabina/05 Corre, Dijo La Tortuga.m4a
+
+[high-22] HIGH - same name, artist, album, and duration
+Key: {'name': 'dance dance', 'artist': 'fall out boy', 'album': 'from under the cork tree', 'albums': ['From Under The Cork Tree'], 'duration_seconds': '180'}
+- MASTER: Dance, Dance
+  persistent ID: 4681D4D49DB18836
+  album: From Under The Cork Tree
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/From Under The Cork Tree/03 Dance, Dance 1.m4a
+- copy: Dance, Dance
+  persistent ID: 1089080BC5B1087A
+  album: From Under The Cork Tree
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/From Under The Cork Tree/03 Dance, Dance.m4a
+- copy: Dance, Dance
+  persistent ID: 0A77BFD5CCB2AF0C
+  album: From Under The Cork Tree
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/From Under The Cork Tree/03 Dance, Dance 2.mp3
+- copy: Dance, Dance
+  persistent ID: 0CC120121FCE8A1C
+  album: From Under The Cork Tree
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/From Under The Cork Tree/03 Dance, Dance.mp3
+- copy: Dance, Dance
+  persistent ID: 912A550D1B16F3D8
+  album: From Under The Cork Tree
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/From Under The Cork Tree/03 Dance, Dance 1.mp3
+
+[high-26] HIGH - same name, artist, album, and duration
+Key: {'name': 'darker skies', 'artist': 'bt vs daft punk', 'album': 'tapm', 'albums': ['TAPM'], 'duration_seconds': '460'}
+- MASTER: Darker Skies
+  persistent ID: C19D113C1D23D1C6
+  album: TAPM
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113372; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/TAPM/Darker Skies 1.mp3
+- copy: Darker Skies
+  persistent ID: 6A74BAA22FE93529
+  album: TAPM
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113372; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/TAPM/Darker Skies 2.mp3
+- copy: Darker Skies
+  persistent ID: 73CE5C9125973CFE
+  album: TAPM
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113372; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/TAPM/Darker Skies.mp3
+
+[high-28] HIGH - same name, artist, album, and duration
+Key: {'name': 'desire', 'artist': 'blank and jones', 'album': 'enigma radio', 'albums': ['Enigma Radio'], 'duration_seconds': '269'}
+- MASTER: Desire (Ambient Mix)
+  persistent ID: A7F3D421F8BE9BD5
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Desire (Ambient Mix) 2.mp3
+- copy: Desire (Ambient Mix)
+  persistent ID: 50EDB7C6D0FE86BA
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Desire (Ambient Mix) 1.mp3
+- copy: Desire (Ambient Mix)
+  persistent ID: 9D1711D4C6554504
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Desire (Ambient Mix).mp3
+
+[high-30] HIGH - same name, artist, album, and duration
+Key: {'name': 'electro acupuncture', 'artist': 'rabbit in the moon', 'album': 'rabbit in the moon remixes vol 1', 'albums': ['Rabbit in the Moon Remixes, Vol. 1'], 'duration_seconds': '441'}
+- MASTER: Electro Acupuncture [Transcutaneous Electrical Nerve Stimulation Mix]
+  persistent ID: 8D8FA7E5D34C881A
+  album: Rabbit in the Moon Remixes, Vol. 1
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Rabbit in the Moon Remixes, Vol. 1/07 Electro Acupuncture [Transcutaneous Electrical Nerve Stimulation Mix].mp3
+- copy: Electro Acupuncture [Transcutaneous Electrical Nerve Stimulation Mix]
+  persistent ID: 29827E0A61AEBE5E
+  album: Rabbit in the Moon Remixes, Vol. 1
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Rabbit in the Moon Remixes, Vol. 1/07 Electro Acupuncture [Transcutaneous Electrical Nerve Stimulation Mix] 1.mp3
+- copy: Electro Acupuncture [Transcutaneous Electrical Nerve Stimulation Mix]
+  persistent ID: 34EBE589E651B050
+  album: Rabbit in the Moon Remixes, Vol. 1
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Rabbit in the Moon Remixes, Vol. 1/07 Electro Acupuncture [Transcutaneous Electrical Nerve Stimulation Mix].mp3
+
+[high-33] HIGH - same name, artist, album, and duration
+Key: {'name': 'enigmatic encounter', 'artist': 'atb', 'album': 'all india radio radio', 'albums': ['All India Radio Radio'], 'duration_seconds': '281'}
+- MASTER: Enigmatic Encounter (Atb And Enigma)
+  persistent ID: E8F1B853DB41C130
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Enigmatic Encounter (Atb And Enigma) 2.mp3
+- copy: Enigmatic Encounter (Atb And Enigma)
+  persistent ID: 4928720C1D8A36AF
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Enigmatic Encounter (Atb And Enigma) 1.mp3
+- copy: Enigmatic Encounter (Atb And Enigma)
+  persistent ID: 6EDFEDD42C04675E
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Enigmatic Encounter (Atb And Enigma).mp3
+
+[high-35] HIGH - same name, artist, album, and duration
+Key: {'name': 'everything you want', 'artist': 'vertical horizon', 'album': 'everything you want', 'albums': ['Everything You Want'], 'duration_seconds': '257'}
+- MASTER: Everything You Want
+  persistent ID: C7AF55C5A691046B
+  album: Everything You Want
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Everything You Want/03 Everything You Want 1.m4a
+- copy: Everything You Want
+  persistent ID: 09E93527E4A1582C
+  album: Everything You Want
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Everything You Want/03 Everything You Want 2.m4a
+- copy: Everything You Want
+  persistent ID: 55C064B56CF54234
+  album: Everything You Want
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Everything You Want/03 Everything You Want.m4a
+
+[high-37] HIGH - same name, artist, album, and duration
+Key: {'name': 'fast as you can', 'artist': 'fiona apple', 'album': 'when the pawn', 'albums': ['When The Pawn...', 'When the Pawn...'], 'duration_seconds': '278'}
+Warning: one or more tracks has scan warnings
+- MASTER: Fast As You Can
+  persistent ID: A2AD42D6B468200C
+  album: When The Pawn...
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/When The Pawn.._/07 Fast As You Can.m4a
+- copy: Fast As You Can
+  persistent ID: 226ACC19867A3A9F
+  album: When The Pawn...
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/When The Pawn.._/07 Fast As You Can 2.m4a
+- copy: Fast As You Can
+  persistent ID: AAAFB4F7E29B64CA
+  album: When The Pawn...
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/When The Pawn.._/07 Fast As You Can 1.m4a
+- copy: Fast As You Can
+  persistent ID: 17AFA65C5D81B1D7
+  album: When the Pawn...
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Spotify Daily Mix
+  location: <missing>
+
+[high-40] HIGH - same name, artist, album, and duration
+Key: {'name': 'first day of my life', 'artist': 'bright eyes', 'album': 'im wide awake its morning', 'albums': ["I'm Wide Awake It's Morning", "I'm Wide Awake, It's Morning"], 'duration_seconds': '189'}
+Warning: one or more local file tracks has no readable file path
+Warning: one or more tracks has scan warnings
+Warning: one or more candidates were not eligible as master because the local file was not verified on disk
+- MASTER: First Day Of My Life
+  persistent ID: 9EA2BA662B680383
+  album: I'm Wide Awake It's Morning
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Bright Eyes/I'm Wide Awake It's Morning/06 First Day Of My Life 2.m4a
+- copy: First Day Of My Life
+  persistent ID: 7873E87C15F847A1
+  album: I'm Wide Awake It's Morning
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Bright Eyes/I'm Wide Awake It's Morning/06 First Day Of My Life 1.m4a
+- copy: First Day Of My Life
+  persistent ID: D70CAF41ED6BD196
+  album: I'm Wide Awake, It's Morning
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 118007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path, preferred local track
+  editable playlists: <none captured>
+  location: <missing>
+- copy: First Day Of My Life
+  persistent ID: F8FF258C15776C8B
+  album: I'm Wide Awake It's Morning
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Bright Eyes/I'm Wide Awake It's Morning/06 First Day Of My Life.m4a
+- copy: First Day Of My Life
+  persistent ID: 332DA20FE6732FB3
+  album: I'm Wide Awake, It's Morning
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Bright Eyes/I'm Wide Awake, It's Morning/First Day Of My Life.mp3
+- copy: First Day Of My Life
+  persistent ID: A4013D73F82E39CC
+  album: I'm Wide Awake, It's Morning
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Adult Alternative, Spotify Daily Mix
+  location: /Volumes/Musique/iTunes/Music/Bright Eyes/I'm Wide Awake, It's Morning/First Day Of My Life.mp3
+- copy: First Day Of My Life
+  persistent ID: C95B7AD72C6279F5
+  album: I'm Wide Awake It's Morning
+  kind: Apple Music AAC audio file; bit rate: 192; sample rate: <missing>
+  quality score: 66925; reasons: AAC/M4A lossy format, 192 kbps, missing file path
+  editable playlists: Techno Alternative Progressive Music
+  location: <missing>
+
+[high-46] HIGH - same name, artist, album, and duration
+Key: {'name': 'flightless bird american mouth', 'artist': 'iron and wine', 'album': 'the shepherds dog', 'albums': ["The Shepherd's Dog"], 'duration_seconds': '239-241'}
+Warning: one or more tracks has scan warnings
+- MASTER: Flightless Bird, American Mouth
+  persistent ID: 739EF826055CFB0F
+  album: The Shepherd's Dog
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Shepherd's Dog/12 Flightless Bird, American Mouth 2.m4a
+- copy: Flightless Bird, American Mouth
+  persistent ID: 44F7C7D3698184B8
+  album: The Shepherd's Dog
+  kind: MPEG audio file; bit rate: 191; sample rate: 44100
+  quality score: 113356; reasons: MP3/MPEG lossy format, 191 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Shepherd's Dog/12 Flightless Bird, American Mouth 1.mp3
+- copy: Flightless Bird, American Mouth
+  persistent ID: 9E148B7A616EBD20
+  album: The Shepherd's Dog
+  kind: MPEG audio file; bit rate: 191; sample rate: 44100
+  quality score: 113356; reasons: MP3/MPEG lossy format, 191 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Shepherd's Dog/12 Flightless Bird, American Mouth 2.mp3
+- copy: Flightless Bird, American Mouth
+  persistent ID: C07D526835295AB8
+  album: The Shepherd's Dog
+  kind: MPEG audio file; bit rate: 191; sample rate: <missing>
+  quality score: 56915; reasons: MP3/MPEG lossy format, 191 kbps, missing file path
+  editable playlists: Mellow Drama
+  location: <missing>
+- copy: Flightless Bird, American Mouth
+  persistent ID: E41141B788316FCA
+  album: The Shepherd's Dog
+  kind: MPEG audio file; bit rate: 191; sample rate: 44100
+  quality score: 113356; reasons: MP3/MPEG lossy format, 191 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Shepherd's Dog/12 Flightless Bird, American Mouth.mp3
+- copy: Flightless Bird, American Mouth
+  persistent ID: 4BC2BE4AEC8858F8
+  album: The Shepherd's Dog
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Shepherd's Dog/12 Flightless Bird, American Mouth.m4a
+- copy: Flightless Bird, American Mouth
+  persistent ID: CEB099FF45857713
+  album: The Shepherd's Dog
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Shepherd's Dog/12 Flightless Bird, American Mouth 1.m4a
+
+[high-52] HIGH - same name, artist, album, and duration
+Key: {'name': 'gershwin they cant take that away from me', 'artist': 'fred astaire', 'album': 'the essential fred astaire', 'albums': ['The Essential Fred Astaire'], 'duration_seconds': '187-189'}
+Warning: one or more tracks has scan warnings
+- MASTER: Gershwin: They Can't Take That Away From Me
+  persistent ID: CD97A6C0A2F4F39D
+  album: The Essential Fred Astaire
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Essential Fred Astaire/04 Gershwin_ They Can't Take That Away From Me.m4a
+- copy: Gershwin: They Can't Take That Away From Me
+  persistent ID: 086039B51ED06868
+  album: The Essential Fred Astaire
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56924; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Gershwin: They Can't Take That Away From Me
+  persistent ID: 1095AC2BF4FBE937
+  album: The Essential Fred Astaire
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Essential Fred Astaire/04 Gershwin_ They Can't Take That Away From Me 2.mp3
+- copy: Gershwin: They Can't Take That Away From Me
+  persistent ID: 4EC977EFE2F7EF15
+  album: The Essential Fred Astaire
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Essential Fred Astaire/04 Gershwin_ They Can't Take That Away From Me.mp3
+- copy: Gershwin: They Can't Take That Away From Me
+  persistent ID: E625336543A5C380
+  album: The Essential Fred Astaire
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Essential Fred Astaire/04 Gershwin_ They Can't Take That Away From Me 1.mp3
+
+[high-56] HIGH - same name, artist, album, and duration
+Key: {'name': 'get outta my dreams get into my car', 'artist': 'various artists', 'album': 'the best eighties album in the world  ever disc 2', 'albums': ['The Best Eighties Album In The World ... Ever! [Disc 2]'], 'duration_seconds': '286'}
+- MASTER: Get Outta My Dreams, Get Into My Car
+  persistent ID: FBA95E5F17A6E6EC
+  album: The Best Eighties Album In The World ... Ever! [Disc 2]
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Best Eighties Album In The World ... Ever! [Disc 2]/2-08 Get Outta My Dreams, Get Into My Car 1.m4a
+- copy: Get Outta My Dreams, Get Into My Car
+  persistent ID: 56D56339C96F3470
+  album: The Best Eighties Album In The World ... Ever! [Disc 2]
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Best Eighties Album In The World ... Ever! [Disc 2]/2-08 Get Outta My Dreams, Get Into My Car 2.m4a
+- copy: Get Outta My Dreams, Get Into My Car
+  persistent ID: A7C8011E0D7FF00F
+  album: The Best Eighties Album In The World ... Ever! [Disc 2]
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Best Eighties Album In The World ... Ever! [Disc 2]/2-08 Get Outta My Dreams, Get Into My Car.m4a
+
+[high-58] HIGH - same name, artist, album, and duration
+Key: {'name': 'gorecki symphony of sorrowful songs symphony no3', 'artist': 'various artists', 'album': 'classical chillout platinum disc 4', 'albums': ['Classical Chillout Platinum [Disc 4]'], 'duration_seconds': '264'}
+- MASTER: Górecki: Symphony Of Sorrowful Songs, Symphony No.3
+  persistent ID: 591FCF96E77C86BB
+  album: Classical Chillout Platinum [Disc 4]
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum [Disc 4]/4-01 Górecki_ Symphony Of Sorrowful Songs, Symphony No.3.mp3
+- copy: Górecki: Symphony Of Sorrowful Songs, Symphony No.3
+  persistent ID: 08DDBA9C76F666CF
+  album: Classical Chillout Platinum [Disc 4]
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum [Disc 4]/4-01 Górecki_ Symphony Of Sorrowful Songs, Symphony No.3 1.mp3
+- copy: Górecki: Symphony Of Sorrowful Songs, Symphony No.3
+  persistent ID: 6924B64928FCBE59
+  album: Classical Chillout Platinum [Disc 4]
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum [Disc 4]/4-01 Górecki_ Symphony Of Sorrowful Songs, Symphony No.3 2.mp3
+
+[high-60] HIGH - same name, artist, album, and duration
+Key: {'name': 'greet death', 'artist': 'explosions in the sky', 'album': 'those who tell the truth shall die those who tell the truth shall live forever', 'albums': ['Those Who Tell The Truth Shall Die, Those Who Tell The Truth Shall Live Forever'], 'duration_seconds': '439'}
+- MASTER: Greet Death
+  persistent ID: 9C684D3A968724E9
+  album: Those Who Tell The Truth Shall Die, Those Who Tell The Truth Shall Live Forever
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124016; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Explosions In The Sky/Those Who Tell The Truth Shall Die, Those Who Tell The Truth Shall Live Forever/Greet Death.m4a
+- copy: Greet Death
+  persistent ID: 67F841583EE57531
+  album: Those Who Tell The Truth Shall Die, Those Who Tell The Truth Shall Live Forever
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124016; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Explosions In The Sky/Those Who Tell The Truth Shall Die, Those Who Tell The Truth Shall Live Forever/Greet Death.m4a
+- copy: Greet Death
+  persistent ID: 9A929809240791CF
+  album: Those Who Tell The Truth Shall Die, Those Who Tell The Truth Shall Live Forever
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Explosions In The Sky/Those Who Tell The Truth Shall Die, Those Who Tell The Truth Shall Live Forever/Greet Death.mp3
+- copy: Greet Death
+  persistent ID: B2AF4E9B64CB2116
+  album: Those Who Tell The Truth Shall Die, Those Who Tell The Truth Shall Live Forever
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Explosions In The Sky/Those Who Tell The Truth Shall Die, Those Who Tell The Truth Shall Live Forever/Greet Death.mp3
+
+[high-63] HIGH - same name, artist, album, and duration
+Key: {'name': 'guitar concerto in d major lar', 'artist': 'vivaldi', 'album': 'classical chillout platinum', 'albums': ['Classical Chillout Platinum'], 'duration_seconds': '324'}
+- MASTER: Guitar Concerto in D Major Lar
+  persistent ID: FA4A03D10AF0B5DA
+  album: Classical Chillout Platinum
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum/156 Guitar Concerto in D Major Lar 1.mp3
+- copy: Guitar Concerto in D Major Lar
+  persistent ID: 29C71C435AAD21ED
+  album: Classical Chillout Platinum
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum/156 Guitar Concerto in D Major Lar.mp3
+- copy: Guitar Concerto in D Major Lar
+  persistent ID: D958C1A57665FE52
+  album: Classical Chillout Platinum
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum/156 Guitar Concerto in D Major Lar 2.mp3
+
+[high-65] HIGH - same name, artist, album, and duration
+Key: {'name': 'happy sad', 'artist': 'gemma hayes', 'album': 'the roads dont love you', 'albums': ["The Roads Don't Love You"], 'duration_seconds': '261'}
+Warning: one or more tracks has scan warnings
+- MASTER: Happy Sad
+  persistent ID: 56391AB044EF3C79
+  album: The Roads Don't Love You
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Roads Don't Love You/03 Happy Sad.m4a
+- copy: Happy Sad
+  persistent ID: 6DC4B1EF97A3340C
+  album: The Roads Don't Love You
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Gemma Hayes/The Roads Don't Love You/03 Happy Sad.mp3
+- copy: Happy Sad
+  persistent ID: 986673040717D55C
+  album: The Roads Don't Love You
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Roads Don't Love You/Happy Sad.mp3
+- copy: Happy Sad
+  persistent ID: D14296CCB5322EB8
+  album: The Roads Don't Love You
+  kind: MPEG audio file; bit rate: 128; sample rate: <missing>
+  quality score: 56284; reasons: MP3/MPEG lossy format, 128 kbps, missing file path
+  editable playlists: Techno Alternative Progressive Music
+  location: <missing>
+- copy: Happy Sad
+  persistent ID: F1C39D7436356535
+  album: The Roads Don't Love You
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Roads Don't Love You/03 Happy Sad.mp3
+
+[high-69] HIGH - same name, artist, album, and duration
+Key: {'name': 'hold you in my arms', 'artist': 'ray lamontagne', 'album': 'trouble', 'albums': ['Trouble'], 'duration_seconds': '305-306'}
+Warning: one or more tracks has scan warnings
+- MASTER: Hold You In My Arms
+  persistent ID: A6493F229152F6E9
+  album: Trouble
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Trouble/03 Hold You In My Arms.m4a
+- copy: Hold You In My Arms
+  persistent ID: 31B5015FC667EBC6
+  album: Trouble
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Trouble/03 Hold You In My Arms.mp3
+- copy: Hold You In My Arms
+  persistent ID: 33ABB2E31E4267A7
+  album: Trouble
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Trouble/03 Hold You In My Arms.mp3
+- copy: Hold You In My Arms
+  persistent ID: CB195B9A7E0CF584
+  album: Trouble
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56927; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Mellow Drama
+  location: <missing>
+
+[high-72] HIGH - same name, artist, album, and duration
+Key: {'name': 'into the west', 'artist': 'howard shore', 'album': 'classical chillout platinum', 'albums': ['Classical Chillout Platinum'], 'duration_seconds': '278-280'}
+- MASTER: Into the West
+  persistent ID: 784DF33BBEC503EC
+  album: Classical Chillout Platinum
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum/102 Into the West.m4a
+- copy: Into the West
+  persistent ID: 2291D434254CAB4C
+  album: Classical Chillout Platinum
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum/102 Into the West 2.mp3
+- copy: Into the West
+  persistent ID: 6A1435D48BEE3D0C
+  album: Classical Chillout Platinum
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum/102 Into the West.mp3
+- copy: Into the West
+  persistent ID: F3E9C5741A17EC1F
+  album: Classical Chillout Platinum
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum/102 Into the West 1.mp3
+
+[high-75] HIGH - same name, artist, album, and duration
+Key: {'name': 'la felicita', 'artist': 'various artists', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '317'}
+- MASTER: La felicità
+  persistent ID: B40A08B0EAAE24BE
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/La felicità 1.mp3
+- copy: La felicità
+  persistent ID: 0F0F5D299C8F2916
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/La felicità.mp3
+- copy: La felicità
+  persistent ID: 1FF03AFBEDBB6913
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/La felicità 2.mp3
+
+[high-77] HIGH - same name, artist, album, and duration
+Key: {'name': 'la fine', 'artist': 'various artists', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '277'}
+- MASTER: La fine
+  persistent ID: A023D16093D11285
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/La fine.mp3
+- copy: La fine
+  persistent ID: 36077EABB088F3A9
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/La fine 1.mp3
+- copy: La fine
+  persistent ID: 416347D067536E0D
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/La fine 2.mp3
+
+[high-79] HIGH - same name, artist, album, and duration
+Key: {'name': 'lartista deluso', 'artist': 'various artists', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '258'}
+- MASTER: L'artista deluso
+  persistent ID: F61BF93E0049F438
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/L'artista deluso.mp3
+- copy: L'artista deluso
+  persistent ID: 3B5219E708F22AA9
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/L'artista deluso 2.mp3
+- copy: L'artista deluso
+  persistent ID: D9F25276C5918BA7
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/L'artista deluso 1.mp3
+
+[high-81] HIGH - same name, artist, album, and duration
+Key: {'name': 'last walk around mirror lake', 'artist': 'boom bip', 'album': 'all india radio radio', 'albums': ['All India Radio Radio'], 'duration_seconds': '271'}
+- MASTER: Last Walk Around Mirror Lake (Boards Of Canada Remix)
+  persistent ID: 93A4FD9A8D336F90
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Last Walk Around Mirror Lake (Boards Of Canada Remix).mp3
+- copy: Last Walk Around Mirror Lake (Boards Of Canada Remix)
+  persistent ID: 49CC432D1C4E1652
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Last Walk Around Mirror Lake (Boards Of Canada Remix) 1.mp3
+- copy: Last Walk Around Mirror Lake (Boards Of Canada Remix)
+  persistent ID: 56FF0D270BF5DDBC
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Last Walk Around Mirror Lake (Boards Of Canada Remix) 2.mp3
+
+[high-83] HIGH - same name, artist, album, and duration
+Key: {'name': 'learnin the blues', 'artist': 'frank sinatra and count basie', 'album': 'sinatrabasie', 'albums': ['Sinatra-Basie'], 'duration_seconds': '184'}
+- MASTER: Learnin' The Blues
+  persistent ID: DCA1EA947CF0EEB0
+  album: Sinatra-Basie
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Sinatra-Basie/Learnin' The Blues 2.mp3
+- copy: Learnin' The Blues
+  persistent ID: CF8A82058C5EEB22
+  album: Sinatra-Basie
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Sinatra-Basie/Learnin' The Blues.mp3
+
+[high-84] HIGH - same name, artist, album, and duration
+Key: {'name': 'london', 'artist': 'the crystal method', 'album': 'london', 'albums': ['London'], 'duration_seconds': '166'}
+- MASTER: London
+  persistent ID: 67EC69E7EE9E5E61
+  album: London
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/London/01 London.m4a
+- copy: London
+  persistent ID: 543F9ECCFE78388A
+  album: London
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/London/01 London.mp3
+- copy: London
+  persistent ID: F81FBD705B2F0387
+  album: London
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/London/01 London 1.mp3
+
+[high-86] HIGH - same name, artist, album, and duration
+Key: {'name': 'look twice', 'artist': 'the national bank', 'album': 'franchute', 'albums': ['Franchute'], 'duration_seconds': '288'}
+- MASTER: Look Twice
+  persistent ID: E52A0C45C6F09E8E
+  album: Franchute
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Franchute/Look Twice.mp3
+- copy: Look Twice
+  persistent ID: 0C5A51CE6AB82716
+  album: Franchute
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Franchute/Look Twice 2.mp3
+- copy: Look Twice
+  persistent ID: 1853CC7DA3DCD942
+  album: Franchute
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Franchute/Look Twice 1.mp3
+
+[high-88] HIGH - same name, artist, album, and duration
+Key: {'name': 'love my soul', 'artist': 'cafe del mar', 'album': 'cafe del mar vol 14 disc 2', 'albums': ['Café Del Mar, Vol. 14 [Disc 2]'], 'duration_seconds': '256'}
+- MASTER: Love My Soul
+  persistent ID: CB6FCC76DD238EC9
+  album: Café Del Mar, Vol. 14 [Disc 2]
+  kind: MPEG audio file; bit rate: 231; sample rate: 44100
+  quality score: 113758; reasons: MP3/MPEG lossy format, 231 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Café Del Mar, Vol. 14 [Disc 2]/2-04 Love My Soul.mp3
+- copy: Love My Soul
+  persistent ID: 14E7048D1F07DD65
+  album: Café Del Mar, Vol. 14 [Disc 2]
+  kind: MPEG audio file; bit rate: 231; sample rate: 44100
+  quality score: 113758; reasons: MP3/MPEG lossy format, 231 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Café Del Mar, Vol. 14 [Disc 2]/2-04 Love My Soul.mp3
+- copy: Love My Soul
+  persistent ID: 8773EB8D0E1674AB
+  album: Café Del Mar, Vol. 14 [Disc 2]
+  kind: MPEG audio file; bit rate: 231; sample rate: 44100
+  quality score: 113758; reasons: MP3/MPEG lossy format, 231 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Café Del Mar, Vol. 14 [Disc 2]/2-04 Love My Soul 1.mp3
+
+[high-90] HIGH - same name, artist, album, and duration
+Key: {'name': 'magicman', 'artist': 'bonobo', 'album': 'one offs remixes  b sides', 'albums': ['One Offs, Remixes & B Sides'], 'duration_seconds': '278'}
+- MASTER: Magicman
+  persistent ID: 2C6C6CE267CB2A1B
+  album: One Offs, Remixes & B Sides
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/One Offs, Remixes & B Sides/10 Magicman.m4a
+- copy: Magicman
+  persistent ID: DDAA17EE2144F52F
+  album: One Offs, Remixes & B Sides
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/One Offs, Remixes & B Sides/10 Magicman.m4a
+- copy: Magicman
+  persistent ID: 463CAD71EAC4C684
+  album: One Offs, Remixes & B Sides
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/One Offs, Remixes & B Sides/10 Magicman.mp3
+- copy: Magicman
+  persistent ID: A8A2C2BF668BCE96
+  album: One Offs, Remixes & B Sides
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/One Offs, Remixes & B Sides/10 Magicman.mp3
+- copy: Magicman
+  persistent ID: EDCDEF758C0AFF6D
+  album: One Offs, Remixes & B Sides
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/One Offs, Remixes & B Sides/10 Magicman 1.mp3
+
+[high-94] HIGH - same name, artist, album, and duration
+Key: {'name': 'margherita', 'artist': 'amba', 'album': 'enigma radio', 'albums': ['Enigma Radio'], 'duration_seconds': '351'}
+Warning: one or more tracks has scan warnings
+- MASTER: Margherita
+  persistent ID: 24995F023CA96F99
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Margherita.mp3
+- copy: Margherita
+  persistent ID: 1419B08E6433ED6C
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Margherita 2.mp3
+- copy: Margherita
+  persistent ID: 14C4657BFA989D82
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56928; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-96] HIGH - same name, artist, album, and duration
+Key: {'name': 'milk and lemon', 'artist': 'various artists', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '286'}
+- MASTER: Milk and lemon
+  persistent ID: DDBA06F1E9E03D56
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Milk and lemon.mp3
+- copy: Milk and lemon
+  persistent ID: 8A1852FA768E9D8E
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Milk and lemon 2.mp3
+- copy: Milk and lemon
+  persistent ID: 8B5EF6EF18FDC227
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Milk and lemon 1.mp3
+
+[high-98] HIGH - same name, artist, album, and duration
+Key: {'name': 'mozart piano sonata 17 in b flat k 570  adagio', 'artist': 'jeno jando', 'album': 'classical chillout platinum disc 1', 'albums': ['Classical Chillout Platinum [Disc 1]'], 'duration_seconds': '371'}
+- MASTER: Mozart: Piano Sonata #17 In B Flat, K 570 - Adagio
+  persistent ID: C74DA52C7B31BC28
+  album: Classical Chillout Platinum [Disc 1]
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum [Disc 1]/12 Mozart_ Piano Sonata #17 In B Flat, K 570 - Adagio.mp3
+- copy: Mozart: Piano Sonata #17 In B Flat, K 570 - Adagio
+  persistent ID: 3E5AAE4C4BA501AD
+  album: Classical Chillout Platinum [Disc 1]
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112726; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum [Disc 1]/12 Mozart_ Piano Sonata #17 In B Flat, K 570 - Adagio 1.mp3
+
+[high-99] HIGH - same name, artist, album, and duration
+Key: {'name': 'no regrets', 'artist': 'edith piaf', 'album': 'edith piaf  13 integrale et plus', 'albums': ['Edith Piaf - 13- Integrale Et Plus'], 'duration_seconds': '148'}
+- MASTER: No Regrets (Non, Je Ne Regrette Rien)
+  persistent ID: D31CDCD8703C1705
+  album: Edith Piaf - 13- Integrale Et Plus
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Edith Piaf - 13- Integrale Et Plus/13 No Regrets (Non, Je Ne Regrette Rien).m4a
+- copy: No Regrets (Non, Je Ne Regrette Rien)
+  persistent ID: 4D073676EF39CDC4
+  album: Edith Piaf - 13- Integrale Et Plus
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Edith Piaf - 13- Integrale Et Plus/13 No Regrets (Non, Je Ne Regrette Rien) 2.m4a
+- copy: No Regrets (Non, Je Ne Regrette Rien)
+  persistent ID: 8B0D70A5A1F57623
+  album: Edith Piaf - 13- Integrale Et Plus
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124006; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Edith Piaf - 13- Integrale Et Plus/13 No Regrets (Non, Je Ne Regrette Rien) 1.m4a
+- copy: No Regrets (Non, Je Ne Regrette Rien)
+  persistent ID: 09FA7E9D6BE8DE1E
+  album: Edith Piaf - 13- Integrale Et Plus
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Edith Piaf - 13- Integrale Et Plus/13 No Regrets (Non, Je Ne Regrette Rien) 1.mp3
+- copy: No Regrets (Non, Je Ne Regrette Rien)
+  persistent ID: 2E1868FFAC1B053C
+  album: Edith Piaf - 13- Integrale Et Plus
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Edith Piaf - 13- Integrale Et Plus/13 No Regrets (Non, Je Ne Regrette Rien).mp3
+
+[high-103] HIGH - same name, artist, album, and duration
+Key: {'name': 'no regrets', 'artist': 'edith piaf', 'album': 'pink martini radio', 'albums': ['Pink Martini Radio'], 'duration_seconds': '148'}
+- MASTER: No Regrets (Non, je ne regrette rien)
+  persistent ID: F68A095DEDC3D66C
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/No Regrets (Non, je ne regrette rien) 3.mp3
+- copy: No Regrets (Non, je ne regrette rien)
+  persistent ID: 0D24CE4982C7EC01
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/No Regrets (Non, je ne regrette rien) 2.mp3
+- copy: No Regrets (Non, je ne regrette rien)
+  persistent ID: 27F04D2A0E4E8A91
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/No Regrets (Non, je ne regrette rien) 4.mp3
+- copy: No Regrets (Non, je ne regrette rien)
+  persistent ID: 2BD2FF44599AE47D
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/No Regrets (Non, je ne regrette rien).mp3
+- copy: No Regrets (Non, je ne regrette rien)
+  persistent ID: 94720C372EDCFEFF
+  album: Pink Martini Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Pink Martini Radio/No Regrets (Non, je ne regrette rien) 1.mp3
+
+[high-107] HIGH - same name, artist, album, and duration
+Key: {'name': 'noctuary', 'artist': 'bonobo', 'album': 'recurring  the live sessions ep', 'albums': ['Recurring - The Live Sessions EP'], 'duration_seconds': '274'}
+- MASTER: Noctuary (live version)
+  persistent ID: 09FE6A6976467538
+  album: Recurring - The Live Sessions EP
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Recurring - The Live Sessions EP/01 Noctuary (live version).m4a
+- copy: Noctuary (live version)
+  persistent ID: 455B53E6C1E76BF0
+  album: Recurring - The Live Sessions EP
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Recurring - The Live Sessions EP/01 Noctuary (live version).mp3
+- copy: Noctuary (live version)
+  persistent ID: C40460B829B2FDA3
+  album: Recurring - The Live Sessions EP
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Recurring - The Live Sessions EP/01 Noctuary (live version) 1.mp3
+
+[high-109] HIGH - same name, artist, album, and duration
+Key: {'name': 'on the wind', 'artist': 'blue stone', 'album': 'enigma radio', 'albums': ['Enigma Radio'], 'duration_seconds': '249'}
+- MASTER: On The Wind
+  persistent ID: BFDD89472C893C41
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/On The Wind.mp3
+- copy: On The Wind
+  persistent ID: 702CB1594F942E4F
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/On The Wind 1.mp3
+- copy: On The Wind
+  persistent ID: A536E3A9C3D251C9
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/On The Wind 2.mp3
+
+[high-112] HIGH - same name, artist, album, and duration
+Key: {'name': 'promises promises', 'artist': 'various artists', 'album': 'living in oblivion the 80s greatest hits vol 5', 'albums': ["Living In Oblivion: The 80's Greatest Hits, Vol. 5"], 'duration_seconds': '231'}
+- MASTER: Promises, Promises
+  persistent ID: E123AE0FD5E0C708
+  album: Living In Oblivion: The 80's Greatest Hits, Vol. 5
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Living In Oblivion_ The 80's Greatest Hits, Vol. 5/5-03 Promises, Promises 1.m4a
+- copy: Promises, Promises
+  persistent ID: B4A863131B42CF17
+  album: Living In Oblivion: The 80's Greatest Hits, Vol. 5
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Living In Oblivion_ The 80's Greatest Hits, Vol. 5/5-03 Promises, Promises.m4a
+- copy: Promises, Promises
+  persistent ID: B4ABE1348B9351A1
+  album: Living In Oblivion: The 80's Greatest Hits, Vol. 5
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Living In Oblivion_ The 80's Greatest Hits, Vol. 5/5-03 Promises, Promises 2.m4a
+
+[high-114] HIGH - same name, artist, album, and duration
+Key: {'name': 'rocket man', 'artist': 'elton john', 'album': 'honky chateau', 'albums': ['Honky Chateau'], 'duration_seconds': '282'}
+- MASTER: Rocket Man (I Think It's Going To Be A Long, Long Time)
+  persistent ID: C2AC9BD4303DB2B2
+  album: Honky Chateau
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Honky Chateau/05 Rocket Man (I Think It's Going To Be A Long, Long Time) 1.m4a
+- copy: Rocket Man (I Think It's Going To Be A Long, Long Time)
+  persistent ID: 22044F775F35DCDA
+  album: Honky Chateau
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Honky Chateau/05 Rocket Man (I Think It's Going To Be A Long, Long Time) 2.m4a
+- copy: Rocket Man (I Think It's Going To Be A Long, Long Time)
+  persistent ID: 9C1590508E0BA10F
+  album: Honky Chateau
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Honky Chateau/05 Rocket Man (I Think It's Going To Be A Long, Long Time).m4a
+
+[high-116] HIGH - same name, artist, album, and duration
+Key: {'name': 'seduction', 'artist': 'bassic', 'album': 'all india radio radio', 'albums': ['All India Radio Radio'], 'duration_seconds': '287'}
+- MASTER: Seduction
+  persistent ID: 2FF1AF92BC48A178
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Seduction 1.mp3
+- copy: Seduction
+  persistent ID: 02DACD9C7CA1058D
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Seduction 2.mp3
+- copy: Seduction
+  persistent ID: 298CA3CFEFDF65CE
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Seduction.mp3
+
+[high-118] HIGH - same name, artist, album, and duration
+Key: {'name': 'sirens', 'artist': 'elefant', 'album': 'tapm', 'albums': ['TAPM'], 'duration_seconds': '228'}
+- MASTER: Sirens
+  persistent ID: 5E63BBDCF288668E
+  album: TAPM
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/TAPM/Sirens 2.mp3
+- copy: Sirens
+  persistent ID: 15E038E583A7BB83
+  album: TAPM
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/TAPM/Sirens.mp3
+- copy: Sirens
+  persistent ID: 3AF64961D07ADA9A
+  album: TAPM
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/TAPM/Sirens 1.mp3
+
+[high-120] HIGH - same name, artist, album, and duration
+Key: {'name': 'smile', 'artist': 'elvis costello and the imposters', 'album': 'cruel smile', 'albums': ['Cruel Smile'], 'duration_seconds': '186'}
+- MASTER: Smile
+  persistent ID: 3FFEBAAB78603662
+  album: Cruel Smile
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Cruel Smile/01 Smile.m4a
+- copy: Smile
+  persistent ID: 072306A335311260
+  album: Cruel Smile
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Cruel Smile/01 Smile.mp3
+- copy: Smile
+  persistent ID: 9AF35A78EA2CB165
+  album: Cruel Smile
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Cruel Smile/01 Smile 1.mp3
+
+[high-122] HIGH - same name, artist, album, and duration
+Key: {'name': 'so nice', 'artist': 'astrud gilberto and walter wanderley', 'album': 'a certain smile a certain sadness', 'albums': ['A Certain Smile, A Certain Sadness'], 'duration_seconds': '162-163'}
+- MASTER: So Nice (Summer Samba)
+  persistent ID: 53B11F2F80F3B474
+  album: A Certain Smile, A Certain Sadness
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/A Certain Smile, A Certain Sadness/04 So Nice (Summer Samba).m4a
+- copy: So Nice (Summer Samba)
+  persistent ID: CEA9243CD674D593
+  album: A Certain Smile, A Certain Sadness
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/A Certain Smile, A Certain Sadness/04 So Nice (Summer Samba).m4a
+- copy: So Nice (Summer Samba)
+  persistent ID: 4C9A7BB3922988BB
+  album: A Certain Smile, A Certain Sadness
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/A Certain Smile, A Certain Sadness/04 So Nice (Summer Samba) 1.mp3
+- copy: So Nice (Summer Samba)
+  persistent ID: D0480C4AF34CC32B
+  album: A Certain Smile, A Certain Sadness
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/A Certain Smile, A Certain Sadness/04 So Nice (Summer Samba).mp3
+- copy: So Nice (Summer Samba)
+  persistent ID: EC1CF95F3BC21E1B
+  album: A Certain Smile, A Certain Sadness
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/A Certain Smile, A Certain Sadness/04 So Nice (Summer Samba).mp3
+
+[high-126] HIGH - same name, artist, album, and duration
+Key: {'name': 'sonata no 1 in d major for violin and piano op 12 ii tema con variazioni  andante con moto', 'artist': 'various artists', 'album': 'the 99 most essential beethoven masterpieces', 'albums': ['The 99 Most Essential Beethoven Masterpieces'], 'duration_seconds': '471'}
+- MASTER: Sonata No. 1 in D Major for Violin and Piano, Op. 12: II. Tema con variazioni - Andante con moto
+  persistent ID: 4639B61957352208
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124017; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/49 Sonata No. 1 in D Major for Violin and Piano, Op. 12_ II. Tema con variazioni - Andante con moto.m4a
+- copy: Sonata No. 1 in D Major for Violin and Piano, Op. 12: II. Tema con variazioni - Andante con moto
+  persistent ID: E6C9A9096505E770
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124017; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/49 Sonata No. 1 in D Major for Violin and Piano, Op. 12_ II. Tema con variazioni - Andante con moto 1.m4a
+- copy: Sonata No. 1 in D Major for Violin and Piano, Op. 12: II. Tema con variazioni - Andante con moto
+  persistent ID: EABA2DA49B8EE63D
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124017; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/49 Sonata No. 1 in D Major for Violin and Piano, Op. 12_ II. Tema con variazioni - Andante con moto 2.m4a
+- copy: Sonata No. 1 in D Major for Violin and Piano, Op. 12: II. Tema con variazioni - Andante con moto
+  persistent ID: 0953E2EC6A9B2392
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 213; sample rate: 44100
+  quality score: 113583; reasons: MP3/MPEG lossy format, 213 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/49 Sonata No. 1 in D Major for Violin and Piano, Op. 12_ II. Tema con variazioni - Andante con moto.mp3
+- copy: Sonata No. 1 in D Major for Violin and Piano, Op. 12: II. Tema con variazioni - Andante con moto
+  persistent ID: 8C8F19FACF6CCDCC
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 213; sample rate: 44100
+  quality score: 113583; reasons: MP3/MPEG lossy format, 213 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/49 Sonata No. 1 in D Major for Violin and Piano, Op. 12_ II. Tema con variazioni - Andante con moto 1.mp3
+
+[high-130] HIGH - same name, artist, album, and duration
+Key: {'name': 'sonata no 17 in d minor for piano op 312  i largo  allegro', 'artist': 'various artists', 'album': 'the 99 most essential beethoven masterpieces', 'albums': ['The 99 Most Essential Beethoven Masterpieces'], 'duration_seconds': '637'}
+- MASTER: Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): I. Largo - Allegro
+  persistent ID: 9F77114CB446043F
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124022; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/32 Sonata No. 17 in D Minor for Piano, Op. 31_2 (The Tempest)_ I. Largo - Allegro.m4a
+- copy: Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): I. Largo - Allegro
+  persistent ID: 404807934CD8399B
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124022; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/32 Sonata No. 17 in D Minor for Piano, Op. 31_2 (The Tempest)_ I. Largo - Allegro 2.m4a
+- copy: Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): I. Largo - Allegro
+  persistent ID: 718305EF012C030D
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124022; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/32 Sonata No. 17 in D Minor for Piano, Op. 31_2 (The Tempest)_ I. Largo - Allegro 1.m4a
+- copy: Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): I. Largo - Allegro
+  persistent ID: 9DC1AB71576D30EB
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 217; sample rate: 44100
+  quality score: 113628; reasons: MP3/MPEG lossy format, 217 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/32 Sonata No. 17 in D Minor for Piano, Op. 31_2 (The Tempest)_ I. Largo - Allegro.mp3
+- copy: Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): I. Largo - Allegro
+  persistent ID: FC9E456ED4D83835
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 217; sample rate: 44100
+  quality score: 113628; reasons: MP3/MPEG lossy format, 217 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/32 Sonata No. 17 in D Minor for Piano, Op. 31_2 (The Tempest)_ I. Largo - Allegro 1.mp3
+
+[high-134] HIGH - same name, artist, album, and duration
+Key: {'name': 'sonata no 17 in d minor for piano op 312  iii allegretto', 'artist': 'various artists', 'album': 'the 99 most essential beethoven masterpieces', 'albums': ['The 99 Most Essential Beethoven Masterpieces'], 'duration_seconds': '461'}
+- MASTER: Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): III. Allegretto
+  persistent ID: E30B19B19B2C7409
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124016; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/46 Sonata No. 17 in D Minor for Piano, Op. 31_2 (The Tempest)_ III. Allegretto.m4a
+- copy: Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): III. Allegretto
+  persistent ID: 9D5D1FEC88513947
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124016; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/46 Sonata No. 17 in D Minor for Piano, Op. 31_2 (The Tempest)_ III. Allegretto 1.m4a
+- copy: Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): III. Allegretto
+  persistent ID: 07763DEFA70830E6
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 209; sample rate: 44100
+  quality score: 113543; reasons: MP3/MPEG lossy format, 209 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/46 Sonata No. 17 in D Minor for Piano, Op. 31_2 (The Tempest)_ III. Allegretto 2.mp3
+- copy: Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): III. Allegretto
+  persistent ID: 15D6B32C8F59D890
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 209; sample rate: 44100
+  quality score: 113543; reasons: MP3/MPEG lossy format, 209 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/46 Sonata No. 17 in D Minor for Piano, Op. 31_2 (The Tempest)_ III. Allegretto 1.mp3
+- copy: Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): III. Allegretto
+  persistent ID: 9B63CB5ABD90024E
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 209; sample rate: 44100
+  quality score: 113543; reasons: MP3/MPEG lossy format, 209 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/46 Sonata No. 17 in D Minor for Piano, Op. 31_2 (The Tempest)_ III. Allegretto.mp3
+
+[high-138] HIGH - same name, artist, album, and duration
+Key: {'name': 'sonata no 2 in a major for violin and piano op 12 ii andante piu tosto  allegretto', 'artist': 'various artists', 'album': 'the 99 most essential beethoven masterpieces', 'albums': ['The 99 Most Essential Beethoven Masterpieces'], 'duration_seconds': '361'}
+- MASTER: Sonata No. 2 in A Major for Violin and Piano, Op. 12: II. Andante più tosto - Allegretto
+  persistent ID: EB6C232A8AFAFC7C
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/57 Sonata No. 2 in A Major for Violin and Piano, Op. 12_ II. Andante più tosto - Allegretto.m4a
+- copy: Sonata No. 2 in A Major for Violin and Piano, Op. 12: II. Andante più tosto - Allegretto
+  persistent ID: 047444F6281E6620
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/57 Sonata No. 2 in A Major for Violin and Piano, Op. 12_ II. Andante più tosto - Allegretto 1.m4a
+- copy: Sonata No. 2 in A Major for Violin and Piano, Op. 12: II. Andante più tosto - Allegretto
+  persistent ID: 1D48955F82052373
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 204; sample rate: 44100
+  quality score: 113490; reasons: MP3/MPEG lossy format, 204 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/57 Sonata No. 2 in A Major for Violin and Piano, Op. 12_ II. Andante più tosto - Allegretto 1.mp3
+- copy: Sonata No. 2 in A Major for Violin and Piano, Op. 12: II. Andante più tosto - Allegretto
+  persistent ID: 1D5099B9FB5849A2
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 204; sample rate: 44100
+  quality score: 113490; reasons: MP3/MPEG lossy format, 204 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/57 Sonata No. 2 in A Major for Violin and Piano, Op. 12_ II. Andante più tosto - Allegretto.mp3
+- copy: Sonata No. 2 in A Major for Violin and Piano, Op. 12: II. Andante più tosto - Allegretto
+  persistent ID: 7722AF36DAFC7539
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 204; sample rate: 44100
+  quality score: 113490; reasons: MP3/MPEG lossy format, 204 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/57 Sonata No. 2 in A Major for Violin and Piano, Op. 12_ II. Andante più tosto - Allegretto 2.mp3
+
+[high-142] HIGH - same name, artist, album, and duration
+Key: {'name': 'sonata no 3 in a major for cello and piano op 69 ii scherzo allegro molto', 'artist': 'various artists', 'album': 'the 99 most essential beethoven masterpieces', 'albums': ['The 99 Most Essential Beethoven Masterpieces'], 'duration_seconds': '352'}
+- MASTER: Sonata No. 3 in A Major for Cello and Piano, Op. 69: II. Scherzo: Allegro molto
+  persistent ID: A2BFDE151222EA24
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/39 Sonata No. 3 in A Major for Cello and Piano, Op. 69_ II. Scherzo_ Allegro molto 1.m4a
+- copy: Sonata No. 3 in A Major for Cello and Piano, Op. 69: II. Scherzo: Allegro molto
+  persistent ID: 13D47FBF73BE238D
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/39 Sonata No. 3 in A Major for Cello and Piano, Op. 69_ II. Scherzo_ Allegro molto.m4a
+- copy: Sonata No. 3 in A Major for Cello and Piano, Op. 69: II. Scherzo: Allegro molto
+  persistent ID: 93454948D3808938
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/39 Sonata No. 3 in A Major for Cello and Piano, Op. 69_ II. Scherzo_ Allegro molto 2.m4a
+- copy: Sonata No. 3 in A Major for Cello and Piano, Op. 69: II. Scherzo: Allegro molto
+  persistent ID: 953C662D389A0B53
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 199; sample rate: 44100
+  quality score: 113439; reasons: MP3/MPEG lossy format, 199 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/39 Sonata No. 3 in A Major for Cello and Piano, Op. 69_ II. Scherzo_ Allegro molto 1.mp3
+- copy: Sonata No. 3 in A Major for Cello and Piano, Op. 69: II. Scherzo: Allegro molto
+  persistent ID: A55739C8286CFDC2
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 199; sample rate: 44100
+  quality score: 113439; reasons: MP3/MPEG lossy format, 199 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/39 Sonata No. 3 in A Major for Cello and Piano, Op. 69_ II. Scherzo_ Allegro molto.mp3
+
+[high-146] HIGH - same name, artist, album, and duration
+Key: {'name': 'sonata no 3 in a major for cello and piano op 69 iii adagio cantabile  allegro vivace', 'artist': 'various artists', 'album': 'the 99 most essential beethoven masterpieces', 'albums': ['The 99 Most Essential Beethoven Masterpieces'], 'duration_seconds': '550'}
+- MASTER: Sonata No. 3 in A Major for Cello and Piano, Op. 69: III. Adagio cantabile - Allegro vivace
+  persistent ID: F0F7F3526344FC0C
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124019; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/51 Sonata No. 3 in A Major for Cello and Piano, Op. 69_ III. Adagio cantabile - Allegro vivace 1.m4a
+- copy: Sonata No. 3 in A Major for Cello and Piano, Op. 69: III. Adagio cantabile - Allegro vivace
+  persistent ID: 56F52FCD7C48E290
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124019; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/51 Sonata No. 3 in A Major for Cello and Piano, Op. 69_ III. Adagio cantabile - Allegro vivace.m4a
+- copy: Sonata No. 3 in A Major for Cello and Piano, Op. 69: III. Adagio cantabile - Allegro vivace
+  persistent ID: 06C831508FB8AC40
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 197; sample rate: 44100
+  quality score: 113424; reasons: MP3/MPEG lossy format, 197 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/51 Sonata No. 3 in A Major for Cello and Piano, Op. 69_ III. Adagio cantabile - Allegro vivace 1.mp3
+- copy: Sonata No. 3 in A Major for Cello and Piano, Op. 69: III. Adagio cantabile - Allegro vivace
+  persistent ID: 5C7621428E7D5753
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 197; sample rate: 44100
+  quality score: 113424; reasons: MP3/MPEG lossy format, 197 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/51 Sonata No. 3 in A Major for Cello and Piano, Op. 69_ III. Adagio cantabile - Allegro vivace 2.mp3
+- copy: Sonata No. 3 in A Major for Cello and Piano, Op. 69: III. Adagio cantabile - Allegro vivace
+  persistent ID: D88B5828B05C088C
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 197; sample rate: 44100
+  quality score: 113424; reasons: MP3/MPEG lossy format, 197 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/51 Sonata No. 3 in A Major for Cello and Piano, Op. 69_ III. Adagio cantabile - Allegro vivace.mp3
+
+[high-150] HIGH - same name, artist, album, and duration
+Key: {'name': 'sonata no 4 in a minor for violin and piano op 23 i presto', 'artist': 'various artists', 'album': 'the 99 most essential beethoven masterpieces', 'albums': ['The 99 Most Essential Beethoven Masterpieces'], 'duration_seconds': '327'}
+- MASTER: Sonata No. 4 in A Minor for Violin and Piano, Op. 23: I. Presto
+  persistent ID: F406C54AFEF60C77
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/22 Sonata No. 4 in A Minor for Violin and Piano, Op. 23_ I. Presto 1.m4a
+- copy: Sonata No. 4 in A Minor for Violin and Piano, Op. 23: I. Presto
+  persistent ID: 506152CCEB003E1C
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/22 Sonata No. 4 in A Minor for Violin and Piano, Op. 23_ I. Presto.m4a
+- copy: Sonata No. 4 in A Minor for Violin and Piano, Op. 23: I. Presto
+  persistent ID: 22B0789D592FC49D
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 222; sample rate: 44100
+  quality score: 113670; reasons: MP3/MPEG lossy format, 222 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/22 Sonata No. 4 in A Minor for Violin and Piano, Op. 23_ I. Presto 2.mp3
+- copy: Sonata No. 4 in A Minor for Violin and Piano, Op. 23: I. Presto
+  persistent ID: A00BAD4F166A106F
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 222; sample rate: 44100
+  quality score: 113670; reasons: MP3/MPEG lossy format, 222 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/22 Sonata No. 4 in A Minor for Violin and Piano, Op. 23_ I. Presto.mp3
+- copy: Sonata No. 4 in A Minor for Violin and Piano, Op. 23: I. Presto
+  persistent ID: E0E313570D222EB8
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 222; sample rate: 44100
+  quality score: 113670; reasons: MP3/MPEG lossy format, 222 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/22 Sonata No. 4 in A Minor for Violin and Piano, Op. 23_ I. Presto 1.mp3
+
+[high-154] HIGH - same name, artist, album, and duration
+Key: {'name': 'sonata no 5 in f major for violin and piano op 24 spring i allegro', 'artist': 'various artists', 'album': 'the 99 most essential beethoven masterpieces', 'albums': ['The 99 Most Essential Beethoven Masterpieces'], 'duration_seconds': '533'}
+- MASTER: Sonata No. 5 in F Major for Violin and Piano, Op. 24 "Spring": I. Allegro
+  persistent ID: 6EDDDB1F3599ABA6
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124019; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/04 Sonata No. 5 in F Major for Violin and Piano, Op. 24 _Spring__ I. Allegro.m4a
+- copy: Sonata No. 5 in F Major for Violin and Piano, Op. 24 "Spring": I. Allegro
+  persistent ID: 0E40CC5C708A810A
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124019; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/04 Sonata No. 5 in F Major for Violin and Piano, Op. 24 _Spring__ I. Allegro 2.m4a
+- copy: Sonata No. 5 in F Major for Violin and Piano, Op. 24 "Spring": I. Allegro
+  persistent ID: EACAD1EDE0230B71
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124019; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/04 Sonata No. 5 in F Major for Violin and Piano, Op. 24 _Spring__ I. Allegro 1.m4a
+- copy: Sonata No. 5 in F Major for Violin and Piano, Op. 24 "Spring": I. Allegro
+  persistent ID: 28984EC7D2B994AE
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 225; sample rate: 44100
+  quality score: 113706; reasons: MP3/MPEG lossy format, 225 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/04 Sonata No. 5 in F Major for Violin and Piano, Op. 24 _Spring__ I. Allegro.mp3
+- copy: Sonata No. 5 in F Major for Violin and Piano, Op. 24 "Spring": I. Allegro
+  persistent ID: 74BB0970F773137F
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 225; sample rate: 44100
+  quality score: 113706; reasons: MP3/MPEG lossy format, 225 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/04 Sonata No. 5 in F Major for Violin and Piano, Op. 24 _Spring__ I. Allegro 1.mp3
+
+[high-158] HIGH - same name, artist, album, and duration
+Key: {'name': 'sonata no 7 in c minor for violin and piano op 30 ii adagio cantabile', 'artist': 'various artists', 'album': 'the 99 most essential beethoven masterpieces', 'albums': ['The 99 Most Essential Beethoven Masterpieces'], 'duration_seconds': '570'}
+- MASTER: Sonata No. 7 in C Minor for Violin and Piano, Op. 30: II. Adagio cantabile
+  persistent ID: BF1A21F7C2B2ADCB
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124020; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/29 Sonata No. 7 in C Minor for Violin and Piano, Op. 30_ II. Adagio cantabile 1.m4a
+- copy: Sonata No. 7 in C Minor for Violin and Piano, Op. 30: II. Adagio cantabile
+  persistent ID: BF158D6E695D8D6E
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124020; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/29 Sonata No. 7 in C Minor for Violin and Piano, Op. 30_ II. Adagio cantabile.m4a
+- copy: Sonata No. 7 in C Minor for Violin and Piano, Op. 30: II. Adagio cantabile
+  persistent ID: 24671C95032001F7
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 212; sample rate: 44100
+  quality score: 113576; reasons: MP3/MPEG lossy format, 212 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/29 Sonata No. 7 in C Minor for Violin and Piano, Op. 30_ II. Adagio cantabile 2.mp3
+- copy: Sonata No. 7 in C Minor for Violin and Piano, Op. 30: II. Adagio cantabile
+  persistent ID: 46B061953DC69226
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 212; sample rate: 44100
+  quality score: 113576; reasons: MP3/MPEG lossy format, 212 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/29 Sonata No. 7 in C Minor for Violin and Piano, Op. 30_ II. Adagio cantabile.mp3
+- copy: Sonata No. 7 in C Minor for Violin and Piano, Op. 30: II. Adagio cantabile
+  persistent ID: 7BAACEA10840D995
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 212; sample rate: 44100
+  quality score: 113576; reasons: MP3/MPEG lossy format, 212 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/29 Sonata No. 7 in C Minor for Violin and Piano, Op. 30_ II. Adagio cantabile 1.mp3
+
+[high-162] HIGH - same name, artist, album, and duration
+Key: {'name': 'sonata no 8 in c minor for piano op 13 pathetique ii adagio cantabile', 'artist': 'various artists', 'album': 'the 99 most essential beethoven masterpieces', 'albums': ['The 99 Most Essential Beethoven Masterpieces'], 'duration_seconds': '341'}
+- MASTER: Sonata No. 8 in C Minor for Piano, Op. 13 "Pathétique": II. Adagio cantabile
+  persistent ID: B1B524402A40A2A5
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/09 Sonata No. 8 in C Minor for Piano, Op. 13 _Pathétique__ II. Adagio cantabile.m4a
+- copy: Sonata No. 8 in C Minor for Piano, Op. 13 "Pathétique": II. Adagio cantabile
+  persistent ID: EA05CA0E80BA0A62
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/09 Sonata No. 8 in C Minor for Piano, Op. 13 _Pathétique__ II. Adagio cantabile 1.m4a
+- copy: Sonata No. 8 in C Minor for Piano, Op. 13 "Pathétique": II. Adagio cantabile
+  persistent ID: 5F5E962E3802553D
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 221; sample rate: 44100
+  quality score: 113660; reasons: MP3/MPEG lossy format, 221 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/09 Sonata No. 8 in C Minor for Piano, Op. 13 _Pathétique__ II. Adagio cantabile 1.mp3
+- copy: Sonata No. 8 in C Minor for Piano, Op. 13 "Pathétique": II. Adagio cantabile
+  persistent ID: 9A41D2BB5F46BDEE
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 221; sample rate: 44100
+  quality score: 113660; reasons: MP3/MPEG lossy format, 221 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/09 Sonata No. 8 in C Minor for Piano, Op. 13 _Pathétique__ II. Adagio cantabile.mp3
+
+[high-165] HIGH - same name, artist, album, and duration
+Key: {'name': 'sonata no 9 in a major for violin and piano op 47 kreutzer sonata i adagio sostenuto  presto', 'artist': 'various artists', 'album': 'the 99 most essential beethoven masterpieces', 'albums': ['The 99 Most Essential Beethoven Masterpieces'], 'duration_seconds': '831'}
+- MASTER: Sonata No. 9 in A Major for Violin and Piano, Op. 47, "Kreutzer Sonata": I. Adagio sostenuto - Presto
+  persistent ID: E9865B77B428AD26
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124028; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/14 Sonata No. 9 in A Major for Violin and Piano, Op. 47, _Kreutzer Sonata__ I. Adagio sostenuto - Presto 1.m4a
+- copy: Sonata No. 9 in A Major for Violin and Piano, Op. 47, "Kreutzer Sonata": I. Adagio sostenuto - Presto
+  persistent ID: 9DD853A11578663E
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124028; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/14 Sonata No. 9 in A Major for Violin and Piano, Op. 47, _Kreutzer Sonata__ I. Adagio sostenuto - Presto.m4a
+- copy: Sonata No. 9 in A Major for Violin and Piano, Op. 47, "Kreutzer Sonata": I. Adagio sostenuto - Presto
+  persistent ID: 2650A110ADC4505E
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 225; sample rate: 44100
+  quality score: 113714; reasons: MP3/MPEG lossy format, 225 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/14 Sonata No. 9 in A Major for Violin and Piano, Op. 47, _Kreutzer Sonata__ I. Adagio sostenuto - Presto 1.mp3
+- copy: Sonata No. 9 in A Major for Violin and Piano, Op. 47, "Kreutzer Sonata": I. Adagio sostenuto - Presto
+  persistent ID: B5DD73182ECB4EE0
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 225; sample rate: 44100
+  quality score: 113714; reasons: MP3/MPEG lossy format, 225 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/14 Sonata No. 9 in A Major for Violin and Piano, Op. 47, _Kreutzer Sonata__ I. Adagio sostenuto - Presto.mp3
+- copy: Sonata No. 9 in A Major for Violin and Piano, Op. 47, "Kreutzer Sonata": I. Adagio sostenuto - Presto
+  persistent ID: CB4D680FD2F66DF2
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 225; sample rate: 44100
+  quality score: 113714; reasons: MP3/MPEG lossy format, 225 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/14 Sonata No. 9 in A Major for Violin and Piano, Op. 47, _Kreutzer Sonata__ I. Adagio sostenuto - Presto 2.mp3
+
+[high-169] HIGH - same name, artist, album, and duration
+Key: {'name': 'string quartet no 3 in d major op 183 i allegro', 'artist': 'various artists', 'album': 'the 99 most essential beethoven masterpieces', 'albums': ['The 99 Most Essential Beethoven Masterpieces'], 'duration_seconds': '336'}
+- MASTER: String Quartet No. 3 in D Major, Op. 18/3: I. Allegro
+  persistent ID: FFA8C65C3F68622D
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/56 String Quartet No. 3 in D Major, Op. 18_3_ I. Allegro.m4a
+- copy: String Quartet No. 3 in D Major, Op. 18/3: I. Allegro
+  persistent ID: 51A3D32DF25BFC3B
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/56 String Quartet No. 3 in D Major, Op. 18_3_ I. Allegro 2.m4a
+- copy: String Quartet No. 3 in D Major, Op. 18/3: I. Allegro
+  persistent ID: 7EC572CFE392BC47
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/56 String Quartet No. 3 in D Major, Op. 18_3_ I. Allegro 1.m4a
+- copy: String Quartet No. 3 in D Major, Op. 18/3: I. Allegro
+  persistent ID: 086E397D8AD9E317
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 236; sample rate: 44100
+  quality score: 113811; reasons: MP3/MPEG lossy format, 236 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/56 String Quartet No. 3 in D Major, Op. 18_3_ I. Allegro.mp3
+- copy: String Quartet No. 3 in D Major, Op. 18/3: I. Allegro
+  persistent ID: 856CA519341788A4
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 236; sample rate: 44100
+  quality score: 113811; reasons: MP3/MPEG lossy format, 236 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/56 String Quartet No. 3 in D Major, Op. 18_3_ I. Allegro 1.mp3
+
+[high-173] HIGH - same name, artist, album, and duration
+Key: {'name': 'string quartet no 7 in f major op 591 razumovsky quartet no 1 i allegro', 'artist': 'various artists', 'album': 'the 99 most essential beethoven masterpieces', 'albums': ['The 99 Most Essential Beethoven Masterpieces'], 'duration_seconds': '655'}
+- MASTER: String Quartet No. 7 in F Major, Op. 59/1, "Razumovsky Quartet No. 1": I. Allegro
+  persistent ID: 5751A72F9EA384C5
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124024; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/15 String Quartet No. 7 in F Major, Op. 59_1, _Razumovsky Quartet No. 1__ I. Allegro 2.m4a
+- copy: String Quartet No. 7 in F Major, Op. 59/1, "Razumovsky Quartet No. 1": I. Allegro
+  persistent ID: 09ED8FF3C96927DA
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124024; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/15 String Quartet No. 7 in F Major, Op. 59_1, _Razumovsky Quartet No. 1__ I. Allegro 1.m4a
+- copy: String Quartet No. 7 in F Major, Op. 59/1, "Razumovsky Quartet No. 1": I. Allegro
+  persistent ID: BB4030C3E22FD145
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124024; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/15 String Quartet No. 7 in F Major, Op. 59_1, _Razumovsky Quartet No. 1__ I. Allegro.m4a
+- copy: String Quartet No. 7 in F Major, Op. 59/1, "Razumovsky Quartet No. 1": I. Allegro
+  persistent ID: 19E67716DA9DA709
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 220; sample rate: 44100
+  quality score: 113659; reasons: MP3/MPEG lossy format, 220 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/15 String Quartet No. 7 in F Major, Op. 59_1, _Razumovsky Quartet No. 1__ I. Allegro.mp3
+- copy: String Quartet No. 7 in F Major, Op. 59/1, "Razumovsky Quartet No. 1": I. Allegro
+  persistent ID: D4D2248EB984DB56
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 220; sample rate: 44100
+  quality score: 113659; reasons: MP3/MPEG lossy format, 220 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/15 String Quartet No. 7 in F Major, Op. 59_1, _Razumovsky Quartet No. 1__ I. Allegro 1.mp3
+
+[high-177] HIGH - same name, artist, album, and duration
+Key: {'name': 'string quartet no 9 in c major op 593 razumovsky quartet no 3 iv allegro molto', 'artist': 'various artists', 'album': 'the 99 most essential beethoven masterpieces', 'albums': ['The 99 Most Essential Beethoven Masterpieces'], 'duration_seconds': '353'}
+- MASTER: String Quartet No. 9 in C Major, Op. 59/3, "Razumovsky Quartet No. 3": IV. Allegro molto
+  persistent ID: 3A11C1E6FA245435
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/35 String Quartet No. 9 in C Major, Op. 59_3, _Razumovsky Quartet No. 3__ IV. Allegro molto 2.m4a
+- copy: String Quartet No. 9 in C Major, Op. 59/3, "Razumovsky Quartet No. 3": IV. Allegro molto
+  persistent ID: 269C19E4313324E7
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/35 String Quartet No. 9 in C Major, Op. 59_3, _Razumovsky Quartet No. 3__ IV. Allegro molto 1.m4a
+- copy: String Quartet No. 9 in C Major, Op. 59/3, "Razumovsky Quartet No. 3": IV. Allegro molto
+  persistent ID: D60DAC92ACBBA2EE
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/35 String Quartet No. 9 in C Major, Op. 59_3, _Razumovsky Quartet No. 3__ IV. Allegro molto.m4a
+- copy: String Quartet No. 9 in C Major, Op. 59/3, "Razumovsky Quartet No. 3": IV. Allegro molto
+  persistent ID: 314EE0E4EE41A4B5
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 224; sample rate: 44100
+  quality score: 113690; reasons: MP3/MPEG lossy format, 224 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/35 String Quartet No. 9 in C Major, Op. 59_3, _Razumovsky Quartet No. 3__ IV. Allegro molto 1.mp3
+- copy: String Quartet No. 9 in C Major, Op. 59/3, "Razumovsky Quartet No. 3": IV. Allegro molto
+  persistent ID: FAF85C8CB9DFC048
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 224; sample rate: 44100
+  quality score: 113690; reasons: MP3/MPEG lossy format, 224 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/35 String Quartet No. 9 in C Major, Op. 59_3, _Razumovsky Quartet No. 3__ IV. Allegro molto.mp3
+
+[high-181] HIGH - same name, artist, album, and duration
+Key: {'name': 'sud africa', 'artist': 'various artists', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '272'}
+- MASTER: Sud Africa
+  persistent ID: E61F43F4BBF7761E
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Sud Africa 2.mp3
+- copy: Sud Africa
+  persistent ID: 12E150A856643E68
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Sud Africa 1.mp3
+- copy: Sud Africa
+  persistent ID: 1C7C3050D6D76C9B
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/Sud Africa.mp3
+
+[high-183] HIGH - same name, artist, album, and duration
+Key: {'name': 'sugar were going down', 'artist': 'fall out boy', 'album': 'from under the cork tree bonus track', 'albums': ['From Under The Cork Tree [Bonus Track]'], 'duration_seconds': '229'}
+- MASTER: Sugar, We're Going Down
+  persistent ID: DD2D039462F6CDC8
+  album: From Under The Cork Tree [Bonus Track]
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/From Under The Cork Tree [Bonus Track]/04 Sugar, We're Going Down.m4a
+- copy: Sugar, We're Going Down
+  persistent ID: 43C8657339F35D2F
+  album: From Under The Cork Tree [Bonus Track]
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/From Under The Cork Tree [Bonus Track]/04 Sugar, We're Going Down 1.m4a
+- copy: Sugar, We're Going Down
+  persistent ID: 5659C17D9AF6E19A
+  album: From Under The Cork Tree [Bonus Track]
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114670; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track, rating 20
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/From Under The Cork Tree [Bonus Track]/04 Sugar, We're Going Down.mp3
+- copy: Sugar, We're Going Down
+  persistent ID: DDE3B7837A5D330C
+  album: From Under The Cork Tree [Bonus Track]
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/From Under The Cork Tree [Bonus Track]/04 Sugar, We're Going Down 1.mp3
+- copy: Sugar, We're Going Down
+  persistent ID: F06217255B85139F
+  album: From Under The Cork Tree [Bonus Track]
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/From Under The Cork Tree [Bonus Track]/04 Sugar, We're Going Down 2.mp3
+
+[high-187] HIGH - same name, artist, album, and duration
+Key: {'name': 'the creatures of prometheus op 43 i overture adagio  allegro molto con brio', 'artist': 'various artists', 'album': 'the 99 most essential beethoven masterpieces', 'albums': ['The 99 Most Essential Beethoven Masterpieces'], 'duration_seconds': '319'}
+- MASTER: The Creatures of Prometheus, Op. 43: I. Overture: Adagio - Allegro molto con brio
+  persistent ID: EEFE7AD20910AFB8
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/48 The Creatures of Prometheus, Op. 43_ I. Overture_ Adagio - Allegro molto con brio 1.m4a
+- copy: The Creatures of Prometheus, Op. 43: I. Overture: Adagio - Allegro molto con brio
+  persistent ID: 720D5023340D552A
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/48 The Creatures of Prometheus, Op. 43_ I. Overture_ Adagio - Allegro molto con brio.m4a
+- copy: The Creatures of Prometheus, Op. 43: I. Overture: Adagio - Allegro molto con brio
+  persistent ID: 1E0F01CE3E7C86FD
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 229; sample rate: 44100
+  quality score: 113740; reasons: MP3/MPEG lossy format, 229 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/48 The Creatures of Prometheus, Op. 43_ I. Overture_ Adagio - Allegro molto con brio 2.mp3
+- copy: The Creatures of Prometheus, Op. 43: I. Overture: Adagio - Allegro molto con brio
+  persistent ID: 20B30A5345299070
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 229; sample rate: 44100
+  quality score: 113740; reasons: MP3/MPEG lossy format, 229 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/48 The Creatures of Prometheus, Op. 43_ I. Overture_ Adagio - Allegro molto con brio.mp3
+- copy: The Creatures of Prometheus, Op. 43: I. Overture: Adagio - Allegro molto con brio
+  persistent ID: 2C7288AAB59D2B65
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 229; sample rate: 44100
+  quality score: 113740; reasons: MP3/MPEG lossy format, 229 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/48 The Creatures of Prometheus, Op. 43_ I. Overture_ Adagio - Allegro molto con brio 1.mp3
+
+[high-191] HIGH - same name, artist, album, and duration
+Key: {'name': 'the lantern', 'artist': 'beats antique', 'album': 'enigma radio', 'albums': ['Enigma Radio'], 'duration_seconds': '239'}
+- MASTER: The Lantern
+  persistent ID: 33429AB67E0F6EA0
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/The Lantern 1.mp3
+- copy: The Lantern
+  persistent ID: 0A27E83932C1CDBC
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/The Lantern 2.mp3
+- copy: The Lantern
+  persistent ID: 1DB40FFFB8C78B76
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/The Lantern.mp3
+
+[high-196] HIGH - same name, artist, album, and duration
+Key: {'name': 'the longest road', 'artist': 'morgan page', 'album': 'the long road remixes volume1', 'albums': ['"The Long Road" Remixes, Volume1'], 'duration_seconds': '235-239'}
+Warning: one or more tracks has scan warnings
+- MASTER: The Longest Road (Deadmau5 Remix Radio Edit)
+  persistent ID: 837F9C7FA8C04F31
+  album: "The Long Road" Remixes, Volume1
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/_The Long Road_ Remixes, Volume1/02 The Longest Road (Deadmau5 Remix Radio Edit).m4a
+- copy: The Longest Road (Deadmau5 Remix Radio Edit)
+  persistent ID: 3484251004A4CFED
+  album: "The Long Road" Remixes, Volume1
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/_The Long Road_ Remixes, Volume1/02 The Longest Road (Deadmau5 Remix Radio Edit) 1.m4a
+- copy: The Longest Road (Deadmau5 Remix Radio Edit)
+  persistent ID: 3D54BDA1BAAF3C3E
+  album: "The Long Road" Remixes, Volume1
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/_The Long Road_ Remixes, Volume1/The Longest Road (Deadmau5 Remix Radio Edit).m4a
+- copy: The Longest Road (Deadmau5 Remix Radio Edit)
+  persistent ID: 60E250812F6D4909
+  album: "The Long Road" Remixes, Volume1
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67567; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-199] HIGH - same name, artist, album, and duration
+Key: {'name': 'the valiants song', 'artist': 'various artists', 'album': 'intelligent music favorites', 'albums': ['Intelligent Music Favorites'], 'duration_seconds': '218'}
+- MASTER: The Valiant's song
+  persistent ID: 16488798ED59C15D
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/The Valiant's song.mp3
+- copy: The Valiant's song
+  persistent ID: 849603C6A877FA7C
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/The Valiant's song 2.mp3
+- copy: The Valiant's song
+  persistent ID: E45D10CEB84530DD
+  album: Intelligent Music Favorites
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Intelligent Music Favorites/The Valiant's song 1.mp3
+
+[high-201] HIGH - same name, artist, album, and duration
+Key: {'name': 'the way you look tonight', 'artist': 'tony bennett', 'album': 'duets ii japanese edition', 'albums': ['Duets II [Japanese Edition]'], 'duration_seconds': '205'}
+- MASTER: The Way You Look Tonight
+  persistent ID: 9519A2308305B7CE
+  album: Duets II [Japanese Edition]
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Duets II [Japanese Edition]/14 The Way You Look Tonight.mp3
+- copy: The Way You Look Tonight
+  persistent ID: 9AAC977054EB90C1
+  album: Duets II [Japanese Edition]
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Duets II [Japanese Edition]/14 The Way You Look Tonight 1.mp3
+- copy: The Way You Look Tonight
+  persistent ID: FF9C8E1DE1DE9E47
+  album: Duets II [Japanese Edition]
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Duets II [Japanese Edition]/14 The Way You Look Tonight 2.mp3
+
+[high-204] HIGH - same name, artist, album, and duration
+Key: {'name': 'thinking about tomorrow', 'artist': 'beth orton', 'album': 'enigma radio', 'albums': ['Enigma Radio'], 'duration_seconds': '349'}
+- MASTER: Thinking About Tomorrow (IPG Dub)
+  persistent ID: 9191BCC49F73EBFA
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Thinking About Tomorrow (IPG Dub) 2.mp3
+- copy: Thinking About Tomorrow (IPG Dub)
+  persistent ID: 26A6A7D974A58EDD
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Thinking About Tomorrow (IPG Dub) 1.mp3
+- copy: Thinking About Tomorrow (IPG Dub)
+  persistent ID: 6C1F3EAB5D17CB70
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Thinking About Tomorrow (IPG Dub).mp3
+
+[high-206] HIGH - same name, artist, album, and duration
+Key: {'name': 'this aint a scene its an arms race', 'artist': 'fall out boy', 'album': 'infinity on high bonus track', 'albums': ['Infinity On High [Bonus Track]'], 'duration_seconds': '210-212'}
+- MASTER: This Ain't A Scene, It's An Arms Race
+  persistent ID: F348EE92ECAFEF20
+  album: Infinity On High [Bonus Track]
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Infinity On High [Bonus Track]/03 This Ain't A Scene, It's An Arms Race.m4a
+- copy: This Ain't A Scene, It's An Arms Race
+  persistent ID: 2D10C56E009FCCFD
+  album: Infinity On High [Bonus Track]
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Infinity On High [Bonus Track]/03 This Ain't A Scene, It's An Arms Race 2.mp3
+- copy: This Ain't A Scene, It's An Arms Race
+  persistent ID: 33345D765AC85A66
+  album: Infinity On High [Bonus Track]
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Infinity On High [Bonus Track]/03 This Ain't A Scene, It's An Arms Race 1.mp3
+- copy: This Ain't A Scene, It's An Arms Race
+  persistent ID: F3C6C2C09CFB3FCA
+  album: Infinity On High [Bonus Track]
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Infinity On High [Bonus Track]/03 This Ain't A Scene, It's An Arms Race.mp3
+- copy: This Ain't A Scene, It's An Arms Race
+  persistent ID: C490A19EBA522F95
+  album: Infinity On High [Bonus Track]
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Infinity On High [Bonus Track]/03 This Ain't A Scene, It's An Arms Race 1.m4a
+
+[high-210] HIGH - same name, artist, album, and duration
+Key: {'name': 'toi tu dis que tes bien sans moi', 'artist': 'saez', 'album': 'saez varsovie lalhambra paris', 'albums': ["Saez (Varsovie, L'Alhambra, Paris)"], 'duration_seconds': '225'}
+- MASTER: Toi Tu Dis Que T'es Bien Sans Moi
+  persistent ID: F954A5ED135EF839
+  album: Saez (Varsovie, L'Alhambra, Paris)
+  kind: MPEG audio file; bit rate: 194; sample rate: 44100
+  quality score: 113386; reasons: MP3/MPEG lossy format, 194 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Saez (Varsovie, L'Alhambra, Paris)/3-09 Toi Tu Dis Que T'es Bien Sans Moi.mp3
+- copy: Toi Tu Dis Que T'es Bien Sans Moi
+  persistent ID: 7A8795B24237CA5C
+  album: Saez (Varsovie, L'Alhambra, Paris)
+  kind: MPEG audio file; bit rate: 194; sample rate: 44100
+  quality score: 113386; reasons: MP3/MPEG lossy format, 194 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Saez (Varsovie, L'Alhambra, Paris)/09 Toi Tu Dis Que T'es Bien Sans Moi.mp3
+- copy: Toi Tu Dis Que T'es Bien Sans Moi
+  persistent ID: D4AABC2B7AE5A57C
+  album: Saez (Varsovie, L'Alhambra, Paris)
+  kind: MPEG audio file; bit rate: 194; sample rate: 44100
+  quality score: 113386; reasons: MP3/MPEG lossy format, 194 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Saez (Varsovie, L'Alhambra, Paris)/09 Toi Tu Dis Que T'es Bien Sans Moi 1.mp3
+
+[high-213] HIGH - same name, artist, album, and duration
+Key: {'name': 'trio no 7 in bflat major for piano violin and cello op 97 archduke trio i allegro moderato', 'artist': 'various artists', 'album': 'the 99 most essential beethoven masterpieces', 'albums': ['The 99 Most Essential Beethoven Masterpieces'], 'duration_seconds': '818'}
+- MASTER: Trio No. 7 in B-Flat Major for Piano, Violin and Cello, Op. 97, "Archduke Trio": I. Allegro moderato
+  persistent ID: 5E163ADB0ACAA9BF
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124028; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/23 Trio No. 7 in B-Flat Major for Piano, Violin and Cello, Op. 97, _Archduke Trio__ I. Allegro moderato 1.m4a
+- copy: Trio No. 7 in B-Flat Major for Piano, Violin and Cello, Op. 97, "Archduke Trio": I. Allegro moderato
+  persistent ID: 14C3EDAF4248BD8E
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124028; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/23 Trio No. 7 in B-Flat Major for Piano, Violin and Cello, Op. 97, _Archduke Trio__ I. Allegro moderato.m4a
+- copy: Trio No. 7 in B-Flat Major for Piano, Violin and Cello, Op. 97, "Archduke Trio": I. Allegro moderato
+  persistent ID: 26FC32F6F51F361C
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 202; sample rate: 44100
+  quality score: 113481; reasons: MP3/MPEG lossy format, 202 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/23 Trio No. 7 in B-Flat Major for Piano, Violin and Cello, Op. 97, _Archduke Trio__ I. Allegro moderato 1.mp3
+- copy: Trio No. 7 in B-Flat Major for Piano, Violin and Cello, Op. 97, "Archduke Trio": I. Allegro moderato
+  persistent ID: 2BA4914C2B9109AC
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 202; sample rate: 44100
+  quality score: 113481; reasons: MP3/MPEG lossy format, 202 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/23 Trio No. 7 in B-Flat Major for Piano, Violin and Cello, Op. 97, _Archduke Trio__ I. Allegro moderato.mp3
+- copy: Trio No. 7 in B-Flat Major for Piano, Violin and Cello, Op. 97, "Archduke Trio": I. Allegro moderato
+  persistent ID: 84E3FDEFADB71B7B
+  album: The 99 Most Essential Beethoven Masterpieces
+  kind: MPEG audio file; bit rate: 202; sample rate: 44100
+  quality score: 113481; reasons: MP3/MPEG lossy format, 202 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The 99 Most Essential Beethoven Masterpieces/23 Trio No. 7 in B-Flat Major for Piano, Violin and Cello, Op. 97, _Archduke Trio__ I. Allegro moderato 2.mp3
+
+[high-217] HIGH - same name, artist, album, and duration
+Key: {'name': 'vivaldi the 4 seasons spring  allegro', 'artist': 'takako nishizaki stephen gunzenhauser capella istropolitana', 'album': 'classical chillout platinum disc 4', 'albums': ['Classical Chillout Platinum [Disc 4]'], 'duration_seconds': '211'}
+- MASTER: Vivaldi: The 4 Seasons, "Spring" - Allegro
+  persistent ID: DD4C4EBFE062D423
+  album: Classical Chillout Platinum [Disc 4]
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum [Disc 4]/11 Vivaldi_ The 4 Seasons, _Spring_ - Allegro 1.mp3
+- copy: Vivaldi: The 4 Seasons, "Spring" - Allegro
+  persistent ID: B0C9690B1B0CA662
+  album: Classical Chillout Platinum [Disc 4]
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Classical Chillout Platinum [Disc 4]/11 Vivaldi_ The 4 Seasons, _Spring_ - Allegro.mp3
+
+[high-218] HIGH - same name, artist, album, and duration
+Key: {'name': 'walk in the sky', 'artist': 'bonobo', 'album': 'all india radio radio', 'albums': ['All India Radio Radio'], 'duration_seconds': '246'}
+- MASTER: Walk In The Sky (Instrumental)
+  persistent ID: B735688B71097E97
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Walk In The Sky (Instrumental) 1.mp3
+- copy: Walk In The Sky (Instrumental)
+  persistent ID: 2CF32D42075C3453
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Walk In The Sky (Instrumental) 2.mp3
+- copy: Walk In The Sky (Instrumental)
+  persistent ID: 69AAF133FFFCD6B7
+  album: All India Radio Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/All India Radio Radio/Walk In The Sky (Instrumental).mp3
+
+[high-220] HIGH - same name, artist, album, and duration
+Key: {'name': 'yeah ok', 'artist': 'sophie zelmani', 'album': 'the ocean and me', 'albums': ['The Ocean And Me'], 'duration_seconds': '210-213'}
+- MASTER: Yeah, Ok [Album Version]
+  persistent ID: D70D8B28437F0A0A
+  album: The Ocean And Me
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Ocean And Me/07 Yeah, Ok [Album Version] 1.m4a
+- copy: Yeah, Ok [Album Version]
+  persistent ID: 7112244A594010D7
+  album: The Ocean And Me
+  kind: MPEG audio file; bit rate: 191; sample rate: 44100
+  quality score: 113356; reasons: MP3/MPEG lossy format, 191 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Ocean And Me/07 Yeah, Ok [Album Version] 1.mp3
+- copy: Yeah, Ok [Album Version]
+  persistent ID: AAE682EE98E178FA
+  album: The Ocean And Me
+  kind: MPEG audio file; bit rate: 191; sample rate: 44100
+  quality score: 113356; reasons: MP3/MPEG lossy format, 191 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Ocean And Me/07 Yeah, Ok [Album Version].mp3
+- copy: Yeah, Ok [Album Version]
+  persistent ID: 01D3576487E29A4E
+  album: The Ocean And Me
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Ocean And Me/07 Yeah, Ok [Album Version] 2.m4a
+- copy: Yeah, Ok [Album Version]
+  persistent ID: 7584F4E4C629E4D3
+  album: The Ocean And Me
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Ocean And Me/07 Yeah, Ok [Album Version].m4a
+
+[high-224] HIGH - same name, artist, album, and duration
+Key: {'name': 'youre my heart youre my soul', 'artist': 'modern talking', 'album': '25 years of discopop', 'albums': ['25 Years Of Disco-Pop'], 'duration_seconds': '230'}
+- MASTER: You're My Heart, You're My Soul
+  persistent ID: 6A001CC2386AB4F2
+  album: 25 Years Of Disco-Pop
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/25 Years Of Disco-Pop/1-01 You're My Heart, You're My Soul.m4a
+- copy: You're My Heart, You're My Soul
+  persistent ID: 306FCFE54DB4A14B
+  album: 25 Years Of Disco-Pop
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/25 Years Of Disco-Pop/1-01 You're My Heart, You're My Soul 2.m4a
+- copy: You're My Heart, You're My Soul
+  persistent ID: 75D3E3565D9D9C92
+  album: 25 Years Of Disco-Pop
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/25 Years Of Disco-Pop/1-01 You're My Heart, You're My Soul 1.m4a
+
+[high-226] HIGH - same name, artist, album, and duration
+Key: {'name': 'youre not the only one i know', 'artist': 'the sundays', 'album': 'reading writing and arithmetic', 'albums': ['Reading, Writing And Arithmetic'], 'duration_seconds': '230'}
+Warning: one or more tracks has scan warnings
+- MASTER: You're Not The Only One I Know
+  persistent ID: 46954ECA6343C5AE
+  album: Reading, Writing And Arithmetic
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Reading, Writing And Arithmetic/06 You're Not The Only One I Know.m4a
+- copy: You're Not The Only One I Know
+  persistent ID: 589A1919D024866D
+  album: Reading, Writing And Arithmetic
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Reading, Writing And Arithmetic/06 You're Not The Only One I Know.m4a
+- copy: You're Not The Only One I Know
+  persistent ID: 04436716972E54A9
+  album: Reading, Writing And Arithmetic
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Reading, Writing And Arithmetic/06 You're Not The Only One I Know.mp3
+- copy: You're Not The Only One I Know
+  persistent ID: 81E35FA925913EAD
+  album: Reading, Writing And Arithmetic
+  kind: MPEG audio file; bit rate: 128; sample rate: <missing>
+  quality score: 56283; reasons: MP3/MPEG lossy format, 128 kbps, missing file path
+  editable playlists: Techno Alternative Progressive Music
+  location: <missing>
+- copy: You're Not The Only One I Know
+  persistent ID: C0E8A020E11EF9B5
+  album: Reading, Writing And Arithmetic
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Reading, Writing And Arithmetic/06 You're Not The Only One I Know.mp3

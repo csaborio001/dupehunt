@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-12-07T06:44:06.696955+00:00",
+  "source_duplicate_report": "/Users/csaborio/code/dupe-hunt/reports/gui/8bb75d8040ef4e878fc97b59d452386e/duplicate_candidates_20261207_064406.json",
+  "source_decision_report": "/Users/csaborio/code/dupe-hunt/reports/gui/8bb75d8040ef4e878fc97b59d452386e/duplicate_decisions_20261207_064406.json",
+  "duplicate_report_generated_at": "2026-12-07T06:44:06.696148+00:00",
+  "dry_run": true,
+  "groups": [],
+  "accepted_decision_count": 0,
+  "rejected_decision_count": 0,
+  "unresolved_decision_count": 0,
+  "global_blockers": [
+    "duplicate removal is not implemented",
+    "backup has not been verified"
+  ],
+  "warnings": [
+    "source scan had 5 track warnings/location errors",
+    "Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.",
+    "decision report accepted no duplicate groups; plan will contain no groups"
+  ]
+}

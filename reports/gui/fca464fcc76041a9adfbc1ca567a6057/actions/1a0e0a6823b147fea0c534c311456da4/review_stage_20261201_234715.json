@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-12-01T23:47:15.065561+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/fca464fcc76041a9adfbc1ca567a6057/cleanup_plan_20261201_234603.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "55E6A7C71E24B48B",
+      "copy_track_persistent_id": "EEE2BE890FCD3F51",
+      "copy_track_name": "Easy Undercover",
+      "copy_track_album": "2:54",
+      "copy_track_artist": "2:54",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/2_54/2_54/03 Easy Undercover.mp3",
+      "master_track_persistent_id": "49071D48B74EA102",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-2",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "55E6A7C71E24B48B",
+      "copy_track_persistent_id": "557E4D593BC00476",
+      "copy_track_name": "Revolving",
+      "copy_track_album": "2:54",
+      "copy_track_artist": "2:54",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/2_54/2_54/01 Revolving.mp3",
+      "master_track_persistent_id": "C945EB76BBBDB687",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-3",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "55E6A7C71E24B48B",
+      "copy_track_persistent_id": "A8D5443B7FCCCDB5",
+      "copy_track_name": "You're Early (Album Version)",
+      "copy_track_album": "You're Early [Single]",
+      "copy_track_artist": "2:54",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/2_54/You're Early [Single]/02 You're Early (Album Version).mp3",
+      "master_track_persistent_id": "D5A15D2AB77BE30B",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

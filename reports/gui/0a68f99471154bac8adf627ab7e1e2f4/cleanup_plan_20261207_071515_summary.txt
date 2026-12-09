@@ -1,0 +1,43 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T07:15:15.153626+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/0a68f99471154bac8adf627ab7e1e2f4/duplicate_candidates_20261207_071515.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/0a68f99471154bac8adf627ab7e1e2f4/duplicate_decisions_20261207_071515.json
+Dry run: yes
+Duplicate groups planned: 1
+Copies considered for later removal: 1
+Playlist migrations needed: 0
+Metadata preservation items: 1
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 1
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 1 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[cross-album-high-1] cross-album-high
+Master: Hang Him Higher (First Instrumental) [EDA1A3E8E71F530C]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Hang Him Higher (Instrumental) [74FADBD0D97FC90B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (8 from 74FADBD0D97FC90B)

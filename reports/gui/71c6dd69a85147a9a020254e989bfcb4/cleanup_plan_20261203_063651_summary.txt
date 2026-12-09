@@ -1,0 +1,194 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-03T06:36:51.731848+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/71c6dd69a85147a9a020254e989bfcb4/duplicate_candidates_20261203_063651.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/71c6dd69a85147a9a020254e989bfcb4/duplicate_decisions_20261203_063651.json
+Dry run: yes
+Duplicate groups planned: 11
+Copies considered for later removal: 17
+Playlist migrations needed: 1
+Metadata preservation items: 22
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 11
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 6 track warnings/location errors
+
+[high-5] high
+Master: Fitzpleasure (bretonLABS Remix) [A5AE183B0EE9AF92]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Fitzpleasure (Jim James 'Apple C' Remix) [554D2D4E832EA007]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-12] high
+Master: Nara [1D06AF1C6BE3C7FC]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Nara [A12E85E5D739664F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-1] cross-album-high
+Master: Bloodflood [123DC69F29D63260]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Bloodflood [F5FC652E2CC6F799]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from F5FC652E2CC6F799)
+- comment: copy has a distinct comment ('www.NewAlbumReleases.net' from F5FC652E2CC6F799)
+
+[cross-album-high-2] cross-album-high
+Master: Breezeblocks [73B2ED2AED4CFB0E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Breezeblocks [03952C4CF9D8BC26]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from 03952C4CF9D8BC26)
+- skipped_count: copy has higher skip count (1 from 03952C4CF9D8BC26)
+- comment: copy has a distinct comment ('www.NewAlbumReleases.net' from 03952C4CF9D8BC26)
+
+[cross-album-high-3] cross-album-high
+Master: Dissolve Me [6096CCD672ED80F8]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Dissolve Me [611CAE7A0394E885]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from 611CAE7A0394E885)
+- comment: copy has a distinct comment ('www.NewAlbumReleases.net' from 611CAE7A0394E885)
+
+[cross-album-high-4] cross-album-high
+Master: Fitzpleasure [49534E711BDBD5DF]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Fitzpleasure [D9F47A28C40E00C1]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (2 from D9F47A28C40E00C1)
+- comment: copy has a distinct comment ('www.NewAlbumReleases.net' from D9F47A28C40E00C1)
+
+[cross-album-high-6] cross-album-high
+Master: Intro [3D4A3399270B6F8F]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Intro [8A1E486FAF835991]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('www.NewAlbumReleases.net' from 8A1E486FAF835991)
+
+[cross-album-high-7] cross-album-high
+Master: Matilda [1E273762F1A438AB]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Matilda [4E6630FACC35478C]
+- Matilda [C0F26FB23C05A261]
+- Matilda [D0A7C30125B88AC7]
+- Matilda (Ghostpoet 'Gang Panang Adlit' Remix) [44B2E0A8034EFD54]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from C0F26FB23C05A261)
+- played_count: copy has higher play count (1 from D0A7C30125B88AC7)
+- comment: copy has a distinct comment ('www.NewAlbumReleases.net' from D0A7C30125B88AC7)
+
+[cross-album-high-11] cross-album-high
+Master: Ms [1C223C45A7BAE65B]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Ms [38D226CA2F942AF4]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 38D226CA2F942AF4)
+- comment: copy has a distinct comment ('www.NewAlbumReleases.net' from 38D226CA2F942AF4)
+
+[cross-album-high-13] cross-album-high
+Master: Something Good [EBD04E631FA9FE97]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Something Good [5C593F980889BAA0]
+- Something Good [75E004880DFE25DE]
+- Something Good (SARM Acoustic Version) [251E4E0D897D740E]
+Required editable playlist memberships before any future removal:
+- add master EBD04E631FA9FE97 to Techno Alternative Progressive Music before removing copy 75E004880DFE25DE
+Metadata preservation:
+- played_count: copy has higher play count (1 from 5C593F980889BAA0)
+- comment: copy has a distinct comment ('exystence.net' from 5C593F980889BAA0)
+- played_count: copy has higher play count (3 from 75E004880DFE25DE)
+- comment: copy has a distinct comment ('exystence.net' from 251E4E0D897D740E)
+
+[cross-album-high-16] cross-album-high
+Master: Tessellate [E35D8F69041BDEDF]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Tessellate (SARM Acoustic Version) [6F8479AF1B4A6FAA]
+- Tessellate [2762D281B00546CB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (3 from 2762D281B00546CB)
+- skipped_count: copy has higher skip count (1 from 2762D281B00546CB)
+- comment: copy has a distinct comment ('www.NewAlbumReleases.net' from 2762D281B00546CB)

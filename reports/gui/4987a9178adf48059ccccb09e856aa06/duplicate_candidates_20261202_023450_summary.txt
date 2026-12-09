@@ -1,0 +1,75 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-02T02:34:50.997665+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/4987a9178adf48059ccccb09e856aa06/music_scan_20261202_023450.json
+Scan generated at: 2026-12-02T02:34:50.861554+00:00
+Artist filter: 311
+Playlist filter: none
+Non-local/cloud tracks included: no
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 3
+Tracks in duplicate groups: 6
+Extra copies beyond one per group: 3
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 1 top-level warnings
+- source scan had 11 playlist warnings
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'amber', 'artist': '311', 'album': 'Greatest Hits 93-03', 'albums': ['Greatest Hits 93-03'], 'duration_seconds': '207-210'}
+- MASTER: Amber
+  persistent ID: 3177D943EB4025BB
+  album: Greatest Hits 93-03
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/311/Greatest Hits 93-03/Amber.mp3
+- copy: Amber
+  persistent ID: 7CF91051716C4689
+  album: Greatest Hits 93-03
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112724; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/311/Greatest Hits 93-03/04 Amber.mp3
+
+[high-3] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'love song', 'artist': '311', 'album': '<multiple>', 'albums': ['<missing>', 'Greatest Hits 93-03'], 'duration_seconds': '209'}
+- MASTER: Love Song
+  persistent ID: F38F7ED495FB8E7F
+  album: <missing>
+  kind: MPEG audio file; bit rate: 217; sample rate: 44100
+  quality score: 113616; reasons: MP3/MPEG lossy format, 217 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/311/Unknown Album/Love Song.mp3
+- copy: Love Song
+  persistent ID: 1E5B259EA939CEAC
+  album: Greatest Hits 93-03
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/311/Greatest Hits 93-03/Love Song.mp3
+
+[cross-album-high-2] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'dont stay home', 'artist': '311', 'album': '<multiple>', 'albums': ['311', 'Greatest Hits 93-03'], 'duration_seconds': '163-165'}
+Warning: tracks are from different albums
+- MASTER: Don't Stay Home
+  persistent ID: 2A1F858394534469
+  album: 311
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: 90s Alternative, Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/311/11 Don't Stay Home.m4a
+- copy: Dont Stay Home
+  persistent ID: 1AA3493D86396989
+  album: Greatest Hits 93-03
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112723; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/311/Greatest Hits 93-03/12 Dont Stay Home.mp3

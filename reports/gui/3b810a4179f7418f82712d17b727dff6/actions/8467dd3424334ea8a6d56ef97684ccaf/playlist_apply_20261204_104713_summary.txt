@@ -1,0 +1,21 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-12-04T10:47:13.468001+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/3b810a4179f7418f82712d17b727dff6/cleanup_plan_20261204_103642.json
+Dry run: no
+Actions: 5
+Applied: 5
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Music.app playlist additions were attempted because --apply was used.
+
+Actions:
+- applied: add master 2F2F12782F073269 to Latino Lento for group cross-album-high-38 before removing copy 100F3C05DB372216 (track added to playlist; membership verified)
+- applied: add master 677BDA4D013FB99D to Familia for group cross-album-high-63 before removing copy 51A6462DC1543984 (track added to playlist; membership verified)
+- applied: add master 2A3006D6795E77BF to Familia for group cross-album-high-75 before removing copy 87C68FCD596E99D2 (track added to playlist; membership verified)
+- applied: add master 2A3006D6795E77BF to Latino Lento for group cross-album-high-75 before removing copy 87C68FCD596E99D2 (track added to playlist; membership verified)
+- applied: add master 787AC89AAB053EC8 to Familia for group cross-album-high-79 before removing copy F2382E809B809680 (track added to playlist; membership verified)

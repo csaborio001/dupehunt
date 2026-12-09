@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-07T06:08:00.648105+00:00",
+  "source_scan": "/Users/csaborio/code/dupe-hunt/reports/gui/c809798d18ed406c86116e4592eb495b/music_scan_20261207_060800.json",
+  "scan_generated_at": "2026-12-07T06:08:00.641792+00:00",
+  "artist_filter": "Apparat",
+  "include_non_local": true,
+  "allow_trailing_number_duplicates": true,
+  "allow_different_albums": false,
+  "master_preference": "local",
+  "groups": [],
+  "playlist_filter": null,
+  "loose_title_matching": true,
+  "warnings": [
+    "source scan had 1 track warnings/location errors"
+  ],
+  "timings_seconds": {
+    "matching_and_master_selection": 0.002506291988538578,
+    "candidate_memberships": 0.00043654197361320257
+  },
+  "memberships_verified": true
+}

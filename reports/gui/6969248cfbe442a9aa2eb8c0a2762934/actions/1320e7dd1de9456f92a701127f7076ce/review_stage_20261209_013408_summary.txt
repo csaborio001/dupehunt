@@ -1,0 +1,31 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-09T01:34:08.902305+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/6969248cfbe442a9aa2eb8c0a2762934/cleanup_plan_20261209_013134.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 12
+Applied: 12
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Bound Together (feat. VANYO) [521F99C6F5C7ABE8] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Bound Together (feat. VANYO) [5A99C373B1E6500D] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Corduroy [4A8E3C07D249E7EE] from group high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Everything'll Be Alright [335EE3BF61351761] from group high-5 -> DupeHunt Review (track added to review playlist)
+- applied: Get Caught [24F951649D16C32A] from group high-6 -> DupeHunt Review (track added to review playlist)
+- applied: Lady Folly [0A21336B15DBD7D8] from group high-9 -> DupeHunt Review (track added to review playlist)
+- applied: Let’s Dance [3EC6E42AF91C2136] from group high-10 -> DupeHunt Review (track added to review playlist)
+- applied: Motherland [37F51A23133C1BAE] from group high-11 -> DupeHunt Review (track added to review playlist)
+- applied: On Your Wings [2C2AEE094D563B7C] from group high-12 -> DupeHunt Review (track added to review playlist)
+- applied: Rest Easy [5A959F63B3FC56D7] from group high-13 -> DupeHunt Review (track added to review playlist)
+- applied: Take Everything [3467BF593B90A965] from group high-14 -> DupeHunt Review (track added to review playlist)
+- applied: The Cure For Pain [45A5648E8E2DF5D5] from group high-15 -> DupeHunt Review (track added to review playlist)

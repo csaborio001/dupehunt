@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-04T11:06:15.367405+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/8f61d13d65ba401c9dcddd22a4401bc7/cleanup_plan_20261204_110312.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "47B7405508F40156",
+      "copy_track_name": "04 - Domino dancing (alternative version)",
+      "copy_track_album": "1988 - Introspective (Further Listening 1988-1989)",
+      "copy_track_artist": "Pet Shop Boys",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Pet Shop Boys/1988 - Introspective (Further Listening 1988-1989)/04 - Domino dancing (alternative version).mp3",
+      "master_track_persistent_id": "A279DEAE0FC93924",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-2",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "08AE7B039760615E",
+      "copy_track_name": "Here (PSB New Extended Dub)",
+      "copy_track_album": "Disco 3 (2 x 12'' Vinyl)",
+      "copy_track_artist": "Pet Shop Boys",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Pet Shop Boys/Disco 3 (2 x 12'' Vinyl)/05 Here (PSB New Extended Dub).mp3",
+      "master_track_persistent_id": "60726C11524B2A09",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

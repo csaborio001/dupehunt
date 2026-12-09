@@ -1,0 +1,20 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-08T13:51:18.848352+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/b699d508ee864029a488f0ecb9cc8945/cleanup_plan_20261208_135027.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 1
+Applied: 0
+Already present: 0
+Skipped: 1
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- skipped: Crimewave [354B617E4DA6830D] from group high-1 -> DupeHunt Review (playlist preservation blocked: master missing from subscription playlist 'Sinister Sounds'; Music.app may deny additions)

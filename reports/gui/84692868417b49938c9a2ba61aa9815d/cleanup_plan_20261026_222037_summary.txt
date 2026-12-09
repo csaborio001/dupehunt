@@ -1,0 +1,30 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-10-26T22:20:37.508286+00:00
+Source duplicate report: /Users/csaborio/Library/CloudStorage/OneDrive-Personal/ScorpioTek/DupeHunt/reports/gui/84692868417b49938c9a2ba61aa9815d/duplicate_candidates_20261026_222037.json
+Source decision report: /Users/csaborio/Library/CloudStorage/OneDrive-Personal/ScorpioTek/DupeHunt/reports/gui/84692868417b49938c9a2ba61aa9815d/duplicate_decisions_20261026_222037.json
+Dry run: yes
+Duplicate groups planned: 0
+Copies considered for later removal: 0
+Playlist migrations needed: 0
+Metadata preservation items: 0
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 0
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 1 top-level warnings
+- source scan had 9 playlist warnings
+- decision report accepted no duplicate groups; plan will contain no groups

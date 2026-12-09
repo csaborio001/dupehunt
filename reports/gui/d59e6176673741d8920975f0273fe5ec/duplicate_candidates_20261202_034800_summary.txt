@@ -1,0 +1,261 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-02T03:48:00.320253+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/d59e6176673741d8920975f0273fe5ec/music_scan_20261202_034800.json
+Scan generated at: 2026-12-02T03:48:00.163188+00:00
+Artist filter: Adriana Varela
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 14
+Tracks in duplicate groups: 28
+Extra copies beyond one per group: 14
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 8 track warnings/location errors
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'bajo un cielo de estrellas', 'artist': 'adriana varela', 'album': 'Adriana Varela En Vivo', 'albums': ['Adriana Varela En Vivo'], 'duration_seconds': '170'}
+- MASTER: Bajo Un Cielo De Estrellas
+  persistent ID: C35F48508BF42B54
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 162; sample rate: 44100
+  quality score: 113064; reasons: MP3/MPEG lossy format, 162 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/09 Bajo Un Cielo De Estrellas.mp3
+- copy: Bajo Un Cielo De Estrellas
+  persistent ID: 66F9FF145EBB271F
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 162; sample rate: 44100
+  quality score: 113064; reasons: MP3/MPEG lossy format, 162 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/09 Bajo Un Cielo De Estrellas.mp3
+
+[high-2] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'caminito soleado', 'artist': 'adriana varela', 'album': 'Adriana Varela En Vivo', 'albums': ['Adriana Varela En Vivo'], 'duration_seconds': '170'}
+- MASTER: Caminito Soleado
+  persistent ID: 8D29F03C0F2DB09D
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 194; sample rate: 44100
+  quality score: 113385; reasons: MP3/MPEG lossy format, 194 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/06 Caminito Soleado.mp3
+- copy: Caminito Soleado
+  persistent ID: 3500E341A676F21C
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 194; sample rate: 44100
+  quality score: 113385; reasons: MP3/MPEG lossy format, 194 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/06 Caminito Soleado.mp3
+
+[high-3] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'como abrazo a un rencor', 'artist': 'adriana varela', 'album': 'Encaje ', 'albums': ['Encaje '], 'duration_seconds': '178'}
+- MASTER: Como Abrazo a Un Rencor
+  persistent ID: 663A1E92F2929C4D
+  album: Encaje 
+  kind: MPEG audio file; bit rate: 185; sample rate: 44100
+  quality score: 113295; reasons: MP3/MPEG lossy format, 185 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Encaje/03 Como Abrazo a Un Rencor 1.mp3
+- copy: Como Abrazo a Un Rencor
+  persistent ID: 294FCBE05B9F17D7
+  album: Encaje 
+  kind: MPEG audio file; bit rate: 185; sample rate: 44100
+  quality score: 113295; reasons: MP3/MPEG lossy format, 185 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Encaje/03 Como Abrazo a Un Rencor.mp3
+
+[high-4] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'con la frente marchita', 'artist': 'adriana varela', 'album': 'Adriana Varela En Vivo', 'albums': ['Adriana Varela En Vivo'], 'duration_seconds': '350'}
+- MASTER: Con La Frente Marchita
+  persistent ID: E1C2BCC4460E8E65
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 181; sample rate: 44100
+  quality score: 113259; reasons: MP3/MPEG lossy format, 181 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/15 Con La Frente Marchita.mp3
+- copy: Con La Frente Marchita
+  persistent ID: 517508B0CD86AB96
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 181; sample rate: 44100
+  quality score: 113259; reasons: MP3/MPEG lossy format, 181 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/15 Con La Frente Marchita.mp3
+
+[high-5] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'corrientes y esmeralda', 'artist': 'adriana varela', 'album': 'Adriana Varela En Vivo', 'albums': ['Adriana Varela En Vivo'], 'duration_seconds': '164'}
+- MASTER: Corrientes Y Esmeralda
+  persistent ID: FA826D80BB95F921
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 172; sample rate: 44100
+  quality score: 113164; reasons: MP3/MPEG lossy format, 172 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/11 Corrientes Y Esmeralda.mp3
+- copy: Corrientes Y Esmeralda
+  persistent ID: F9C3FD32C1D94CBA
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 172; sample rate: 44100
+  quality score: 113164; reasons: MP3/MPEG lossy format, 172 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/11 Corrientes Y Esmeralda.mp3
+
+[high-6] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'de la canilla', 'artist': 'adriana varela', 'album': 'Adriana Varela En Vivo', 'albums': ['Adriana Varela En Vivo'], 'duration_seconds': '254'}
+- MASTER: De La Canilla
+  persistent ID: C2A209828BF59673
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 154; sample rate: 44100
+  quality score: 112986; reasons: MP3/MPEG lossy format, 154 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/12 De La Canilla.mp3
+- copy: De La Canilla
+  persistent ID: 9F2048CF8A4F7B01
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 154; sample rate: 44100
+  quality score: 112986; reasons: MP3/MPEG lossy format, 154 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/12 De La Canilla.mp3
+
+[high-7] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'duelo criollo', 'artist': 'adriana varela', 'album': 'Adriana Varela En Vivo', 'albums': ['Adriana Varela En Vivo'], 'duration_seconds': '177'}
+- MASTER: Duelo Criollo
+  persistent ID: DCE18EBEB3CD4800
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 178; sample rate: 44100
+  quality score: 113225; reasons: MP3/MPEG lossy format, 178 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/05 Duelo Criollo.mp3
+- copy: Duelo Criollo
+  persistent ID: 2ABE232617A976B2
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 178; sample rate: 44100
+  quality score: 113225; reasons: MP3/MPEG lossy format, 178 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/05 Duelo Criollo.mp3
+
+[high-8] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'las cuarenta', 'artist': 'adriana varela', 'album': 'Adriana Varela En Vivo', 'albums': ['Adriana Varela En Vivo'], 'duration_seconds': '205'}
+- MASTER: Las Cuarenta
+  persistent ID: E57FBADC9EEE24FB
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 174; sample rate: 44100
+  quality score: 113185; reasons: MP3/MPEG lossy format, 174 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/03 Las Cuarenta.mp3
+- copy: Las Cuarenta
+  persistent ID: 6AE4E0FBA0F31578
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 174; sample rate: 44100
+  quality score: 113185; reasons: MP3/MPEG lossy format, 174 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/03 Las Cuarenta.mp3
+
+[high-9] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'mano a mano', 'artist': 'adriana varela', 'album': 'Adriana Varela En Vivo', 'albums': ['Adriana Varela En Vivo'], 'duration_seconds': '243'}
+- MASTER: Mano A Mano
+  persistent ID: CD33940D6CAF006C
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 164; sample rate: 44100
+  quality score: 113086; reasons: MP3/MPEG lossy format, 164 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/04 Mano A Mano.mp3
+- copy: Mano A Mano
+  persistent ID: 4F5D1B9BA83C2BE5
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 164; sample rate: 44100
+  quality score: 113086; reasons: MP3/MPEG lossy format, 164 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/04 Mano A Mano.mp3
+
+[high-10] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'naipe marcado', 'artist': 'adriana varela', 'album': 'Adriana Varela En Vivo', 'albums': ['Adriana Varela En Vivo'], 'duration_seconds': '191'}
+- MASTER: Naipe Marcado
+  persistent ID: EE650B5F48C2A4EE
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 165; sample rate: 44100
+  quality score: 113095; reasons: MP3/MPEG lossy format, 165 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/08 Naipe Marcado.mp3
+- copy: Naipe Marcado
+  persistent ID: 91842E2E8D8785C3
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 165; sample rate: 44100
+  quality score: 113095; reasons: MP3/MPEG lossy format, 165 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/08 Naipe Marcado.mp3
+
+[high-11] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'pa lo que te va a durar', 'artist': 'adriana varela', 'album': 'Adriana Varela En Vivo', 'albums': ['Adriana Varela En Vivo'], 'duration_seconds': '177'}
+- MASTER: Pa Lo Que Te Va A Durar
+  persistent ID: A04863211B1515E1
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 172; sample rate: 44100
+  quality score: 113165; reasons: MP3/MPEG lossy format, 172 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/14 Pa Lo Que Te Va A Durar.mp3
+- copy: Pa' Lo Que Te Va A Durar
+  persistent ID: 1D3BEFE722F57CEA
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 172; sample rate: 44100
+  quality score: 113165; reasons: MP3/MPEG lossy format, 172 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/14 Pa' Lo Que Te Va A Durar.mp3
+
+[high-12] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'piropo', 'artist': 'adriana varela', 'album': 'Adriana Varela En Vivo', 'albums': ['Adriana Varela En Vivo'], 'duration_seconds': '238'}
+- MASTER: Piropo
+  persistent ID: FAC414C1684ED03D
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 157; sample rate: 44100
+  quality score: 113015; reasons: MP3/MPEG lossy format, 157 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/13 Piropo.mp3
+- copy: Piropo
+  persistent ID: 2A7EBE7436836E6F
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 157; sample rate: 44100
+  quality score: 113015; reasons: MP3/MPEG lossy format, 157 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/13 Piropo.mp3
+
+[high-13] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'pompas de jabon', 'artist': 'adriana varela', 'album': 'Adriana Varela En Vivo', 'albums': ['Adriana Varela En Vivo'], 'duration_seconds': '176'}
+- MASTER: Pompas De Jabon
+  persistent ID: DEAC24EA2218629C
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 167; sample rate: 44100
+  quality score: 113114; reasons: MP3/MPEG lossy format, 167 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/02 Pompas De Jabon.mp3
+- copy: Pompas De Jabón
+  persistent ID: DD8C51A2D7F4CC27
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 167; sample rate: 44100
+  quality score: 113114; reasons: MP3/MPEG lossy format, 167 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/02 Pompas De Jabón.mp3
+
+[high-14] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'una cancion para la magdalena', 'artist': 'adriana varela', 'album': 'Adriana Varela En Vivo', 'albums': ['Adriana Varela En Vivo'], 'duration_seconds': '270'}
+- MASTER: Una Cancion Para La Magdalena
+  persistent ID: EF0826B007E7F76F
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 161; sample rate: 44100
+  quality score: 113056; reasons: MP3/MPEG lossy format, 161 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/10 Una Cancion Para La Magdalena.mp3
+- copy: Una Canción Para La Magdalena
+  persistent ID: 8B762A687AC5175F
+  album: Adriana Varela En Vivo
+  kind: MPEG audio file; bit rate: 161; sample rate: 44100
+  quality score: 113056; reasons: MP3/MPEG lossy format, 161 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adriana Varela/Adriana Varela En Vivo/10 Una Canción Para La Magdalena.mp3

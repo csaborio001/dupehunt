@@ -1,0 +1,241 @@
+{
+  "generated_at": "2026-12-02T02:31:52.059455+00:00",
+  "source_duplicate_report": "/Users/csaborio/code/dupe-hunt/reports/gui/bf0bca1c0fd046c68cda88627e89bc7c/duplicate_candidates_20261202_023152.json",
+  "source_decision_report": "/Users/csaborio/code/dupe-hunt/reports/gui/bf0bca1c0fd046c68cda88627e89bc7c/duplicate_decisions_20261202_023152.json",
+  "duplicate_report_generated_at": "2026-12-02T02:31:52.058522+00:00",
+  "dry_run": true,
+  "groups": [
+    {
+      "group_id": "high-1",
+      "duplicate_confidence": "high",
+      "master": {
+        "persistent_id": "3177D943EB4025BB",
+        "database_id": 94102,
+        "object_id": 200175,
+        "index": 55318,
+        "track_class": "fileTrack",
+        "name": "Amber",
+        "artist": "311",
+        "album": "Greatest Hits 93-03",
+        "album_artist": "",
+        "composer": "",
+        "genre": "Rock",
+        "year": 0,
+        "track_number": 0,
+        "track_count": 0,
+        "disc_number": 0,
+        "disc_count": 0,
+        "duration": 210.38999938964844,
+        "time": "3:30",
+        "bit_rate": 192,
+        "sample_rate": 44100,
+        "size": 5086190,
+        "media_kind": "song",
+        "kind": "MPEG audio file",
+        "cloud_status": "uploaded",
+        "location": "/Volumes/Musique/iTunes/Music/311/Greatest Hits 93-03/Amber.mp3",
+        "date_added": "2016-06-12T10:56:03.000Z",
+        "modification_date": "2026-12-02T02:28:49.000Z",
+        "release_date": null,
+        "played_count": 4,
+        "played_date": "2024-01-26T22:36:44.000Z",
+        "skipped_count": 0,
+        "skipped_date": null,
+        "rating": 0,
+        "rating_kind": "computed",
+        "favorited": false,
+        "disliked": false,
+        "album_rating": 0,
+        "album_rating_kind": "computed",
+        "album_favorited": false,
+        "album_disliked": false,
+        "comment": "",
+        "compilation": false,
+        "bpm": 0,
+        "grouping": "Reggae",
+        "work": "Reggae",
+        "movement": "",
+        "movement_number": 0,
+        "movement_count": 0,
+        "sort_name": "",
+        "sort_artist": "",
+        "sort_album": "",
+        "sort_album_artist": "",
+        "sort_composer": "",
+        "purchaser_account": null,
+        "purchaser_name": null,
+        "downloader_account": null,
+        "downloader_name": null,
+        "location_error": null,
+        "warnings": [],
+        "playlists": [
+          {
+            "playlist_persistent_id": "0000000000000005",
+            "playlist_id": 62,
+            "playlist_name": "Library",
+            "playlist_class": "libraryPlaylist",
+            "special_kind": "Library",
+            "smart": null
+          },
+          {
+            "playlist_persistent_id": "BFA635A96F1FB7ED",
+            "playlist_id": 263964,
+            "playlist_name": "Music",
+            "playlist_class": "userPlaylist",
+            "special_kind": "Music",
+            "smart": true
+          },
+          {
+            "playlist_persistent_id": "D222336C947CD217",
+            "playlist_id": 349592,
+            "playlist_name": "Techno Alternative Progressive Music",
+            "playlist_class": "userPlaylist",
+            "special_kind": "none",
+            "smart": false
+          },
+          {
+            "playlist_persistent_id": "33BBC3421C5CE5D1",
+            "playlist_id": 427745,
+            "playlist_name": "Recently Added",
+            "playlist_class": "userPlaylist",
+            "special_kind": "none",
+            "smart": true
+          }
+        ]
+      },
+      "copies": [
+        {
+          "track": {
+            "persistent_id": "7CF91051716C4689",
+            "database_id": 3267053,
+            "object_id": 3267055,
+            "index": 55305,
+            "track_class": "fileTrack",
+            "name": "Amber",
+            "artist": "311",
+            "album": "Greatest Hits 93-03",
+            "album_artist": "311",
+            "composer": "Nicholas Hexum",
+            "genre": "Rock",
+            "year": 2004,
+            "track_number": 4,
+            "track_count": 0,
+            "disc_number": 0,
+            "disc_count": 0,
+            "duration": 207.33299255371094,
+            "time": "3:27",
+            "bit_rate": 128,
+            "sample_rate": 44100,
+            "size": 3383006,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "unknown",
+            "location": "/Volumes/Musique/iTunes/Music/311/Greatest Hits 93-03/04 Amber.mp3",
+            "date_added": "2026-12-02T02:28:02.000Z",
+            "modification_date": "2026-12-02T00:16:19.000Z",
+            "release_date": null,
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": " 00000758 00000720 00001BBB 00001AD5 0002BF37 0002BF37 00007EEB 00008000 0001D4EE 0001D4EE",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 263964,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "D2F8AE4EC9389ED7",
+                "playlist_id": 386005,
+                "playlist_name": "Latest",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 386056,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 427745,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "removal_eligible_later": true,
+          "blockers": []
+        }
+      ],
+      "playlist_migrations": [],
+      "metadata_preservation": [
+        {
+          "field": "comment",
+          "master_value": "",
+          "copy_value": " 00000758 00000720 00001BBB 00001AD5 0002BF37 0002BF37 00007EEB 00008000 0001D4EE 0001D4EE",
+          "source_track_persistent_id": "7CF91051716C4689",
+          "reason": "copy has a distinct comment"
+        }
+      ],
+      "blockers": [
+        "duplicate removal is not implemented"
+      ],
+      "warnings": []
+    }
+  ],
+  "accepted_decision_count": 1,
+  "rejected_decision_count": 0,
+  "unresolved_decision_count": 0,
+  "global_blockers": [
+    "duplicate removal is not implemented",
+    "backup has not been verified"
+  ],
+  "warnings": [
+    "source scan had 11 playlist warnings"
+  ]
+}

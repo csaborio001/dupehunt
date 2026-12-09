@@ -1,0 +1,178 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T05:39:19.307733+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/b49178a05ef64728817e7fbc2285252f/duplicate_candidates_20261207_053919.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/b49178a05ef64728817e7fbc2285252f/duplicate_decisions_20261207_053919.json
+Dry run: yes
+Duplicate groups planned: 13
+Copies considered for later removal: 13
+Playlist migrations needed: 0
+Metadata preservation items: 3
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 13
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 3 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-1] high
+Master: All The Colours [9F380EB95342266F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- All The Colours [F7063DC8E838A2DE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-2] high
+Master: Change [BF8535894C370C6A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Change [A63D9D01854050CF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-3] high
+Master: Choking [5B1859AC5701B44F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Choking [93F53975CBDE2F86]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-4] high
+Master: Draw Your Swords [6B44614B82BEE755]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Draw Your Swords [E2EC6F2638B4AF52]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-5] high
+Master: I'll Wait [E3924673CB4407D6]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- I'll Wait [634F94C05C075466]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-6] high
+Master: Johnny And June [8447884D5073398B]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Johnny And June [9A7531FD0EDC44F6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-7] high
+Master: Little Bird [4190925041C7D309]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Little Bird [C382095B3AEC9F64]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-8] high
+Master: Lonely Hands [014B77DB4D90C7B5]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Lonely Hands [92EE9C11F01FC0EC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-9] high
+Master: Love Will Take You [08BB86E1A6733AE4]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Love Will Take You [9274FBD9983F567D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-10] high
+Master: Red Berries [6FA7C3232BB5E294]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+Would eventually remove:
+- Red Berries [627A6097C55167F1]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (22 from 627A6097C55167F1)
+- skipped_count: copy has higher skip count (2 from 627A6097C55167F1)
+
+[high-11] high
+Master: Take You Away [BBC4ECC96AF7B68F]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Take You Away [6E19C1132D402FDE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (15 from 6E19C1132D402FDE)
+
+[high-12] high
+Master: The Beast [201538FCC6714968]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Beast [F9DE40596FEB03FF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-13] high
+Master: This Way [739149B10C4A6431]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- This Way [1F6CC6C80DB986CC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

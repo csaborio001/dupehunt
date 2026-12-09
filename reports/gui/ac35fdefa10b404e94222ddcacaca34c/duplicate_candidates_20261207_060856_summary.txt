@@ -1,0 +1,92 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T06:08:56.150736+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/ac35fdefa10b404e94222ddcacaca34c/music_scan_20261207_060852.json
+Scan generated at: 2026-12-07T06:08:52.987373+00:00
+Artist filter: Arcade Fire
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 4
+Tracks in duplicate groups: 8
+Extra copies beyond one per group: 4
+Timing: matching_and_master_selection: 0.003s
+Timing: candidate_memberships: 3.154s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 11 track warnings/location errors
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': 'black wave  bad vibrations', 'artist': 'arcade fire', 'album': 'neon bible', 'albums': ['Neon Bible'], 'duration_seconds': '238'}
+- MASTER: Black Wave / Bad Vibrations
+  persistent ID: 65CB0FAAD976ED06
+  album: Neon Bible
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113386; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 20
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arcade Fire/Neon Bible/05 Black Wave _ Bad Vibrations.mp3
+- copy: Black Wave / Bad Vibrations
+  persistent ID: CD7CE180AEF7439A
+  album: Neon Bible
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arcade Fire/Neon Bible/05 Black Wave _ Bad Vibrations 1.mp3
+
+[high-2] HIGH - same name, artist, album, and duration
+Key: {'name': 'no cars go', 'artist': 'arcade fire', 'album': 'neon bible', 'albums': ['Neon Bible'], 'duration_seconds': '344'}
+- MASTER: No Cars Go
+  persistent ID: 5518884A57BEC112
+  album: Neon Bible
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arcade Fire/Neon Bible/10 No Cars Go.m4a
+- copy: No Cars Go
+  persistent ID: 79E6E309D061BE78
+  album: Neon Bible
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Arcade Fire/Neon Bible/10 No Cars Go.mp3
+
+[high-3] HIGH - same name, artist, album, and duration
+Key: {'name': 'the well and the lighthouse', 'artist': 'arcade fire', 'album': 'neon bible', 'albums': ['Neon Bible'], 'duration_seconds': '237'}
+- MASTER: The Well And The Lighthouse
+  persistent ID: 1C02F8D742FFC4C1
+  album: Neon Bible
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arcade Fire/Neon Bible/07 The Well And The Lighthouse.m4a
+- copy: The Well And The Lighthouse
+  persistent ID: E446A4A3153BFF27
+  album: Neon Bible
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Arcade Fire/Neon Bible/07 The Well And The Lighthouse.mp3
+
+[high-4] HIGH - same name, artist, album, and duration
+Key: {'name': 'windowsill', 'artist': 'arcade fire', 'album': 'neon bible', 'albums': ['Neon Bible'], 'duration_seconds': '256'}
+- MASTER: Windowsill
+  persistent ID: 31C4F058A0ABB8ED
+  album: Neon Bible
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arcade Fire/Neon Bible/09 Windowsill.m4a
+- copy: Windowsill
+  persistent ID: 03E271D5A9DA5C42
+  album: Neon Bible
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arcade Fire/Neon Bible/09 Windowsill.mp3

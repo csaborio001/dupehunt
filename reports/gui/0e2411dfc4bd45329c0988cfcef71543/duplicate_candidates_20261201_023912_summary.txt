@@ -1,0 +1,48 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-01T02:39:12.166275+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/0e2411dfc4bd45329c0988cfcef71543/music_scan_20261201_023912.json
+Scan generated at: 2026-12-01T02:39:12.016900+00:00
+Artist filter: 10 Years
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: cloud
+Duplicate groups: 1
+Tracks in duplicate groups: 3
+Extra copies beyond one per group: 2
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 2 top-level warnings
+- source scan had 9 playlist warnings
+- source scan had 4 track warnings/location errors
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'so long goodbye', 'artist': '10 years', 'album': 'Division', 'albums': ['Division'], 'duration_seconds': '224'}
+- MASTER: So Long, Goodbye
+  persistent ID: EE23DA2F08B77BA6
+  album: Division
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 63366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10 Years/Division/So Long, Goodbye.mp3
+- copy: So Long, Goodbye
+  persistent ID: 1874CC5D0DF9780C
+  album: Division
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 63366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10 Years/Division/So Long, Goodbye 1.mp3
+- copy: So Long, Goodbye
+  persistent ID: 8A571E8DA896F5D1
+  album: Division
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 63366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/10 Years/Division/So Long, Goodbye 2.mp3

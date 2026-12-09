@@ -1,0 +1,241 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-03T02:12:59.019957+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/26d8d3d4e3c1410e981bb45940e93dba/music_scan_20261203_021258.json
+Scan generated at: 2026-12-03T02:12:58.869517+00:00
+Artist filter: Alice in Chains
+Playlist filter: none
+Non-local/cloud tracks included: no
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 11
+Tracks in duplicate groups: 26
+Extra copies beyond one per group: 15
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 10 playlist warnings
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'dont follow', 'artist': 'alice in chains', 'album': 'Jar Of Flies', 'albums': ['Jar Of Flies'], 'duration_seconds': '262'}
+- MASTER: Don't Follow
+  persistent ID: F0881581BEAFF4C4
+  album: Jar Of Flies
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Jar Of Flies/Don't Follow.m4a
+- copy: Don't Follow
+  persistent ID: 60A48F9B31D54157
+  album: Jar Of Flies
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Grunge Goes Mellow, Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Jar Of Flies/Don't Follow.mp3
+
+[high-5] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'nutshell', 'artist': 'alice in chains', 'album': 'The Essential', 'albums': ['The Essential'], 'duration_seconds': '268-272'}
+- MASTER: Nutshell (Alternate Version) (live)
+  persistent ID: B09344086610E19E
+  album: The Essential
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/The Essential/Nutshell (Alternate Version) (live).m4a
+- copy: nutshell (unplugged version)
+  persistent ID: A94412F964F54E8B
+  album: The Essential
+  kind: MPEG audio file; bit rate: 218; sample rate: 44100
+  quality score: 113628; reasons: MP3/MPEG lossy format, 218 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/The Essential/2-09 nutshell (unplugged version).mp3
+- copy: Nutshell (Alternate Version) (live)
+  persistent ID: 0CD3796BB2577DD6
+  album: The Essential
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/The Essential/Nutshell (Alternate Version) (live).mp3
+
+[high-7] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'nutshell', 'artist': 'alice in chains', 'album': 'MTV Unplugged', 'albums': ['MTV Unplugged'], 'duration_seconds': '297-299'}
+- MASTER: Nutshell (Live)
+  persistent ID: 1C0AC7EF18A60AAD
+  album: MTV Unplugged
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124012; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/MTV Unplugged/Nutshell (Live).m4a
+- copy: Nutshell (Live)
+  persistent ID: 6252D3ABE7D75DF7
+  album: MTV Unplugged
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/MTV Unplugged/Nutshell (Live).mp3
+
+[high-9] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'over now', 'artist': 'alice in chains', 'album': 'Alice In Chains', 'albums': ['Alice In Chains'], 'duration_seconds': '424'}
+- MASTER: Over Now
+  persistent ID: 1A58C97AC3DA4CDE
+  album: Alice In Chains
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124015; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/Alice In Chains/Over Now.m4a
+- copy: Over Now
+  persistent ID: 3C25A4DD93023B79
+  album: Alice In Chains
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/Alice In Chains/Over Now.mp3
+
+[high-10] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'over now', 'artist': 'alice in chains', 'album': 'MTV Unplugged', 'albums': ['MTV Unplugged'], 'duration_seconds': '433'}
+- MASTER: Over Now (Live)
+  persistent ID: 203914A94C2F9FDF
+  album: MTV Unplugged
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124016; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/MTV Unplugged/Over Now (Live).m4a
+- copy: Over Now (Live)
+  persistent ID: D9019721A1A64918
+  album: MTV Unplugged
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/MTV Unplugged/Over Now (Live).mp3
+
+[high-11] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'rain when i die', 'artist': 'alice in chains', 'album': 'The Essential', 'albums': ['The Essential'], 'duration_seconds': '363'}
+- MASTER: rain when i die
+  persistent ID: 77C990B28B45952C
+  album: The Essential
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124014; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/The Essential/1-09 rain when i die.m4a
+- copy: rain when i die
+  persistent ID: 91BB763D3633793B
+  album: The Essential
+  kind: MPEG audio file; bit rate: 217; sample rate: 44100
+  quality score: 113620; reasons: MP3/MPEG lossy format, 217 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/The Essential/1-09 rain when i die.mp3
+
+[high-15] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'would', 'artist': 'alice in chains', 'album': 'MTV Unplugged', 'albums': ['MTV Unplugged'], 'duration_seconds': '223'}
+- MASTER: Would?
+  persistent ID: C819E3C8022CC610
+  album: MTV Unplugged
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/MTV Unplugged/10 Would_.mp3
+- copy: Would? (Live)
+  persistent ID: 20C3D0E1EA88D33C
+  album: MTV Unplugged
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/MTV Unplugged/Would_ (Live).mp3
+
+[cross-album-high-2] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'man in the box', 'artist': 'alice in chains', 'album': '<multiple>', 'albums': ['Facelift', 'The Essential'], 'duration_seconds': '287-288'}
+Warning: tracks are from different albums
+- MASTER: Man In The Box
+  persistent ID: EE2F232AFB213A94
+  album: Facelift
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Facelift/02 Man In The Box.m4a
+- copy: man in the box
+  persistent ID: 0A9B7818EE67084A
+  album: The Essential
+  kind: MPEG audio file; bit rate: 227; sample rate: 44100
+  quality score: 113719; reasons: MP3/MPEG lossy format, 227 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Rocktail
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/The Essential/1-02 man in the box.mp3
+
+[cross-album-high-3] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'no excuses', 'artist': 'alice in chains', 'album': '<multiple>', 'albums': ['Jar Of Flies', 'MTV Unplugged', 'The Essential'], 'duration_seconds': '252-256'}
+Warning: tracks are from different albums
+- MASTER: No Excuses
+  persistent ID: AA8F68A9F7D5CC60
+  album: Jar Of Flies
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Jar Of Flies/04 No Excuses.m4a
+- copy: No Excuses
+  persistent ID: 6BF68202F5A25E4A
+  album: MTV Unplugged
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/MTV Unplugged/03 No Excuses.mp3
+- copy: no excuses
+  persistent ID: 156D069206E3A530
+  album: The Essential
+  kind: MPEG audio file; bit rate: 220; sample rate: 44100
+  quality score: 113648; reasons: MP3/MPEG lossy format, 220 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/The Essential/2-01 no excuses.mp3
+
+[cross-album-high-8] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'over now', 'artist': 'alice in chains', 'album': '<multiple>', 'albums': ['MTV Unplugged', 'The Essential'], 'duration_seconds': '356-357'}
+Warning: tracks are from different albums
+- MASTER: over now (unplugged version)
+  persistent ID: E4A9096B9693AB8E
+  album: The Essential
+  kind: MPEG audio file; bit rate: 217; sample rate: 44100
+  quality score: 113620; reasons: MP3/MPEG lossy format, 217 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/The Essential/2-08 over now (unplugged version).mp3
+- copy: Over Now
+  persistent ID: 2B610C0609864103
+  album: MTV Unplugged
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/MTV Unplugged/12 Over Now.mp3
+
+[cross-album-high-12] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'rooster', 'artist': 'alice in chains', 'album': '<multiple>', 'albums': ['Dirt', 'MTV Unplugged', 'The Essential'], 'duration_seconds': '373-376'}
+Warning: tracks are from different albums
+- MASTER: rooster
+  persistent ID: 628BE47261C5FE16
+  album: The Essential
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/The Essential/1-16 rooster.m4a
+- copy: Rooster
+  persistent ID: F85083039F906352
+  album: MTV Unplugged
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/MTV Unplugged/07 Rooster.mp3
+- copy: Rooster
+  persistent ID: C4C9DD98F084A0C5
+  album: Dirt
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: 90s Alternative, Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/Dirt/Rooster.mp3
+- copy: rooster
+  persistent ID: B42D0544A5156685
+  album: The Essential
+  kind: MPEG audio file; bit rate: 200; sample rate: 44100
+  quality score: 113450; reasons: MP3/MPEG lossy format, 200 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alice In Chains/The Essential/1-16 rooster.mp3

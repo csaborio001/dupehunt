@@ -1,0 +1,21 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-01T23:29:29.039169+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/3446b1fca10a48a8a98a41ef645cd3be/cleanup_plan_20261201_232621.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 2
+Applied: 2
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Danny, Dakota & the Wishing Well [009E0AF25792EEC0] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Danny, Dakota & the Wishing Well [A8D9AE4D21DA19A6] from group high-1 -> DupeHunt Review (track added to review playlist)

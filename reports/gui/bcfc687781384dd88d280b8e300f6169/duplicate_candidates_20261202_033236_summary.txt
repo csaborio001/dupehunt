@@ -1,0 +1,40 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-02T03:32:36.838993+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/bcfc687781384dd88d280b8e300f6169/music_scan_20261202_033236.json
+Scan generated at: 2026-12-02T03:32:36.667354+00:00
+Artist filter: Adrian Lux
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 1
+Tracks in duplicate groups: 2
+Extra copies beyond one per group: 1
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 11 playlist warnings
+- source scan had 2 track warnings/location errors
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'cant sleep', 'artist': 'adrian lux', 'album': 'Adrian Lux', 'albums': ['Adrian Lux'], 'duration_seconds': '191-192'}
+- MASTER: Can't Sleep
+  persistent ID: C02A305BE7F6CAA0
+  album: Adrian Lux
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adrian Lux/Adrian Lux/05 Can't Sleep.m4a
+- copy: Can't Sleep
+  persistent ID: B788CB8DE5A7BF9C
+  album: Adrian Lux
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Adrian Lux/Adrian Lux/05 Can't Sleep.mp3

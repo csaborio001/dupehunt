@@ -1,0 +1,3648 @@
+{
+  "generated_at": "2026-12-03T03:56:25.972804+00:00",
+  "source_scan": "/Users/csaborio/code/dupe-hunt/reports/gui/07467483ccb24dc0a2a043f777eabc4d/music_scan_20261203_035625.json",
+  "scan_generated_at": "2026-12-03T03:56:25.796520+00:00",
+  "artist_filter": "Alice in Chains",
+  "include_non_local": true,
+  "allow_trailing_number_duplicates": true,
+  "allow_different_albums": true,
+  "master_preference": "local",
+  "groups": [
+    {
+      "group_id": "high-2",
+      "confidence": "high",
+      "reason": "same name, artist, and duration; albums may differ",
+      "key": {
+        "name": "down in a hole",
+        "artist": "alice in chains",
+        "album": "MTV Unplugged",
+        "albums": [
+          "MTV Unplugged"
+        ],
+        "duration_seconds": "346"
+      },
+      "tracks": [
+        {
+          "track": {
+            "persistent_id": "A161B418CB56B057",
+            "database_id": 137982,
+            "object_id": 218281,
+            "index": 1087,
+            "track_class": "sharedTrack",
+            "name": "Down In a Hole (Live)",
+            "artist": "Alice In Chains",
+            "album": "MTV Unplugged",
+            "album_artist": "Alice In Chains",
+            "composer": "Jerry Cantrell",
+            "genre": "Grunge",
+            "year": 1996,
+            "track_number": 5,
+            "track_count": 13,
+            "disc_number": 1,
+            "disc_count": 1,
+            "duration": 346.0270080566406,
+            "time": "5:46",
+            "bit_rate": 256,
+            "sample_rate": 44100,
+            "size": 13372579,
+            "media_kind": "song",
+            "kind": "Apple Music AAC audio file",
+            "cloud_status": "subscription",
+            "location": null,
+            "date_added": "2016-08-19T02:09:20.000Z",
+            "modification_date": "2016-08-19T02:09:20.000Z",
+            "release_date": "1996-07-30T07:00:00.000Z",
+            "played_count": 2,
+            "played_date": "2025-06-09T04:49:55.000Z",
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "Down In a Hole (Live)",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": "Error: Can't get object.",
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "9788C146AE99A4D6",
+                "playlist_id": 348840,
+                "playlist_name": "Grunge Goes Mellow",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": false
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 68014,
+            "format_family": "aac",
+            "lossless": false,
+            "reasons": [
+              "AAC/M4A lossy format",
+              "256 kbps",
+              "44100 Hz",
+              "missing file path"
+            ]
+          },
+          "is_recommended_master": false
+        },
+        {
+          "track": {
+            "persistent_id": "0E08856A3F383742",
+            "database_id": 115313,
+            "object_id": 202461,
+            "index": 1086,
+            "track_class": "fileTrack",
+            "name": "Down in a Hole",
+            "artist": "Alice In Chains",
+            "album": "MTV Unplugged",
+            "album_artist": "Alice in Chains",
+            "composer": "Jerry Cantrell",
+            "genre": "Grunge",
+            "year": 1996,
+            "track_number": 5,
+            "track_count": 0,
+            "disc_number": 0,
+            "disc_count": 0,
+            "duration": 346.38299560546875,
+            "time": "5:46",
+            "bit_rate": 192,
+            "sample_rate": 44100,
+            "size": 8393001,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "uploaded",
+            "location": "/Volumes/Musique/iTunes/Music/Alice In Chains/MTV Unplugged/05 Down in a Hole.mp3",
+            "date_added": "2016-06-12T10:02:50.000Z",
+            "modification_date": "2026-12-03T02:10:25.000Z",
+            "release_date": null,
+            "played_count": 2,
+            "played_date": "2010-03-08T07:49:48.000Z",
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 100,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 75,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 113369,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "192 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": true
+        }
+      ],
+      "warnings": [
+        "one or more local file tracks has no readable file path",
+        "one or more tracks has scan warnings",
+        "one or more candidates were not eligible as master because the local file was not verified on disk"
+      ]
+    },
+    {
+      "group_id": "high-9",
+      "confidence": "high",
+      "reason": "same name, artist, and duration; albums may differ",
+      "key": {
+        "name": "nutshell",
+        "artist": "alice in chains",
+        "album": "The Essential",
+        "albums": [
+          "The Essential"
+        ],
+        "duration_seconds": "268"
+      },
+      "tracks": [
+        {
+          "track": {
+            "persistent_id": "B09344086610E19E",
+            "database_id": 120029,
+            "object_id": 209417,
+            "index": 1063,
+            "track_class": "fileTrack",
+            "name": "Nutshell (Alternate Version) (live)",
+            "artist": "Alice In Chains",
+            "album": "The Essential",
+            "album_artist": "",
+            "composer": "",
+            "genre": "Rock",
+            "year": 0,
+            "track_number": 0,
+            "track_count": 0,
+            "disc_number": 0,
+            "disc_count": 0,
+            "duration": 268.239990234375,
+            "time": "4:28",
+            "bit_rate": 256,
+            "sample_rate": 44100,
+            "size": 10300044,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "matched",
+            "location": "/Volumes/Musique/iTunes/Music/Alice In Chains/The Essential/Nutshell (Alternate Version) (live).m4a",
+            "date_added": "2026-12-02T00:15:29.000Z",
+            "modification_date": "2026-12-03T02:09:14.000Z",
+            "release_date": null,
+            "played_count": 5,
+            "played_date": "2024-04-01T00:45:11.000Z",
+            "skipped_count": 2,
+            "skipped_date": "2024-02-26T04:23:32.000Z",
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "Grunge Radio",
+            "work": "Grunge Radio",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "Essential",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": "Christian Saborio",
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "D222336C947CD217",
+                "playlist_id": 351498,
+                "playlist_name": "Techno Alternative Progressive Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": false
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 124011,
+            "format_family": "aac",
+            "lossless": false,
+            "reasons": [
+              "AAC/M4A lossy format",
+              "256 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": true
+        },
+        {
+          "track": {
+            "persistent_id": "92436D4AF978D131",
+            "database_id": 150161,
+            "object_id": 224073,
+            "index": 1064,
+            "track_class": "sharedTrack",
+            "name": "Nutshell (Alternate Version) (live)",
+            "artist": "Alice In Chains",
+            "album": "The Essential",
+            "album_artist": "",
+            "composer": "",
+            "genre": "Rock",
+            "year": 0,
+            "track_number": 0,
+            "track_count": 0,
+            "disc_number": 0,
+            "disc_count": 0,
+            "duration": 268.239990234375,
+            "time": "4:28",
+            "bit_rate": 256,
+            "sample_rate": null,
+            "size": 10300044,
+            "media_kind": "song",
+            "kind": "AAC audio file",
+            "cloud_status": "matched",
+            "location": null,
+            "date_added": "2019-07-09T09:51:45.000Z",
+            "modification_date": "2018-10-11T07:51:19.000Z",
+            "release_date": "1996-07-30T07:00:00.000Z",
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "Grunge Radio",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "Essential",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": "Error: Can't get object.",
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 67570,
+            "format_family": "aac",
+            "lossless": false,
+            "reasons": [
+              "AAC/M4A lossy format",
+              "256 kbps",
+              "missing file path"
+            ]
+          },
+          "is_recommended_master": false
+        }
+      ],
+      "warnings": [
+        "one or more local file tracks has no readable file path",
+        "one or more tracks has scan warnings",
+        "one or more candidates were not eligible as master because the local file was not verified on disk"
+      ]
+    },
+    {
+      "group_id": "cross-album-high-1",
+      "confidence": "cross-album-high",
+      "reason": "same name, artist, and duration; albums may differ; different source albums",
+      "key": {
+        "name": "am i inside",
+        "artist": "alice in chains",
+        "album": "<multiple>",
+        "albums": [
+          "Alice In Chains",
+          "The Essential"
+        ],
+        "duration_seconds": "299"
+      },
+      "tracks": [
+        {
+          "track": {
+            "persistent_id": "CB5628A410381E35",
+            "database_id": 138940,
+            "object_id": 218760,
+            "index": 1038,
+            "track_class": "sharedTrack",
+            "name": "am i inside",
+            "artist": "Alice In Chains",
+            "album": "Alice In Chains",
+            "album_artist": "Alice In Chains",
+            "composer": "",
+            "genre": "Grunge",
+            "year": 2006,
+            "track_number": 5,
+            "track_count": 0,
+            "disc_number": 1,
+            "disc_count": 2,
+            "duration": 298.5010070800781,
+            "time": "4:58",
+            "bit_rate": 192,
+            "sample_rate": null,
+            "size": 11457449,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "unknown",
+            "location": null,
+            "date_added": "2016-06-12T11:03:12.000Z",
+            "modification_date": "2017-04-04T13:06:57.000Z",
+            "release_date": null,
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 1,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "www.torrentazos.com",
+            "compilation": false,
+            "bpm": 75,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": "Error: Can't get object.",
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 56931,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "192 kbps",
+              "missing file path"
+            ]
+          },
+          "is_recommended_master": false
+        },
+        {
+          "track": {
+            "persistent_id": "025ED43972B9DB05",
+            "database_id": 120032,
+            "object_id": 209418,
+            "index": 1050,
+            "track_class": "sharedTrack",
+            "name": "am i inside",
+            "artist": "Alice In Chains",
+            "album": "The Essential",
+            "album_artist": "",
+            "composer": "",
+            "genre": "Grunge",
+            "year": 2006,
+            "track_number": 5,
+            "track_count": 0,
+            "disc_number": 1,
+            "disc_count": 2,
+            "duration": 298.5010070800781,
+            "time": "4:58",
+            "bit_rate": 192,
+            "sample_rate": null,
+            "size": 7207538,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "matched",
+            "location": null,
+            "date_added": "2016-06-12T11:03:12.000Z",
+            "modification_date": "2017-04-04T13:06:57.000Z",
+            "release_date": "1996-07-30T07:00:00.000Z",
+            "played_count": 2,
+            "played_date": "2025-11-19T22:56:53.000Z",
+            "skipped_count": 1,
+            "skipped_date": "2023-02-07T22:20:27.000Z",
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "www.torrentazos.com",
+            "compilation": false,
+            "bpm": 75,
+            "grouping": "Grunge Radio",
+            "work": "Grunge Radio",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "Essential",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": "Error: Can't get object.",
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "D222336C947CD217",
+                "playlist_id": 351498,
+                "playlist_name": "Techno Alternative Progressive Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": false
+              },
+              {
+                "playlist_persistent_id": "02C78FFA27E8ABFF",
+                "playlist_id": 376531,
+                "playlist_name": "TAPM2000-2009",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 56927,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "192 kbps",
+              "missing file path"
+            ]
+          },
+          "is_recommended_master": false
+        }
+      ],
+      "warnings": [
+        "one or more local file tracks has no readable file path",
+        "one or more tracks has scan warnings",
+        "tracks are from different albums",
+        "one or more candidates were not eligible as master because the local file was not verified on disk",
+        "no master selected because no candidate file could be verified on disk"
+      ]
+    },
+    {
+      "group_id": "cross-album-high-3",
+      "confidence": "cross-album-high",
+      "reason": "same name, artist, and duration; albums may differ; different source albums",
+      "key": {
+        "name": "love hate love",
+        "artist": "alice in chains",
+        "album": "<multiple>",
+        "albums": [
+          "Alice In Chains",
+          "The Essential"
+        ],
+        "duration_seconds": "433"
+      },
+      "tracks": [
+        {
+          "track": {
+            "persistent_id": "49417A442D454A6B",
+            "database_id": 138996,
+            "object_id": 218788,
+            "index": 1037,
+            "track_class": "sharedTrack",
+            "name": "love hate love",
+            "artist": "Alice In Chains",
+            "album": "Alice In Chains",
+            "album_artist": "Alice In Chains",
+            "composer": "",
+            "genre": "Grunge",
+            "year": 2006,
+            "track_number": 4,
+            "track_count": 0,
+            "disc_number": 1,
+            "disc_count": 2,
+            "duration": 432.6919860839844,
+            "time": "7:12",
+            "bit_rate": 192,
+            "sample_rate": null,
+            "size": 15896345,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "unknown",
+            "location": null,
+            "date_added": "2016-06-12T11:03:12.000Z",
+            "modification_date": "2017-04-04T12:49:15.000Z",
+            "release_date": null,
+            "played_count": 1,
+            "played_date": "2021-04-19T09:02:29.000Z",
+            "skipped_count": 1,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "www.torrentazos.com",
+            "compilation": false,
+            "bpm": 104,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": "Error: Can't get object.",
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 56935,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "192 kbps",
+              "missing file path"
+            ]
+          },
+          "is_recommended_master": false
+        },
+        {
+          "track": {
+            "persistent_id": "E84EEDAEC2E85761",
+            "database_id": 120027,
+            "object_id": 209416,
+            "index": 1048,
+            "track_class": "sharedTrack",
+            "name": "love hate love",
+            "artist": "Alice In Chains",
+            "album": "The Essential",
+            "album_artist": "",
+            "composer": "",
+            "genre": "Grunge",
+            "year": 2006,
+            "track_number": 4,
+            "track_count": 0,
+            "disc_number": 1,
+            "disc_count": 2,
+            "duration": 432.6919860839844,
+            "time": "7:12",
+            "bit_rate": 192,
+            "sample_rate": null,
+            "size": 10428656,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "matched",
+            "location": null,
+            "date_added": "2016-06-12T11:03:12.000Z",
+            "modification_date": "2017-04-04T12:49:15.000Z",
+            "release_date": "1996-07-30T07:00:00.000Z",
+            "played_count": 2,
+            "played_date": "2025-11-19T23:04:05.000Z",
+            "skipped_count": 1,
+            "skipped_date": "2022-12-15T06:33:53.000Z",
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "www.torrentazos.com",
+            "compilation": false,
+            "bpm": 104,
+            "grouping": "Grunge Radio",
+            "work": "Grunge Radio",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "Essential",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": "Error: Can't get object.",
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "D222336C947CD217",
+                "playlist_id": 351498,
+                "playlist_name": "Techno Alternative Progressive Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": false
+              },
+              {
+                "playlist_persistent_id": "02C78FFA27E8ABFF",
+                "playlist_id": 376531,
+                "playlist_name": "TAPM2000-2009",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 56930,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "192 kbps",
+              "missing file path"
+            ]
+          },
+          "is_recommended_master": false
+        }
+      ],
+      "warnings": [
+        "one or more local file tracks has no readable file path",
+        "one or more tracks has scan warnings",
+        "tracks are from different albums",
+        "one or more candidates were not eligible as master because the local file was not verified on disk",
+        "no master selected because no candidate file could be verified on disk"
+      ]
+    },
+    {
+      "group_id": "cross-album-high-4",
+      "confidence": "cross-album-high",
+      "reason": "same name, artist, and duration; albums may differ; different source albums",
+      "key": {
+        "name": "man in the box",
+        "artist": "alice in chains",
+        "album": "<multiple>",
+        "albums": [
+          "Facelift",
+          "The Essential"
+        ],
+        "duration_seconds": "287-288"
+      },
+      "tracks": [
+        {
+          "track": {
+            "persistent_id": "0A9B7818EE67084A",
+            "database_id": 180013,
+            "object_id": 235877,
+            "index": 1045,
+            "track_class": "fileTrack",
+            "name": "man in the box",
+            "artist": "Alice In Chains",
+            "album": "The Essential",
+            "album_artist": "",
+            "composer": "",
+            "genre": "Grunge",
+            "year": 2006,
+            "track_number": 2,
+            "track_count": 0,
+            "disc_number": 1,
+            "disc_count": 2,
+            "duration": 286.7460021972656,
+            "time": "4:46",
+            "bit_rate": 227,
+            "sample_rate": 44100,
+            "size": 8237797,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "matched",
+            "location": "/Volumes/Musique/iTunes/Music/Alice In Chains/The Essential/1-02 man in the box.mp3",
+            "date_added": "2026-12-02T00:15:29.000Z",
+            "modification_date": "2018-10-11T05:54:37.000Z",
+            "release_date": null,
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 1,
+            "skipped_date": "2025-11-22T23:40:26.000Z",
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "www.torrentazos.com",
+            "compilation": false,
+            "bpm": 111,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "Essential",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "032FAA430499E4F8",
+                "playlist_id": 351376,
+                "playlist_name": "Rocktail",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": false
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 113719,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "227 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": false
+        },
+        {
+          "track": {
+            "persistent_id": "EE2F232AFB213A94",
+            "database_id": 115513,
+            "object_id": 199126,
+            "index": 1076,
+            "track_class": "fileTrack",
+            "name": "Man In The Box",
+            "artist": "Alice In Chains",
+            "album": "Facelift",
+            "album_artist": "Alice In Chains",
+            "composer": "L. Staley",
+            "genre": "Grunge",
+            "year": 1990,
+            "track_number": 2,
+            "track_count": 12,
+            "disc_number": 1,
+            "disc_count": 1,
+            "duration": 287.6260070800781,
+            "time": "4:47",
+            "bit_rate": 256,
+            "sample_rate": 44100,
+            "size": 10075753,
+            "media_kind": "song",
+            "kind": "Matched AAC audio file",
+            "cloud_status": "matched",
+            "location": "/Volumes/Musique/iTunes/Music/Compilations/Facelift/02 Man In The Box.m4a",
+            "date_added": "2016-06-12T10:04:06.000Z",
+            "modification_date": "2019-05-04T01:11:54.000Z",
+            "release_date": null,
+            "played_count": 29,
+            "played_date": "2019-02-27T03:48:44.000Z",
+            "skipped_count": 4,
+            "skipped_date": "2019-04-09T07:36:52.000Z",
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "Master",
+            "compilation": true,
+            "bpm": 111,
+            "grouping": "Compilation",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": "christian@saborio.org",
+            "purchaser_name": "Christian Saborio",
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 124011,
+            "format_family": "aac",
+            "lossless": false,
+            "reasons": [
+              "AAC/M4A lossy format",
+              "256 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": true
+        }
+      ],
+      "warnings": [
+        "tracks are from different albums"
+      ]
+    },
+    {
+      "group_id": "cross-album-high-5",
+      "confidence": "cross-album-high",
+      "reason": "same name, artist, and duration; albums may differ; different source albums",
+      "key": {
+        "name": "no excuses",
+        "artist": "alice in chains",
+        "album": "<multiple>",
+        "albums": [
+          "Jar Of Flies",
+          "MTV Unplugged",
+          "The Essential"
+        ],
+        "duration_seconds": "252-256"
+      },
+      "tracks": [
+        {
+          "track": {
+            "persistent_id": "6BF68202F5A25E4A",
+            "database_id": 115307,
+            "object_id": 202459,
+            "index": 1084,
+            "track_class": "fileTrack",
+            "name": "No Excuses",
+            "artist": "Alice In Chains",
+            "album": "MTV Unplugged",
+            "album_artist": "Alice in Chains",
+            "composer": "PartYGRUNGE",
+            "genre": "Grunge",
+            "year": 1996,
+            "track_number": 3,
+            "track_count": 0,
+            "disc_number": 0,
+            "disc_count": 0,
+            "duration": 251.5590057373047,
+            "time": "4:11",
+            "bit_rate": 192,
+            "sample_rate": 44100,
+            "size": 6078735,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "uploaded",
+            "location": "/Volumes/Musique/iTunes/Music/Alice In Chains/MTV Unplugged/03 No Excuses.mp3",
+            "date_added": "2016-06-12T10:02:50.000Z",
+            "modification_date": "2026-12-03T02:10:24.000Z",
+            "release_date": null,
+            "played_count": 1,
+            "played_date": "2010-06-28T17:53:02.000Z",
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 100,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 120,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 113367,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "192 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": false
+        },
+        {
+          "track": {
+            "persistent_id": "AA8F68A9F7D5CC60",
+            "database_id": 40192,
+            "object_id": 182629,
+            "index": 1078,
+            "track_class": "fileTrack",
+            "name": "No Excuses",
+            "artist": "Alice In Chains",
+            "album": "Jar Of Flies",
+            "album_artist": "Alice In Chains",
+            "composer": "Alice In Chains",
+            "genre": "Grunge",
+            "year": 1994,
+            "track_number": 4,
+            "track_count": 7,
+            "disc_number": 1,
+            "disc_count": 1,
+            "duration": 255.86599731445312,
+            "time": "4:15",
+            "bit_rate": 256,
+            "sample_rate": 44100,
+            "size": 9150759,
+            "media_kind": "song",
+            "kind": "Matched AAC audio file",
+            "cloud_status": "matched",
+            "location": "/Volumes/Musique/iTunes/Music/Compilations/Jar Of Flies/04 No Excuses.m4a",
+            "date_added": "2016-06-12T10:04:00.000Z",
+            "modification_date": "2026-12-03T02:09:40.000Z",
+            "release_date": null,
+            "played_count": 16,
+            "played_date": "2024-02-13T00:08:50.000Z",
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "Master",
+            "compilation": true,
+            "bpm": 120,
+            "grouping": "Compilation",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": "christian@saborio.org",
+            "purchaser_name": "Christian Saborio",
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "D222336C947CD217",
+                "playlist_id": 351498,
+                "playlist_name": "Techno Alternative Progressive Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": false
+              },
+              {
+                "playlist_persistent_id": "828D0FF5989101FB",
+                "playlist_id": 376043,
+                "playlist_name": "TAPM90s",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 124010,
+            "format_family": "aac",
+            "lossless": false,
+            "reasons": [
+              "AAC/M4A lossy format",
+              "256 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": true
+        },
+        {
+          "track": {
+            "persistent_id": "C537AD53E55FD051",
+            "database_id": 149455,
+            "object_id": 223744,
+            "index": 1079,
+            "track_class": "sharedTrack",
+            "name": "No Excuses",
+            "artist": "Alice In Chains",
+            "album": "Jar Of Flies",
+            "album_artist": "Alice In Chains",
+            "composer": "Alice In Chains",
+            "genre": "Grunge",
+            "year": 1994,
+            "track_number": 4,
+            "track_count": 7,
+            "disc_number": 1,
+            "disc_count": 1,
+            "duration": 255.86599731445312,
+            "time": "4:15",
+            "bit_rate": 256,
+            "sample_rate": null,
+            "size": 9324336,
+            "media_kind": "song",
+            "kind": "Apple Music AAC audio file",
+            "cloud_status": "subscription",
+            "location": null,
+            "date_added": "2016-06-12T10:04:00.000Z",
+            "modification_date": "2015-06-15T06:31:01.000Z",
+            "release_date": "1994-01-25T08:00:00.000Z",
+            "played_count": 11,
+            "played_date": "2018-10-06T07:09:38.000Z",
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "Master",
+            "compilation": true,
+            "bpm": 120,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": "Error: Can't get object.",
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 67569,
+            "format_family": "aac",
+            "lossless": false,
+            "reasons": [
+              "AAC/M4A lossy format",
+              "256 kbps",
+              "missing file path"
+            ]
+          },
+          "is_recommended_master": false
+        },
+        {
+          "track": {
+            "persistent_id": "156D069206E3A530",
+            "database_id": 104775,
+            "object_id": 204763,
+            "index": 1065,
+            "track_class": "fileTrack",
+            "name": "no excuses",
+            "artist": "Alice In Chains",
+            "album": "The Essential",
+            "album_artist": "",
+            "composer": "",
+            "genre": "Grunge",
+            "year": 2006,
+            "track_number": 1,
+            "track_count": 0,
+            "disc_number": 2,
+            "disc_count": 2,
+            "duration": 256.0780029296875,
+            "time": "4:16",
+            "bit_rate": 220,
+            "sample_rate": 44100,
+            "size": 7121380,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "matched",
+            "location": "/Volumes/Musique/iTunes/Music/Alice In Chains/The Essential/2-01 no excuses.mp3",
+            "date_added": "2016-06-12T11:04:48.000Z",
+            "modification_date": "2019-10-02T07:22:26.000Z",
+            "release_date": null,
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "www.torrentazos.com",
+            "compilation": false,
+            "bpm": 120,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "Essential",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 113648,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "220 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": false
+        }
+      ],
+      "warnings": [
+        "one or more local file tracks has no readable file path",
+        "one or more tracks has scan warnings",
+        "tracks are from different albums",
+        "one or more candidates were not eligible as master because the local file was not verified on disk"
+      ]
+    },
+    {
+      "group_id": "cross-album-high-8",
+      "confidence": "cross-album-high",
+      "reason": "same name, artist, and duration; albums may differ; different source albums",
+      "key": {
+        "name": "nutshell",
+        "artist": "alice in chains",
+        "album": "<multiple>",
+        "albums": [
+          "Jar Of Flies",
+          "MTV Unplugged"
+        ],
+        "duration_seconds": "258-259"
+      },
+      "tracks": [
+        {
+          "track": {
+            "persistent_id": "913E07642398BF4D",
+            "database_id": 115301,
+            "object_id": 202457,
+            "index": 1081,
+            "track_class": "fileTrack",
+            "name": "Nutshell",
+            "artist": "Alice In Chains",
+            "album": "MTV Unplugged",
+            "album_artist": "Alice in Chains",
+            "composer": "Jerry Cantrell/Layne Staley/Mike Inez/Sean Kinney",
+            "genre": "Grunge",
+            "year": 1996,
+            "track_number": 1,
+            "track_count": 0,
+            "disc_number": 0,
+            "disc_count": 0,
+            "duration": 258.1940002441406,
+            "time": "4:18",
+            "bit_rate": 192,
+            "sample_rate": 44100,
+            "size": 6226999,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "uploaded",
+            "location": "/Volumes/Musique/iTunes/Music/Alice In Chains/MTV Unplugged/01 Nutshell.mp3",
+            "date_added": "2016-06-12T10:02:50.000Z",
+            "modification_date": "2026-12-03T02:10:24.000Z",
+            "release_date": null,
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 100,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 75,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 113367,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "192 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": true
+        },
+        {
+          "track": {
+            "persistent_id": "10FE6237AFA2BE8A",
+            "database_id": 139154,
+            "object_id": 218867,
+            "index": 1077,
+            "track_class": "sharedTrack",
+            "name": "Nutshell",
+            "artist": "Alice In Chains",
+            "album": "Jar Of Flies",
+            "album_artist": "Alice In Chains",
+            "composer": "Alice In Chains",
+            "genre": "Hard Rock",
+            "year": 1994,
+            "track_number": 2,
+            "track_count": 7,
+            "disc_number": 1,
+            "disc_count": 1,
+            "duration": 259.1719970703125,
+            "time": "4:19",
+            "bit_rate": 256,
+            "sample_rate": 44100,
+            "size": 9103365,
+            "media_kind": "song",
+            "kind": "Apple Music AAC audio file",
+            "cloud_status": "subscription",
+            "location": null,
+            "date_added": "2023-02-24T01:02:21.000Z",
+            "modification_date": "2023-02-24T01:02:21.000Z",
+            "release_date": "1994-01-25T08:00:00.000Z",
+            "played_count": 3,
+            "played_date": "2026-06-22T12:38:42.000Z",
+            "skipped_count": 4,
+            "skipped_date": "2026-10-24T08:01:43.000Z",
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": true,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": true,
+            "bpm": 0,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "Nutshell",
+            "sort_artist": "Alice In Chains",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": "Error: Can't get object.",
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "EF27D5BAE7F5B8E8",
+                "playlist_id": 320966,
+                "playlist_name": "Favourite Songs",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "9788C146AE99A4D6",
+                "playlist_id": 348840,
+                "playlist_name": "Grunge Goes Mellow",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": false
+              },
+              {
+                "playlist_persistent_id": "D222336C947CD217",
+                "playlist_id": 351498,
+                "playlist_name": "Techno Alternative Progressive Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": false
+              },
+              {
+                "playlist_persistent_id": "A8B998B7AA342068",
+                "playlist_id": 369364,
+                "playlist_name": "Loved",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "828D0FF5989101FB",
+                "playlist_id": 376043,
+                "playlist_name": "TAPM90s",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 68110,
+            "format_family": "aac",
+            "lossless": false,
+            "reasons": [
+              "AAC/M4A lossy format",
+              "256 kbps",
+              "44100 Hz",
+              "missing file path",
+              "favorited"
+            ]
+          },
+          "is_recommended_master": false
+        }
+      ],
+      "warnings": [
+        "one or more local file tracks has no readable file path",
+        "one or more tracks has scan warnings",
+        "tracks are from different albums",
+        "one or more candidates were not eligible as master because the local file was not verified on disk"
+      ]
+    },
+    {
+      "group_id": "cross-album-high-10",
+      "confidence": "cross-album-high",
+      "reason": "same name, artist, and duration; albums may differ; different source albums",
+      "key": {
+        "name": "over now",
+        "artist": "alice in chains",
+        "album": "<multiple>",
+        "albums": [
+          "MTV Unplugged",
+          "The Essential"
+        ],
+        "duration_seconds": "356-357"
+      },
+      "tracks": [
+        {
+          "track": {
+            "persistent_id": "2B610C0609864103",
+            "database_id": 115331,
+            "object_id": 202467,
+            "index": 1095,
+            "track_class": "fileTrack",
+            "name": "Over Now",
+            "artist": "Alice In Chains",
+            "album": "MTV Unplugged",
+            "album_artist": "Alice in Chains",
+            "composer": "Jerry Cantrell/Sean Kinney",
+            "genre": "Grunge",
+            "year": 1996,
+            "track_number": 12,
+            "track_count": 0,
+            "disc_number": 0,
+            "disc_count": 0,
+            "duration": 355.8659973144531,
+            "time": "5:55",
+            "bit_rate": 192,
+            "sample_rate": 44100,
+            "size": 8582331,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "uploaded",
+            "location": "/Volumes/Musique/iTunes/Music/Alice In Chains/MTV Unplugged/12 Over Now.mp3",
+            "date_added": "2016-06-12T10:02:50.000Z",
+            "modification_date": "2026-12-03T02:10:25.000Z",
+            "release_date": null,
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 100,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 90,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 113369,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "192 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": false
+        },
+        {
+          "track": {
+            "persistent_id": "E4A9096B9693AB8E",
+            "database_id": 34345,
+            "object_id": 180659,
+            "index": 1072,
+            "track_class": "fileTrack",
+            "name": "over now (unplugged version)",
+            "artist": "Alice In Chains",
+            "album": "The Essential",
+            "album_artist": "",
+            "composer": "",
+            "genre": "Grunge",
+            "year": 2006,
+            "track_number": 8,
+            "track_count": 0,
+            "disc_number": 2,
+            "disc_count": 2,
+            "duration": 357.14599609375,
+            "time": "5:57",
+            "bit_rate": 217,
+            "sample_rate": 44100,
+            "size": 9815973,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "matched",
+            "location": "/Volumes/Musique/iTunes/Music/Alice In Chains/The Essential/2-08 over now (unplugged version).mp3",
+            "date_added": "2016-06-12T10:02:50.000Z",
+            "modification_date": "2019-10-02T00:54:07.000Z",
+            "release_date": null,
+            "played_count": 0,
+            "played_date": "1904-01-01T05:00:00.000Z",
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "www.torrentazos.com",
+            "compilation": false,
+            "bpm": 90,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "Essential",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 113620,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "217 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": true
+        }
+      ],
+      "warnings": [
+        "tracks are from different albums"
+      ]
+    },
+    {
+      "group_id": "cross-album-high-11",
+      "confidence": "cross-album-high",
+      "reason": "same name, artist, and duration; albums may differ; different source albums",
+      "key": {
+        "name": "rain when i die",
+        "artist": "alice in chains",
+        "album": "<multiple>",
+        "albums": [
+          "Dirt (Remastered)",
+          "The Essential"
+        ],
+        "duration_seconds": "362-363"
+      },
+      "tracks": [
+        {
+          "track": {
+            "persistent_id": "88D936ACDE430148",
+            "database_id": 138036,
+            "object_id": 218308,
+            "index": 1041,
+            "track_class": "sharedTrack",
+            "name": "Rain When I Die",
+            "artist": "Alice In Chains",
+            "album": "Dirt (Remastered)",
+            "album_artist": "Alice In Chains",
+            "composer": "Jerry Cantrell, Layne Staley, Sean Kinney & Michael Starr",
+            "genre": "Alternative",
+            "year": 1992,
+            "track_number": 3,
+            "track_count": 13,
+            "disc_number": 1,
+            "disc_count": 1,
+            "duration": 361.7070007324219,
+            "time": "6:01",
+            "bit_rate": 256,
+            "sample_rate": 44100,
+            "size": 12663710,
+            "media_kind": "song",
+            "kind": "Apple Music AAC audio file",
+            "cloud_status": "subscription",
+            "location": null,
+            "date_added": "2016-08-19T02:09:36.000Z",
+            "modification_date": "2016-08-19T02:09:36.000Z",
+            "release_date": "1992-09-29T07:00:00.000Z",
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "Rain When I Die",
+            "sort_artist": "Alice In Chains",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": "Error: Can't get object.",
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "2169F8B023FBC1E2",
+                "playlist_id": 331194,
+                "playlist_name": "90s Alternative",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": false
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 68013,
+            "format_family": "aac",
+            "lossless": false,
+            "reasons": [
+              "AAC/M4A lossy format",
+              "256 kbps",
+              "44100 Hz",
+              "missing file path"
+            ]
+          },
+          "is_recommended_master": false
+        },
+        {
+          "track": {
+            "persistent_id": "77C990B28B45952C",
+            "database_id": 115295,
+            "object_id": 180645,
+            "index": 1055,
+            "track_class": "fileTrack",
+            "name": "rain when i die",
+            "artist": "Alice In Chains",
+            "album": "The Essential",
+            "album_artist": "",
+            "composer": "",
+            "genre": "Grunge",
+            "year": 2006,
+            "track_number": 9,
+            "track_count": 0,
+            "disc_number": 1,
+            "disc_count": 2,
+            "duration": 362.6929931640625,
+            "time": "6:02",
+            "bit_rate": 256,
+            "sample_rate": 44100,
+            "size": 13000473,
+            "media_kind": "song",
+            "kind": "Matched AAC audio file",
+            "cloud_status": "matched",
+            "location": "/Volumes/Musique/iTunes/Music/Alice In Chains/The Essential/1-09 rain when i die.m4a",
+            "date_added": "2019-07-09T09:51:45.000Z",
+            "modification_date": "2018-10-11T05:54:29.000Z",
+            "release_date": null,
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "www.torrentazos.com",
+            "compilation": false,
+            "bpm": 105,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "Essential",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": "Christian Saborio",
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 124014,
+            "format_family": "aac",
+            "lossless": false,
+            "reasons": [
+              "AAC/M4A lossy format",
+              "256 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": true
+        }
+      ],
+      "warnings": [
+        "one or more local file tracks has no readable file path",
+        "one or more tracks has scan warnings",
+        "tracks are from different albums",
+        "one or more candidates were not eligible as master because the local file was not verified on disk"
+      ]
+    },
+    {
+      "group_id": "cross-album-high-12",
+      "confidence": "cross-album-high",
+      "reason": "same name, artist, and duration; albums may differ; different source albums",
+      "key": {
+        "name": "rooster",
+        "artist": "alice in chains",
+        "album": "<multiple>",
+        "albums": [
+          "Dirt",
+          "MTV Unplugged",
+          "The Essential"
+        ],
+        "duration_seconds": "373-376"
+      },
+      "tracks": [
+        {
+          "track": {
+            "persistent_id": "F85083039F906352",
+            "database_id": 115319,
+            "object_id": 202463,
+            "index": 1089,
+            "track_class": "fileTrack",
+            "name": "Rooster",
+            "artist": "Alice In Chains",
+            "album": "MTV Unplugged",
+            "album_artist": "Alice in Chains",
+            "composer": "PartYGRUNGE",
+            "genre": "Grunge",
+            "year": 1996,
+            "track_number": 7,
+            "track_count": 0,
+            "disc_number": 0,
+            "disc_count": 0,
+            "duration": 373.02801513671875,
+            "time": "6:13",
+            "bit_rate": 192,
+            "sample_rate": 44100,
+            "size": 8993857,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "uploaded",
+            "location": "/Volumes/Musique/iTunes/Music/Alice In Chains/MTV Unplugged/07 Rooster.mp3",
+            "date_added": "2016-06-12T11:04:48.000Z",
+            "modification_date": "2026-12-03T02:10:25.000Z",
+            "release_date": null,
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 100,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 75,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 113369,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "192 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": false
+        },
+        {
+          "track": {
+            "persistent_id": "C4C9DD98F084A0C5",
+            "database_id": 99777,
+            "object_id": 202985,
+            "index": 1040,
+            "track_class": "fileTrack",
+            "name": "Rooster",
+            "artist": "Alice In Chains",
+            "album": "Dirt",
+            "album_artist": "",
+            "composer": "",
+            "genre": "Rock",
+            "year": 0,
+            "track_number": 0,
+            "track_count": 0,
+            "disc_number": 0,
+            "disc_count": 0,
+            "duration": 375.1960144042969,
+            "time": "6:15",
+            "bit_rate": 192,
+            "sample_rate": 44100,
+            "size": 9050429,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "matched",
+            "location": "/Volumes/Musique/iTunes/Music/Alice In Chains/Dirt/Rooster.mp3",
+            "date_added": "2016-06-12T11:03:22.000Z",
+            "modification_date": "2019-10-02T06:56:33.000Z",
+            "release_date": null,
+            "played_count": 2,
+            "played_date": "2021-06-07T23:14:53.000Z",
+            "skipped_count": 4,
+            "skipped_date": "2024-06-05T13:22:25.000Z",
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "90s Alternative Mix",
+            "work": "90s Alternative Mix",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "2169F8B023FBC1E2",
+                "playlist_id": 331194,
+                "playlist_name": "90s Alternative",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": false
+              },
+              {
+                "playlist_persistent_id": "D222336C947CD217",
+                "playlist_id": 351498,
+                "playlist_name": "Techno Alternative Progressive Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": false
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 113370,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "192 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": false
+        },
+        {
+          "track": {
+            "persistent_id": "628BE47261C5FE16",
+            "database_id": 115298,
+            "object_id": 180652,
+            "index": 1062,
+            "track_class": "fileTrack",
+            "name": "rooster",
+            "artist": "Alice In Chains",
+            "album": "The Essential",
+            "album_artist": "",
+            "composer": "",
+            "genre": "Grunge",
+            "year": 2006,
+            "track_number": 16,
+            "track_count": 0,
+            "disc_number": 1,
+            "disc_count": 2,
+            "duration": 375.70599365234375,
+            "time": "6:15",
+            "bit_rate": 256,
+            "sample_rate": 44100,
+            "size": 12934873,
+            "media_kind": "song",
+            "kind": "Matched AAC audio file",
+            "cloud_status": "matched",
+            "location": "/Volumes/Musique/iTunes/Music/Alice In Chains/The Essential/1-16 rooster.m4a",
+            "date_added": "2019-07-09T09:51:45.000Z",
+            "modification_date": "2018-10-11T07:18:12.000Z",
+            "release_date": null,
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "Master",
+            "compilation": false,
+            "bpm": 99,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "Essential",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": "Christian Saborio",
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 124013,
+            "format_family": "aac",
+            "lossless": false,
+            "reasons": [
+              "AAC/M4A lossy format",
+              "256 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": true
+        }
+      ],
+      "warnings": [
+        "tracks are from different albums"
+      ]
+    },
+    {
+      "group_id": "cross-album-high-14",
+      "confidence": "cross-album-high",
+      "reason": "same name, artist, and duration; albums may differ; different source albums",
+      "key": {
+        "name": "sea of sorrow",
+        "artist": "alice in chains",
+        "album": "<multiple>",
+        "albums": [
+          "Alice In Chains",
+          "The Essential"
+        ],
+        "duration_seconds": "424"
+      },
+      "tracks": [
+        {
+          "track": {
+            "persistent_id": "C312748FFFC2F602",
+            "database_id": 147666,
+            "object_id": 222877,
+            "index": 1036,
+            "track_class": "sharedTrack",
+            "name": "sea of sorrow",
+            "artist": "Alice In Chains",
+            "album": "Alice In Chains",
+            "album_artist": "Alice In Chains",
+            "composer": "",
+            "genre": "Grunge",
+            "year": 2006,
+            "track_number": 3,
+            "track_count": 0,
+            "disc_number": 1,
+            "disc_count": 2,
+            "duration": 423.86199951171875,
+            "time": "7:03",
+            "bit_rate": 192,
+            "sample_rate": null,
+            "size": 14892161,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "unknown",
+            "location": null,
+            "date_added": "2016-06-12T11:03:09.000Z",
+            "modification_date": "2017-04-04T13:07:19.000Z",
+            "release_date": null,
+            "played_count": 3,
+            "played_date": "2023-02-07T20:54:24.000Z",
+            "skipped_count": 2,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "www.torrentazos.com",
+            "compilation": false,
+            "bpm": 161,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": "Error: Can't get object.",
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 56934,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "192 kbps",
+              "missing file path"
+            ]
+          },
+          "is_recommended_master": false
+        },
+        {
+          "track": {
+            "persistent_id": "2805A7C794704D1E",
+            "database_id": 119987,
+            "object_id": 209396,
+            "index": 1046,
+            "track_class": "sharedTrack",
+            "name": "sea of sorrow",
+            "artist": "Alice In Chains",
+            "album": "The Essential",
+            "album_artist": "",
+            "composer": "",
+            "genre": "Grunge",
+            "year": 2006,
+            "track_number": 3,
+            "track_count": 0,
+            "disc_number": 1,
+            "disc_count": 2,
+            "duration": 423.86199951171875,
+            "time": "7:03",
+            "bit_rate": 192,
+            "sample_rate": null,
+            "size": 10257392,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "matched",
+            "location": null,
+            "date_added": "2016-06-12T11:03:09.000Z",
+            "modification_date": "2017-04-04T13:07:19.000Z",
+            "release_date": "1995-11-07T08:00:00.000Z",
+            "played_count": 4,
+            "played_date": "2026-12-03T03:13:36.000Z",
+            "skipped_count": 2,
+            "skipped_date": "2022-10-27T03:51:13.000Z",
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "www.torrentazos.com",
+            "compilation": false,
+            "bpm": 161,
+            "grouping": "Grunge Radio",
+            "work": "Grunge Radio",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "Essential",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": "Error: Can't get object.",
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "D222336C947CD217",
+                "playlist_id": 351498,
+                "playlist_name": "Techno Alternative Progressive Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": false
+              },
+              {
+                "playlist_persistent_id": "02C78FFA27E8ABFF",
+                "playlist_id": 376531,
+                "playlist_name": "TAPM2000-2009",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 56930,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "192 kbps",
+              "missing file path"
+            ]
+          },
+          "is_recommended_master": false
+        }
+      ],
+      "warnings": [
+        "one or more local file tracks has no readable file path",
+        "one or more tracks has scan warnings",
+        "tracks are from different albums",
+        "one or more candidates were not eligible as master because the local file was not verified on disk",
+        "no master selected because no candidate file could be verified on disk"
+      ]
+    },
+    {
+      "group_id": "cross-album-high-15",
+      "confidence": "cross-album-high",
+      "reason": "same name, artist, and duration; albums may differ; different source albums",
+      "key": {
+        "name": "we die young",
+        "artist": "alice in chains",
+        "album": "<multiple>",
+        "albums": [
+          "Alice In Chains",
+          "The Essential"
+        ],
+        "duration_seconds": "363"
+      },
+      "tracks": [
+        {
+          "track": {
+            "persistent_id": "3369A678D31F463A",
+            "database_id": 139042,
+            "object_id": 218811,
+            "index": 1034,
+            "track_class": "sharedTrack",
+            "name": "we die young",
+            "artist": "Alice In Chains",
+            "album": "Alice In Chains",
+            "album_artist": "Alice In Chains",
+            "composer": "",
+            "genre": "Grunge",
+            "year": 2006,
+            "track_number": 1,
+            "track_count": 0,
+            "disc_number": 1,
+            "disc_count": 2,
+            "duration": 363.28399658203125,
+            "time": "6:03",
+            "bit_rate": 217,
+            "sample_rate": null,
+            "size": 13000473,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "unknown",
+            "location": null,
+            "date_added": "2016-06-12T10:02:50.000Z",
+            "modification_date": "2015-06-14T01:44:37.000Z",
+            "release_date": null,
+            "played_count": 5,
+            "played_date": "2019-05-25T09:23:32.000Z",
+            "skipped_count": 21,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "www.torrentazos.com",
+            "compilation": false,
+            "bpm": 125,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": "Error: Can't get object.",
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 57183,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "217 kbps",
+              "missing file path"
+            ]
+          },
+          "is_recommended_master": false
+        },
+        {
+          "track": {
+            "persistent_id": "6EE8A8D8A934444A",
+            "database_id": 119981,
+            "object_id": 209393,
+            "index": 1043,
+            "track_class": "sharedTrack",
+            "name": "we die young",
+            "artist": "Alice In Chains",
+            "album": "The Essential",
+            "album_artist": "",
+            "composer": "",
+            "genre": "Grunge",
+            "year": 2006,
+            "track_number": 1,
+            "track_count": 0,
+            "disc_number": 1,
+            "disc_count": 2,
+            "duration": 363.28399658203125,
+            "time": "6:03",
+            "bit_rate": 217,
+            "sample_rate": null,
+            "size": 9975009,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "matched",
+            "location": null,
+            "date_added": "2016-06-12T10:02:50.000Z",
+            "modification_date": "2015-06-14T01:44:37.000Z",
+            "release_date": "1992-09-29T12:00:00.000Z",
+            "played_count": 5,
+            "played_date": "2019-05-25T09:23:32.000Z",
+            "skipped_count": 22,
+            "skipped_date": "2026-12-03T03:06:51.000Z",
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "www.torrentazos.com",
+            "compilation": false,
+            "bpm": 125,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "Essential",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": "Error: Can't get object.",
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 57179,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "217 kbps",
+              "missing file path"
+            ]
+          },
+          "is_recommended_master": false
+        }
+      ],
+      "warnings": [
+        "one or more local file tracks has no readable file path",
+        "one or more tracks has scan warnings",
+        "tracks are from different albums",
+        "one or more candidates were not eligible as master because the local file was not verified on disk",
+        "no master selected because no candidate file could be verified on disk"
+      ]
+    },
+    {
+      "group_id": "cross-album-high-16",
+      "confidence": "cross-album-high",
+      "reason": "same name, artist, and duration; albums may differ; different source albums",
+      "key": {
+        "name": "would",
+        "artist": "alice in chains",
+        "album": "<multiple>",
+        "albums": [
+          "Dirt (Remastered)",
+          "The Essential"
+        ],
+        "duration_seconds": "207-208"
+      },
+      "tracks": [
+        {
+          "track": {
+            "persistent_id": "B3D8339F308CBBBF",
+            "database_id": 136366,
+            "object_id": 217506,
+            "index": 1042,
+            "track_class": "sharedTrack",
+            "name": "Would?",
+            "artist": "Alice In Chains",
+            "album": "Dirt (Remastered)",
+            "album_artist": "Alice In Chains",
+            "composer": "Jerry Cantrell",
+            "genre": "Alternative",
+            "year": 1992,
+            "track_number": 13,
+            "track_count": 13,
+            "disc_number": 1,
+            "disc_count": 1,
+            "duration": 206.7729949951172,
+            "time": "3:26",
+            "bit_rate": 256,
+            "sample_rate": 44100,
+            "size": 7763806,
+            "media_kind": "song",
+            "kind": "Apple Music AAC audio file",
+            "cloud_status": "subscription",
+            "location": null,
+            "date_added": "2016-08-19T02:09:06.000Z",
+            "modification_date": "2016-08-19T02:09:06.000Z",
+            "release_date": "1992-06-07T07:00:00.000Z",
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "Would?",
+            "sort_artist": "Alice In Chains",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": "Error: Can't get object.",
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 68008,
+            "format_family": "aac",
+            "lossless": false,
+            "reasons": [
+              "AAC/M4A lossy format",
+              "256 kbps",
+              "44100 Hz",
+              "missing file path"
+            ]
+          },
+          "is_recommended_master": false
+        },
+        {
+          "track": {
+            "persistent_id": "3EBB785D92F4A7E8",
+            "database_id": 34357,
+            "object_id": 180663,
+            "index": 1075,
+            "track_class": "fileTrack",
+            "name": "would",
+            "artist": "Alice In Chains",
+            "album": "The Essential",
+            "album_artist": "",
+            "composer": "",
+            "genre": "Grunge",
+            "year": 2006,
+            "track_number": 12,
+            "track_count": 0,
+            "disc_number": 2,
+            "disc_count": 2,
+            "duration": 208.19500732421875,
+            "time": "3:28",
+            "bit_rate": 216,
+            "sample_rate": 44100,
+            "size": 5719473,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "matched",
+            "location": "/Volumes/Musique/iTunes/Music/Alice In Chains/The Essential/2-12 would.mp3",
+            "date_added": "2016-06-12T10:02:50.000Z",
+            "modification_date": "2019-10-02T00:54:13.000Z",
+            "release_date": null,
+            "played_count": 6,
+            "played_date": "2010-03-08T06:38:14.000Z",
+            "skipped_count": 1,
+            "skipped_date": "2009-11-27T09:28:27.000Z",
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "www.torrentazos.com",
+            "compilation": false,
+            "bpm": 127,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "Essential",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 113606,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "216 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": true
+        }
+      ],
+      "warnings": [
+        "one or more local file tracks has no readable file path",
+        "one or more tracks has scan warnings",
+        "tracks are from different albums",
+        "one or more candidates were not eligible as master because the local file was not verified on disk"
+      ]
+    }
+  ],
+  "playlist_filter": null,
+  "loose_title_matching": true,
+  "warnings": [
+    "source scan had 1 top-level warnings",
+    "source scan had 11 playlist warnings",
+    "source scan had 32 track warnings/location errors"
+  ]
+}

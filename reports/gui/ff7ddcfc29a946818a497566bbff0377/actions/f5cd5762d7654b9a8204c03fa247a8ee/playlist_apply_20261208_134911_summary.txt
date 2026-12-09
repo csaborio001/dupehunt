@@ -1,0 +1,29 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-12-08T13:49:11.996805+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/ff7ddcfc29a946818a497566bbff0377/cleanup_plan_20261208_133607.json
+Dry run: no
+Actions: 13
+Applied: 13
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Music.app playlist additions were attempted because --apply was used.
+
+Actions:
+- applied: add master 8C1895B980103044 to Naco Rock for group high-1 before removing copy 9E73EF14588EE556 (track added to playlist; membership verified)
+- applied: add master 11A0BA71875B33F4 to Naco Rock for group high-6 before removing copy 2855CB867C22D069 (track added to playlist; membership verified)
+- applied: add master F79C36E961B226F2 to latinopte for group high-11 before removing copy CED6C3750A777BB7 (track added to playlist; membership verified)
+- applied: add master 547F6D38D288CE17 to Reggae Roots for group high-14 before removing copy DD25D6493631CFEB (track added to playlist; membership verified)
+- applied: add master 6C5BFBC1F2FAAA01 to Old Linner for group high-16 before removing copy 47AF6AC2BEA63592 (track added to playlist; membership verified)
+- applied: add master 6C5BFBC1F2FAAA01 to Dinner for group high-16 before removing copy 47AF6AC2BEA63592 (track added to playlist; membership verified)
+- applied: add master 546EAA7644D15A87 to Naco Rock for group high-18 before removing copy A7804120D0206750 (track added to playlist; membership verified)
+- applied: add master A589F05C40301C05 to Véngase pa'cá for group high-20 before removing copy 2C4B2C62E728A0C1 (track added to playlist; membership verified)
+- applied: add master F2005A65707D0505 to latinopte for group high-33 before removing copy 2B5636CCC7095109 (track added to playlist; membership verified)
+- applied: add master D1FA752D0F53CE25 to Old Linner for group high-58 before removing copy 62C343775B01ABF9 (track added to playlist; membership verified)
+- applied: add master D1FA752D0F53CE25 to Dinner for group high-58 before removing copy 62C343775B01ABF9 (track added to playlist; membership verified)
+- applied: add master 6D346CDE06F7F7E8 to Best Albums for group high-69 before removing copy BA7BF25F2E12C57D (track added to playlist; membership verified)
+- applied: add master 6D346CDE06F7F7E8 to Mellow Drama for group high-69 before removing copy BA7BF25F2E12C57D (track added to playlist; membership verified)

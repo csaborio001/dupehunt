@@ -1,0 +1,36 @@
+Dupe Hunt Phase 1 Scan Summary
+===================================
+Generated at: 2026-12-02T03:24:17.231980+00:00
+Music.app version: 1.7.2
+Tracks reported by Music.app: 55387
+Local file tracks reported by Music.app: 29739
+Non-local/cloud tracks included: yes
+Artist filter: Adiemus
+Playlist filter: none
+Playlist seed tracks: 0
+Tracks scanned: 24
+Playlists reported by Music.app: 454
+Playlists scanned: 454
+Playlist cache source: /Users/csaborio/code/dupe-hunt/.gui-cache/playlists.json
+Playlist memberships attached to scanned tracks: 114
+
+Safety:
+- Read-only scan only
+- No deletion, modification, moving, renaming, downloading, or audio decoding performed
+
+Track classes:
+- fileTrack: 18
+- sharedTrack: 6
+
+Media kinds:
+- song: 24
+
+Cloud statuses:
+- matched: 14
+- uploaded: 10
+
+Tracks with file locations: 18
+Tracks without file locations: 6
+Top-level warnings: 1
+Track warnings/location errors: 6
+Playlist warnings: 11

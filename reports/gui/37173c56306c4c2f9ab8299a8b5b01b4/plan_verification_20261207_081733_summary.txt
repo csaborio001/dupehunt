@@ -1,0 +1,307 @@
+Dupe Hunt Plan Verification Summary
+===================================
+Generated at: 2026-12-07T08:17:33.240587+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/37173c56306c4c2f9ab8299a8b5b01b4/cleanup_plan_20261207_081733.json
+Cleanup plan generated at: 2026-12-07T08:17:33.234801+00:00
+Status: blocked
+Dry run: yes
+Groups checked: 62
+Issues: 290
+Blockers: 191
+Warnings: 99
+
+Safety:
+- This is a read-only verification report.
+- No Music.app or file changes were made.
+
+Issues:
+- BLOCKER [global]: duplicate removal is not implemented
+- BLOCKER [global]: backup has not been verified
+- WARNING [global]: source scan had 1482 track warnings/location errors
+- WARNING [global]: Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+- BLOCKER [high-1]: duplicate removal is not implemented
+- WARNING [high-1]: one or more tracks has scan warnings
+- WARNING [high-1]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-1]: 01BF5E192AF4606C: copy has no readable local file path
+- BLOCKER [high-1]: 01BF5E192AF4606C: copy has scan warnings
+- BLOCKER [high-2]: duplicate removal is not implemented
+- WARNING [high-2]: one or more tracks has scan warnings
+- WARNING [high-2]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-2]: 40118E187C04EE26: copy has no readable local file path
+- BLOCKER [high-2]: 40118E187C04EE26: copy has scan warnings
+- BLOCKER [high-3]: duplicate removal is not implemented
+- WARNING [high-3]: one or more tracks has scan warnings
+- BLOCKER [high-3]: A903F1465A4A836B: copy has no readable local file path
+- BLOCKER [high-3]: A903F1465A4A836B: copy has scan warnings
+- BLOCKER [high-4]: duplicate removal is not implemented
+- WARNING [high-4]: one or more tracks has scan warnings
+- WARNING [high-4]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-4]: 13736F4D83EC75B1: copy has no readable local file path
+- BLOCKER [high-4]: 13736F4D83EC75B1: copy has scan warnings
+- BLOCKER [high-5]: duplicate removal is not implemented
+- WARNING [high-5]: one or more tracks has scan warnings
+- WARNING [high-5]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-5]: 0312A0A8AEC77F9C: copy has no readable local file path
+- BLOCKER [high-5]: 0312A0A8AEC77F9C: copy has scan warnings
+- BLOCKER [high-6]: duplicate removal is not implemented
+- WARNING [high-6]: one or more tracks has scan warnings
+- BLOCKER [high-6]: 4732CAFD783F1C72: copy has no readable local file path
+- BLOCKER [high-6]: 4732CAFD783F1C72: copy has scan warnings
+- BLOCKER [high-7]: duplicate removal is not implemented
+- WARNING [high-7]: one or more tracks has scan warnings
+- WARNING [high-7]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-7]: EE3154621E521B6C: copy has no readable local file path
+- BLOCKER [high-7]: EE3154621E521B6C: copy has scan warnings
+- BLOCKER [high-8]: duplicate removal is not implemented
+- BLOCKER [high-9]: duplicate removal is not implemented
+- WARNING [high-9]: one or more tracks has scan warnings
+- BLOCKER [high-9]: 5621E1EF65FC9D9E: copy has no readable local file path
+- BLOCKER [high-9]: 5621E1EF65FC9D9E: copy has scan warnings
+- BLOCKER [high-10]: duplicate removal is not implemented
+- WARNING [high-10]: one or more tracks has scan warnings
+- WARNING [high-10]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-10]: 65CD4C6973271E23: copy has no readable local file path
+- BLOCKER [high-10]: 65CD4C6973271E23: copy has scan warnings
+- BLOCKER [high-11]: duplicate removal is not implemented
+- WARNING [high-11]: one or more tracks has scan warnings
+- WARNING [high-11]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-11]: D92E6DB72C1F09FE: copy has no readable local file path
+- BLOCKER [high-11]: D92E6DB72C1F09FE: copy has scan warnings
+- BLOCKER [high-12]: duplicate removal is not implemented
+- WARNING [high-12]: one or more tracks has scan warnings
+- WARNING [high-12]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-12]: 7F17AAA25CAD3C60: copy has no readable local file path
+- BLOCKER [high-12]: 7F17AAA25CAD3C60: copy has scan warnings
+- BLOCKER [high-13]: duplicate removal is not implemented
+- WARNING [high-13]: one or more tracks has scan warnings
+- WARNING [high-13]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-13]: A5335A9BF6179A99: copy has no readable local file path
+- BLOCKER [high-13]: A5335A9BF6179A99: copy has scan warnings
+- BLOCKER [high-14]: duplicate removal is not implemented
+- WARNING [high-14]: one or more tracks has scan warnings
+- WARNING [high-14]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-14]: 6658CC3E10942075: copy has no readable local file path
+- BLOCKER [high-14]: 6658CC3E10942075: copy has scan warnings
+- BLOCKER [high-15]: duplicate removal is not implemented
+- WARNING [high-15]: one or more tracks has scan warnings
+- WARNING [high-15]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-15]: 641EABC50235CE57: copy has no readable local file path
+- BLOCKER [high-15]: 641EABC50235CE57: copy has scan warnings
+- BLOCKER [high-15]: A27EE0A0B0E24109: copy has no readable local file path
+- BLOCKER [high-15]: A27EE0A0B0E24109: copy has scan warnings
+- BLOCKER [high-17]: duplicate removal is not implemented
+- BLOCKER [high-18]: duplicate removal is not implemented
+- WARNING [high-18]: one or more tracks has scan warnings
+- WARNING [high-18]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-18]: 4E1F6B631C5D28B5: copy has no readable local file path
+- BLOCKER [high-18]: 4E1F6B631C5D28B5: copy has scan warnings
+- BLOCKER [high-19]: duplicate removal is not implemented
+- WARNING [high-19]: one or more tracks has scan warnings
+- WARNING [high-19]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-19]: C74B9041F4C22C0F: copy has no readable local file path
+- BLOCKER [high-19]: C74B9041F4C22C0F: copy has scan warnings
+- BLOCKER [high-20]: duplicate removal is not implemented
+- WARNING [high-20]: one or more tracks has scan warnings
+- BLOCKER [high-20]: 38B411754EEC53D3: copy has no readable local file path
+- BLOCKER [high-20]: 38B411754EEC53D3: copy has scan warnings
+- BLOCKER [high-21]: duplicate removal is not implemented
+- WARNING [high-21]: one or more tracks has scan warnings
+- BLOCKER [high-21]: 4BA9CE24F1E23F95: copy has no readable local file path
+- BLOCKER [high-21]: 4BA9CE24F1E23F95: copy has scan warnings
+- BLOCKER [high-22]: duplicate removal is not implemented
+- WARNING [high-22]: one or more tracks has scan warnings
+- WARNING [high-22]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-22]: 0F15C689A8DC9203: copy has no readable local file path
+- BLOCKER [high-22]: 0F15C689A8DC9203: copy has scan warnings
+- BLOCKER [high-23]: duplicate removal is not implemented
+- BLOCKER [high-24]: duplicate removal is not implemented
+- WARNING [high-24]: one or more tracks has scan warnings
+- WARNING [high-24]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-24]: C46CECB64BCD3E51: copy has no readable local file path
+- BLOCKER [high-24]: C46CECB64BCD3E51: copy has scan warnings
+- BLOCKER [high-25]: duplicate removal is not implemented
+- WARNING [high-25]: one or more tracks has scan warnings
+- WARNING [high-25]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-25]: 017BC7325AC58999: copy has no readable local file path
+- BLOCKER [high-25]: 017BC7325AC58999: copy has scan warnings
+- BLOCKER [high-26]: duplicate removal is not implemented
+- WARNING [high-26]: one or more tracks has scan warnings
+- WARNING [high-26]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-26]: 598C4DB061FA30DA: copy has no readable local file path
+- BLOCKER [high-26]: 598C4DB061FA30DA: copy has scan warnings
+- BLOCKER [high-26]: 78CFB5CC1EBB86F1: copy has no readable local file path
+- BLOCKER [high-26]: 78CFB5CC1EBB86F1: copy has scan warnings
+- BLOCKER [high-28]: duplicate removal is not implemented
+- WARNING [high-28]: one or more tracks has scan warnings
+- WARNING [high-28]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-28]: 906C7754FB5DE6AD: copy has no readable local file path
+- BLOCKER [high-28]: 906C7754FB5DE6AD: copy has scan warnings
+- BLOCKER [high-29]: duplicate removal is not implemented
+- WARNING [high-29]: one or more tracks has scan warnings
+- WARNING [high-29]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-29]: 09A3911A8A70B05F: copy has no readable local file path
+- BLOCKER [high-29]: 09A3911A8A70B05F: copy has scan warnings
+- BLOCKER [high-30]: duplicate removal is not implemented
+- WARNING [high-30]: one or more tracks has scan warnings
+- WARNING [high-30]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-30]: D2AEB48CBB45E807: copy has no readable local file path
+- BLOCKER [high-30]: D2AEB48CBB45E807: copy has scan warnings
+- BLOCKER [high-31]: duplicate removal is not implemented
+- WARNING [high-31]: one or more tracks has scan warnings
+- WARNING [high-31]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-31]: 6E1A61DB6C622201: copy has no readable local file path
+- BLOCKER [high-31]: 6E1A61DB6C622201: copy has scan warnings
+- BLOCKER [high-32]: duplicate removal is not implemented
+- WARNING [high-32]: one or more tracks has scan warnings
+- WARNING [high-32]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-32]: B559EFF72960135E: copy has no readable local file path
+- BLOCKER [high-32]: B559EFF72960135E: copy has scan warnings
+- BLOCKER [high-33]: duplicate removal is not implemented
+- WARNING [high-33]: one or more tracks has scan warnings
+- WARNING [high-33]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-33]: BA0219BA484B74D7: copy has no readable local file path
+- BLOCKER [high-33]: BA0219BA484B74D7: copy has scan warnings
+- BLOCKER [high-33]: EA4AEDD762B0A0F7: copy has no readable local file path
+- BLOCKER [high-33]: EA4AEDD762B0A0F7: copy has scan warnings
+- BLOCKER [high-33]: 8079AC18E6B3DD5B: copy has no readable local file path
+- BLOCKER [high-33]: 8079AC18E6B3DD5B: copy has scan warnings
+- BLOCKER [high-36]: duplicate removal is not implemented
+- WARNING [high-36]: one or more tracks has scan warnings
+- BLOCKER [high-36]: D97BDAF299B628E5: copy has no readable local file path
+- BLOCKER [high-36]: D97BDAF299B628E5: copy has scan warnings
+- BLOCKER [high-37]: duplicate removal is not implemented
+- BLOCKER [high-38]: duplicate removal is not implemented
+- WARNING [high-38]: one or more local file tracks has no readable file path
+- WARNING [high-38]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-38]: ED4FC1C30429B17F: copy has no readable local file path
+- BLOCKER [high-38]: ED4FC1C30429B17F: copy has scan warnings
+- BLOCKER [high-39]: duplicate removal is not implemented
+- WARNING [high-39]: one or more tracks has scan warnings
+- WARNING [high-39]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-39]: 7A15BB2252758BEA: copy has no readable local file path
+- BLOCKER [high-39]: 7A15BB2252758BEA: copy has scan warnings
+- BLOCKER [high-40]: duplicate removal is not implemented
+- WARNING [high-40]: one or more tracks has scan warnings
+- WARNING [high-40]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-40]: D7575C3E7857722E: copy has no readable local file path
+- BLOCKER [high-40]: D7575C3E7857722E: copy has scan warnings
+- BLOCKER [high-41]: duplicate removal is not implemented
+- WARNING [high-41]: one or more tracks has scan warnings
+- WARNING [high-41]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-41]: 235A348101036D5B: copy has no readable local file path
+- BLOCKER [high-41]: 235A348101036D5B: copy has scan warnings
+- BLOCKER [high-42]: duplicate removal is not implemented
+- BLOCKER [high-42]: playlist preservation blocked: master missing from subscription playlist 'Sinister Sounds'; Music.app may deny additions
+- WARNING [high-42]: one or more tracks has scan warnings
+- WARNING [high-42]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-42]: 12D20F4F9A96D403: copy has no readable local file path
+- BLOCKER [high-42]: 12D20F4F9A96D403: copy has scan warnings
+- BLOCKER [high-43]: duplicate removal is not implemented
+- WARNING [high-43]: one or more tracks has scan warnings
+- BLOCKER [high-43]: 719E28420EBACA0D: copy has no readable local file path
+- BLOCKER [high-43]: 719E28420EBACA0D: copy has scan warnings
+- BLOCKER [high-44]: duplicate removal is not implemented
+- BLOCKER [high-45]: duplicate removal is not implemented
+- WARNING [high-45]: one or more tracks has scan warnings
+- WARNING [high-45]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-45]: 0AB70D3FF8B98724: copy has no readable local file path
+- BLOCKER [high-45]: 0AB70D3FF8B98724: copy has scan warnings
+- BLOCKER [high-46]: duplicate removal is not implemented
+- WARNING [high-46]: one or more tracks has scan warnings
+- WARNING [high-46]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-46]: 123D2D9899DE4681: copy has no readable local file path
+- BLOCKER [high-46]: 123D2D9899DE4681: copy has scan warnings
+- BLOCKER [high-47]: duplicate removal is not implemented
+- WARNING [high-47]: one or more tracks has scan warnings
+- WARNING [high-47]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-47]: C50287DD1FD4BE9B: copy has no readable local file path
+- BLOCKER [high-47]: C50287DD1FD4BE9B: copy has scan warnings
+- BLOCKER [high-48]: duplicate removal is not implemented
+- WARNING [high-48]: one or more tracks has scan warnings
+- WARNING [high-48]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-48]: E2174F098A7E6E9A: copy has no readable local file path
+- BLOCKER [high-48]: E2174F098A7E6E9A: copy has scan warnings
+- BLOCKER [high-49]: duplicate removal is not implemented
+- WARNING [high-49]: one or more tracks has scan warnings
+- WARNING [high-49]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-49]: 447B8AF6EA9E67E1: copy has no readable local file path
+- BLOCKER [high-49]: 447B8AF6EA9E67E1: copy has scan warnings
+- BLOCKER [high-50]: duplicate removal is not implemented
+- WARNING [high-50]: one or more tracks has scan warnings
+- WARNING [high-50]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-50]: E5077F06A298C875: copy has no readable local file path
+- BLOCKER [high-50]: E5077F06A298C875: copy has scan warnings
+- BLOCKER [high-51]: duplicate removal is not implemented
+- WARNING [high-51]: one or more tracks has scan warnings
+- WARNING [high-51]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-51]: B711B26791056D4A: copy has no readable local file path
+- BLOCKER [high-51]: B711B26791056D4A: copy has scan warnings
+- BLOCKER [high-52]: duplicate removal is not implemented
+- WARNING [high-52]: one or more tracks has scan warnings
+- BLOCKER [high-52]: 17A9058CC24232BD: copy has no readable local file path
+- BLOCKER [high-52]: 17A9058CC24232BD: copy has scan warnings
+- BLOCKER [high-53]: duplicate removal is not implemented
+- BLOCKER [high-54]: group has no master track
+- BLOCKER [high-54]: no recommended master was selected
+- BLOCKER [high-54]: duplicate removal is not implemented
+- WARNING [high-54]: one or more tracks has scan warnings
+- WARNING [high-54]: no master selected because no candidate file could be verified on disk
+- BLOCKER [high-54]: 4A3368A2E736C1E4: no recommended master was selected
+- BLOCKER [high-54]: 4A3368A2E736C1E4: copy has no readable local file path
+- BLOCKER [high-54]: 4A3368A2E736C1E4: copy has scan warnings
+- BLOCKER [high-54]: 8428A260D0BCF305: no recommended master was selected
+- BLOCKER [high-54]: 8428A260D0BCF305: copy has no readable local file path
+- BLOCKER [high-54]: 8428A260D0BCF305: copy has scan warnings
+- BLOCKER [high-55]: duplicate removal is not implemented
+- BLOCKER [high-56]: duplicate removal is not implemented
+- WARNING [high-56]: one or more tracks has scan warnings
+- WARNING [high-56]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-56]: 428FCDB027DBB705: copy has no readable local file path
+- BLOCKER [high-56]: 428FCDB027DBB705: copy has scan warnings
+- BLOCKER [high-57]: duplicate removal is not implemented
+- WARNING [high-57]: one or more tracks has scan warnings
+- WARNING [high-57]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-57]: D43662C514FC64B7: copy has no readable local file path
+- BLOCKER [high-57]: D43662C514FC64B7: copy has scan warnings
+- BLOCKER [high-58]: duplicate removal is not implemented
+- WARNING [high-58]: one or more tracks has scan warnings
+- WARNING [high-58]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-58]: 9A847DC396C12E83: copy has no readable local file path
+- BLOCKER [high-58]: 9A847DC396C12E83: copy has scan warnings
+- BLOCKER [high-59]: duplicate removal is not implemented
+- WARNING [high-59]: one or more tracks has scan warnings
+- BLOCKER [high-59]: 1AD12B790243728D: copy has no readable local file path
+- BLOCKER [high-59]: 1AD12B790243728D: copy has scan warnings
+- BLOCKER [high-59]: 6A52248205E380C7: copy has no readable local file path
+- BLOCKER [high-59]: 6A52248205E380C7: copy has scan warnings
+- BLOCKER [high-61]: duplicate removal is not implemented
+- WARNING [high-61]: one or more tracks has scan warnings
+- BLOCKER [high-61]: AD3D41DE179B3472: copy has no readable local file path
+- BLOCKER [high-61]: AD3D41DE179B3472: copy has scan warnings
+- BLOCKER [high-62]: duplicate removal is not implemented
+- WARNING [high-62]: one or more tracks has scan warnings
+- BLOCKER [high-62]: E4938808F2ADBAF6: copy has no readable local file path
+- BLOCKER [high-62]: E4938808F2ADBAF6: copy has scan warnings
+- BLOCKER [high-63]: duplicate removal is not implemented
+- WARNING [high-63]: one or more tracks has scan warnings
+- BLOCKER [high-63]: B558378A071D118F: copy has no readable local file path
+- BLOCKER [high-63]: B558378A071D118F: copy has scan warnings
+- BLOCKER [high-64]: duplicate removal is not implemented
+- WARNING [high-64]: one or more tracks has scan warnings
+- WARNING [high-64]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-64]: 45FCDFCF5248740B: copy has no readable local file path
+- BLOCKER [high-64]: 45FCDFCF5248740B: copy has scan warnings
+- BLOCKER [high-65]: duplicate removal is not implemented
+- WARNING [high-65]: one or more tracks has scan warnings
+- WARNING [high-65]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [high-65]: CA3A446278D9BC00: copy has no readable local file path
+- BLOCKER [high-65]: CA3A446278D9BC00: copy has scan warnings
+- BLOCKER [high-66]: duplicate removal is not implemented
+- WARNING [high-66]: one or more tracks has scan warnings
+- BLOCKER [high-66]: EE332BE498823626: copy has no readable local file path
+- BLOCKER [high-66]: EE332BE498823626: copy has scan warnings
+- BLOCKER [trailing-number-1]: duplicate removal is not implemented
+- WARNING [trailing-number-1]: one or more tracks has scan warnings
+- WARNING [trailing-number-1]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [trailing-number-1]: 652F2F0F8A44D8E2: copy has no readable local file path
+- BLOCKER [trailing-number-1]: 652F2F0F8A44D8E2: copy has scan warnings

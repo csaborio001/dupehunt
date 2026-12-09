@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-10-26T22:05:51.993061+00:00",
+  "source_duplicate_report": "/Users/csaborio/Library/CloudStorage/OneDrive-Personal/ScorpioTek/DupeHunt/reports/gui/9dd54332b6d74627964b38f1da2b1e97/duplicate_candidates_20261026_220551.json",
+  "duplicate_report_generated_at": "2026-10-26T22:05:51.991389+00:00",
+  "dry_run": true,
+  "decisions": [
+    {
+      "group_id": "cross-album-high-2",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    },
+    {
+      "group_id": "high-1",
+      "decision": "accept",
+      "note": "hunt automatic acceptance (--accept-all)"
+    }
+  ],
+  "unresolved_group_ids": [],
+  "invalid_group_ids": [],
+  "warnings": []
+}

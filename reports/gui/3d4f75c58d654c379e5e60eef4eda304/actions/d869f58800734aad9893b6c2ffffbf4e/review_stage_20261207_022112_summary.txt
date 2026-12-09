@@ -1,0 +1,26 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T02:21:12.333570+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/3d4f75c58d654c379e5e60eef4eda304/cleanup_plan_20261207_020740.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 7
+Applied: 7
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Fitzpleasure (Jim James 'Apple C' Remix) [554D2D4E832EA007] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Matilda (Ghostpoet 'Gang Panang Adlit' Remix) [44B2E0A8034EFD54] from group high-2 -> DupeHunt Review (track added to review playlist)
+- applied: Matilda [4E6630FACC35478C] from group high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Nara [A12E85E5D739664F] from group high-4 -> DupeHunt Review (track added to review playlist)
+- applied: Something Good [75E004880DFE25DE] from group high-5 -> DupeHunt Review (track added to review playlist)
+- applied: Something Good (SARM Acoustic Version) [251E4E0D897D740E] from group high-6 -> DupeHunt Review (track added to review playlist)
+- applied: Tessellate (SARM Acoustic Version) [6F8479AF1B4A6FAA] from group high-7 -> DupeHunt Review (track added to review playlist)

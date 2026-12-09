@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-12-02T02:47:26.089347+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/4987a9178adf48059ccccb09e856aa06/cleanup_plan_20261202_023450.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "55E6A7C71E24B48B",
+      "copy_track_persistent_id": "7CF91051716C4689",
+      "copy_track_name": "Amber",
+      "copy_track_album": "Greatest Hits 93-03",
+      "copy_track_artist": "311",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/311/Greatest Hits 93-03/04 Amber.mp3",
+      "master_track_persistent_id": "3177D943EB4025BB",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-3",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "55E6A7C71E24B48B",
+      "copy_track_persistent_id": "1E5B259EA939CEAC",
+      "copy_track_name": "Love Song",
+      "copy_track_album": "Greatest Hits 93-03",
+      "copy_track_artist": "311",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/311/Greatest Hits 93-03/Love Song.mp3",
+      "master_track_persistent_id": "F38F7ED495FB8E7F",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "cross-album-high-2",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "55E6A7C71E24B48B",
+      "copy_track_persistent_id": "1AA3493D86396989",
+      "copy_track_name": "Dont Stay Home",
+      "copy_track_album": "Greatest Hits 93-03",
+      "copy_track_artist": "311",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/311/Greatest Hits 93-03/12 Dont Stay Home.mp3",
+      "master_track_persistent_id": "2A1F858394534469",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

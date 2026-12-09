@@ -1,0 +1,79 @@
+{
+  "generated_at": "2026-12-07T01:55:03.638760+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/ee7535fbb16b480a8af340c681f9d0d1/cleanup_plan_20261207_012830.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "A81855DEFE9E8412",
+      "copy_track_name": "Fractales, Part 1",
+      "copy_track_album": "Walls",
+      "copy_track_artist": "Apparat",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Apparat/Walls/06 Fractales, Part 1 2.mp3",
+      "master_track_persistent_id": "3E071D9D9D987900",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "A0EA163CA4AEAB17",
+      "copy_track_name": "Fractales, Part 1",
+      "copy_track_album": "Walls",
+      "copy_track_artist": "Apparat",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Apparat/Walls/06 Fractales, Part 1 1.mp3",
+      "master_track_persistent_id": "3E071D9D9D987900",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-3",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "A02C970E3F03F5CC",
+      "copy_track_name": "Fractales, Part 2",
+      "copy_track_album": "Walls",
+      "copy_track_artist": "Apparat",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Apparat/Walls/07 Fractales, Part 2.mp3",
+      "master_track_persistent_id": "C3845D091228D8ED",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-3",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "3DAD14EAB936A6CA",
+      "copy_track_name": "Fractales, Part 2",
+      "copy_track_album": "Walls",
+      "copy_track_artist": "Apparat",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Apparat/Walls/07 Fractales, Part 2 1.mp3",
+      "master_track_persistent_id": "C3845D091228D8ED",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-5",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "9EB89C6C38182536",
+      "copy_track_name": "Not a Number",
+      "copy_track_album": "Walls",
+      "copy_track_artist": "Apparat",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Apparat/Walls/01 Not a Number.mp3",
+      "master_track_persistent_id": "FC42DEC57E35B00E",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,265 @@
+{
+  "generated_at": "2026-12-01T09:13:15.057624+00:00",
+  "source_scan": "/Users/csaborio/code/dupe-hunt/reports/gui/2e1120419f044008b2bd8b1533c52bef/music_scan_20261201_091314.json",
+  "scan_generated_at": "2026-12-01T09:13:14.925303+00:00",
+  "artist_filter": "10,000 Maniacs",
+  "include_non_local": true,
+  "allow_trailing_number_duplicates": true,
+  "allow_different_albums": true,
+  "master_preference": "local",
+  "groups": [
+    {
+      "group_id": "high-1",
+      "confidence": "high",
+      "reason": "same name, artist, and duration; albums may differ",
+      "key": {
+        "name": "candy everybody wants",
+        "artist": "10000 maniacs",
+        "album": "<multiple>",
+        "albums": [
+          "Our Time In Eden",
+          "Our Time in Eden"
+        ],
+        "duration_seconds": "185-188"
+      },
+      "tracks": [
+        {
+          "track": {
+            "persistent_id": "D62AD980B7FC0A7C",
+            "database_id": 139571,
+            "object_id": 218225,
+            "index": 54880,
+            "track_class": "sharedTrack",
+            "name": "Candy Everybody Wants",
+            "artist": "10,000 Maniacs",
+            "album": "Our Time In Eden",
+            "album_artist": "10,000 Maniacs",
+            "composer": "",
+            "genre": "Rock",
+            "year": 0,
+            "track_number": 9,
+            "track_count": 0,
+            "disc_number": 1,
+            "disc_count": 0,
+            "duration": 185,
+            "time": "3:05",
+            "bit_rate": 160,
+            "sample_rate": null,
+            "size": 6931145,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "subscription",
+            "location": null,
+            "date_added": "2023-02-20T01:13:05.000Z",
+            "modification_date": "2015-06-14T00:52:55.000Z",
+            "release_date": "1992-09-29T12:00:00.000Z",
+            "played_count": 4,
+            "played_date": "2021-08-17T02:15:58.000Z",
+            "skipped_count": 3,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 105,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": "Error: Can't get object.",
+            "warnings": [
+              {
+                "scope": "master_file_verification",
+                "message": "local file path does not exist on disk",
+                "item_id": null,
+                "field": null
+              }
+            ],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 263964,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 386056,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 427745,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 56606,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "160 kbps",
+              "missing file path"
+            ]
+          },
+          "is_recommended_master": false
+        },
+        {
+          "track": {
+            "persistent_id": "E23737D4EA1E2739",
+            "database_id": 34232,
+            "object_id": 179783,
+            "index": 54879,
+            "track_class": "fileTrack",
+            "name": "Candy Everybody Wants",
+            "artist": "10,000 Maniacs",
+            "album": "Our Time in Eden",
+            "album_artist": "",
+            "composer": "",
+            "genre": "Adult Alternative",
+            "year": 0,
+            "track_number": 9,
+            "track_count": 0,
+            "disc_number": 0,
+            "disc_count": 0,
+            "duration": 188.21200561523438,
+            "time": "3:08",
+            "bit_rate": 160,
+            "sample_rate": 44100,
+            "size": 3801194,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "matched",
+            "location": "/Volumes/Musique/iTunes/Music/10,000 Maniacs/Our Time in Eden/09 Candy Everybody Wants.mp3",
+            "date_added": "2016-06-12T10:02:49.000Z",
+            "modification_date": "2018-10-11T08:10:42.000Z",
+            "release_date": null,
+            "played_count": 4,
+            "played_date": "2021-08-17T02:15:58.000Z",
+            "skipped_count": 4,
+            "skipped_date": "2024-02-01T05:46:52.000Z",
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 105,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 263964,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "D222336C947CD217",
+                "playlist_id": 349592,
+                "playlist_name": "Techno Alternative Progressive Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": false
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 427745,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 113044,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "160 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": true
+        }
+      ],
+      "warnings": [
+        "one or more local file tracks has no readable file path",
+        "one or more tracks has scan warnings",
+        "one or more candidates were not eligible as master because the local file was not verified on disk"
+      ]
+    }
+  ],
+  "playlist_filter": null,
+  "loose_title_matching": true,
+  "warnings": [
+    "source scan had 11 playlist warnings",
+    "source scan had 15 track warnings/location errors"
+  ]
+}

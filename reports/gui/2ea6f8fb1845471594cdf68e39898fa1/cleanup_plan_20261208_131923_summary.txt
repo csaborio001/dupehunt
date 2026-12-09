@@ -1,0 +1,42 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-08T13:19:23.355743+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/2ea6f8fb1845471594cdf68e39898fa1/duplicate_candidates_20261208_131923.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/2ea6f8fb1845471594cdf68e39898fa1/duplicate_decisions_20261208_131923.json
+Dry run: yes
+Duplicate groups planned: 1
+Copies considered for later removal: 2
+Playlist migrations needed: 0
+Metadata preservation items: 0
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 1
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[cross-album-high-1] cross-album-high
+Master: Girls Just Want to Have Fun [998EFC46ABA3541D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Girls Just Want to Have Fun [40206BDBD32F3168]
+- Girls Just Want to Have Fun [D299BD2354570D65]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

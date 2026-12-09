@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-07T06:48:23.000027+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/561e54f4043c4b7885442aacfd1447e4/cleanup_plan_20261207_064751.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "cross-album-high-7",
+      "playlist_name": "Relaxing",
+      "playlist_id": null,
+      "playlist_persistent_id": "AEC4AC55014040DC",
+      "master_track_persistent_id": "735FB0EA5A18A806",
+      "source_copy_persistent_id": "4E620E1DE8C104A6",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

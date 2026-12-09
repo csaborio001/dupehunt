@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-12-02T03:12:08.356004+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/7b67e9a0d85f42b18ddd394036e37841/cleanup_plan_20261202_025920.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "55E6A7C71E24B48B",
+      "copy_track_persistent_id": "273AF285892A6236",
+      "copy_track_name": "Make You Feel My Love",
+      "copy_track_album": "19",
+      "copy_track_artist": "Adele",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Adele/19/Make You Feel My Love.mp3",
+      "master_track_persistent_id": "8EAA74D7D0639C15",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-2",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "55E6A7C71E24B48B",
+      "copy_track_persistent_id": "CBF55A54510906C4",
+      "copy_track_name": "That's It, I Quit, I'm Moving On (Live)",
+      "copy_track_album": "iTunes Live From SoHo",
+      "copy_track_artist": "Adele",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Adele/iTunes Live From SoHo/08 That's It, I Quit, I'm Moving On (Live).m4a",
+      "master_track_persistent_id": "C7A262A1B460BAA9",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-2",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "55E6A7C71E24B48B",
+      "copy_track_persistent_id": "55E42FA42FED05B7",
+      "copy_track_name": "That's It, I Quit, I'm Moving On (Live)",
+      "copy_track_album": "iTunes Live From SoHo",
+      "copy_track_artist": "Adele",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Adele/iTunes Live From SoHo/08 That's It, I Quit, I'm Moving On (Live) 2.m4a",
+      "master_track_persistent_id": "C7A262A1B460BAA9",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

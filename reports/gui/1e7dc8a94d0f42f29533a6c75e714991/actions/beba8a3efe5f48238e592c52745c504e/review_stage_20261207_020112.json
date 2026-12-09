@@ -1,0 +1,67 @@
+{
+  "generated_at": "2026-12-07T02:01:12.031996+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/1e7dc8a94d0f42f29533a6c75e714991/cleanup_plan_20261207_020052.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review - Shared File - Keep File",
+      "playlist_persistent_id": "4327B21AE45B808A",
+      "copy_track_persistent_id": "7E39CBCB17DCF581",
+      "copy_track_name": "Nada Personal (a Dueto Con Ana Torroja)",
+      "copy_track_album": "Armando Manzanero Duetos 2",
+      "copy_track_artist": "Armando Manzanero",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Armando Manzanero/Armando Manzanero Duetos 2/Nada Personal (a Dueto Con Ana Torroja) 1.mp3",
+      "master_track_persistent_id": "0F586832506CFC5A",
+      "status": "applied",
+      "message": "track added to review playlist; shared physical file: remove library entry only; KEEP FILE",
+      "shared_file": true
+    },
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review - Shared File - Keep File",
+      "playlist_persistent_id": "4327B21AE45B808A",
+      "copy_track_persistent_id": "E26A5F9E91D28A81",
+      "copy_track_name": "Nada Personal (a Dueto Con Ana Torroja)",
+      "copy_track_album": "Armando Manzanero Duetos 2",
+      "copy_track_artist": "Armando Manzanero",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Armando Manzanero/Armando Manzanero Duetos 2/Nada Personal (a Dueto Con Ana Torroja) 1.mp3",
+      "master_track_persistent_id": "0F586832506CFC5A",
+      "status": "applied",
+      "message": "track added to review playlist; shared physical file: remove library entry only; KEEP FILE",
+      "shared_file": true
+    },
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review - Shared File - Keep File",
+      "playlist_persistent_id": "4327B21AE45B808A",
+      "copy_track_persistent_id": "457550BF5D0D4A7B",
+      "copy_track_name": "Nada Personal (a Dueto Con Ana Torroja)",
+      "copy_track_album": "Armando Manzanero Duetos 2",
+      "copy_track_artist": "Armando Manzanero",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Armando Manzanero/Armando Manzanero Duetos 2/Nada Personal (a Dueto Con Ana Torroja).mp3",
+      "master_track_persistent_id": "0F586832506CFC5A",
+      "status": "applied",
+      "message": "track added to review playlist; shared physical file: remove library entry only; KEEP FILE",
+      "shared_file": true
+    },
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review - Shared File - Keep File",
+      "playlist_persistent_id": "4327B21AE45B808A",
+      "copy_track_persistent_id": "56736D2417B1C2CE",
+      "copy_track_name": "Nada Personal (a Dueto Con Ana Torroja)",
+      "copy_track_album": "Armando Manzanero Duetos 2",
+      "copy_track_artist": "Armando Manzanero",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Armando Manzanero/Armando Manzanero Duetos 2/Nada Personal (a Dueto Con Ana Torroja) 2.mp3",
+      "master_track_persistent_id": "0F586832506CFC5A",
+      "status": "applied",
+      "message": "track added to review playlist; shared physical file: remove library entry only; KEEP FILE",
+      "shared_file": true
+    }
+  ],
+  "warnings": [
+    "Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed."
+  ]
+}

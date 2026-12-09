@@ -1,0 +1,118 @@
+{
+  "generated_at": "2026-12-09T01:34:03.819798+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/6969248cfbe442a9aa2eb8c0a2762934/cleanup_plan_20261209_013134.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "high-3",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "3EB518FD1A38E32E",
+      "source_copy_persistent_id": "4A8E3C07D249E7EE",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-5",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "0EBCF80235950D1D",
+      "source_copy_persistent_id": "335EE3BF61351761",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-6",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "07D0392E8311852E",
+      "source_copy_persistent_id": "24F951649D16C32A",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-9",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "123E784A10D8B1B6",
+      "source_copy_persistent_id": "0A21336B15DBD7D8",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-10",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "0847A3F1CF825401",
+      "source_copy_persistent_id": "3EC6E42AF91C2136",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-11",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "000243E9DBF1FC89",
+      "source_copy_persistent_id": "37F51A23133C1BAE",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-12",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "3BEDC3FA65D893BA",
+      "source_copy_persistent_id": "2C2AEE094D563B7C",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-13",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "1419FCF6C420440A",
+      "source_copy_persistent_id": "5A959F63B3FC56D7",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-14",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "4C1D158C916D08C4",
+      "source_copy_persistent_id": "3467BF593B90A965",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-14",
+      "playlist_name": "Wow",
+      "playlist_id": null,
+      "playlist_persistent_id": "A53325490AC34BD0",
+      "master_track_persistent_id": "4C1D158C916D08C4",
+      "source_copy_persistent_id": "3467BF593B90A965",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "high-15",
+      "playlist_name": "Mellow Drama",
+      "playlist_id": null,
+      "playlist_persistent_id": "72F8EDDBBA11A405",
+      "master_track_persistent_id": "4A331D4C5AC50A9F",
+      "source_copy_persistent_id": "45A5648E8E2DF5D5",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-12-04T10:47:13.468001+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/3b810a4179f7418f82712d17b727dff6/cleanup_plan_20261204_103642.json",
+  "dry_run": false,
+  "actions": [
+    {
+      "group_id": "cross-album-high-38",
+      "playlist_name": "Latino Lento",
+      "playlist_id": 348399,
+      "playlist_persistent_id": "AFC83EC2E50035A8",
+      "master_track_persistent_id": "2F2F12782F073269",
+      "source_copy_persistent_id": "100F3C05DB372216",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-63",
+      "playlist_name": "Familia",
+      "playlist_id": 323686,
+      "playlist_persistent_id": "4F373B2F3A934E03",
+      "master_track_persistent_id": "677BDA4D013FB99D",
+      "source_copy_persistent_id": "51A6462DC1543984",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-75",
+      "playlist_name": "Familia",
+      "playlist_id": 323686,
+      "playlist_persistent_id": "4F373B2F3A934E03",
+      "master_track_persistent_id": "2A3006D6795E77BF",
+      "source_copy_persistent_id": "87C68FCD596E99D2",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-75",
+      "playlist_name": "Latino Lento",
+      "playlist_id": 348399,
+      "playlist_persistent_id": "AFC83EC2E50035A8",
+      "master_track_persistent_id": "2A3006D6795E77BF",
+      "source_copy_persistent_id": "87C68FCD596E99D2",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    },
+    {
+      "group_id": "cross-album-high-79",
+      "playlist_name": "Familia",
+      "playlist_id": 323686,
+      "playlist_persistent_id": "4F373B2F3A934E03",
+      "master_track_persistent_id": "787AC89AAB053EC8",
+      "source_copy_persistent_id": "F2382E809B809680",
+      "status": "applied",
+      "message": "track added to playlist; membership verified"
+    }
+  ],
+  "warnings": []
+}

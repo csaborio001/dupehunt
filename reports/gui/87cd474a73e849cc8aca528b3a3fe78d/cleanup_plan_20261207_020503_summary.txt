@@ -1,0 +1,640 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T02:05:03.482297+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/87cd474a73e849cc8aca528b3a3fe78d/duplicate_candidates_20261207_020503.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/87cd474a73e849cc8aca528b3a3fe78d/duplicate_decisions_20261207_020503.json
+Dry run: yes
+Duplicate groups planned: 42
+Copies considered for later removal: 77
+Playlist migrations needed: 21
+Metadata preservation items: 17
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 42
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 42 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[cross-album-high-1] cross-album-high
+Master: Agosto [8F5442180884332C]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Agosto [89F4488A5BA8A85B]
+Required editable playlist memberships before any future removal:
+- add master 8F5442180884332C to Héroes <> Bunbury before removing copy 89F4488A5BA8A85B
+Metadata preservation:
+- played_count: copy has higher play count (1 from 89F4488A5BA8A85B)
+
+[cross-album-high-2] cross-album-high
+Master: Avalancha [3A3962007D96F301]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- avalancha [27638C0907020EDD]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-3] cross-album-high
+Master: Con Nombre de Guerra [62D61D3AF72E1B42]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Con Nombre De Guerra (Nueva Mezcla) [2000 Remastered Version] [E1905C456D3458CD]
+- Con nombre de guerra (versión acústica) [44CFF08CDE452EC5]
+- Con nombre de guerra (Versión acústica) [9F5567F0FCD3A2DC]
+Required editable playlist memberships before any future removal:
+- add master 62D61D3AF72E1B42 to Héroes <> Bunbury before removing copy E1905C456D3458CD
+Metadata preservation:
+- none
+
+[cross-album-high-6] cross-album-high
+Master: Decadencia [CBC9454E11220181]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Decadencia [42F051941422EEBB]
+Required editable playlist memberships before any future removal:
+- add master CBC9454E11220181 to Héroes <> Bunbury before removing copy 42F051941422EEBB
+Metadata preservation:
+- none
+
+[cross-album-high-7] cross-album-high
+Master: Decadencia [8A6BEE462607E4E1]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Decadencia (Live) [FBDC0D5D8BBCAE1D]
+Required editable playlist memberships before any future removal:
+- add master 8A6BEE462607E4E1 to Naco Rock before removing copy FBDC0D5D8BBCAE1D
+Metadata preservation:
+- none
+
+[cross-album-high-8] cross-album-high
+Master: Deshacer el mundo [D735691146E5D152]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Deshacer El Mundo [E636372426FED442]
+- Deshacer el Mundo [42AA617BD37D2464]
+- deshacer el mundo [A82D57368C361764]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-11] cross-album-high
+Master: Despertar [BEAD910EBA4C501C]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Despertar [3B4D3386F0B4F66F]
+- Despertar [BAD9098DC9D49886]
+Required editable playlist memberships before any future removal:
+- add master BEAD910EBA4C501C to Héroes <> Bunbury before removing copy BAD9098DC9D49886
+Metadata preservation:
+- rating: copy has higher rating (10 from 3B4D3386F0B4F66F)
+
+[cross-album-high-13] cross-album-high
+Master: El Camino del Exceso [57C95F3F0D3DB271]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- El Camino del Exceso [35B7EC6BF42B020A]
+- El camino del exceso [7E1615CE184F0B77]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-15] cross-album-high
+Master: El camino del exceso (versión en directo Rock'am'Ring) [237A19DD12777A0F]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- El camino del exceso [1B587C579F028649]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-16] cross-album-high
+Master: El mar no cesa (en directo) [9B73E04207335577]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- El Mar No Cesa [182D91AF29B1C874]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-17] cross-album-high
+Master: En brazos de la fiebre [B2B015047ED74E4D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- En Brazos de la Fiebre [35479FBA2F6AE523]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-18] cross-album-high
+Master: Entre Dos Tierras [85DF7FC5C23D3FB7]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more tracks has scan warnings
+- tracks are from different albums
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Entre dos tierras [0FF85BF51ECDDF59]
+- Entre Dos Tierras [B72CDD700B68BB4A]
+- Entre dos tierras [7A0929DA9F279318]
+- Entre Dos Tierras [EF47DE83B891548B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (14 from 0FF85BF51ECDDF59)
+- skipped_count: copy has higher skip count (1 from 0FF85BF51ECDDF59)
+- rating: copy has higher rating (10 from B72CDD700B68BB4A)
+
+[cross-album-high-22] cross-album-high
+Master: Flor de loto [D6A27C4E86AEB8F4]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Flor De Loto [96DBD88293BCDAD6]
+- Flor de loto [905C5EEF6E3C89AF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-24] cross-album-high
+Master: Flor venenosa [943EF50A7D240406]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Flor Venenosa [B472CC1CF0446E49]
+- Flor Venenosa (2000 Remastered Version) [186C53E627CAFBA9]
+Required editable playlist memberships before any future removal:
+- add master 943EF50A7D240406 to Héroes <> Bunbury before removing copy 186C53E627CAFBA9
+Metadata preservation:
+- comment: copy has a distinct comment ('Duplicate Variado Español' from B472CC1CF0446E49)
+
+[cross-album-high-27] cross-album-high
+Master: Fuente esperanza [CC257DB4467DB8EB]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Fuente Esperanza (Nueva Mezcla) [2000 Remastered Version] [73B88E0A3C093422]
+- Fuente esperanza [80C829B1EEAF5FEE]
+Required editable playlist memberships before any future removal:
+- add master CC257DB4467DB8EB to Héroes <> Bunbury before removing copy 73B88E0A3C093422
+Metadata preservation:
+- none
+
+[cross-album-high-29] cross-album-high
+Master: Hace Tiempo [F899C1FCBFE15207]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Hace tiempo [5442B8D7B1E421F7]
+- Hace tiempo [912640A04D98A8F4]
+Required editable playlist memberships before any future removal:
+- add master F899C1FCBFE15207 to Héroes <> Bunbury before removing copy 912640A04D98A8F4
+Metadata preservation:
+- none
+
+[cross-album-high-31] cross-album-high
+Master: Hechizo [B36CE3CC038C424F]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Hechizo [1D40C2DCCEC213C8]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-32] cross-album-high
+Master: Héroe de leyenda [4CF95E286C522720]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Héroe De Leyenda [378A498C8DA560D3]
+- Heroe de leyenda [97F51D8820E320B5]
+- Héroe de leyenda [F6A0CC23E3878570]
+- Heroe De Leyenda [7792A0255049C656]
+Required editable playlist memberships before any future removal:
+- add master 4CF95E286C522720 to Héroes <> Bunbury before removing copy 378A498C8DA560D3
+- add master 4CF95E286C522720 to Naco Rock before removing copy 378A498C8DA560D3
+Metadata preservation:
+- played_count: copy has higher play count (2 from 378A498C8DA560D3)
+- skipped_count: copy has higher skip count (1 from 378A498C8DA560D3)
+
+[cross-album-high-36] cross-album-high
+Master: Héroe de leyenda (versión acústica) [971A248F6867329F]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Héroe de leyenda (Versión acústica) [47CDDC7AFE4B43EB]
+Required editable playlist memberships before any future removal:
+- add master 971A248F6867329F to Héroes <> Bunbury before removing copy 47CDDC7AFE4B43EB
+Metadata preservation:
+- none
+
+[cross-album-high-37] cross-album-high
+Master: Iberia sumergida [0F2F18F524363615]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Iberia sumergida [F4FE41373DAACE33]
+- Iberia Sumergida (Live) [8E3747012D0E906E]
+Required editable playlist memberships before any future removal:
+- add master 0F2F18F524363615 to Naco Rock before removing copy 8E3747012D0E906E
+Metadata preservation:
+- none
+
+[cross-album-high-39] cross-album-high
+Master: Iberia sumergida [C687CB4EB149AAA1]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- iberia sumergida [03BB686F5FF974A1]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-40] cross-album-high
+Master: La Apariencia No Es Sincera [C457E0EA54C8D721]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- La Apariencia No Es Sincera [49ECEAD2F2C7F307]
+Required editable playlist memberships before any future removal:
+- add master C457E0EA54C8D721 to Naco Rock before removing copy 49ECEAD2F2C7F307
+Metadata preservation:
+- none
+
+[cross-album-high-41] cross-album-high
+Master: La Carta [6669DF0508EFD77C]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- La carta [B29FB7CD154BFB27]
+- La Carta [126EB09BA506406D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Master' from B29FB7CD154BFB27)
+
+[cross-album-high-43] cross-album-high
+Master: La chispa adecuada (Bendecida 3) [3079627D8D5C2CD3]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- La Chispa Adecuada (Bendecida 3) [02AF7FA09E761070]
+- La Chispa Adecuada (Bendecida 3) [C0ABE7C539ACAC64]
+- La Chispa Adecuada (Bendecida 3) [C6F6712A470C2B5D]
+- la chispa adecuada [D12788208FC2F42D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-49] cross-album-high
+Master: La Herida [DF9E05AE13D86D09]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- La Herida [A5EEC03334CEE1EB]
+- La herida [EC70D6A8DE6DD0EE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-47] cross-album-high
+Master: La Herida [E6B899CB7A53A22C]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- La herida [4508D74EEEDD0EE3]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-51] cross-album-high
+Master: La Sirena Varada [D771DC3BCB4BB158]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- La Sirena Varada [E01CBBB0C8BE66F7]
+- La Sirena Varada [2814A53F50354160]
+Required editable playlist memberships before any future removal:
+- add master D771DC3BCB4BB158 to Naco Rock before removing copy 2814A53F50354160
+Metadata preservation:
+- none
+
+[cross-album-high-54] cross-album-high
+Master: Los placeres de la pobreza [4136BA8F28EE9478]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Los Placeres De La Pobreza [726D71714C19588A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-55] cross-album-high
+Master: Malas Intenciones [CD3B089DD73A2B05]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- malas intenciones [BE264116032A3359]
+- Malas Intenciones [CCE977447874740A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- rating: copy has higher rating (100 from CCE977447874740A)
+
+[cross-album-high-57] cross-album-high
+Master: Maldito Duende [B9B536A5EB6F0016]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Maldito Duende [4AF06615924AE262]
+- Maldito Duende [23D03AE00F7EA146]
+- Maldito duende [192B0CAC3110D56A]
+Required editable playlist memberships before any future removal:
+- add master B9B536A5EB6F0016 to Naco Rock before removing copy 4AF06615924AE262
+Metadata preservation:
+- comment: copy has a distinct comment ('Master' from 4AF06615924AE262)
+- comment: copy has a distinct comment ('Master' from 192B0CAC3110D56A)
+
+[cross-album-high-60] cross-album-high
+Master: Maldito Duende [3ADED5C746D4EFD9]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Maldito duende [84366A43E4508CED]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-62] cross-album-high
+Master: Maldito Duende [4886305D96CA9A6D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Maldito Duende [BD072635BD8FE4B6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from BD072635BD8FE4B6)
+
+[cross-album-high-63] cross-album-high
+Master: Mar Adentro [6C68F365D18617EB]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- mar adentro [7B96465595125E94]
+- Mar Adentro [85610909B1FF31D1]
+Required editable playlist memberships before any future removal:
+- add master 6C68F365D18617EB to Héroes <> Bunbury before removing copy 85610909B1FF31D1
+Metadata preservation:
+- none
+
+[cross-album-high-65] cross-album-high
+Master: No más lágrimas [A02EB73C9A662DF4]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- No mas lagrimas [0499D0EE17B82F17]
+Required editable playlist memberships before any future removal:
+- add master A02EB73C9A662DF4 to Héroes <> Bunbury before removing copy 0499D0EE17B82F17
+Metadata preservation:
+- none
+
+[cross-album-high-66] cross-album-high
+Master: Nuestros Nombres [F0430C8BFCC2377D]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Nuestros Nombres [9246C6BAA0A7FDD5]
+- Nuestros nombres [AC86FB7D3D8D6C56]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 9246C6BAA0A7FDD5)
+
+[cross-album-high-68] cross-album-high
+Master: Opio [B040D473DB2DCAD1]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- opio [8808AC70139E4ED3]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-69] cross-album-high
+Master: Oración [5CD78B942FF42E54]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Oración [B015186FBA6D314E]
+- Oración [2F117937F3DCCCDB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- rating: copy has higher rating (10 from B015186FBA6D314E)
+
+[cross-album-high-71] cross-album-high
+Master: Oracion [9417834976BAA0D8]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Oración (Live) [79417F27ABC8FBE6]
+Required editable playlist memberships before any future removal:
+- add master 9417834976BAA0D8 to Naco Rock before removing copy 79417F27ABC8FBE6
+Metadata preservation:
+- none
+
+[cross-album-high-72] cross-album-high
+Master: parasiempre [4BD3EABACDEAF7FF]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- tracks are from different albums
+Would eventually remove:
+- Parasiempre [EC719232528C17A4]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[cross-album-high-73] cross-album-high
+Master: Senda [B276DDA4FB0564EB]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Senda [3475F4D20EFEB699]
+- Senda [C7B5921C291409CE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- rating: copy has higher rating (10 from 3475F4D20EFEB699)
+
+[cross-album-high-75] cross-album-high
+Master: Tesoro [F741976C31933B1E]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- Tesoro [2573DE1CA694EB0A]
+- Tesoro [29FC989D99E8D7F0]
+- Tesoro [3F6351D535C0AFC0]
+Required editable playlist memberships before any future removal:
+- add master F741976C31933B1E to Naco Rock before removing copy 29FC989D99E8D7F0
+Metadata preservation:
+- skipped_count: copy has higher skip count (1 from 2573DE1CA694EB0A)
+
+[cross-album-high-78] cross-album-high
+Master: Virus [893060ED130BB8F8]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more tracks has scan warnings
+- tracks are from different albums
+Would eventually remove:
+- virus [11353409A7354B62]
+- Virus [E3239763C0CCEB26]
+- Virus [BD64F4A91B547DC5]
+- Virus [9CCDD7ABF42C3F15]
+Required editable playlist memberships before any future removal:
+- add master 893060ED130BB8F8 to Naco Rock before removing copy BD64F4A91B547DC5
+- add master 893060ED130BB8F8 to Héroes <> Bunbury before removing copy 9CCDD7ABF42C3F15
+Metadata preservation:
+- none

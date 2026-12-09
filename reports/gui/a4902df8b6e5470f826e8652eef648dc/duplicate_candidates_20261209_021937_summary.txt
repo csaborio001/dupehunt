@@ -1,0 +1,57 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-09T02:19:37.470565+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/a4902df8b6e5470f826e8652eef648dc/music_scan_20261209_021934.json
+Scan generated at: 2026-12-09T02:19:34.255325+00:00
+Artist filter: none
+Playlist filter: Mellow Drama
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 1
+Tracks in duplicate groups: 4
+Extra copies beyond one per group: 3
+Timing: matching_and_master_selection: 0.008s
+Timing: candidate_memberships: 3.162s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 1 top-level warnings
+- source scan had 259 track warnings/location errors
+
+[high-2] HIGH - same name, artist, album, and duration
+Key: {'name': 'glory box', 'artist': 'portishead', 'album': 'dummy', 'albums': ['Dummy'], 'duration_seconds': '305-309'}
+Warning: one or more tracks has scan warnings
+- MASTER: Glory Box
+  persistent ID: 5EA9D03121B6D014
+  album: Dummy
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Mellow Drama, Trip Hop
+  location: /Volumes/Musique/iTunes/Music/Portishead/Dummy/Glory Box.m4a
+- copy: Glory Box
+  persistent ID: 4ADADD9C3D307D9D
+  album: Dummy
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Portishead/Dummy/Glory Box.m4a
+- copy: Glory Box
+  persistent ID: 3B0041F687E8E681
+  album: Dummy
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Glory Box
+  persistent ID: 196D1632B2733445
+  album: Dummy
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: Trip Hop
+  location: <missing>

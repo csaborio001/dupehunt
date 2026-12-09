@@ -1,0 +1,43 @@
+Dupe Hunt Phase 1 Scan Summary
+===================================
+Generated at: 2026-12-08T12:16:06.488586+00:00
+Music.app version: 1.7.2
+Tracks reported by Music.app: 55071
+Local file tracks reported by Music.app: 33455
+Non-local/cloud tracks included: yes
+Artist filter: Pati Yang
+Playlist filter: none
+Playlist seed tracks: 0
+Tracks scanned: 23
+Playlists reported by Music.app: 458
+Playlists scanned: 0
+Playlist cache source: none
+Playlist memberships attached to scanned tracks: 0
+
+Safety:
+- Read-only scan only
+- No deletion, modification, moving, renaming, downloading, or audio decoding performed
+
+Track classes:
+- fileTrack: 21
+- sharedTrack: 2
+
+Media kinds:
+- song: 23
+
+Cloud statuses:
+- uploaded: 13
+- matched: 10
+
+Tracks with file locations: 21
+Tracks without file locations: 2
+Top-level warnings: 0
+Track warnings/location errors: 2
+Playlist warnings: 0
+
+Stage timings (seconds; scan total includes the scan stages):
+- library_overview: 0.361
+- track_metadata: 2.134
+- playlist_metadata: 0.000
+- membership_attachment: 0.000
+- scan_total: 2.495

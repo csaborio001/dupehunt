@@ -1,0 +1,23 @@
+Dupe Hunt Duplicate Decision Summary
+====================================
+Generated at: 2026-12-07T02:07:40.299148+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/3d4f75c58d654c379e5e60eef4eda304/duplicate_candidates_20261207_020740.json
+Duplicate report generated at: 2026-12-07T02:07:40.297986+00:00
+Dry run: yes
+Accepted groups: 7
+Rejected groups: 0
+Unresolved groups: 0
+Invalid group IDs: 0
+
+Safety:
+- This is a read-only decision record.
+- No Music.app or file changes were made.
+
+Decisions:
+- accept: high-1 (hunt automatic acceptance (--accept-all))
+- accept: high-2 (hunt automatic acceptance (--accept-all))
+- accept: high-3 (hunt automatic acceptance (--accept-all))
+- accept: high-4 (hunt automatic acceptance (--accept-all))
+- accept: high-5 (hunt automatic acceptance (--accept-all))
+- accept: high-6 (hunt automatic acceptance (--accept-all))
+- accept: high-7 (hunt automatic acceptance (--accept-all))

@@ -1,0 +1,212 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T01:18:29.986971+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/6fe4090c2ef941088c123f650b5b804f/music_scan_20261207_011826.json
+Scan generated at: 2026-12-07T01:18:26.680310+00:00
+Artist filter: Annie Lennox
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 10
+Tracks in duplicate groups: 22
+Extra copies beyond one per group: 12
+Timing: matching_and_master_selection: 0.006s
+Timing: candidate_memberships: 3.292s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 15 track warnings/location errors
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'dark road', 'artist': 'annie lennox', 'album': 'The Annie Lennox Collection', 'albums': ['The Annie Lennox Collection'], 'duration_seconds': '227'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Dark Road
+  persistent ID: C5F11FE9480DCD1E
+  album: The Annie Lennox Collection
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Dark Road
+  persistent ID: F5A638C8B6483701
+  album: The Annie Lennox Collection
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-2] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'georgia on my mind', 'artist': 'annie lennox', 'album': 'Nostalgia', 'albums': ['Nostalgia'], 'duration_seconds': '236'}
+- MASTER: Georgia On My Mind
+  persistent ID: CA72AA67747F33F4
+  album: Nostalgia
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Annie Lennox/Nostalgia/02 Georgia On My Mind.m4a
+- copy: Georgia On My Mind
+  persistent ID: B00CA4EA0B423EFE
+  album: Nostalgia
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114650; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Annie Lennox/Nostalgia/02 Georgia On My Mind.mp3
+
+[high-3] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'i can dream cant i', 'artist': 'annie lennox', 'album': 'Nostalgia', 'albums': ['Nostalgia'], 'duration_seconds': '176'}
+- MASTER: I Can Dream, Can’t I?
+  persistent ID: 9FE0056A153802EF
+  album: Nostalgia
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Annie Lennox/Nostalgia/10 I Can Dream, Can_t I_.mp3
+- copy: I Can Dream, Can’t I?
+  persistent ID: 8F243670101A6977
+  album: Nostalgia
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Annie Lennox/Nostalgia/10 I Can Dream, Can_t I_ 1.mp3
+- copy: I Can Dream, Can’t I?
+  persistent ID: DA50BF9041B13600
+  album: Nostalgia
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114648; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Annie Lennox/Nostalgia/10 I Can Dream, Can_t I_ 2.mp3
+
+[high-5] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'i put a spell on you', 'artist': 'annie lennox', 'album': 'Nostalgia', 'albums': ['Nostalgia'], 'duration_seconds': '212'}
+- MASTER: I Put a Spell On You
+  persistent ID: A7CD5354B763F810
+  album: Nostalgia
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Annie Lennox/Nostalgia/03 I Put a Spell On You.m4a
+- copy: I Put a Spell On You
+  persistent ID: 655FC7BFC3F3FA27
+  album: Nostalgia
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Annie Lennox/Nostalgia/03 I Put a Spell On You.mp3
+
+[high-6] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'memphis in june', 'artist': 'annie lennox', 'album': 'Nostalgia', 'albums': ['Nostalgia'], 'duration_seconds': '167'}
+- MASTER: Memphis In June
+  persistent ID: 33D0E5EF77115BA3
+  album: Nostalgia
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Annie Lennox/Nostalgia/01 Memphis In June.m4a
+- copy: Memphis In June
+  persistent ID: 24B36129952ACCDE
+  album: Nostalgia
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114647; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: C->P
+  location: /Volumes/Musique/iTunes/Music/Annie Lennox/Nostalgia/01 Memphis In June.mp3
+
+[high-7] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'no more i love yous', 'artist': 'annie lennox', 'album': 'Medusa', 'albums': ['Medusa'], 'duration_seconds': '293'}
+- MASTER: No More I Love You's
+  persistent ID: 5A4EC4AC8867C201
+  album: Medusa
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Annie Lennox/Medusa/01 No More I Love You's.mp3
+- copy: No More "I Love You's"
+  persistent ID: A71215125D2AAC33
+  album: Medusa
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Annie Lennox/Medusa/01 No More _I Love You's_.mp3
+- copy: No More "I Love You's"
+  persistent ID: 53A4FAF20DAAA799
+  album: Medusa
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112725; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Annie Lennox/Medusa/01 No More _I Love You's_ 1.mp3
+
+[high-9] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'stay by me', 'artist': 'annie lennox', 'album': 'Diva', 'albums': ['Diva'], 'duration_seconds': '388-389'}
+- MASTER: Stay by Me
+  persistent ID: 84C8F67DAA42F375
+  album: Diva
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124014; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: ChillSheilla, Mellow Drama
+  location: /Volumes/Musique/iTunes/Music/Annie Lennox/Diva/09 Stay by Me.m4a
+- copy: Stay by Me
+  persistent ID: 704C47D640F35BFB
+  album: Diva
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Annie Lennox/Diva/09 Stay by Me.mp3
+
+[high-10] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'waiting in vain', 'artist': 'annie lennox', 'album': 'Medusa', 'albums': ['Medusa'], 'duration_seconds': '341'}
+- MASTER: Waiting In Vain
+  persistent ID: 5224D49BF365025F
+  album: Medusa
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Annie Lennox/Medusa/09 Waiting In Vain.m4a
+- copy: Waiting In Vain
+  persistent ID: 6BA996EF9C5A1C20
+  album: Medusa
+  kind: MPEG audio file; bit rate: 128; sample rate: 44100
+  quality score: 112826; reasons: MP3/MPEG lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: Mellow Drama
+  location: /Volumes/Musique/iTunes/Music/Annie Lennox/Medusa/09 Waiting In Vain.mp3
+
+[high-12] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'you belong to me', 'artist': 'annie lennox', 'album': 'Nostalgia', 'albums': ['Nostalgia'], 'duration_seconds': '202'}
+- MASTER: You Belong To Me
+  persistent ID: DB32AABA9BB0C478
+  album: Nostalgia
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Annie Lennox/Nostalgia/08 You Belong To Me.m4a
+- copy: You Belong To Me
+  persistent ID: 4501B1C4128962D0
+  album: Nostalgia
+  kind: MPEG audio file; bit rate: 320; sample rate: 44100
+  quality score: 114649; reasons: MP3/MPEG lossy format, 320 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Annie Lennox/Nostalgia/08 You Belong To Me.mp3
+
+[cross-album-high-11] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'why', 'artist': 'annie lennox', 'album': '<multiple>', 'albums': ['Diva', 'The Annie Lennox Collection'], 'duration_seconds': '293-294'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Why
+  persistent ID: C09C205317AB5C1A
+  album: Diva
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Annie Lennox/Diva/01 Why.mp3
+- copy: Why
+  persistent ID: 5DA981F9D0BD08A7
+  album: The Annie Lennox Collection
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: C->P
+  location: <missing>

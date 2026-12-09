@@ -1,0 +1,636 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-07T01:55:49.017232+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/4fc0ff39324f496482532ef1794f1b2c/music_scan_20261207_015546.json
+Scan generated at: 2026-12-07T01:55:46.057331+00:00
+Artist filter: Arctic Monkeys
+Playlist filter: none
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: no
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 30
+Tracks in duplicate groups: 74
+Extra copies beyond one per group: 44
+Timing: matching_and_master_selection: 0.012s
+Timing: candidate_memberships: 2.939s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 10 track warnings/location errors
+
+[high-1] HIGH - same name, artist, album, and duration
+Key: {'name': '505', 'artist': 'arctic monkeys', 'album': 'favourite worst nightmare', 'albums': ['Favourite Worst Nightmare'], 'duration_seconds': '253'}
+- MASTER: 505
+  persistent ID: 055102EB2B730B42
+  album: Favourite Worst Nightmare
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/12 505.mp3
+- copy: 505
+  persistent ID: B37D7D37541F7642
+  album: Favourite Worst Nightmare
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/12 505.mp3
+
+[high-2] HIGH - same name, artist, album, and duration
+Key: {'name': 'a certain romance', 'artist': 'arctic monkeys', 'album': 'whatever people say i am thats what im not', 'albums': ['Whatever People Say I Am Thats What Im Not', "Whatever People Say I Am, That's What I'm Not"], 'duration_seconds': '331'}
+- MASTER: A Certain Romance
+  persistent ID: E5F193C54B5305A1
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 215; sample rate: 44100
+  quality score: 113600; reasons: MP3/MPEG lossy format, 215 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/13 A Certain Romance.mp3
+- copy: A Certain Romance
+  persistent ID: AFAA3371E116C913
+  album: Whatever People Say I Am Thats What Im Not
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am Thats What Im Not/13 A Certain Romance.mp3
+- copy: A Certain Romance
+  persistent ID: 8BB9CA8EF0F3B533
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 215; sample rate: 44100
+  quality score: 113600; reasons: MP3/MPEG lossy format, 215 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/13 A Certain Romance.mp3
+
+[high-4] HIGH - same name, artist, album, and duration
+Key: {'name': 'a certain romance', 'artist': 'arctic monkeys', 'album': 'whatever people say that i am thats what im not', 'albums': ["Whatever People Say That I Am, That's What I'm Not"], 'duration_seconds': '331'}
+- MASTER: A Certain Romance
+  persistent ID: 01B03B2801E16686
+  album: Whatever People Say That I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say That I Am, That's What I'm Not/12 A Certain Romance.mp3
+- copy: A Certain Romance
+  persistent ID: 7AB1AC686AE8E001
+  album: Whatever People Say That I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say That I Am, That's What I'm Not/12 A Certain Romance.mp3
+
+[high-5] HIGH - same name, artist, album, and duration
+Key: {'name': 'balaclava', 'artist': 'arctic monkeys', 'album': 'favourite worst nightmare', 'albums': ['Favourite Worst Nightmare'], 'duration_seconds': '173'}
+- MASTER: Balaclava
+  persistent ID: BBBD613081084C18
+  album: Favourite Worst Nightmare
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/04 Balaclava.mp3
+- copy: Balaclava
+  persistent ID: 886751A06E624AA3
+  album: Favourite Worst Nightmare
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/04 Balaclava.mp3
+
+[high-6] HIGH - same name, artist, album, and duration
+Key: {'name': 'brianstorm', 'artist': 'arctic monkeys', 'album': 'favourite worst nightmare', 'albums': ['Favourite Worst Nightmare'], 'duration_seconds': '172'}
+- MASTER: Brianstorm
+  persistent ID: 2318DC9D917DD55A
+  album: Favourite Worst Nightmare
+  kind: MPEG audio file; bit rate: 196; sample rate: 44100
+  quality score: 113405; reasons: MP3/MPEG lossy format, 196 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/01 Brianstorm.mp3
+- copy: Brianstorm
+  persistent ID: 1C308F638328E95F
+  album: Favourite Worst Nightmare
+  kind: MPEG audio file; bit rate: 196; sample rate: 44100
+  quality score: 113405; reasons: MP3/MPEG lossy format, 196 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/01 Brianstorm.mp3
+
+[high-7] HIGH - same name, artist, album, and duration
+Key: {'name': 'd is for dangerous', 'artist': 'arctic monkeys', 'album': 'favourite worst nightmare', 'albums': ['Favourite Worst Nightmare'], 'duration_seconds': '136'}
+- MASTER: D Is for Dangerous
+  persistent ID: 7A73AA01A7EE4188
+  album: Favourite Worst Nightmare
+  kind: AAC audio file; bit rate: 128; sample rate: 44100
+  quality score: 122723; reasons: AAC/M4A lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/03 D Is for Dangerous.m4a
+- copy: D Is for Dangerous
+  persistent ID: 06BCFC6E1C1801EB
+  album: Favourite Worst Nightmare
+  kind: AAC audio file; bit rate: 128; sample rate: 44100
+  quality score: 122723; reasons: AAC/M4A lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/03 D Is for Dangerous.m4a
+
+[high-8] HIGH - same name, artist, album, and duration
+Key: {'name': 'dancing shoes', 'artist': 'arctic monkeys', 'album': 'whatever people say i am thats what im not', 'albums': ['Whatever People Say I Am Thats What Im Not', "Whatever People Say I Am, That's What I'm Not"], 'duration_seconds': '141'}
+- MASTER: Dancing Shoes
+  persistent ID: C288D01C8BAC9FE9
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 233; sample rate: 44100
+  quality score: 113775; reasons: MP3/MPEG lossy format, 233 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/04 Dancing Shoes.mp3
+- copy: Dancing Shoes
+  persistent ID: 8FBBD043A2959AE2
+  album: Whatever People Say I Am Thats What Im Not
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am Thats What Im Not/04 Dancing Shoes.mp3
+- copy: Dancing Shoes
+  persistent ID: 778C13A30A16477F
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 233; sample rate: 44100
+  quality score: 113775; reasons: MP3/MPEG lossy format, 233 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/04 Dancing Shoes.mp3
+
+[high-10] HIGH - same name, artist, album, and duration
+Key: {'name': 'do me a favour', 'artist': 'arctic monkeys', 'album': 'favourite worst nightmare', 'albums': ['Favourite Worst Nightmare'], 'duration_seconds': '207'}
+- MASTER: Do Me a Favour
+  persistent ID: 5953C2E529C25581
+  album: Favourite Worst Nightmare
+  kind: AAC audio file; bit rate: 128; sample rate: 44100
+  quality score: 122724; reasons: AAC/M4A lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/07 Do Me a Favour.m4a
+- copy: Do Me a Favour
+  persistent ID: 35DF408DA6B31C44
+  album: Favourite Worst Nightmare
+  kind: AAC audio file; bit rate: 128; sample rate: 44100
+  quality score: 122724; reasons: AAC/M4A lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/07 Do Me a Favour.m4a
+
+[high-11] HIGH - same name, artist, album, and duration
+Key: {'name': 'fake tales of san francisco', 'artist': 'arctic monkeys', 'album': 'whatever people say i am thats what im not', 'albums': ['Whatever People Say I Am Thats What Im Not', "Whatever People Say I Am, That's What I'm Not"], 'duration_seconds': '178'}
+- MASTER: Fake Tales Of San Francisco
+  persistent ID: FCC8D95F9F3E586D
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 227; sample rate: 44100
+  quality score: 113716; reasons: MP3/MPEG lossy format, 227 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/03 Fake Tales Of San Francisco.mp3
+- copy: Fake Tales Of San Francisco
+  persistent ID: A59E70D95BA19F0E
+  album: Whatever People Say I Am Thats What Im Not
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am Thats What Im Not/03 Fake Tales Of San Francisco.mp3
+- copy: Fake Tales Of San Francisco
+  persistent ID: 45D73473475BE390
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 227; sample rate: 44100
+  quality score: 113716; reasons: MP3/MPEG lossy format, 227 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/03 Fake Tales Of San Francisco.mp3
+
+[high-13] HIGH - same name, artist, album, and duration
+Key: {'name': 'fluorescent adolescent', 'artist': 'arctic monkeys', 'album': 'favourite worst nightmare', 'albums': ['Favourite Worst Nightmare'], 'duration_seconds': '178'}
+- MASTER: Fluorescent Adolescent
+  persistent ID: 9C8C45F073DA1AD7
+  album: Favourite Worst Nightmare
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Compilations/Favourite Worst Nightmare/05 Fluorescent Adolescent.m4a
+- copy: Fluorescent Adolescent
+  persistent ID: 43C123D5FCAFD6CD
+  album: Favourite Worst Nightmare
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Favourite Worst Nightmare/05 Fluorescent Adolescent.m4a
+
+[high-14] HIGH - same name, artist, album, and duration
+Key: {'name': 'from the ritz to the rubble', 'artist': 'arctic monkeys', 'album': 'whatever people say i am thats what im not', 'albums': ['Whatever People Say I Am Thats What Im Not', "Whatever People Say I Am, That's What I'm Not"], 'duration_seconds': '192-193'}
+- MASTER: From The Ritz To The Rubble
+  persistent ID: 9A9E5F5A95A0B2AF
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/12 From The Ritz To The Rubble.m4a
+- copy: From The Ritz To The Rubble
+  persistent ID: 0429D8A2240BD773
+  album: Whatever People Say I Am Thats What Im Not
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am Thats What Im Not/12 From The Ritz To The Rubble.mp3
+- copy: From The Ritz To The Rubble
+  persistent ID: 576187EB8116767C
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/12 From The Ritz To The Rubble.m4a
+
+[high-16] HIGH - same name, artist, album, and duration
+Key: {'name': 'i bet you look good on the dancefloor', 'artist': 'arctic monkeys', 'album': 'whatever people say i am thats what im not', 'albums': ['Whatever People Say I Am Thats What Im Not', "Whatever People Say I Am, That's What I'm Not"], 'duration_seconds': '173-174'}
+- MASTER: I Bet You Look Good On The Dancefloor
+  persistent ID: 79B5DA9DECC9D0F8
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 239; sample rate: 44100
+  quality score: 113836; reasons: MP3/MPEG lossy format, 239 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/02 I Bet You Look Good On The Dancefloor.mp3
+- copy: I Bet You Look Good On The Dancefloor
+  persistent ID: 45AD1DDE0A6E07B0
+  album: Whatever People Say I Am Thats What Im Not
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am Thats What Im Not/02 I Bet You Look Good On The Dancefloor.mp3
+- copy: I Bet You Look Good On The Dancefloor
+  persistent ID: 11EE512F60C3E2D7
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 239; sample rate: 44100
+  quality score: 113836; reasons: MP3/MPEG lossy format, 239 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/02 I Bet You Look Good On The Dancefloor.mp3
+
+[high-18] HIGH - same name, artist, album, and duration
+Key: {'name': 'i wanna be yours', 'artist': 'arctic monkeys', 'album': 'am live ep bonus edition', 'albums': ['AM (Live EP Bonus Edition)'], 'duration_seconds': '184'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: I Wanna Be Yours
+  persistent ID: 4846F2A12E0A44C4
+  album: AM (Live EP Bonus Edition)
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: I Wanna Be Yours
+  persistent ID: 08CD2FD5C2EDA6C9
+  album: AM (Live EP Bonus Edition)
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-19] HIGH - same name, artist, album, and duration
+Key: {'name': 'if you were there beware', 'artist': 'arctic monkeys', 'album': 'favourite worst nightmare', 'albums': ['Favourite Worst Nightmare'], 'duration_seconds': '278'}
+- MASTER: If You Were There, Beware
+  persistent ID: 9421AF6F2B88681B
+  album: Favourite Worst Nightmare
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/09 If You Were There, Beware.mp3
+- copy: If You Were There, Beware
+  persistent ID: C0DB0EFCF5B47955
+  album: Favourite Worst Nightmare
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/09 If You Were There, Beware.mp3
+- copy: If You Were There, Beware
+  persistent ID: 054EED75E5B90596
+  album: Favourite Worst Nightmare
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/09 If You Were There, Beware 2.mp3
+- copy: If You Were There, Beware
+  persistent ID: 7E0D69BA1EFB035D
+  album: Favourite Worst Nightmare
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/09 If You Were There, Beware 1.mp3
+
+[high-22] HIGH - same name, artist, album, and duration
+Key: {'name': 'if you were therebeware', 'artist': 'arctic monkeys', 'album': 'whatever people say i amthat what im not', 'albums': ['whatever people say I am,that what Im not'], 'duration_seconds': '190'}
+- MASTER: IF You Were There,Beware
+  persistent ID: D3F0596A4C98DEDC
+  album: whatever people say I am,that what Im not
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/whatever people say I am,that what Im not/21 IF You Were There,Beware 1.mp3
+- copy: IF You Were There,Beware
+  persistent ID: 81BF498C302542EE
+  album: whatever people say I am,that what Im not
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/whatever people say I am,that what Im not/21 IF You Were There,Beware.mp3
+- copy: IF You Were There,Beware
+  persistent ID: 0B4D1C49CD1E722E
+  album: whatever people say I am,that what Im not
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/whatever people say I am,that what Im not/21 IF You Were There,Beware 2.mp3
+
+[high-24] HIGH - same name, artist, album, and duration
+Key: {'name': 'its a shame', 'artist': 'arctic monkeys', 'album': 'whatever people say that i am thats what im not', 'albums': ["Whatever People Say That I Am, That's What I'm Not"], 'duration_seconds': '223'}
+- MASTER: It's A Shame
+  persistent ID: 643FA4B26897F28E
+  album: Whatever People Say That I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say That I Am, That's What I'm Not/22 It's A Shame.mp3
+- copy: It's A Shame
+  persistent ID: DF6C21A4477EA2CC
+  album: Whatever People Say That I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say That I Am, That's What I'm Not/22 It's A Shame.mp3
+
+[high-25] HIGH - same name, artist, album, and duration
+Key: {'name': 'love is a laserquest', 'artist': 'arctic monkeys', 'album': 'suck it and see', 'albums': ['Suck It and See'], 'duration_seconds': '191'}
+Warning: one or more tracks has scan warnings
+Warning: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- MASTER: Love Is a Laserquest
+  persistent ID: CEE03406EC02F9FC
+  album: Suck It and See
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Love Is a Laserquest
+  persistent ID: B4500E8092610FC1
+  album: Suck It and See
+  kind: Apple Music AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 68007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[high-26] HIGH - same name, artist, album, and duration
+Key: {'name': 'mardy bum', 'artist': 'arctic monkeys', 'album': 'whatever people say i am thats what im not', 'albums': ["Whatever People Say I Am, That's What I'm Not"], 'duration_seconds': '175'}
+- MASTER: Mardy Bum
+  persistent ID: D58FA2440C51A349
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/09 Mardy Bum.m4a
+- copy: Mardy Bum
+  persistent ID: 60D64F3EA79849F8
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124007; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/09 Mardy Bum.m4a
+
+[high-27] HIGH - same name, artist, album, and duration
+Key: {'name': 'old yellow bricks', 'artist': 'arctic monkeys', 'album': 'favourite worst nightmare', 'albums': ['Favourite Worst Nightmare'], 'duration_seconds': '191'}
+- MASTER: Old Yellow Bricks
+  persistent ID: 1631C8CF989A1BE0
+  album: Favourite Worst Nightmare
+  kind: AAC audio file; bit rate: 128; sample rate: 44100
+  quality score: 122724; reasons: AAC/M4A lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Favourite Worst Nightmare/11 Old Yellow Bricks.m4a
+- copy: Old Yellow Bricks
+  persistent ID: 66263A2C86DABCEC
+  album: Favourite Worst Nightmare
+  kind: AAC audio file; bit rate: 128; sample rate: 44100
+  quality score: 122724; reasons: AAC/M4A lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Favourite Worst Nightmare/11 Old Yellow Bricks.m4a
+
+[high-28] HIGH - same name, artist, album, and duration
+Key: {'name': 'only ones who know', 'artist': 'arctic monkeys', 'album': 'favourite worst nightmare', 'albums': ['Favourite Worst Nightmare'], 'duration_seconds': '187'}
+- MASTER: Only Ones Who Know
+  persistent ID: 8718258A6BCBB826
+  album: Favourite Worst Nightmare
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113385; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 20
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/06 Only Ones Who Know.mp3
+- copy: Only Ones Who Know
+  persistent ID: AA514176BBE1E664
+  album: Favourite Worst Nightmare
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/06 Only Ones Who Know.mp3
+
+[high-29] HIGH - same name, artist, album, and duration
+Key: {'name': 'perhaps vampires is a bit strong but', 'artist': 'arctic monkeys', 'album': 'whatever people say i am thats what im not', 'albums': ['Whatever People Say I Am Thats What Im Not', "Whatever People Say I Am, That's What I'm Not"], 'duration_seconds': '268-269'}
+- MASTER: Perhaps Vampires Is a Bit Strong But...
+  persistent ID: FFD330E79624AF78
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 215; sample rate: 44100
+  quality score: 113598; reasons: MP3/MPEG lossy format, 215 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/10 Perhaps Vampires Is a Bit Strong But....mp3
+- copy: Perhaps Vampires Is A Bit Strong But
+  persistent ID: EBF09E2FBF85643E
+  album: Whatever People Say I Am Thats What Im Not
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am Thats What Im Not/10 Perhaps Vampires Is A Bit Strong But.mp3
+- copy: Perhaps Vampires Is a Bit Strong But...
+  persistent ID: 71F77E1235DFE30C
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 215; sample rate: 44100
+  quality score: 113598; reasons: MP3/MPEG lossy format, 215 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/10 Perhaps Vampires Is a Bit Strong But....mp3
+
+[high-31] HIGH - same name, artist, album, and duration
+Key: {'name': 'red light indicates doors are secured', 'artist': 'arctic monkeys', 'album': 'whatever people say i am thats what im not', 'albums': ['Whatever People Say I Am Thats What Im Not', "Whatever People Say I Am, That's What I'm Not"], 'duration_seconds': '143-144'}
+- MASTER: Red Light Indicates Doors Are Secured
+  persistent ID: EBB6E5CDDE1DE462
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 228; sample rate: 44100
+  quality score: 113725; reasons: MP3/MPEG lossy format, 228 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/08 Red Light Indicates Doors Are Secured.mp3
+- copy: Red Light Indicates Doors Are Secured
+  persistent ID: 1B56B0BA1B93C633
+  album: Whatever People Say I Am Thats What Im Not
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am Thats What Im Not/08 Red Light Indicates Doors Are Secured.mp3
+- copy: Red Light Indicates Doors Are Secured
+  persistent ID: 7ADEC58C45CADF07
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 228; sample rate: 44100
+  quality score: 113725; reasons: MP3/MPEG lossy format, 228 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/08 Red Light Indicates Doors Are Secured.mp3
+
+[high-33] HIGH - same name, artist, album, and duration
+Key: {'name': 'riot van', 'artist': 'arctic monkeys', 'album': 'whatever people say i am thats what im not', 'albums': ['Whatever People Say I Am Thats What Im Not', "Whatever People Say I Am, That's What I'm Not"], 'duration_seconds': '134-135'}
+- MASTER: Riot Van
+  persistent ID: FF5FA9E03712CA70
+  album: Whatever People Say I Am Thats What Im Not
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113364; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am Thats What Im Not/07 Riot Van.mp3
+- copy: Riot Van
+  persistent ID: C2F557E5CADBBFF7
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 184; sample rate: 44100
+  quality score: 113284; reasons: MP3/MPEG lossy format, 184 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/07 Riot Van.mp3
+- copy: Riot Van
+  persistent ID: CB60E5CDF5EF2FA7
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 184; sample rate: 44100
+  quality score: 113284; reasons: MP3/MPEG lossy format, 184 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/07 Riot Van.mp3
+
+[high-35] HIGH - same name, artist, album, and duration
+Key: {'name': 'still take you home', 'artist': 'arctic monkeys', 'album': 'whatever people say i am thats what im not', 'albums': ['Whatever People Say I Am Thats What Im Not', "Whatever People Say I Am, That's What I'm Not"], 'duration_seconds': '173-174'}
+- MASTER: Still Take You Home
+  persistent ID: 29EFFBDE9DCB3D81
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 229; sample rate: 44100
+  quality score: 113736; reasons: MP3/MPEG lossy format, 229 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/06 Still Take You Home.mp3
+- copy: Still Take You Home
+  persistent ID: C9FAB8429E5DD3B8
+  album: Whatever People Say I Am Thats What Im Not
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am Thats What Im Not/06 Still Take You Home.mp3
+- copy: Still Take You Home
+  persistent ID: 9BD26C4049B628DB
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 229; sample rate: 44100
+  quality score: 113736; reasons: MP3/MPEG lossy format, 229 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/06 Still Take You Home.mp3
+
+[high-37] HIGH - same name, artist, album, and duration
+Key: {'name': 'teddy pickers', 'artist': 'arctic monkeys', 'album': 'favourite worst nightmare', 'albums': ['Favourite Worst Nightmare'], 'duration_seconds': '163'}
+- MASTER: Teddy Pickers
+  persistent ID: 8C92169D424FF461
+  album: Favourite Worst Nightmare
+  kind: AAC audio file; bit rate: 128; sample rate: 44100
+  quality score: 122723; reasons: AAC/M4A lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/02 Teddy Pickers.m4a
+- copy: Teddy Pickers
+  persistent ID: C01A58D0A3F875DD
+  album: Favourite Worst Nightmare
+  kind: AAC audio file; bit rate: 128; sample rate: 44100
+  quality score: 122723; reasons: AAC/M4A lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/02 Teddy Pickers.m4a
+
+[high-38] HIGH - same name, artist, album, and duration
+Key: {'name': 'the bad thing', 'artist': 'arctic monkeys', 'album': 'favourite worst nightmare', 'albums': ['Favourite Worst Nightmare'], 'duration_seconds': '143'}
+- MASTER: The Bad Thing
+  persistent ID: 6F4FF252CB1B1104
+  album: Favourite Worst Nightmare
+  kind: AAC audio file; bit rate: 128; sample rate: 44100
+  quality score: 122723; reasons: AAC/M4A lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/10 The Bad Thing.m4a
+- copy: The Bad Thing
+  persistent ID: 92E68D6EDAEBE3EF
+  album: Favourite Worst Nightmare
+  kind: AAC audio file; bit rate: 128; sample rate: 44100
+  quality score: 122723; reasons: AAC/M4A lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/10 The Bad Thing.m4a
+
+[high-39] HIGH - same name, artist, album, and duration
+Key: {'name': 'the view from the afternoon', 'artist': 'arctic monkeys', 'album': 'whatever people say i am thats what im not', 'albums': ['Whatever People Say I Am Thats What Im Not', "Whatever People Say I Am, That's What I'm Not"], 'duration_seconds': '217-218'}
+- MASTER: The View From The Afternoon
+  persistent ID: 68A055AA282F55CD
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 223; sample rate: 44100
+  quality score: 113677; reasons: MP3/MPEG lossy format, 223 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/01 The View From The Afternoon.mp3
+- copy: The View From The Afternoon
+  persistent ID: C3B1595915C46D2F
+  album: Whatever People Say I Am Thats What Im Not
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am Thats What Im Not/01 The View From The Afternoon.mp3
+- copy: The View From The Afternoon
+  persistent ID: 305CB9D619132EDB
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 223; sample rate: 44100
+  quality score: 113677; reasons: MP3/MPEG lossy format, 223 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/01 The View From The Afternoon.mp3
+
+[high-41] HIGH - same name, artist, album, and duration
+Key: {'name': 'this house is a circus', 'artist': 'arctic monkeys', 'album': 'favourite worst nightmare', 'albums': ['Favourite Worst Nightmare'], 'duration_seconds': '190'}
+- MASTER: This House Is a Circus
+  persistent ID: 1D209C7EFF588611
+  album: Favourite Worst Nightmare
+  kind: AAC audio file; bit rate: 128; sample rate: 44100
+  quality score: 122724; reasons: AAC/M4A lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/08 This House Is a Circus.m4a
+- copy: This House Is a Circus
+  persistent ID: F32246C843CA079B
+  album: Favourite Worst Nightmare
+  kind: AAC audio file; bit rate: 128; sample rate: 44100
+  quality score: 122724; reasons: AAC/M4A lossy format, 128 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Favourite Worst Nightmare/08 This House Is a Circus.m4a
+
+[high-42] HIGH - same name, artist, album, and duration
+Key: {'name': 'when the sun goes down', 'artist': 'arctic monkeys', 'album': 'whatever people say i am thats what im not', 'albums': ['Whatever People Say I Am Thats What Im Not', "Whatever People Say I Am, That's What I'm Not"], 'duration_seconds': '199-200'}
+- MASTER: When The Sun Goes Down
+  persistent ID: C80C9464272AE82C
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 212; sample rate: 44100
+  quality score: 113566; reasons: MP3/MPEG lossy format, 212 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/11 When The Sun Goes Down.mp3
+- copy: When The Sun Goes Down
+  persistent ID: 03448DD4C62FC553
+  album: Whatever People Say I Am Thats What Im Not
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am Thats What Im Not/11 When The Sun Goes Down.mp3
+- copy: When The Sun Goes Down
+  persistent ID: DC4C8B490F403D27
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 212; sample rate: 44100
+  quality score: 113566; reasons: MP3/MPEG lossy format, 212 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/11 When The Sun Goes Down.mp3
+
+[high-44] HIGH - same name, artist, album, and duration
+Key: {'name': 'you probably couldnt see for the lights but you were staring straight at me', 'artist': 'arctic monkeys', 'album': 'whatever people say i am thats what im not', 'albums': ["Whatever People Say I Am, That's What I'm Not"], 'duration_seconds': '131'}
+- MASTER: You Probably Couldn't See For The Lights But You Were Staring Straight At Me
+  persistent ID: A7B6804F492DE263
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 224; sample rate: 44100
+  quality score: 113684; reasons: MP3/MPEG lossy format, 224 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/05 You Probably Couldn't See For The Lights But You Were Staring Straight At Me.mp3
+- copy: You Probably Couldn't See For The Lights But You Were Staring Straight At Me
+  persistent ID: 47F1D3E83105F148
+  album: Whatever People Say I Am, That's What I'm Not
+  kind: MPEG audio file; bit rate: 224; sample rate: 44100
+  quality score: 113684; reasons: MP3/MPEG lossy format, 224 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Arctic Monkeys/Whatever People Say I Am, That's What I'm Not/05 You Probably Couldn't See For The Lights But You Were Staring Straight At Me.mp3

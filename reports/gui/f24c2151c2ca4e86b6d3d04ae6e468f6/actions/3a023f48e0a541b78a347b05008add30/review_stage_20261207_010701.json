@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-12-07T01:07:01.434286+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/f24c2151c2ca4e86b6d3d04ae6e468f6/cleanup_plan_20261207_010625.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "7362DEA460926A10",
+      "copy_track_name": "Ave Maria",
+      "copy_track_album": "Classical Compilation",
+      "copy_track_artist": "Andrea Bocelli",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Andrea Bocelli/Classical Compilation/Ave Maria.mp3",
+      "master_track_persistent_id": "23411A044A847D98",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-2",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "4BBE291F8FC0E65E",
+      "copy_track_name": "Somos Novios (It's Impossible)",
+      "copy_track_album": "Amore",
+      "copy_track_artist": "Andrea Bocelli",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Andrea Bocelli/Amore/Somos Novios (It's Impossible).mp3",
+      "master_track_persistent_id": "C1474A6CFE4E896C",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-2",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "0F7669C7B8E421A8",
+      "copy_track_name": "Somos Novios (It's Impossible)",
+      "copy_track_album": "Amore",
+      "copy_track_artist": "Andrea Bocelli",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Andrea Bocelli/Amore/Somos Novios (It's Impossible) 2.mp3",
+      "master_track_persistent_id": "C1474A6CFE4E896C",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    },
+    {
+      "group_id": "high-2",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "60AF4CEFE85AC933",
+      "copy_track_name": "Somos Novios",
+      "copy_track_album": "Amore",
+      "copy_track_artist": "Andrea Bocelli and Christania Aguilera",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Andrea Bocelli/Amore/05 Somos Novios.mp3",
+      "master_track_persistent_id": "C1474A6CFE4E896C",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

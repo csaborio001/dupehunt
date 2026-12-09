@@ -1,0 +1,188 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T13:41:19.157510+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/adcc6538d34540598075bc3f411b8d38/duplicate_candidates_20261207_134119.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/adcc6538d34540598075bc3f411b8d38/duplicate_decisions_20261207_134119.json
+Dry run: yes
+Duplicate groups planned: 14
+Copies considered for later removal: 14
+Playlist migrations needed: 0
+Metadata preservation items: 2
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 14
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 1162 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-4] high
+Master: Crimewave [5B3419D13C65DB76]
+Blockers:
+- duplicate removal is not implemented
+- playlist preservation blocked: master missing from subscription playlist 'Sinister Sounds'; Music.app may deny additions
+Would eventually remove:
+- Crimewave [354B617E4DA6830D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (5 from 354B617E4DA6830D)
+- skipped_count: copy has higher skip count (1 from 354B617E4DA6830D)
+
+[high-5] high
+Master: Follow (acoustic) [108222B12EF7CF6C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Follow [E0D19E53D85808D6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-6] high
+Master: Grey Sky Eyes [25FACDA7605E2208]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Grey Sky Eyes [6920F65C21AD349D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-7] high
+Master: Hidden Island [5A62072E24D42832]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Hidden Island [8C443BD846A324ED]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-8] high
+Master: I Will Always [ABF631BB830255A2]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- I Will Always [0A354A7FCE9574BF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-11] high
+Master: Let Me Go [C55C03144FADF4D4]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Let Me Go [1EB5D66065232868]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-12] high
+Master: Let The Drummer Kick [2C199E32A24BDD08]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Let The Drummer Kick [E591322F5A366099]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-13] high
+Master: Linger [FD1F73FBD6A54257]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Linger [C57E19922EF80D69]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-14] high
+Master: Miedo [C839DEE1491F19AB]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- Miedo [404A7D3AF6DF307B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-15] high
+Master: Pride And Predjudice [037C9E40108B1734]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Pride And Predjudice [D89CB2584BA4AB65]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-16] high
+Master: Put Me Down [401EECC920D10432]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Put Me Down [F94EC8FA37B471A4]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-17] high
+Master: Ring on the Sill [F01C0591597F3296]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Ring on the Sill [EF28F942CF5B7604]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-18] high
+Master: Sunday [C4FBBA85F2AECB61]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sunday [A55A27378F6D2234]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-19] high
+Master: Yachts (A Man Called Adam Mix) [C03AE59D3677838A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Yachts (A Man Called Adam Mix) [2713314915C26D41]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

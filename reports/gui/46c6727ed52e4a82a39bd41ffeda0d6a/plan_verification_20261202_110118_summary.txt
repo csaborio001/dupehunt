@@ -1,0 +1,190 @@
+Dupe Hunt Plan Verification Summary
+===================================
+Generated at: 2026-12-02T11:01:18.874270+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/46c6727ed52e4a82a39bd41ffeda0d6a/cleanup_plan_20261202_110118.json
+Cleanup plan generated at: 2026-12-02T11:01:18.869056+00:00
+Status: blocked
+Dry run: yes
+Groups checked: 20
+Issues: 173
+Blockers: 104
+Warnings: 69
+
+Safety:
+- This is a read-only verification report.
+- No Music.app or file changes were made.
+
+Issues:
+- BLOCKER [global]: duplicate removal is not implemented
+- BLOCKER [global]: backup has not been verified
+- WARNING [global]: source scan had 1 top-level warnings
+- WARNING [global]: source scan had 11 playlist warnings
+- WARNING [global]: source scan had 60 track warnings/location errors
+- BLOCKER [high-2]: group has no master track
+- BLOCKER [high-2]: no recommended master was selected
+- BLOCKER [high-2]: duplicate removal is not implemented
+- WARNING [high-2]: one or more local file tracks has no readable file path
+- WARNING [high-2]: one or more tracks has scan warnings
+- WARNING [high-2]: one or more candidates were not eligible as master because the local file was not verified on disk
+- WARNING [high-2]: no master selected because no candidate file could be verified on disk
+- BLOCKER [high-2]: 40118E187C04EE26: no recommended master was selected
+- BLOCKER [high-2]: 40118E187C04EE26: copy has no readable local file path
+- BLOCKER [high-2]: 40118E187C04EE26: copy has scan warnings
+- BLOCKER [high-2]: E9E99C6578D9A9DB: no recommended master was selected
+- BLOCKER [high-2]: E9E99C6578D9A9DB: copy has no readable local file path
+- BLOCKER [high-2]: E9E99C6578D9A9DB: copy has scan warnings
+- BLOCKER [high-3]: duplicate removal is not implemented
+- WARNING [high-3]: one or more local file tracks has no readable file path
+- WARNING [high-3]: one or more tracks has scan warnings
+- WARNING [high-3]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-3]: 86EA4CE9995CF3B4: copy has no readable local file path
+- BLOCKER [high-3]: 86EA4CE9995CF3B4: copy has scan warnings
+- BLOCKER [high-6]: duplicate removal is not implemented
+- WARNING [high-6]: one or more local file tracks has no readable file path
+- WARNING [high-6]: one or more tracks has scan warnings
+- WARNING [high-6]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-6]: 2609577E7CEB7AB4: copy has no readable local file path
+- BLOCKER [high-6]: 2609577E7CEB7AB4: copy has scan warnings
+- BLOCKER [high-7]: duplicate removal is not implemented
+- WARNING [high-7]: one or more local file tracks has no readable file path
+- WARNING [high-7]: one or more tracks has scan warnings
+- WARNING [high-7]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-7]: DB3B919F2A78A80B: copy has no readable local file path
+- BLOCKER [high-7]: DB3B919F2A78A80B: copy has scan warnings
+- BLOCKER [high-8]: group has no master track
+- BLOCKER [high-8]: no recommended master was selected
+- BLOCKER [high-8]: duplicate removal is not implemented
+- WARNING [high-8]: one or more local file tracks has no readable file path
+- WARNING [high-8]: one or more tracks has scan warnings
+- WARNING [high-8]: one or more candidates were not eligible as master because the local file was not verified on disk
+- WARNING [high-8]: no master selected because no candidate file could be verified on disk
+- BLOCKER [high-8]: 7204D1CF3BC28FF8: no recommended master was selected
+- BLOCKER [high-8]: 7204D1CF3BC28FF8: copy has no readable local file path
+- BLOCKER [high-8]: 7204D1CF3BC28FF8: copy has scan warnings
+- BLOCKER [high-8]: 64D345294DC2F80B: no recommended master was selected
+- BLOCKER [high-8]: 64D345294DC2F80B: copy has no readable local file path
+- BLOCKER [high-8]: 64D345294DC2F80B: copy has scan warnings
+- BLOCKER [high-9]: group has no master track
+- BLOCKER [high-9]: no recommended master was selected
+- BLOCKER [high-9]: duplicate removal is not implemented
+- WARNING [high-9]: one or more local file tracks has no readable file path
+- WARNING [high-9]: one or more tracks has scan warnings
+- WARNING [high-9]: one or more candidates were not eligible as master because the local file was not verified on disk
+- WARNING [high-9]: no master selected because no candidate file could be verified on disk
+- BLOCKER [high-9]: 2A58B5E5FDD54D61: no recommended master was selected
+- BLOCKER [high-9]: 2A58B5E5FDD54D61: copy has no readable local file path
+- BLOCKER [high-9]: 2A58B5E5FDD54D61: copy has scan warnings
+- BLOCKER [high-9]: 943D5CB7EB10F9B1: no recommended master was selected
+- BLOCKER [high-9]: 943D5CB7EB10F9B1: copy has no readable local file path
+- BLOCKER [high-9]: 943D5CB7EB10F9B1: copy has scan warnings
+- BLOCKER [high-10]: duplicate removal is not implemented
+- WARNING [high-10]: one or more local file tracks has no readable file path
+- WARNING [high-10]: one or more tracks has scan warnings
+- WARNING [high-10]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-10]: 5A3420C99947C998: copy has no readable local file path
+- BLOCKER [high-10]: 5A3420C99947C998: copy has scan warnings
+- BLOCKER [high-11]: group has no master track
+- BLOCKER [high-11]: no recommended master was selected
+- BLOCKER [high-11]: duplicate removal is not implemented
+- WARNING [high-11]: one or more local file tracks has no readable file path
+- WARNING [high-11]: one or more tracks has scan warnings
+- WARNING [high-11]: one or more candidates were not eligible as master because the local file was not verified on disk
+- WARNING [high-11]: no master selected because no candidate file could be verified on disk
+- BLOCKER [high-11]: 8530CF2592601DC9: no recommended master was selected
+- BLOCKER [high-11]: 8530CF2592601DC9: copy has no readable local file path
+- BLOCKER [high-11]: 8530CF2592601DC9: copy has scan warnings
+- BLOCKER [high-11]: 46A0498F1AA8BF91: no recommended master was selected
+- BLOCKER [high-11]: 46A0498F1AA8BF91: copy has no readable local file path
+- BLOCKER [high-11]: 46A0498F1AA8BF91: copy has scan warnings
+- BLOCKER [high-12]: duplicate removal is not implemented
+- WARNING [high-12]: one or more local file tracks has no readable file path
+- WARNING [high-12]: one or more tracks has scan warnings
+- WARNING [high-12]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-12]: 13F89983B8330895: copy has no readable local file path
+- BLOCKER [high-12]: 13F89983B8330895: copy has scan warnings
+- BLOCKER [high-13]: duplicate removal is not implemented
+- BLOCKER [high-14]: duplicate removal is not implemented
+- WARNING [high-14]: one or more local file tracks has no readable file path
+- WARNING [high-14]: one or more tracks has scan warnings
+- WARNING [high-14]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-14]: 43925D627BC55D97: copy has no readable local file path
+- BLOCKER [high-14]: 43925D627BC55D97: copy has scan warnings
+- BLOCKER [high-15]: duplicate removal is not implemented
+- WARNING [high-15]: one or more local file tracks has no readable file path
+- WARNING [high-15]: one or more tracks has scan warnings
+- WARNING [high-15]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-15]: 219107A8B0538083: copy has no readable local file path
+- BLOCKER [high-15]: 219107A8B0538083: copy has scan warnings
+- BLOCKER [high-16]: group has no master track
+- BLOCKER [high-16]: no recommended master was selected
+- BLOCKER [high-16]: duplicate removal is not implemented
+- WARNING [high-16]: one or more local file tracks has no readable file path
+- WARNING [high-16]: one or more tracks has scan warnings
+- WARNING [high-16]: one or more candidates were not eligible as master because the local file was not verified on disk
+- WARNING [high-16]: no master selected because no candidate file could be verified on disk
+- BLOCKER [high-16]: 8E8D98A6B46F7A3C: no recommended master was selected
+- BLOCKER [high-16]: 8E8D98A6B46F7A3C: copy has no readable local file path
+- BLOCKER [high-16]: 8E8D98A6B46F7A3C: copy has scan warnings
+- BLOCKER [high-16]: 608967A2C888DD97: no recommended master was selected
+- BLOCKER [high-16]: 608967A2C888DD97: copy has no readable local file path
+- BLOCKER [high-16]: 608967A2C888DD97: copy has scan warnings
+- BLOCKER [high-17]: duplicate removal is not implemented
+- WARNING [high-17]: one or more local file tracks has no readable file path
+- WARNING [high-17]: one or more tracks has scan warnings
+- WARNING [high-17]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-17]: 0F7E35E50707522F: copy has no readable local file path
+- BLOCKER [high-17]: 0F7E35E50707522F: copy has scan warnings
+- BLOCKER [high-18]: duplicate removal is not implemented
+- WARNING [high-18]: one or more local file tracks has no readable file path
+- WARNING [high-18]: one or more tracks has scan warnings
+- WARNING [high-18]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-18]: C633DEFE88B85961: copy has no readable local file path
+- BLOCKER [high-18]: C633DEFE88B85961: copy has scan warnings
+- BLOCKER [high-19]: duplicate removal is not implemented
+- WARNING [high-19]: one or more local file tracks has no readable file path
+- WARNING [high-19]: one or more tracks has scan warnings
+- WARNING [high-19]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [high-19]: C3276E2E143BC995: copy has no readable local file path
+- BLOCKER [high-19]: C3276E2E143BC995: copy has scan warnings
+- BLOCKER [high-20]: group has no master track
+- BLOCKER [high-20]: no recommended master was selected
+- BLOCKER [high-20]: duplicate removal is not implemented
+- WARNING [high-20]: one or more local file tracks has no readable file path
+- WARNING [high-20]: one or more tracks has scan warnings
+- WARNING [high-20]: one or more candidates were not eligible as master because the local file was not verified on disk
+- WARNING [high-20]: no master selected because no candidate file could be verified on disk
+- BLOCKER [high-20]: 12D20F4F9A96D403: no recommended master was selected
+- BLOCKER [high-20]: 12D20F4F9A96D403: copy has no readable local file path
+- BLOCKER [high-20]: 12D20F4F9A96D403: copy has scan warnings
+- BLOCKER [high-20]: 872FE6B089F0CC14: no recommended master was selected
+- BLOCKER [high-20]: 872FE6B089F0CC14: copy has no readable local file path
+- BLOCKER [high-20]: 872FE6B089F0CC14: copy has scan warnings
+- BLOCKER [high-21]: group has no master track
+- BLOCKER [high-21]: no recommended master was selected
+- BLOCKER [high-21]: duplicate removal is not implemented
+- WARNING [high-21]: one or more local file tracks has no readable file path
+- WARNING [high-21]: one or more tracks has scan warnings
+- WARNING [high-21]: one or more candidates were not eligible as master because the local file was not verified on disk
+- WARNING [high-21]: no master selected because no candidate file could be verified on disk
+- BLOCKER [high-21]: C6B0322E740DD913: no recommended master was selected
+- BLOCKER [high-21]: C6B0322E740DD913: copy has no readable local file path
+- BLOCKER [high-21]: C6B0322E740DD913: copy has scan warnings
+- BLOCKER [high-21]: 64832DCC60EB2C8B: no recommended master was selected
+- BLOCKER [high-21]: 64832DCC60EB2C8B: copy has no readable local file path
+- BLOCKER [high-21]: 64832DCC60EB2C8B: copy has scan warnings
+- BLOCKER [cross-album-high-1]: duplicate removal is not implemented
+- WARNING [cross-album-high-1]: one or more local file tracks has no readable file path
+- WARNING [cross-album-high-1]: one or more tracks has scan warnings
+- WARNING [cross-album-high-1]: tracks are from different albums
+- WARNING [cross-album-high-1]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [cross-album-high-1]: 1A116B0BCEEADA42: copy has no readable local file path
+- BLOCKER [cross-album-high-1]: 1A116B0BCEEADA42: copy has scan warnings
+- BLOCKER [cross-album-high-4]: duplicate removal is not implemented
+- WARNING [cross-album-high-4]: one or more local file tracks has no readable file path
+- WARNING [cross-album-high-4]: one or more tracks has scan warnings
+- WARNING [cross-album-high-4]: tracks are from different albums
+- WARNING [cross-album-high-4]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [cross-album-high-4]: 836CD992B8436511: copy has no readable local file path
+- BLOCKER [cross-album-high-4]: 836CD992B8436511: copy has scan warnings
+- BLOCKER [cross-album-high-4]: A25F723235247878: copy has no readable local file path
+- BLOCKER [cross-album-high-4]: A25F723235247878: copy has scan warnings

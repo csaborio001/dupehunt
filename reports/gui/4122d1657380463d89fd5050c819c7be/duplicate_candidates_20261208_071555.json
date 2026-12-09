@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-08T07:15:55.729587+00:00",
+  "source_scan": "/Users/csaborio/code/dupe-hunt/reports/gui/4122d1657380463d89fd5050c819c7be/music_scan_20261208_071555.json",
+  "scan_generated_at": "2026-12-08T07:15:55.728022+00:00",
+  "artist_filter": null,
+  "include_non_local": true,
+  "allow_trailing_number_duplicates": true,
+  "allow_different_albums": true,
+  "master_preference": "local",
+  "groups": [],
+  "playlist_filter": "Enigma",
+  "loose_title_matching": true,
+  "warnings": [
+    "source scan had 1 top-level warnings"
+  ],
+  "timings_seconds": {
+    "matching_and_master_selection": 2.2958003683015704e-05,
+    "candidate_memberships": 0.00017916600336320698
+  },
+  "memberships_verified": true
+}

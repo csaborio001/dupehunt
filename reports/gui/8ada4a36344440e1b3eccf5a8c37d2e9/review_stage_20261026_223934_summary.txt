@@ -1,0 +1,23 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-10-26T22:39:34.118403+00:00
+Source cleanup plan: reports/gui/8ada4a36344440e1b3eccf5a8c37d2e9/cleanup_plan_20261026_220754.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 1
+Applied: 1
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Warnings:
+- Only Baby, I Love You was retried. I Wanna Be Sedated was not staged. Historical staging state was left unchanged.
+
+Actions:
+- applied: Baby, I Love You [0E9FCDD8DA3BB5F6] from group high-1 -> DupeHunt Review (Repair retry: requested copy added and independently verified by persistent ID and live path; Heavy Covers contains keeper 0F02B5EBE491C025.)

@@ -1,0 +1,27 @@
+Dupe Hunt Playlist Apply Summary
+================================
+Generated at: 2026-12-07T08:31:12.944517+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/37173c56306c4c2f9ab8299a8b5b01b4/cleanup_plan_20261207_081733.json
+Dry run: no
+Actions: 11
+Applied: 11
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Music.app playlist additions were attempted because --apply was used.
+
+Actions:
+- applied: add master 54EBC7F061BD7CA7 to Familia for group high-15 before removing copy A27EE0A0B0E24109 (track added to playlist; membership verified)
+- applied: add master 54EBC7F061BD7CA7 to French Songs for group high-15 before removing copy A27EE0A0B0E24109 (track added to playlist; membership verified)
+- applied: add master DBD52D426F78E694 to Mellow Drama for group high-23 before removing copy C399A8D8D6548FC6 (track added to playlist; membership verified)
+- applied: add master E2F938F1B3EB2742 to Disco for group high-26 before removing copy 78CFB5CC1EBB86F1 (track added to playlist; membership verified)
+- applied: add master 8A14948EBAC9A3CA to Old Linner for group high-33 before removing copy BA0219BA484B74D7 (track added to playlist; membership verified)
+- applied: add master 8A14948EBAC9A3CA to C->P for group high-33 before removing copy BA0219BA484B74D7 (track added to playlist; membership verified)
+- applied: add master 8A14948EBAC9A3CA to Dinner for group high-33 before removing copy BA0219BA484B74D7 (track added to playlist; membership verified)
+- applied: add master 11F332D40EFFD1EC to Male 80s for group high-61 before removing copy AD3D41DE179B3472 (track added to playlist; membership verified)
+- applied: add master 11F332D40EFFD1EC to Rock 80s for group high-61 before removing copy AD3D41DE179B3472 (track added to playlist; membership verified)
+- applied: add master D1E2B67C615E614E to Familia for group high-63 before removing copy B558378A071D118F (track added to playlist; membership verified)
+- applied: add master 2CE669A45D16402D to Coding for group trailing-number-1 before removing copy 652F2F0F8A44D8E2 (track added to playlist; membership verified)

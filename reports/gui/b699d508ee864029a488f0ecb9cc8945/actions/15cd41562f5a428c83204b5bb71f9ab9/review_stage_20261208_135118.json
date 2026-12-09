@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-08T13:51:18.848352+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/b699d508ee864029a488f0ecb9cc8945/cleanup_plan_20261208_135027.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": null,
+      "copy_track_persistent_id": "354B617E4DA6830D",
+      "copy_track_name": "Crimewave",
+      "copy_track_album": "Crystal Castles",
+      "copy_track_artist": "Crystal Castles",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/Crystal Castles/Crystal Castles/Crimewave.mp3",
+      "master_track_persistent_id": "5B3419D13C65DB76",
+      "status": "skipped",
+      "message": "playlist preservation blocked: master missing from subscription playlist 'Sinister Sounds'; Music.app may deny additions",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

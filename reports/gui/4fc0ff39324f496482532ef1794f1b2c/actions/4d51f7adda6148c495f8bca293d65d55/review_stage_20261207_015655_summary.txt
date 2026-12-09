@@ -1,0 +1,66 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-07T01:56:55.080785+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/4fc0ff39324f496482532ef1794f1b2c/cleanup_plan_20261207_015549.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 28
+Dry run: no
+Actions: 44
+Applied: 44
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Warnings:
+- Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed.
+
+Actions:
+- applied: 505 [B37D7D37541F7642] from group high-1 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: A Certain Romance [AFAA3371E116C913] from group high-2 -> DupeHunt Review (track added to review playlist)
+- applied: A Certain Romance [8BB9CA8EF0F3B533] from group high-2 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: A Certain Romance [7AB1AC686AE8E001] from group high-4 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Balaclava [886751A06E624AA3] from group high-5 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Brianstorm [1C308F638328E95F] from group high-6 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: D Is for Dangerous [06BCFC6E1C1801EB] from group high-7 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Dancing Shoes [8FBBD043A2959AE2] from group high-8 -> DupeHunt Review (track added to review playlist)
+- applied: Dancing Shoes [778C13A30A16477F] from group high-8 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Do Me a Favour [35DF408DA6B31C44] from group high-10 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Fake Tales Of San Francisco [A59E70D95BA19F0E] from group high-11 -> DupeHunt Review (track added to review playlist)
+- applied: Fake Tales Of San Francisco [45D73473475BE390] from group high-11 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Fluorescent Adolescent [43C123D5FCAFD6CD] from group high-13 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: From The Ritz To The Rubble [0429D8A2240BD773] from group high-14 -> DupeHunt Review (track added to review playlist)
+- applied: From The Ritz To The Rubble [576187EB8116767C] from group high-14 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: I Bet You Look Good On The Dancefloor [45AD1DDE0A6E07B0] from group high-16 -> DupeHunt Review (track added to review playlist)
+- applied: I Bet You Look Good On The Dancefloor [11EE512F60C3E2D7] from group high-16 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: I Wanna Be Yours [08CD2FD5C2EDA6C9] from group high-18 -> DupeHunt Review (track added to review playlist)
+- applied: If You Were There, Beware [C0DB0EFCF5B47955] from group high-19 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: If You Were There, Beware [054EED75E5B90596] from group high-19 -> DupeHunt Review (track added to review playlist)
+- applied: If You Were There, Beware [7E0D69BA1EFB035D] from group high-19 -> DupeHunt Review (track added to review playlist)
+- applied: IF You Were There,Beware [81BF498C302542EE] from group high-22 -> DupeHunt Review (track added to review playlist)
+- applied: IF You Were There,Beware [0B4D1C49CD1E722E] from group high-22 -> DupeHunt Review (track added to review playlist)
+- applied: It's A Shame [DF6C21A4477EA2CC] from group high-24 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Love Is a Laserquest [B4500E8092610FC1] from group high-25 -> DupeHunt Review (track added to review playlist)
+- applied: Mardy Bum [60D64F3EA79849F8] from group high-26 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Old Yellow Bricks [66263A2C86DABCEC] from group high-27 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Only Ones Who Know [AA514176BBE1E664] from group high-28 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Perhaps Vampires Is A Bit Strong But [EBF09E2FBF85643E] from group high-29 -> DupeHunt Review (track added to review playlist)
+- applied: Perhaps Vampires Is a Bit Strong But... [71F77E1235DFE30C] from group high-29 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Red Light Indicates Doors Are Secured [1B56B0BA1B93C633] from group high-31 -> DupeHunt Review (track added to review playlist)
+- applied: Red Light Indicates Doors Are Secured [7ADEC58C45CADF07] from group high-31 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Riot Van [C2F557E5CADBBFF7] from group high-33 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Riot Van [CB60E5CDF5EF2FA7] from group high-33 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Still Take You Home [C9FAB8429E5DD3B8] from group high-35 -> DupeHunt Review (track added to review playlist)
+- applied: Still Take You Home [9BD26C4049B628DB] from group high-35 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Teddy Pickers [C01A58D0A3F875DD] from group high-37 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: The Bad Thing [92E68D6EDAEBE3EF] from group high-38 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: The View From The Afternoon [C3B1595915C46D2F] from group high-39 -> DupeHunt Review (track added to review playlist)
+- applied: The View From The Afternoon [305CB9D619132EDB] from group high-39 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: This House Is a Circus [F32246C843CA079B] from group high-41 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: When The Sun Goes Down [03448DD4C62FC553] from group high-42 -> DupeHunt Review (track added to review playlist)
+- applied: When The Sun Goes Down [DC4C8B490F403D27] from group high-42 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: You Probably Couldn't See For The Lights But You Were Staring Straight At Me [47F1D3E83105F148] from group high-44 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)

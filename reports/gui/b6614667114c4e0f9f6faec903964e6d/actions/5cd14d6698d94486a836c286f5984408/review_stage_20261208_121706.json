@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-08T12:17:06.778025+00:00",
+  "source_cleanup_plan": "/Users/csaborio/code/dupe-hunt/reports/gui/b6614667114c4e0f9f6faec903964e6d/cleanup_plan_20261208_121609.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "659AE5273238F4E1",
+      "copy_track_persistent_id": "35F6DB73D3DADA69",
+      "copy_track_name": "1986",
+      "copy_track_album": "Silent Treatment",
+      "copy_track_artist": "Pati Yang",
+      "copy_track_location": null,
+      "master_track_persistent_id": "AAC1845929F14E6A",
+      "status": "applied",
+      "message": "track added to review playlist",
+      "shared_file": false
+    }
+  ],
+  "warnings": []
+}

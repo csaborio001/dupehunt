@@ -1,0 +1,263 @@
+{
+  "generated_at": "2026-12-02T03:32:36.838993+00:00",
+  "source_scan": "/Users/csaborio/code/dupe-hunt/reports/gui/bcfc687781384dd88d280b8e300f6169/music_scan_20261202_033236.json",
+  "scan_generated_at": "2026-12-02T03:32:36.667354+00:00",
+  "artist_filter": "Adrian Lux",
+  "include_non_local": true,
+  "allow_trailing_number_duplicates": true,
+  "allow_different_albums": true,
+  "master_preference": "local",
+  "groups": [
+    {
+      "group_id": "high-1",
+      "confidence": "high",
+      "reason": "same name, artist, and duration; albums may differ",
+      "key": {
+        "name": "cant sleep",
+        "artist": "adrian lux",
+        "album": "Adrian Lux",
+        "albums": [
+          "Adrian Lux"
+        ],
+        "duration_seconds": "191-192"
+      },
+      "tracks": [
+        {
+          "track": {
+            "persistent_id": "C02A305BE7F6CAA0",
+            "database_id": 2355555,
+            "object_id": 2355557,
+            "index": 309,
+            "track_class": "fileTrack",
+            "name": "Can't Sleep",
+            "artist": "Adrian Lux",
+            "album": "Adrian Lux",
+            "album_artist": "Adrian Lux",
+            "composer": "Kjell Hynne",
+            "genre": "House",
+            "year": 2012,
+            "track_number": 5,
+            "track_count": 12,
+            "disc_number": 1,
+            "disc_count": 1,
+            "duration": 191.3730010986328,
+            "time": "3:11",
+            "bit_rate": 256,
+            "sample_rate": 44100,
+            "size": 6668773,
+            "media_kind": "song",
+            "kind": "Matched AAC audio file",
+            "cloud_status": "unknown",
+            "location": "/Volumes/Musique/iTunes/Music/Adrian Lux/Adrian Lux/05 Can't Sleep.m4a",
+            "date_added": "2026-12-02T00:15:29.000Z",
+            "modification_date": "2018-10-11T09:51:00.000Z",
+            "release_date": null,
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": "Christian Saborio",
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 263964,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "D2F8AE4EC9389ED7",
+                "playlist_id": 386005,
+                "playlist_name": "Latest",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 386056,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 427745,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 124007,
+            "format_family": "aac",
+            "lossless": false,
+            "reasons": [
+              "AAC/M4A lossy format",
+              "256 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": true
+        },
+        {
+          "track": {
+            "persistent_id": "B788CB8DE5A7BF9C",
+            "database_id": 89208,
+            "object_id": 198460,
+            "index": 308,
+            "track_class": "fileTrack",
+            "name": "Can't Sleep",
+            "artist": "Adrian Lux",
+            "album": "Adrian Lux",
+            "album_artist": "Adrian Lux",
+            "composer": "Kjell Hynne",
+            "genre": "House",
+            "year": 2012,
+            "track_number": 5,
+            "track_count": 12,
+            "disc_number": 1,
+            "disc_count": 1,
+            "duration": 191.55499267578125,
+            "time": "3:11",
+            "bit_rate": 192,
+            "sample_rate": 44100,
+            "size": 4697032,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "matched",
+            "location": "/Volumes/Musique/iTunes/Music/Adrian Lux/Adrian Lux/05 Can't Sleep.mp3",
+            "date_added": "2016-06-12T10:55:21.000Z",
+            "modification_date": "2018-10-11T07:16:34.000Z",
+            "release_date": null,
+            "played_count": 23,
+            "played_date": "2016-02-23T22:53:44.000Z",
+            "skipped_count": 3,
+            "skipped_date": "2016-01-18T03:10:07.000Z",
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 263964,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 386056,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 427745,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 113365,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "192 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": false
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "playlist_filter": null,
+  "loose_title_matching": true,
+  "warnings": [
+    "source scan had 11 playlist warnings",
+    "source scan had 2 track warnings/location errors"
+  ]
+}

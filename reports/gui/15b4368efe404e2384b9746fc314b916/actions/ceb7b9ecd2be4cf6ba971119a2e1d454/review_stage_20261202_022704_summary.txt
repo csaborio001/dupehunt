@@ -1,0 +1,20 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-02T02:27:04.922905+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/15b4368efe404e2384b9746fc314b916/cleanup_plan_20261202_021846.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 1
+Applied: 1
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Love Me Tender [363E44387797B0E2] from group high-1 -> DupeHunt Review (track added to review playlist)

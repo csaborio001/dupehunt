@@ -1,0 +1,254 @@
+{
+  "generated_at": "2026-12-03T00:55:10.584271+00:00",
+  "source_scan": "/Users/csaborio/code/dupe-hunt/reports/gui/d4822f99efeb4679ab8e641b298de27c/music_scan_20261203_005510.json",
+  "scan_generated_at": "2026-12-03T00:55:10.438708+00:00",
+  "artist_filter": "Alexandre Pires",
+  "include_non_local": false,
+  "allow_trailing_number_duplicates": true,
+  "allow_different_albums": true,
+  "master_preference": "local",
+  "groups": [
+    {
+      "group_id": "high-1",
+      "confidence": "high",
+      "reason": "same name, artist, and duration; albums may differ",
+      "key": {
+        "name": "usted se me llevo la vida",
+        "artist": "alexandre pires",
+        "album": "Alexandre Pires",
+        "albums": [
+          "Alexandre Pires"
+        ],
+        "duration_seconds": "274-275"
+      },
+      "tracks": [
+        {
+          "track": {
+            "persistent_id": "C1CA84C727F7A15F",
+            "database_id": 179205,
+            "object_id": 235557,
+            "index": 1002,
+            "track_class": "fileTrack",
+            "name": "Usted Se Me Llevo La Vida",
+            "artist": "Alexandre Pires",
+            "album": "Alexandre Pires",
+            "album_artist": "",
+            "composer": "",
+            "genre": "Unknown Genre",
+            "year": 0,
+            "track_number": 0,
+            "track_count": 0,
+            "disc_number": 0,
+            "disc_count": 0,
+            "duration": 273.9200134277344,
+            "time": "4:33",
+            "bit_rate": 192,
+            "sample_rate": 44100,
+            "size": 6645186,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "matched",
+            "location": "/Volumes/Musique/iTunes/Music/Alexandre Pires/Alexandre Pires/Usted Se Me Llevo La Vida.mp3",
+            "date_added": "2026-12-02T00:15:29.000Z",
+            "modification_date": "2019-05-03T00:40:22.000Z",
+            "release_date": null,
+            "played_count": 0,
+            "played_date": null,
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "GogiCla",
+            "work": "GogiCla",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265613,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387857,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429837,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 113367,
+            "format_family": "mp3",
+            "lossless": false,
+            "reasons": [
+              "MP3/MPEG lossy format",
+              "192 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": false
+        },
+        {
+          "track": {
+            "persistent_id": "D1E2B67C615E614E",
+            "database_id": 179601,
+            "object_id": 235715,
+            "index": 1000,
+            "track_class": "fileTrack",
+            "name": "Usted Se Me Llevó La Vida",
+            "artist": "Alexandre Pires",
+            "album": "Alexandre Pires",
+            "album_artist": "Alexandre Pires",
+            "composer": "Donato Poveda",
+            "genre": "Latin Pop",
+            "year": 2001,
+            "track_number": 1,
+            "track_count": 11,
+            "disc_number": 1,
+            "disc_count": 1,
+            "duration": 274.6659851074219,
+            "time": "4:34",
+            "bit_rate": 256,
+            "sample_rate": 44100,
+            "size": 9520452,
+            "media_kind": "song",
+            "kind": "Matched AAC audio file",
+            "cloud_status": "matched",
+            "location": "/Volumes/Musique/iTunes/Music/Alexandre Pires/Alexandre Pires/01 Usted Se Me Llevó La Vida.m4a",
+            "date_added": "2026-12-02T00:15:29.000Z",
+            "modification_date": "2019-05-03T00:28:34.000Z",
+            "release_date": null,
+            "played_count": 3,
+            "played_date": "2016-12-15T02:57:56.000Z",
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "Cleaned by TuneUp!",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": "christian@saborio.org",
+            "purchaser_name": "Christian Saborio",
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265613,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387857,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429837,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "quality": {
+            "score": 124010,
+            "format_family": "aac",
+            "lossless": false,
+            "reasons": [
+              "AAC/M4A lossy format",
+              "256 kbps",
+              "44100 Hz",
+              "has local file path",
+              "preferred local track"
+            ]
+          },
+          "is_recommended_master": true
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "playlist_filter": null,
+  "loose_title_matching": true,
+  "warnings": [
+    "source scan had 11 playlist warnings"
+  ]
+}

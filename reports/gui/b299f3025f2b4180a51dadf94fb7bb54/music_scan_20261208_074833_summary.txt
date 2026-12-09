@@ -1,0 +1,51 @@
+Dupe Hunt Phase 1 Scan Summary
+===================================
+Generated at: 2026-12-08T07:48:33.524660+00:00
+Music.app version: 1.7.2
+Tracks reported by Music.app: 55072
+Local file tracks reported by Music.app: 33456
+Non-local/cloud tracks included: yes
+Artist filter: none
+Playlist filter: Techno Alternative Progressive Music
+Playlist seed tracks: 2255
+Tracks scanned: 2100
+Playlists reported by Music.app: 458
+Playlists scanned: 0
+Playlist cache source: none
+Playlist memberships attached to scanned tracks: 0
+
+Safety:
+- Read-only scan only
+- No deletion, modification, moving, renaming, downloading, or audio decoding performed
+
+Track classes:
+- fileTrack: 1479
+- sharedTrack: 620
+- urlTrack: 1
+
+Media kinds:
+- song: 2100
+
+Cloud statuses:
+- matched: 918
+- uploaded: 655
+- subscription: 385
+- unknown: 91
+- removed: 29
+- no longer available: 18
+- duplicate: 3
+- error: 1
+
+Tracks with file locations: 1479
+Tracks without file locations: 621
+Top-level warnings: 1
+Track warnings/location errors: 621
+Playlist warnings: 0
+
+Stage timings (seconds; scan total includes the scan stages):
+- library_overview: 0.428
+- playlist_match_index: 1.458
+- track_metadata: 494.689
+- playlist_metadata: 0.000
+- membership_attachment: 0.006
+- scan_total: 495.123

@@ -1,0 +1,58 @@
+Dupe Hunt Plan Verification Summary
+===================================
+Generated at: 2026-12-07T02:29:46.698468+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/550d1959a6fd43058313a68fcb0cff99/cleanup_plan_20261207_022946.json
+Cleanup plan generated at: 2026-12-07T02:29:46.696165+00:00
+Status: blocked
+Dry run: yes
+Groups checked: 14
+Issues: 41
+Blockers: 22
+Warnings: 19
+
+Safety:
+- This is a read-only verification report.
+- No Music.app or file changes were made.
+
+Issues:
+- BLOCKER [global]: duplicate removal is not implemented
+- BLOCKER [global]: backup has not been verified
+- WARNING [global]: source scan had 9 track warnings/location errors
+- WARNING [global]: Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+- BLOCKER [high-21]: duplicate removal is not implemented
+- BLOCKER [high-34]: duplicate removal is not implemented
+- BLOCKER [cross-album-high-1]: duplicate removal is not implemented
+- WARNING [cross-album-high-1]: tracks are from different albums
+- BLOCKER [cross-album-high-6]: duplicate removal is not implemented
+- WARNING [cross-album-high-6]: tracks are from different albums
+- BLOCKER [cross-album-high-9]: duplicate removal is not implemented
+- WARNING [cross-album-high-9]: tracks are from different albums
+- BLOCKER [cross-album-high-12]: duplicate removal is not implemented
+- WARNING [cross-album-high-12]: tracks are from different albums
+- BLOCKER [cross-album-high-14]: duplicate removal is not implemented
+- WARNING [cross-album-high-14]: one or more local file tracks has no readable file path
+- WARNING [cross-album-high-14]: tracks are from different albums
+- WARNING [cross-album-high-14]: one or more candidates were not eligible as master because the local file was not verified on disk
+- BLOCKER [cross-album-high-14]: ED4FC1C30429B17F: copy has no readable local file path
+- BLOCKER [cross-album-high-14]: ED4FC1C30429B17F: copy has scan warnings
+- BLOCKER [cross-album-high-18]: duplicate removal is not implemented
+- WARNING [cross-album-high-18]: tracks are from different albums
+- BLOCKER [cross-album-high-23]: duplicate removal is not implemented
+- WARNING [cross-album-high-23]: one or more tracks has scan warnings
+- WARNING [cross-album-high-23]: tracks are from different albums
+- BLOCKER [cross-album-high-23]: 51A6462DC1543984: copy has no readable local file path
+- BLOCKER [cross-album-high-23]: 51A6462DC1543984: copy has scan warnings
+- BLOCKER [cross-album-high-26]: duplicate removal is not implemented
+- WARNING [cross-album-high-26]: tracks are from different albums
+- BLOCKER [cross-album-high-31]: duplicate removal is not implemented
+- WARNING [cross-album-high-31]: tracks are from different albums
+- BLOCKER [cross-album-high-35]: duplicate removal is not implemented
+- WARNING [cross-album-high-35]: tracks are from different albums
+- BLOCKER [cross-album-high-38]: duplicate removal is not implemented
+- WARNING [cross-album-high-38]: one or more tracks has scan warnings
+- WARNING [cross-album-high-38]: tracks are from different albums
+- WARNING [cross-album-high-38]: Cloud master selected because no local candidate file could be verified on disk; cloud playback availability is not verified
+- BLOCKER [cross-album-high-38]: 2A4C5ED7ACE79F99: copy has no readable local file path
+- BLOCKER [cross-album-high-38]: 2A4C5ED7ACE79F99: copy has scan warnings
+- BLOCKER [cross-album-high-39]: duplicate removal is not implemented
+- WARNING [cross-album-high-39]: tracks are from different albums

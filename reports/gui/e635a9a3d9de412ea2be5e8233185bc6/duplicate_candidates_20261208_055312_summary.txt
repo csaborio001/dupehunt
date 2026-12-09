@@ -1,0 +1,908 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-08T05:53:12.323476+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/e635a9a3d9de412ea2be5e8233185bc6/music_scan_20261208_055308.json
+Scan generated at: 2026-12-08T05:53:08.888160+00:00
+Artist filter: none
+Playlist filter: Find Dupes
+Non-local/cloud tracks included: yes
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 37
+Tracks in duplicate groups: 105
+Extra copies beyond one per group: 68
+Timing: matching_and_master_selection: 0.006s
+Timing: candidate_memberships: 3.401s
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 9 track warnings/location errors
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'adiemus', 'artist': 'karl jenkins', 'album': 'Enigma Radio', 'albums': ['Enigma Radio'], 'duration_seconds': '239'}
+- MASTER: Adiemus (Live)
+  persistent ID: F7C2F5B7D7D2E2E6
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Adiemus (Live) 1.mp3
+- copy: Adiemus (Live)
+  persistent ID: 3C8E16529558DE69
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Adiemus (Live).mp3
+- copy: Adiemus (Live)
+  persistent ID: 98E5DC147D058A7C
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Adiemus (Live) 2.mp3
+
+[high-33] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'noddings dogs', 'artist': 'animals on wheels', 'album': 'Enigma Radio', 'albums': ['Enigma Radio'], 'duration_seconds': '338'}
+- MASTER: Noddings Dogs
+  persistent ID: CF97731930C7C66E
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Noddings Dogs 2.mp3
+- copy: Noddings Dogs
+  persistent ID: 1CFB55E1D78E67EC
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Noddings Dogs 1.mp3
+- copy: Noddings Dogs
+  persistent ID: BBBD6024A0735B01
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Favorite Artists Tops, Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Noddings Dogs.mp3
+
+[high-57] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'spirit of the valley', 'artist': 'antaeus electronic', 'album': 'Enigma Radio', 'albums': ['Enigma Radio'], 'duration_seconds': '267'}
+- MASTER: Spirit Of The Valley
+  persistent ID: F2068D5D8AE1C874
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Spirit Of The Valley 2.mp3
+- copy: Spirit Of The Valley
+  persistent ID: 0942D30812A24A64
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Spirit Of The Valley 1.mp3
+- copy: Spirit Of The Valley
+  persistent ID: FCADC1A2345EE0CE
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Spirit Of The Valley.mp3
+
+[cross-album-high-3] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'angelique', 'artist': 'mike oldfield', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Light + Shade [Disc 1]'], 'duration_seconds': '281'}
+Warning: tracks are from different albums
+- MASTER: Angelique
+  persistent ID: C0AB03B5294D872B
+  album: Light + Shade [Disc 1]
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Light + Shade [Disc 1]/1-01 Angelique.mp3
+- copy: Angelique
+  persistent ID: 5A782499991AEF0C
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Angelique.mp3
+
+[cross-album-high-5] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'bittersweet faith', 'artist': 'bittersweet', 'album': '<multiple>', 'albums': ['Enigma Radio', 'The Remix Game'], 'duration_seconds': '238'}
+Warning: tracks are from different albums
+- MASTER: Bittersweet Faith [thievery Corporation Remix]
+  persistent ID: 490A519BEFB6E16D
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Bittersweet Faith [thievery Corporation Remix].m4a
+- copy: Bittersweet Faith [thievery Corporation Remix]
+  persistent ID: 003BCC7BF82BCC23
+  album: The Remix Game
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Bitter_Sweet/The Remix Game/Bittersweet Faith [thievery Corporation Remix].mp3
+- copy: Bittersweet Faith [thievery Corporation Remix]
+  persistent ID: ACCF674ACF4DABE0
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Bittersweet Faith [thievery Corporation Remix].mp3
+- copy: Bittersweet Faith [thievery Corporation Remix]
+  persistent ID: DC64FF2F1167FD43
+  album: The Remix Game
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Bitter_Sweet/The Remix Game/Bittersweet Faith [thievery Corporation Remix].mp3
+
+[cross-album-high-8] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'clubbed to death', 'artist': 'rob dougan', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Furious Angels'], 'duration_seconds': '446-450'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Clubbed To Death (Kurayamino Variation)
+  persistent ID: 7CDF559BF4B3AFA2
+  album: Furious Angels
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124021; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track, rating 5
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Furious Angels/06 Clubbed To Death (Kurayamino Variation).m4a
+- copy: Clubbed To Death (Kurayamino Variation)
+  persistent ID: 04B94ABB03B5D338
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Clubbed To Death (Kurayamino Variation).mp3
+- copy: Clubbed To Death (Kurayamino Variation)
+  persistent ID: B4E25CFB92F4B8FC
+  album: Furious Angels
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56930; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-11] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'desire', 'artist': 'blank and jones', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Substance'], 'duration_seconds': '269'}
+Warning: tracks are from different albums
+- MASTER: Desire (Ambient Mix)
+  persistent ID: D7CF819AEBD1539C
+  album: Substance
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113467; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Substance/12 Desire (Ambient Mix).mp3
+- copy: Desire (Ambient Mix)
+  persistent ID: A7F3D421F8BE9BD5
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Desire (Ambient Mix) 2.mp3
+
+[cross-album-high-12] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'eye of the beholder', 'artist': 'bella sonus', 'album': '<multiple>', 'albums': ['Enamoured', 'Enigma Radio'], 'duration_seconds': '335'}
+Warning: tracks are from different albums
+- MASTER: Eye Of the Beholder
+  persistent ID: 53CE08324992D3E0
+  album: Enamoured
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124013; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Enigmatic Encounter, Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enamoured/05 Eye Of the Beholder.m4a
+- copy: Eye Of The Beholder
+  persistent ID: 3C270B2805E9B304
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Eye Of The Beholder.mp3
+- copy: Eye Of The Beholder
+  persistent ID: 512E245C997E6003
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Eye Of The Beholder 1.mp3
+- copy: Eye Of The Beholder
+  persistent ID: 862BFF77CB3DB5AC
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Eye Of The Beholder 2.mp3
+- copy: Eye Of the Beholder
+  persistent ID: E493F500082A395B
+  album: Enamoured
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enamoured/05 Eye Of the Beholder.mp3
+
+[cross-album-high-16] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'freak of nurture', 'artist': 'grouse', 'album': '<multiple>', 'albums': ['Enigma Radio', 'We Want To Be Loved'], 'duration_seconds': '270'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Freak Of Nurture
+  persistent ID: 02C78DED57D3B8C9
+  album: We Want To Be Loved
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Enigmatic Encounter, Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/We Want To Be Loved/09 Freak Of Nurture.m4a
+- copy: Freak Of Nurture
+  persistent ID: 2669ADE279B43638
+  album: We Want To Be Loved
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56926; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Freak Of Nurture
+  persistent ID: D7F909A2DB7F5617
+  album: We Want To Be Loved
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/We Want To Be Loved/09 Freak Of Nurture.mp3
+- copy: Freak Of Nurture
+  persistent ID: FC1028189FE38735
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Freak Of Nurture.mp3
+
+[cross-album-high-19] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'free', 'artist': 'sarah brightman', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Harem'], 'duration_seconds': '225'}
+Warning: tracks are from different albums
+- MASTER: Free
+  persistent ID: 3C954374A1FF3539
+  album: Harem
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113406; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track, rating 40
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Harem/06 Free.mp3
+- copy: Free
+  persistent ID: D62CDE6DC752772E
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Free.mp3
+
+[cross-album-high-20] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'garden children', 'artist': 'rhian sheehan', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Paradigm Shift'], 'duration_seconds': '269'}
+Warning: tracks are from different albums
+- MASTER: Garden Children (ft. Lotus)
+  persistent ID: CA442176BD313994
+  album: Paradigm Shift
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Enigmatic Encounter, Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/Paradigm Shift/08 Garden Children (ft. Lotus).mp3
+- copy: Garden Children (ft. Lotus)
+  persistent ID: 4826ED7807B8742D
+  album: Paradigm Shift
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Paradigm Shift/Garden Children (ft. Lotus).mp3
+- copy: Garden Children
+  persistent ID: 7B1A7F538B1F51EA
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Garden Children.mp3
+
+[cross-album-high-22] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'independent', 'artist': 'ambient generation', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Icebreaker'], 'duration_seconds': '216'}
+Warning: tracks are from different albums
+- MASTER: Independent
+  persistent ID: CC62C8BFE3EACD21
+  album: Icebreaker
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124008; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Icebreaker/04 Independent.m4a
+- copy: Independent
+  persistent ID: 49DE4BFCE9932266
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Independent 2.mp3
+- copy: Independent
+  persistent ID: 8605F8E7110DBB9C
+  album: Icebreaker
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Icebreaker/04 Independent.mp3
+- copy: Independent
+  persistent ID: 90CE4E3AC7B96DE6
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Independent 1.mp3
+- copy: Independent
+  persistent ID: A342139ED8ED0B22
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Independent.mp3
+
+[cross-album-high-26] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'kyrie', 'artist': 'magna canta', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Sanctuary'], 'duration_seconds': '245'}
+Warning: tracks are from different albums
+- MASTER: Kyrie
+  persistent ID: 96D5801285A1A375
+  album: Sanctuary
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Sanctuary/02 Kyrie.mp3
+- copy: Kyrie
+  persistent ID: 1A28795DA5B47225
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Kyrie.mp3
+
+[cross-album-high-27] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'lady childs dream', 'artist': 'david darling', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Musical Massage - Balance'], 'duration_seconds': '433'}
+Warning: tracks are from different albums
+- MASTER: Lady Child's Dream
+  persistent ID: AAD4935AD5A4C745
+  album: Musical Massage - Balance
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124015; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Enigmatic Encounter, Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/Musical Massage - Balance/03 Lady Child's Dream.m4a
+- copy: Lady Child's Dream
+  persistent ID: 8EC0FE074F334554
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Lady Child's Dream 1.mp3
+
+[cross-album-high-28] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'light my heart', 'artist': 'jose padilla', 'album': '<multiple>', 'albums': ['Bella Musica', 'Enigma Radio'], 'duration_seconds': '239'}
+Warning: tracks are from different albums
+- MASTER: Light my heart
+  persistent ID: 7BFDF50427920AB3
+  album: Bella Musica
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Bella Musica/07 Light my heart.mp3
+- copy: Light My Heart
+  persistent ID: 93E3CFCB43AD8B54
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Light My Heart.mp3
+
+[cross-album-high-29] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'like a waterfall', 'artist': 'jes', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Into The Dawn'], 'duration_seconds': '363'}
+Warning: tracks are from different albums
+- MASTER: Like A Waterfall
+  persistent ID: F156F8FC3AC7A625
+  album: Into The Dawn
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Into The Dawn/04 Like A Waterfall.mp3
+- copy: Like A Waterfall (Flipside Ambient Remix)
+  persistent ID: 2C24190ED0093789
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Like A Waterfall (Flipside Ambient Remix).mp3
+
+[cross-album-high-30] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'longing for the unknown', 'artist': 'karunesh', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Joy of Life'], 'duration_seconds': '441'}
+Warning: tracks are from different albums
+- MASTER: Longing for the Unknown
+  persistent ID: 95B38D38F0B35B15
+  album: Joy of Life
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Joy of Life/02 Longing for the Unknown.mp3
+- copy: Longing For The Unknown
+  persistent ID: 65B58F53F3C63358
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Longing For The Unknown.mp3
+
+[cross-album-high-31] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'margherita', 'artist': 'global communication', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Fabric 26'], 'duration_seconds': '351'}
+Warning: tracks are from different albums
+- MASTER: Margherita
+  persistent ID: 2B67A0FF563BD722
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/22 Margherita.mp3
+- copy: Margherita
+  persistent ID: 3F205B8CBAF37590
+  album: Fabric 26
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Fabric 26/22 Margherita.mp3
+
+[cross-album-high-32] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'martas song', 'artist': 'deep forest', 'album': '<multiple>', 'albums': ['Boheme', 'Enigma Radio'], 'duration_seconds': '253'}
+Warning: tracks are from different albums
+- MASTER: Marta's Song
+  persistent ID: AB1D4933AE2DF796
+  album: Boheme
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Enigma, Enigmatic Encounter, Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/Boheme/03 Marta's Song.m4a
+- copy: Marta's Song
+  persistent ID: DDE5A845EA0B39A9
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Marta's Song.mp3
+
+[cross-album-high-35] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'oceans of ecstasy', 'artist': 'deepak chopra', 'album': '<multiple>', 'albums': ['A Gift of Love Vol. 2 - Oceans Of Ecstasy', 'Enigma Radio'], 'duration_seconds': '273'}
+Warning: tracks are from different albums
+- MASTER: Oceans of Ecstasy
+  persistent ID: 416C3746BE5C17F5
+  album: A Gift of Love Vol. 2 - Oceans Of Ecstasy
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Enigmatic Encounter, Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/A Gift of Love Vol. 2 - Oceans Of Ecstasy/01 Oceans of Ecstasy.m4a
+- copy: Oceans Of Ecstasy
+  persistent ID: F6C4888A7A865EC1
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Oceans Of Ecstasy.mp3
+
+[cross-album-high-36] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'on the wind', 'artist': 'blue stone', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Worlds Apart'], 'duration_seconds': '249'}
+Warning: tracks are from different albums
+- MASTER: On The Wind
+  persistent ID: 3F0004B788A65D47
+  album: Worlds Apart
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124010; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Enigmatic Encounter, Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/Worlds Apart/14 On The Wind.m4a
+- copy: On The Wind
+  persistent ID: BFDD89472C893C41
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/On The Wind.mp3
+- copy: On The Wind
+  persistent ID: D33A0EBC9B92C768
+  album: Worlds Apart
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Worlds Apart/14 On The Wind.mp3
+
+[cross-album-high-38] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'open sky', 'artist': 'ryan farish', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Wonderfall'], 'duration_seconds': '232'}
+Warning: tracks are from different albums
+- MASTER: Open Sky
+  persistent ID: DAC406129A637945
+  album: Wonderfall
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Wonderfall/02 Open Sky.mp3
+- copy: Open Sky
+  persistent ID: FD28566F9E310489
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Open Sky.mp3
+
+[cross-album-high-39] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'palladio', 'artist': 'escala', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Escala'], 'duration_seconds': '234'}
+Warning: tracks are from different albums
+- MASTER: Palladio
+  persistent ID: 680492C5FC918E0B
+  album: Escala
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Escala/09 Palladio.mp3
+- copy: Palladio
+  persistent ID: 7B4861DDBEC14F01
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Palladio.mp3
+
+[cross-album-high-40] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'pilgrimage', 'artist': 'conjure one', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Extraordinary Ways', 'Extraordinary Ways (Special Edition)'], 'duration_seconds': '408'}
+Warning: tracks are from different albums
+- MASTER: Pilgrimage
+  persistent ID: E2F4AC10F70ADED6
+  album: Extraordinary Ways
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124015; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Extraordinary Ways/03 Pilgrimage.m4a
+- copy: Pilgrimage
+  persistent ID: E3184523CDC35B93
+  album: Extraordinary Ways (Special Edition)
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Conjure One/Extraordinary Ways (Special Edition)/03 Pilgrimage.mp3
+- copy: Pilgrimage
+  persistent ID: FCFAAA8B542D155E
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Pilgrimage.mp3
+
+[cross-album-high-42] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'porcelain', 'artist': 'moby', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Moby - MTV History Hits 2002', 'Play', 'Play/The B Sides'], 'duration_seconds': '240-241'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Porcelain
+  persistent ID: F6602FD8E85AC189
+  album: Moby - MTV History Hits 2002
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Moby - MTV History Hits 2002/04 Porcelain.m4a
+- copy: Porcelain
+  persistent ID: 1EBAA4F447408659
+  album: Play/The B Sides
+  kind: AAC audio file; bit rate: 256; sample rate: <missing>
+  quality score: 67568; reasons: AAC/M4A lossy format, 256 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+- copy: Porcelain
+  persistent ID: 603B896CE76F2D61
+  album: Play/The B Sides
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56928; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: Mellow Drama
+  location: <missing>
+- copy: Porcelain
+  persistent ID: 22F305555B9BBAE4
+  album: Play
+  kind: MPEG audio file; bit rate: 175; sample rate: 44100
+  quality score: 113296; reasons: MP3/MPEG lossy format, 175 kbps, 44100 Hz, has local file path, preferred local track, rating 100
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Moby/Play/03 Porcelain.mp3
+- copy: Porcelain
+  persistent ID: 70908406D4C72EEF
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Porcelain.mp3
+
+[cross-album-high-46] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'purity', 'artist': 'mythos', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Purity'], 'duration_seconds': '275'}
+Warning: tracks are from different albums
+- MASTER: Purity
+  persistent ID: A5DA2251206549B2
+  album: Purity
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Coding
+  location: /Volumes/Musique/iTunes/Music/Compilations/Purity/01 Purity.mp3
+- copy: Purity
+  persistent ID: D67D9E2E1648CDDA
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113367; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Purity.mp3
+
+[cross-album-high-47] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'searching for satellite', 'artist': 'atb', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Trilogy [Disc 2]'], 'duration_seconds': '377-379'}
+Warning: tracks are from different albums
+- MASTER: Searching For Satellite
+  persistent ID: 4FB38BC5466D3A57
+  album: Trilogy [Disc 2]
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124014; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Enigmatic Encounter, Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/Trilogy [Disc 2]/2-01 Searching For Satellite.m4a
+- copy: Searching For Satellite
+  persistent ID: 57AA627FD6BFE724
+  album: Trilogy [Disc 2]
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Trilogy [Disc 2]/2-01 Searching For Satellite.mp3
+- copy: Searching For Satellite
+  persistent ID: 6EA6EF9BA5FE5A5F
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Searching For Satellite.mp3
+- copy: Searching For Satellite
+  persistent ID: CDB34C1A6DCEB1BF
+  album: Trilogy [Disc 2]
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Trilogy [Disc 2]/2-01 Searching For Satellite 1.mp3
+
+[cross-album-high-50] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'shepherd moons', 'artist': 'enya', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Shepherd Moons'], 'duration_seconds': '220'}
+Warning: tracks are from different albums
+- MASTER: Shepherd Moons
+  persistent ID: B87A80697DD066D1
+  album: Shepherd Moons
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Shepherd Moons/01 Shepherd Moons.mp3
+- copy: Shepherd Moons
+  persistent ID: 00E4FECA28443287
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Shepherd Moons.mp3
+
+[cross-album-high-52] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'ship leaving', 'artist': 'pieter nooten', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Ourspace'], 'duration_seconds': '185'}
+Warning: one or more tracks has scan warnings
+Warning: tracks are from different albums
+- MASTER: Ship Leaving
+  persistent ID: F3455B6F023340CD
+  album: Ourspace
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Ourspace/07 Ship Leaving.mp3
+- copy: Ship Leaving
+  persistent ID: 670230618A7DFFD3
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113365; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Ship Leaving.mp3
+- copy: Ship Leaving
+  persistent ID: B21A666265073EA4
+  album: Ourspace
+  kind: MPEG audio file; bit rate: 192; sample rate: <missing>
+  quality score: 56924; reasons: MP3/MPEG lossy format, 192 kbps, missing file path
+  editable playlists: <none captured>
+  location: <missing>
+
+[cross-album-high-54] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'silver sands', 'artist': 'jens gad presents', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Le Spa Sonique'], 'duration_seconds': '243'}
+Warning: tracks are from different albums
+- MASTER: Silver Sands
+  persistent ID: E4E0681C26A385F4
+  album: Le Spa Sonique
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Le Spa Sonique/06 Silver Sands.mp3
+- copy: Silver Sands
+  persistent ID: 2D9EE95CA0B8FCCD
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Silver Sands.mp3
+
+[cross-album-high-55] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'space in', 'artist': 'nataraj xt', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Ocean Birds'], 'duration_seconds': '217'}
+Warning: tracks are from different albums
+- MASTER: Space In
+  persistent ID: 802118022B4602D8
+  album: Ocean Birds
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Enigmatic Encounter, Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/Ocean Birds/05 Space In.mp3
+- copy: Space In...
+  persistent ID: C346184A5208F5C6
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Space In....mp3
+- copy: Space In
+  persistent ID: F991A11BBBB00226
+  album: Ocean Birds
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Ocean Birds/Space In.mp3
+
+[cross-album-high-59] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'spring arrives', 'artist': 'azam ali', 'album': '<multiple>', 'albums': ['Elysium For The Brave', 'Enigma Radio'], 'duration_seconds': '318'}
+Warning: tracks are from different albums
+- MASTER: Spring Arrives
+  persistent ID: 95B2C1DD30264DD5
+  album: Elysium For The Brave
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124011; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Enigmatic Encounter, Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/Elysium For The Brave/02 Spring Arrives.m4a
+- copy: Spring Arrives
+  persistent ID: 0132E709AECE4D46
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Spring Arrives.mp3
+- copy: Spring Arrives
+  persistent ID: 4B83D9F795D9048E
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Spring Arrives 2.mp3
+- copy: Spring Arrives
+  persistent ID: 5F124B48C6F4A102
+  album: Elysium For The Brave
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Elysium For The Brave/02 Spring Arrives.mp3
+- copy: Spring Arrives
+  persistent ID: A8B187B4618B11EA
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113368; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Spring Arrives 1.mp3
+
+[cross-album-high-63] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'subterra', 'artist': 'saru', 'album': '<multiple>', 'albums': ['Downtempo Dojo', 'Enigma Radio'], 'duration_seconds': '417'}
+Warning: tracks are from different albums
+- MASTER: Subterra
+  persistent ID: 1E0C5A27996F778E
+  album: Downtempo Dojo
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Downtempo Dojo/08 Subterra.mp3
+- copy: Subterra
+  persistent ID: 3F9E5C0FC990E3A3
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Subterra.mp3
+
+[cross-album-high-64] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'take me tenderly', 'artist': 'liquid mind', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Relax: A Liquid Mind Experience'], 'duration_seconds': '408'}
+Warning: tracks are from different albums
+- MASTER: Take Me Tenderly
+  persistent ID: 31D5B9A02B203783
+  album: Relax: A Liquid Mind Experience
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Relax_ A Liquid Mind Experience/07 Take Me Tenderly.mp3
+- copy: Take Me Tenderly
+  persistent ID: 1EA38C6583EF18F2
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113370; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Take Me Tenderly.mp3
+
+[cross-album-high-65] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'the lantern', 'artist': 'beats antique', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Tribal Derivations'], 'duration_seconds': '238-239'}
+Warning: tracks are from different albums
+- MASTER: The Lantern
+  persistent ID: 05FC0C8C5F6F5C0E
+  album: Tribal Derivations
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Enigmatic Encounter, Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/Tribal Derivations/02 The Lantern.m4a
+- copy: The Lantern
+  persistent ID: 33429AB67E0F6EA0
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/The Lantern 1.mp3
+- copy: The Lantern
+  persistent ID: 51ED8522297ED74C
+  album: Tribal Derivations
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Tribal Derivations/02 The Lantern.mp3
+
+[cross-album-high-67] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'the mummers dance', 'artist': 'loreena mckennitt', 'album': '<multiple>', 'albums': ['Enigma Radio', 'The Book Of Secrets'], 'duration_seconds': '371'}
+Warning: tracks are from different albums
+- MASTER: The Mummers' Dance
+  persistent ID: E287FDEEBCDE9249
+  album: The Book Of Secrets
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Enigmatic Encounter, Mellow Drama
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Book Of Secrets/02 The Mummers' Dance 1.mp3
+- copy: The Mummer's Dance
+  persistent ID: 7D05C0FD05EF0900
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/The Mummer's Dance.mp3
+- copy: The Mummers' Dance
+  persistent ID: A44A505E7E1A2FE4
+  album: The Book Of Secrets
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113369; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/The Book Of Secrets/02 The Mummers' Dance.mp3
+
+[cross-album-high-69] CROSS-ALBUM-HIGH - same name, artist, and duration; albums may differ; different source albums
+Key: {'name': 'triangle', 'artist': 'bluetech', 'album': '<multiple>', 'albums': ['Enigma Radio', 'Prima Materia'], 'duration_seconds': '425'}
+Warning: tracks are from different albums
+- MASTER: Triangle (Retriangulated)
+  persistent ID: 7B53EF65D2530946
+  album: Prima Materia
+  kind: MPEG audio file; bit rate: 256; sample rate: 44100
+  quality score: 124015; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Enigmatic Encounter, Relaxing
+  location: /Volumes/Musique/iTunes/Music/Compilations/Prima Materia/03 Triangle (Retriangulated).m4a
+- copy: Triangle (Retriangulated)
+  persistent ID: 252EB44105C5EEAE
+  album: Enigma Radio
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Find Dupes
+  location: /Volumes/Musique/iTunes/Music/Compilations/Enigma Radio/Triangle (Retriangulated).mp3
+- copy: Triangle (Retriangulated)
+  persistent ID: 597D959BCA3CA31D
+  album: Prima Materia
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Prima Materia/03 Triangle (Retriangulated).mp3
+- copy: Triangle (Retriangulated)
+  persistent ID: F610E4D3B9968444
+  album: Prima Materia
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113371; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Compilations/Prima Materia/03 Triangle (Retriangulated) 1.mp3

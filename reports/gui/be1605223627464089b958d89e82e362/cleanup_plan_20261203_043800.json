@@ -1,0 +1,233 @@
+{
+  "generated_at": "2026-12-03T04:38:00.454778+00:00",
+  "source_duplicate_report": "/Users/csaborio/code/dupe-hunt/reports/gui/be1605223627464089b958d89e82e362/duplicate_candidates_20261203_043800.json",
+  "source_decision_report": "/Users/csaborio/code/dupe-hunt/reports/gui/be1605223627464089b958d89e82e362/duplicate_decisions_20261203_043800.json",
+  "duplicate_report_generated_at": "2026-12-03T04:38:00.454052+00:00",
+  "dry_run": true,
+  "groups": [
+    {
+      "group_id": "high-1",
+      "duplicate_confidence": "high",
+      "master": {
+        "persistent_id": "FF58BC7D51CD691A",
+        "database_id": 179725,
+        "object_id": 235767,
+        "index": 1559,
+        "track_class": "fileTrack",
+        "name": "La Vie En Rose",
+        "artist": "Allison Adams Tucker",
+        "album": "Come With Me",
+        "album_artist": "",
+        "composer": "",
+        "genre": "Jazz",
+        "year": 0,
+        "track_number": 0,
+        "track_count": 0,
+        "disc_number": 0,
+        "disc_count": 0,
+        "duration": 189.47999572753906,
+        "time": "3:09",
+        "bit_rate": 256,
+        "sample_rate": 44100,
+        "size": 6735885,
+        "media_kind": "song",
+        "kind": "Matched AAC audio file",
+        "cloud_status": "duplicate",
+        "location": "/Volumes/Musique/iTunes/Music/Allison Adams Tucker/Come With Me/La Vie En Rose.m4a",
+        "date_added": "2026-12-02T00:15:29.000Z",
+        "modification_date": "2018-10-11T01:47:19.000Z",
+        "release_date": null,
+        "played_count": 0,
+        "played_date": null,
+        "skipped_count": 0,
+        "skipped_date": null,
+        "rating": 0,
+        "rating_kind": "computed",
+        "favorited": false,
+        "disliked": false,
+        "album_rating": 0,
+        "album_rating_kind": "computed",
+        "album_favorited": false,
+        "album_disliked": false,
+        "comment": "",
+        "compilation": false,
+        "bpm": 0,
+        "grouping": "Wine and Dine Radio",
+        "work": "",
+        "movement": "",
+        "movement_number": 0,
+        "movement_count": 0,
+        "sort_name": "",
+        "sort_artist": "",
+        "sort_album": "",
+        "sort_album_artist": "",
+        "sort_composer": "",
+        "purchaser_account": null,
+        "purchaser_name": "Christian Saborio",
+        "downloader_account": null,
+        "downloader_name": null,
+        "location_error": null,
+        "warnings": [],
+        "playlists": [
+          {
+            "playlist_persistent_id": "0000000000000005",
+            "playlist_id": 62,
+            "playlist_name": "Library",
+            "playlist_class": "libraryPlaylist",
+            "special_kind": "Library",
+            "smart": null
+          },
+          {
+            "playlist_persistent_id": "BFA635A96F1FB7ED",
+            "playlist_id": 265618,
+            "playlist_name": "Music",
+            "playlist_class": "userPlaylist",
+            "special_kind": "Music",
+            "smart": true
+          },
+          {
+            "playlist_persistent_id": "720B701037D866EC",
+            "playlist_id": 387864,
+            "playlist_name": "Not in Playlists",
+            "playlist_class": "userPlaylist",
+            "special_kind": "none",
+            "smart": true
+          },
+          {
+            "playlist_persistent_id": "33BBC3421C5CE5D1",
+            "playlist_id": 429844,
+            "playlist_name": "Recently Added",
+            "playlist_class": "userPlaylist",
+            "special_kind": "none",
+            "smart": true
+          }
+        ]
+      },
+      "copies": [
+        {
+          "track": {
+            "persistent_id": "ACD7A0D21F70486D",
+            "database_id": 99630,
+            "object_id": 202935,
+            "index": 1558,
+            "track_class": "fileTrack",
+            "name": "La Vie En Rose",
+            "artist": "Allison Adams Tucker",
+            "album": "Come With Me",
+            "album_artist": "",
+            "composer": "",
+            "genre": "Jazz",
+            "year": 0,
+            "track_number": 0,
+            "track_count": 0,
+            "disc_number": 0,
+            "disc_count": 0,
+            "duration": 189.6219940185547,
+            "time": "3:09",
+            "bit_rate": 192,
+            "sample_rate": 44100,
+            "size": 4608629,
+            "media_kind": "song",
+            "kind": "MPEG audio file",
+            "cloud_status": "matched",
+            "location": "/Volumes/Musique/iTunes/Music/Allison Adams Tucker/Come With Me/La Vie En Rose.mp3",
+            "date_added": "2016-06-12T11:03:21.000Z",
+            "modification_date": "2018-10-11T05:36:56.000Z",
+            "release_date": null,
+            "played_count": 3,
+            "played_date": "2015-09-25T03:40:45.000Z",
+            "skipped_count": 0,
+            "skipped_date": null,
+            "rating": 0,
+            "rating_kind": "computed",
+            "favorited": false,
+            "disliked": false,
+            "album_rating": 0,
+            "album_rating_kind": "computed",
+            "album_favorited": false,
+            "album_disliked": false,
+            "comment": "",
+            "compilation": false,
+            "bpm": 0,
+            "grouping": "Wine and Dine Radio",
+            "work": "",
+            "movement": "",
+            "movement_number": 0,
+            "movement_count": 0,
+            "sort_name": "",
+            "sort_artist": "",
+            "sort_album": "",
+            "sort_album_artist": "",
+            "sort_composer": "",
+            "purchaser_account": null,
+            "purchaser_name": null,
+            "downloader_account": null,
+            "downloader_name": null,
+            "location_error": null,
+            "warnings": [],
+            "playlists": [
+              {
+                "playlist_persistent_id": "0000000000000005",
+                "playlist_id": 62,
+                "playlist_name": "Library",
+                "playlist_class": "libraryPlaylist",
+                "special_kind": "Library",
+                "smart": null
+              },
+              {
+                "playlist_persistent_id": "BFA635A96F1FB7ED",
+                "playlist_id": 265618,
+                "playlist_name": "Music",
+                "playlist_class": "userPlaylist",
+                "special_kind": "Music",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "720B701037D866EC",
+                "playlist_id": 387864,
+                "playlist_name": "Not in Playlists",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              },
+              {
+                "playlist_persistent_id": "33BBC3421C5CE5D1",
+                "playlist_id": 429844,
+                "playlist_name": "Recently Added",
+                "playlist_class": "userPlaylist",
+                "special_kind": "none",
+                "smart": true
+              }
+            ]
+          },
+          "removal_eligible_later": true,
+          "blockers": []
+        }
+      ],
+      "playlist_migrations": [],
+      "metadata_preservation": [
+        {
+          "field": "played_count",
+          "master_value": 0,
+          "copy_value": 3,
+          "source_track_persistent_id": "ACD7A0D21F70486D",
+          "reason": "copy has higher play count"
+        }
+      ],
+      "blockers": [
+        "duplicate removal is not implemented"
+      ],
+      "warnings": []
+    }
+  ],
+  "accepted_decision_count": 1,
+  "rejected_decision_count": 0,
+  "unresolved_decision_count": 0,
+  "global_blockers": [
+    "duplicate removal is not implemented",
+    "backup has not been verified"
+  ],
+  "warnings": [
+    "source scan had 11 playlist warnings"
+  ]
+}

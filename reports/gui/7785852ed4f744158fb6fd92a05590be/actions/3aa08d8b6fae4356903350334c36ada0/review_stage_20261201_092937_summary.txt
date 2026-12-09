@@ -1,0 +1,23 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-01T09:29:37.455422+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/7785852ed4f744158fb6fd92a05590be/cleanup_plan_20261201_092825.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 0
+Dry run: no
+Actions: 4
+Applied: 2
+Already present: 0
+Skipped: 2
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Actions:
+- applied: Come Out (Come Down, Fade Out, Be Gone [A0CFAA5A4A5B388A] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Come Out (Come Down, Fade Out, Be Gone [F925D6FE9DBF542E] from group high-1 -> DupeHunt Review (track added to review playlist)
+- skipped: keep on smiling [9381D6746DD69CF1] from group high-3 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)
+- skipped: Keep on Smiling [A70E8E19E31B1D1E] from group high-3 -> DupeHunt Review (playlist application failed or was skipped; preserve playlists before staging)

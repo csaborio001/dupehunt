@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-10-26T22:39:34.118403+00:00",
+  "source_cleanup_plan": "reports/gui/8ada4a36344440e1b3eccf5a8c37d2e9/cleanup_plan_20261026_220754.json",
+  "dry_run": false,
+  "playlist_name": "DupeHunt Review",
+  "actions": [
+    {
+      "group_id": "high-1",
+      "playlist_name": "DupeHunt Review",
+      "playlist_persistent_id": "AE6D0275F5045627",
+      "copy_track_persistent_id": "0E9FCDD8DA3BB5F6",
+      "copy_track_name": "Baby, I Love You",
+      "copy_track_album": "Greates Hits",
+      "copy_track_artist": "The Ramones",
+      "copy_track_location": "/Volumes/Musique/iTunes/Music/The Ramones/Greates Hits/15 Baby, I Love You 1.mp3",
+      "master_track_persistent_id": "0F02B5EBE491C025",
+      "status": "applied",
+      "message": "Repair retry: requested copy added and independently verified by persistent ID and live path; Heavy Covers contains keeper 0F02B5EBE491C025.",
+      "shared_file": false
+    }
+  ],
+  "warnings": [
+    "Only Baby, I Love You was retried. I Wanna Be Sedated was not staged. Historical staging state was left unchanged."
+  ]
+}

@@ -1,0 +1,39 @@
+Dupe Hunt Phase 2 Duplicate Candidate Summary
+==================================================
+Generated at: 2026-12-02T21:49:51.501360+00:00
+Source scan: /Users/csaborio/code/dupe-hunt/reports/gui/2fcc8428995c4d369847896dfcb5f9ba/music_scan_20261202_214951.json
+Scan generated at: 2026-12-02T21:49:51.372585+00:00
+Artist filter: Alex Nackman
+Playlist filter: none
+Non-local/cloud tracks included: no
+Trailing-number duplicate rule enabled: yes
+Different-album duplicate rule enabled: yes
+Loose title matching enabled: yes
+Master preference: local
+Duplicate groups: 1
+Tracks in duplicate groups: 2
+Extra copies beyond one per group: 1
+
+Safety:
+- Read-only duplicate candidate report only
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed
+
+Warnings:
+- source scan had 11 playlist warnings
+
+[high-1] HIGH - same name, artist, and duration; albums may differ
+Key: {'name': 'holding her', 'artist': 'alex nackman', 'album': 'This Revolution', 'albums': ['This Revolution'], 'duration_seconds': '236'}
+- MASTER: Holding Her
+  persistent ID: 6B0AC92B8C1459EB
+  album: This Revolution
+  kind: Matched AAC audio file; bit rate: 256; sample rate: 44100
+  quality score: 124009; reasons: AAC/M4A lossy format, 256 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: Alternative Rock, Techno Alternative Progressive Music
+  location: /Volumes/Musique/iTunes/Music/Alex Nackman/This Revolution/Holding Her.m4a
+- copy: Holding Her
+  persistent ID: F9E4C514C4C15902
+  album: This Revolution
+  kind: MPEG audio file; bit rate: 192; sample rate: 44100
+  quality score: 113366; reasons: MP3/MPEG lossy format, 192 kbps, 44100 Hz, has local file path, preferred local track
+  editable playlists: <none captured>
+  location: /Volumes/Musique/iTunes/Music/Alex Nackman/This Revolution/Holding Her.mp3

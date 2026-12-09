@@ -1,0 +1,83 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-09T13:08:35.888514+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/8389c369208540eca27429e7f3eb74af/duplicate_candidates_20261209_130835.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/8389c369208540eca27429e7f3eb74af/duplicate_decisions_20261209_130835.json
+Dry run: yes
+Duplicate groups planned: 4
+Copies considered for later removal: 10
+Playlist migrations needed: 0
+Metadata preservation items: 3
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 4
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 6 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-1] high
+Master: Glory Box [5EA9D03121B6D014]
+Blockers:
+- duplicate removal is not implemented
+- playlist preservation blocked: master missing from subscription playlist 'Sinister Sounds'; Music.app may deny additions
+Warnings:
+- one or more tracks has scan warnings
+Would eventually remove:
+- Glory Box [4ADADD9C3D307D9D]
+- Glory Box [3B0041F687E8E681]
+- Glory Box [196D1632B2733445]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-6] high
+Master: Mushaboom (Postal Service Mix) [B82129D3191000E1]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Mushaboom (K-Os Mix) [0108B33D576C1739]
+- Mushaboom (Postal Service Mix) [7CAB4E73611E7064]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-8] high
+Master: Pleasant (Live) [539B4425F9ACA31A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Pleasant [7F16DFF35225556A]
+- Pleasant [06DCC3C15C7C4760]
+- Pleasant (Live) [2C4E6235162DA00D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (3 from 7F16DFF35225556A)
+- played_count: copy has higher play count (3 from 2C4E6235162DA00D)
+
+[high-11] high
+Master: Taxicab Messiah (Live) [CEDBA665B3FD15D3]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Taxicab Messiah [E5AB4E852F5DEF7C]
+- Taxicab Messiah [EBBB6828D6473117]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (3 from E5AB4E852F5DEF7C)

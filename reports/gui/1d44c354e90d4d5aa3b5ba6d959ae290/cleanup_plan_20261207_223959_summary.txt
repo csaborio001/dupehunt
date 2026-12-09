@@ -1,0 +1,1040 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-07T22:39:59.651217+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/1d44c354e90d4d5aa3b5ba6d959ae290/duplicate_candidates_20261207_223959.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/1d44c354e90d4d5aa3b5ba6d959ae290/duplicate_decisions_20261207_223959.json
+Dry run: yes
+Duplicate groups planned: 79
+Copies considered for later removal: 213
+Playlist migrations needed: 4
+Metadata preservation items: 19
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 79
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 1 track warnings/location errors
+- Playlist memberships were freshly checked for duplicate candidates; an empty membership list is a verified result, not missing scan data.
+
+[high-1] high
+Master: Adagio of Spartacus and Phrygi [235B34272FA1F13E]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Adagio of Spartacus and Phrygi [455A4A42F7891536]
+- Adagio of Spartacus and Phrygi [842A7D8E4D1B0DD2]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-3] high
+Master: Addio Del Passato [321155C51FD08AC6]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Addio Del Passato [61D38FC0F682B42A]
+- Addio Del Passato [983A7264A21CBDF4]
+- Addio Del Passato [9B4EC5C10AEAB5C0]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-6] high
+Master: Any Other Name [B3FD5547C69EC3BF]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Any Other Name [054610B61B4E06FB]
+- Any Other Name [A78986F3F866B85F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-8] high
+Master: Baba O'Reilly [7AA4EF6FD501F31A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Baba O'Reilly [56EE9DAD4E3E4783]
+- Baba O'Reilly [F6A239A4235215AD]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-10] high
+Master: Blood, Milk & Sky (Subterranean Mix) [254BC433FB660028]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Blood, Milk & Sky (Subterranean Mix) [60E0A787DB031786]
+- Blood, Milk & Sky (Subterranean Mix) [C4A56614E99813C7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-12] high
+Master: Burned With Desire (Chill Out Mix) [E3D0526E3CFCD7EF]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Burned With Desire (Chill Out Mix) [21E8940D75439877]
+- Burned With Desire (Chill Out Mix) [A64CD76F7CD4C42F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-14] high
+Master: Cause I Love You No More (Alster Lounge Chill Out Vocal Mix) [F0A697CE2F166D0A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Cause I Love You No More (Alster Lounge Chill Out Vocal Mix) [8A4CBDF85F8E735C]
+- Cause I Love You No More (Alster Lounge Chill Out Vocal Mix) [EB167787ACBD4C28]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-16] high
+Master: Chut [8A954B056EF803B4]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Chut [08242E4F6CE6EA99]
+- Chut [296AC1E7CC57EBCF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-18] high
+Master: Corre, Dijo La Tortuga [8EA09E91F6A939B5]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Corre, Dijo La Tortuga [55FC8B43089EF648]
+- Corre, Dijo La Tortuga [682173BF6288056A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-20] high
+Master: Corre, Dijo La Tortuga [A0B897450613F48A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Corre, Dijo La Tortuga [8CDE2100A4C4C334]
+- Corre, Dijo La Tortuga [91204A77CE7E43C1]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-22] high
+Master: Dance, Dance [4681D4D49DB18836]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Dance, Dance [1089080BC5B1087A]
+- Dance, Dance [0A77BFD5CCB2AF0C]
+- Dance, Dance [0CC120121FCE8A1C]
+- Dance, Dance [912A550D1B16F3D8]
+Required editable playlist memberships before any future removal:
+- add master 4681D4D49DB18836 to Techno Alternative Progressive Music before removing copy 0CC120121FCE8A1C
+Metadata preservation:
+- played_count: copy has higher play count (5 from 0CC120121FCE8A1C)
+- skipped_count: copy has higher skip count (3 from 0CC120121FCE8A1C)
+
+[high-26] high
+Master: Darker Skies [C19D113C1D23D1C6]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Darker Skies [6A74BAA22FE93529]
+- Darker Skies [73CE5C9125973CFE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-28] high
+Master: Desire (Ambient Mix) [A7F3D421F8BE9BD5]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Desire (Ambient Mix) [50EDB7C6D0FE86BA]
+- Desire (Ambient Mix) [9D1711D4C6554504]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-30] high
+Master: Electro Acupuncture [Transcutaneous Electrical Nerve Stimulation Mix] [8D8FA7E5D34C881A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Electro Acupuncture [Transcutaneous Electrical Nerve Stimulation Mix] [29827E0A61AEBE5E]
+- Electro Acupuncture [Transcutaneous Electrical Nerve Stimulation Mix] [34EBE589E651B050]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-33] high
+Master: Enigmatic Encounter (Atb And Enigma) [E8F1B853DB41C130]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Enigmatic Encounter (Atb And Enigma) [4928720C1D8A36AF]
+- Enigmatic Encounter (Atb And Enigma) [6EDFEDD42C04675E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-35] high
+Master: Everything You Want [C7AF55C5A691046B]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Everything You Want [09E93527E4A1582C]
+- Everything You Want [55C064B56CF54234]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-37] high
+Master: Fast As You Can [A2AD42D6B468200C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Fast As You Can [226ACC19867A3A9F]
+- Fast As You Can [AAAFB4F7E29B64CA]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-39] high
+Master: First Day Of My Life [9EA2BA662B680383]
+Blockers:
+- duplicate removal is not implemented
+Warnings:
+- one or more local file tracks has no readable file path
+- one or more candidates were not eligible as master because the local file was not verified on disk
+Would eventually remove:
+- First Day Of My Life [7873E87C15F847A1]
+- First Day Of My Life [D70CAF41ED6BD196]
+- First Day Of My Life [F8FF258C15776C8B]
+- First Day Of My Life [332DA20FE6732FB3]
+- First Day Of My Life [A4013D73F82E39CC]
+Required editable playlist memberships before any future removal:
+- add master 9EA2BA662B680383 to Adult Alternative before removing copy A4013D73F82E39CC
+- add master 9EA2BA662B680383 to Spotify Daily Mix before removing copy A4013D73F82E39CC
+Metadata preservation:
+- played_count: copy has higher play count (7 from A4013D73F82E39CC)
+
+[high-44] high
+Master: Flightless Bird, American Mouth [739EF826055CFB0F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Flightless Bird, American Mouth [44F7C7D3698184B8]
+- Flightless Bird, American Mouth [9E148B7A616EBD20]
+- Flightless Bird, American Mouth [E41141B788316FCA]
+- Flightless Bird, American Mouth [4BC2BE4AEC8858F8]
+- Flightless Bird, American Mouth [CEB099FF45857713]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-49] high
+Master: Gershwin: They Can't Take That Away From Me [CD97A6C0A2F4F39D]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Gershwin: They Can't Take That Away From Me [1095AC2BF4FBE937]
+- Gershwin: They Can't Take That Away From Me [4EC977EFE2F7EF15]
+- Gershwin: They Can't Take That Away From Me [E625336543A5C380]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-52] high
+Master: Get Outta My Dreams, Get Into My Car [FBA95E5F17A6E6EC]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Get Outta My Dreams, Get Into My Car [56D56339C96F3470]
+- Get Outta My Dreams, Get Into My Car [A7C8011E0D7FF00F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-54] high
+Master: Górecki: Symphony Of Sorrowful Songs, Symphony No.3 [591FCF96E77C86BB]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Górecki: Symphony Of Sorrowful Songs, Symphony No.3 [08DDBA9C76F666CF]
+- Górecki: Symphony Of Sorrowful Songs, Symphony No.3 [6924B64928FCBE59]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-56] high
+Master: Greet Death [9C684D3A968724E9]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Greet Death [67F841583EE57531]
+- Greet Death [9A929809240791CF]
+- Greet Death [B2AF4E9B64CB2116]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from B2AF4E9B64CB2116)
+
+[high-59] high
+Master: Guitar Concerto in D Major Lar [FA4A03D10AF0B5DA]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Guitar Concerto in D Major Lar [29C71C435AAD21ED]
+- Guitar Concerto in D Major Lar [D958C1A57665FE52]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-61] high
+Master: Happy Sad [56391AB044EF3C79]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Happy Sad [6DC4B1EF97A3340C]
+- Happy Sad [986673040717D55C]
+- Happy Sad [F1C39D7436356535]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (3 from 6DC4B1EF97A3340C)
+
+[high-64] high
+Master: Hold You In My Arms [A6493F229152F6E9]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Hold You In My Arms [31B5015FC667EBC6]
+- Hold You In My Arms [33ABB2E31E4267A7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('Master' from 31B5015FC667EBC6)
+- comment: copy has a distinct comment ('Master' from 33ABB2E31E4267A7)
+
+[high-66] high
+Master: Into the West [784DF33BBEC503EC]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Into the West [2291D434254CAB4C]
+- Into the West [6A1435D48BEE3D0C]
+- Into the West [F3E9C5741A17EC1F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-69] high
+Master: La felicità [B40A08B0EAAE24BE]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- La felicità [0F0F5D299C8F2916]
+- La felicità [1FF03AFBEDBB6913]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-71] high
+Master: La fine [A023D16093D11285]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- La fine [36077EABB088F3A9]
+- La fine [416347D067536E0D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-73] high
+Master: L'artista deluso [F61BF93E0049F438]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- L'artista deluso [3B5219E708F22AA9]
+- L'artista deluso [D9F25276C5918BA7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-75] high
+Master: Last Walk Around Mirror Lake (Boards Of Canada Remix) [93A4FD9A8D336F90]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Last Walk Around Mirror Lake (Boards Of Canada Remix) [49CC432D1C4E1652]
+- Last Walk Around Mirror Lake (Boards Of Canada Remix) [56FF0D270BF5DDBC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-77] high
+Master: Learnin' The Blues [DCA1EA947CF0EEB0]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Learnin' The Blues [CF8A82058C5EEB22]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-78] high
+Master: London [67EC69E7EE9E5E61]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- London [543F9ECCFE78388A]
+- London [F81FBD705B2F0387]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-80] high
+Master: Look Twice [E52A0C45C6F09E8E]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Look Twice [0C5A51CE6AB82716]
+- Look Twice [1853CC7DA3DCD942]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-82] high
+Master: Love My Soul [CB6FCC76DD238EC9]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Love My Soul [14E7048D1F07DD65]
+- Love My Soul [8773EB8D0E1674AB]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-84] high
+Master: Magicman [2C6C6CE267CB2A1B]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Magicman [DDAA17EE2144F52F]
+- Magicman [463CAD71EAC4C684]
+- Magicman [A8A2C2BF668BCE96]
+- Magicman [EDCDEF758C0AFF6D]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-88] high
+Master: Margherita [24995F023CA96F99]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Margherita [1419B08E6433ED6C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-89] high
+Master: Milk and lemon [DDBA06F1E9E03D56]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Milk and lemon [8A1852FA768E9D8E]
+- Milk and lemon [8B5EF6EF18FDC227]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-91] high
+Master: Mozart: Piano Sonata #17 In B Flat, K 570 - Adagio [C74DA52C7B31BC28]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Mozart: Piano Sonata #17 In B Flat, K 570 - Adagio [3E5AAE4C4BA501AD]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-92] high
+Master: No Regrets (Non, Je Ne Regrette Rien) [D31CDCD8703C1705]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- No Regrets (Non, Je Ne Regrette Rien) [4D073676EF39CDC4]
+- No Regrets (Non, Je Ne Regrette Rien) [8B0D70A5A1F57623]
+- No Regrets (Non, Je Ne Regrette Rien) [09FA7E9D6BE8DE1E]
+- No Regrets (Non, Je Ne Regrette Rien) [2E1868FFAC1B053C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-96] high
+Master: No Regrets (Non, je ne regrette rien) [F68A095DEDC3D66C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- No Regrets (Non, je ne regrette rien) [0D24CE4982C7EC01]
+- No Regrets (Non, je ne regrette rien) [27F04D2A0E4E8A91]
+- No Regrets (Non, je ne regrette rien) [2BD2FF44599AE47D]
+- No Regrets (Non, je ne regrette rien) [94720C372EDCFEFF]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-100] high
+Master: Noctuary (live version) [09FE6A6976467538]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Noctuary (live version) [455B53E6C1E76BF0]
+- Noctuary (live version) [C40460B829B2FDA3]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-102] high
+Master: On The Wind [BFDD89472C893C41]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- On The Wind [702CB1594F942E4F]
+- On The Wind [A536E3A9C3D251C9]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-105] high
+Master: Promises, Promises [E123AE0FD5E0C708]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Promises, Promises [B4A863131B42CF17]
+- Promises, Promises [B4ABE1348B9351A1]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-107] high
+Master: Rocket Man (I Think It's Going To Be A Long, Long Time) [C2AC9BD4303DB2B2]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Rocket Man (I Think It's Going To Be A Long, Long Time) [22044F775F35DCDA]
+- Rocket Man (I Think It's Going To Be A Long, Long Time) [9C1590508E0BA10F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-109] high
+Master: Seduction [2FF1AF92BC48A178]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Seduction [02DACD9C7CA1058D]
+- Seduction [298CA3CFEFDF65CE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-111] high
+Master: Sirens [5E63BBDCF288668E]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sirens [15E038E583A7BB83]
+- Sirens [3AF64961D07ADA9A]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-113] high
+Master: Smile [3FFEBAAB78603662]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Smile [072306A335311260]
+- Smile [9AF35A78EA2CB165]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-115] high
+Master: So Nice (Summer Samba) [53B11F2F80F3B474]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- So Nice (Summer Samba) [CEA9243CD674D593]
+- So Nice (Summer Samba) [4C9A7BB3922988BB]
+- So Nice (Summer Samba) [D0480C4AF34CC32B]
+- So Nice (Summer Samba) [EC1CF95F3BC21E1B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-119] high
+Master: Sonata No. 1 in D Major for Violin and Piano, Op. 12: II. Tema con variazioni - Andante con moto [4639B61957352208]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sonata No. 1 in D Major for Violin and Piano, Op. 12: II. Tema con variazioni - Andante con moto [E6C9A9096505E770]
+- Sonata No. 1 in D Major for Violin and Piano, Op. 12: II. Tema con variazioni - Andante con moto [EABA2DA49B8EE63D]
+- Sonata No. 1 in D Major for Violin and Piano, Op. 12: II. Tema con variazioni - Andante con moto [0953E2EC6A9B2392]
+- Sonata No. 1 in D Major for Violin and Piano, Op. 12: II. Tema con variazioni - Andante con moto [8C8F19FACF6CCDCC]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-123] high
+Master: Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): I. Largo - Allegro [9F77114CB446043F]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): I. Largo - Allegro [404807934CD8399B]
+- Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): I. Largo - Allegro [718305EF012C030D]
+- Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): I. Largo - Allegro [9DC1AB71576D30EB]
+- Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): I. Largo - Allegro [FC9E456ED4D83835]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-127] high
+Master: Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): III. Allegretto [E30B19B19B2C7409]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): III. Allegretto [9D5D1FEC88513947]
+- Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): III. Allegretto [07763DEFA70830E6]
+- Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): III. Allegretto [15D6B32C8F59D890]
+- Sonata No. 17 in D Minor for Piano, Op. 31/2 (The Tempest): III. Allegretto [9B63CB5ABD90024E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 9B63CB5ABD90024E)
+
+[high-131] high
+Master: Sonata No. 2 in A Major for Violin and Piano, Op. 12: II. Andante più tosto - Allegretto [EB6C232A8AFAFC7C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sonata No. 2 in A Major for Violin and Piano, Op. 12: II. Andante più tosto - Allegretto [047444F6281E6620]
+- Sonata No. 2 in A Major for Violin and Piano, Op. 12: II. Andante più tosto - Allegretto [1D48955F82052373]
+- Sonata No. 2 in A Major for Violin and Piano, Op. 12: II. Andante più tosto - Allegretto [1D5099B9FB5849A2]
+- Sonata No. 2 in A Major for Violin and Piano, Op. 12: II. Andante più tosto - Allegretto [7722AF36DAFC7539]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 1D5099B9FB5849A2)
+
+[high-135] high
+Master: Sonata No. 3 in A Major for Cello and Piano, Op. 69: II. Scherzo: Allegro molto [A2BFDE151222EA24]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sonata No. 3 in A Major for Cello and Piano, Op. 69: II. Scherzo: Allegro molto [13D47FBF73BE238D]
+- Sonata No. 3 in A Major for Cello and Piano, Op. 69: II. Scherzo: Allegro molto [93454948D3808938]
+- Sonata No. 3 in A Major for Cello and Piano, Op. 69: II. Scherzo: Allegro molto [953C662D389A0B53]
+- Sonata No. 3 in A Major for Cello and Piano, Op. 69: II. Scherzo: Allegro molto [A55739C8286CFDC2]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-139] high
+Master: Sonata No. 3 in A Major for Cello and Piano, Op. 69: III. Adagio cantabile - Allegro vivace [F0F7F3526344FC0C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sonata No. 3 in A Major for Cello and Piano, Op. 69: III. Adagio cantabile - Allegro vivace [56F52FCD7C48E290]
+- Sonata No. 3 in A Major for Cello and Piano, Op. 69: III. Adagio cantabile - Allegro vivace [06C831508FB8AC40]
+- Sonata No. 3 in A Major for Cello and Piano, Op. 69: III. Adagio cantabile - Allegro vivace [5C7621428E7D5753]
+- Sonata No. 3 in A Major for Cello and Piano, Op. 69: III. Adagio cantabile - Allegro vivace [D88B5828B05C088C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from D88B5828B05C088C)
+
+[high-143] high
+Master: Sonata No. 4 in A Minor for Violin and Piano, Op. 23: I. Presto [F406C54AFEF60C77]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sonata No. 4 in A Minor for Violin and Piano, Op. 23: I. Presto [506152CCEB003E1C]
+- Sonata No. 4 in A Minor for Violin and Piano, Op. 23: I. Presto [22B0789D592FC49D]
+- Sonata No. 4 in A Minor for Violin and Piano, Op. 23: I. Presto [A00BAD4F166A106F]
+- Sonata No. 4 in A Minor for Violin and Piano, Op. 23: I. Presto [E0E313570D222EB8]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-147] high
+Master: Sonata No. 5 in F Major for Violin and Piano, Op. 24 "Spring": I. Allegro [6EDDDB1F3599ABA6]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sonata No. 5 in F Major for Violin and Piano, Op. 24 "Spring": I. Allegro [0E40CC5C708A810A]
+- Sonata No. 5 in F Major for Violin and Piano, Op. 24 "Spring": I. Allegro [EACAD1EDE0230B71]
+- Sonata No. 5 in F Major for Violin and Piano, Op. 24 "Spring": I. Allegro [28984EC7D2B994AE]
+- Sonata No. 5 in F Major for Violin and Piano, Op. 24 "Spring": I. Allegro [74BB0970F773137F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-151] high
+Master: Sonata No. 7 in C Minor for Violin and Piano, Op. 30: II. Adagio cantabile [BF1A21F7C2B2ADCB]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sonata No. 7 in C Minor for Violin and Piano, Op. 30: II. Adagio cantabile [BF158D6E695D8D6E]
+- Sonata No. 7 in C Minor for Violin and Piano, Op. 30: II. Adagio cantabile [24671C95032001F7]
+- Sonata No. 7 in C Minor for Violin and Piano, Op. 30: II. Adagio cantabile [46B061953DC69226]
+- Sonata No. 7 in C Minor for Violin and Piano, Op. 30: II. Adagio cantabile [7BAACEA10840D995]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-155] high
+Master: Sonata No. 8 in C Minor for Piano, Op. 13 "Pathétique": II. Adagio cantabile [B1B524402A40A2A5]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sonata No. 8 in C Minor for Piano, Op. 13 "Pathétique": II. Adagio cantabile [EA05CA0E80BA0A62]
+- Sonata No. 8 in C Minor for Piano, Op. 13 "Pathétique": II. Adagio cantabile [5F5E962E3802553D]
+- Sonata No. 8 in C Minor for Piano, Op. 13 "Pathétique": II. Adagio cantabile [9A41D2BB5F46BDEE]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-158] high
+Master: Sonata No. 9 in A Major for Violin and Piano, Op. 47, "Kreutzer Sonata": I. Adagio sostenuto - Presto [E9865B77B428AD26]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sonata No. 9 in A Major for Violin and Piano, Op. 47, "Kreutzer Sonata": I. Adagio sostenuto - Presto [9DD853A11578663E]
+- Sonata No. 9 in A Major for Violin and Piano, Op. 47, "Kreutzer Sonata": I. Adagio sostenuto - Presto [2650A110ADC4505E]
+- Sonata No. 9 in A Major for Violin and Piano, Op. 47, "Kreutzer Sonata": I. Adagio sostenuto - Presto [B5DD73182ECB4EE0]
+- Sonata No. 9 in A Major for Violin and Piano, Op. 47, "Kreutzer Sonata": I. Adagio sostenuto - Presto [CB4D680FD2F66DF2]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from B5DD73182ECB4EE0)
+
+[high-162] high
+Master: String Quartet No. 3 in D Major, Op. 18/3: I. Allegro [FFA8C65C3F68622D]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- String Quartet No. 3 in D Major, Op. 18/3: I. Allegro [51A3D32DF25BFC3B]
+- String Quartet No. 3 in D Major, Op. 18/3: I. Allegro [7EC572CFE392BC47]
+- String Quartet No. 3 in D Major, Op. 18/3: I. Allegro [086E397D8AD9E317]
+- String Quartet No. 3 in D Major, Op. 18/3: I. Allegro [856CA519341788A4]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-166] high
+Master: String Quartet No. 7 in F Major, Op. 59/1, "Razumovsky Quartet No. 1": I. Allegro [5751A72F9EA384C5]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- String Quartet No. 7 in F Major, Op. 59/1, "Razumovsky Quartet No. 1": I. Allegro [09ED8FF3C96927DA]
+- String Quartet No. 7 in F Major, Op. 59/1, "Razumovsky Quartet No. 1": I. Allegro [BB4030C3E22FD145]
+- String Quartet No. 7 in F Major, Op. 59/1, "Razumovsky Quartet No. 1": I. Allegro [19E67716DA9DA709]
+- String Quartet No. 7 in F Major, Op. 59/1, "Razumovsky Quartet No. 1": I. Allegro [D4D2248EB984DB56]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-170] high
+Master: String Quartet No. 9 in C Major, Op. 59/3, "Razumovsky Quartet No. 3": IV. Allegro molto [3A11C1E6FA245435]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- String Quartet No. 9 in C Major, Op. 59/3, "Razumovsky Quartet No. 3": IV. Allegro molto [269C19E4313324E7]
+- String Quartet No. 9 in C Major, Op. 59/3, "Razumovsky Quartet No. 3": IV. Allegro molto [D60DAC92ACBBA2EE]
+- String Quartet No. 9 in C Major, Op. 59/3, "Razumovsky Quartet No. 3": IV. Allegro molto [314EE0E4EE41A4B5]
+- String Quartet No. 9 in C Major, Op. 59/3, "Razumovsky Quartet No. 3": IV. Allegro molto [FAF85C8CB9DFC048]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-174] high
+Master: Sud Africa [E61F43F4BBF7761E]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sud Africa [12E150A856643E68]
+- Sud Africa [1C7C3050D6D76C9B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-176] high
+Master: Sugar, We're Going Down [DD2D039462F6CDC8]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Sugar, We're Going Down [43C8657339F35D2F]
+- Sugar, We're Going Down [5659C17D9AF6E19A]
+- Sugar, We're Going Down [DDE3B7837A5D330C]
+- Sugar, We're Going Down [F06217255B85139F]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 5659C17D9AF6E19A)
+- skipped_count: copy has higher skip count (2 from 5659C17D9AF6E19A)
+- rating: copy has higher rating (20 from 5659C17D9AF6E19A)
+
+[high-180] high
+Master: The Creatures of Prometheus, Op. 43: I. Overture: Adagio - Allegro molto con brio [EEFE7AD20910AFB8]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Creatures of Prometheus, Op. 43: I. Overture: Adagio - Allegro molto con brio [720D5023340D552A]
+- The Creatures of Prometheus, Op. 43: I. Overture: Adagio - Allegro molto con brio [1E0F01CE3E7C86FD]
+- The Creatures of Prometheus, Op. 43: I. Overture: Adagio - Allegro molto con brio [20B30A5345299070]
+- The Creatures of Prometheus, Op. 43: I. Overture: Adagio - Allegro molto con brio [2C7288AAB59D2B65]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (1 from 20B30A5345299070)
+
+[high-184] high
+Master: The Lantern [33429AB67E0F6EA0]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Lantern [0A27E83932C1CDBC]
+- The Lantern [1DB40FFFB8C78B76]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-187] high
+Master: The Longest Road (Deadmau5 Remix Radio Edit) [837F9C7FA8C04F31]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Longest Road (Deadmau5 Remix Radio Edit) [3484251004A4CFED]
+- The Longest Road (Deadmau5 Remix Radio Edit) [3D54BDA1BAAF3C3E]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (6 from 3484251004A4CFED)
+
+[high-189] high
+Master: The Valiant's song [16488798ED59C15D]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Valiant's song [849603C6A877FA7C]
+- The Valiant's song [E45D10CEB84530DD]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-191] high
+Master: The Way You Look Tonight [9519A2308305B7CE]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- The Way You Look Tonight [9AAC977054EB90C1]
+- The Way You Look Tonight [FF9C8E1DE1DE9E47]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-194] high
+Master: Thinking About Tomorrow (IPG Dub) [9191BCC49F73EBFA]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Thinking About Tomorrow (IPG Dub) [26A6A7D974A58EDD]
+- Thinking About Tomorrow (IPG Dub) [6C1F3EAB5D17CB70]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-196] high
+Master: This Ain't A Scene, It's An Arms Race [F348EE92ECAFEF20]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- This Ain't A Scene, It's An Arms Race [2D10C56E009FCCFD]
+- This Ain't A Scene, It's An Arms Race [33345D765AC85A66]
+- This Ain't A Scene, It's An Arms Race [F3C6C2C09CFB3FCA]
+- This Ain't A Scene, It's An Arms Race [C490A19EBA522F95]
+Required editable playlist memberships before any future removal:
+- add master F348EE92ECAFEF20 to Techno Alternative Progressive Music before removing copy F3C6C2C09CFB3FCA
+Metadata preservation:
+- played_count: copy has higher play count (2 from F3C6C2C09CFB3FCA)
+
+[high-200] high
+Master: Toi Tu Dis Que T'es Bien Sans Moi [F954A5ED135EF839]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Toi Tu Dis Que T'es Bien Sans Moi [7A8795B24237CA5C]
+- Toi Tu Dis Que T'es Bien Sans Moi [D4AABC2B7AE5A57C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-203] high
+Master: Trio No. 7 in B-Flat Major for Piano, Violin and Cello, Op. 97, "Archduke Trio": I. Allegro moderato [5E163ADB0ACAA9BF]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Trio No. 7 in B-Flat Major for Piano, Violin and Cello, Op. 97, "Archduke Trio": I. Allegro moderato [14C3EDAF4248BD8E]
+- Trio No. 7 in B-Flat Major for Piano, Violin and Cello, Op. 97, "Archduke Trio": I. Allegro moderato [26FC32F6F51F361C]
+- Trio No. 7 in B-Flat Major for Piano, Violin and Cello, Op. 97, "Archduke Trio": I. Allegro moderato [2BA4914C2B9109AC]
+- Trio No. 7 in B-Flat Major for Piano, Violin and Cello, Op. 97, "Archduke Trio": I. Allegro moderato [84E3FDEFADB71B7B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (6 from 2BA4914C2B9109AC)
+
+[high-207] high
+Master: Vivaldi: The 4 Seasons, "Spring" - Allegro [DD4C4EBFE062D423]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Vivaldi: The 4 Seasons, "Spring" - Allegro [B0C9690B1B0CA662]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-208] high
+Master: Walk In The Sky (Instrumental) [B735688B71097E97]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Walk In The Sky (Instrumental) [2CF32D42075C3453]
+- Walk In The Sky (Instrumental) [69AAF133FFFCD6B7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-210] high
+Master: Yeah, Ok [Album Version] [D70D8B28437F0A0A]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Yeah, Ok [Album Version] [7112244A594010D7]
+- Yeah, Ok [Album Version] [AAE682EE98E178FA]
+- Yeah, Ok [Album Version] [01D3576487E29A4E]
+- Yeah, Ok [Album Version] [7584F4E4C629E4D3]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- played_count: copy has higher play count (31 from 7112244A594010D7)
+
+[high-214] high
+Master: You're My Heart, You're My Soul [6A001CC2386AB4F2]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- You're My Heart, You're My Soul [306FCFE54DB4A14B]
+- You're My Heart, You're My Soul [75D3E3565D9D9C92]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-216] high
+Master: You're Not The Only One I Know [46954ECA6343C5AE]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- You're Not The Only One I Know [589A1919D024866D]
+- You're Not The Only One I Know [04436716972E54A9]
+- You're Not The Only One I Know [C0E8A020E11EF9B5]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none

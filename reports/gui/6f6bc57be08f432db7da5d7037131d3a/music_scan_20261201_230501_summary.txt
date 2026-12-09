@@ -1,0 +1,41 @@
+Dupe Hunt Phase 1 Scan Summary
+===================================
+Generated at: 2026-12-01T23:05:01.163114+00:00
+Music.app version: 1.7.2
+Tracks reported by Music.app: 55022
+Local file tracks reported by Music.app: 29216
+Non-local/cloud tracks included: yes
+Artist filter: A Perfect Circle
+Playlist filter: none
+Playlist seed tracks: 0
+Tracks scanned: 256
+Playlists reported by Music.app: 454
+Playlists scanned: 454
+Playlist cache source: none
+Playlist memberships attached to scanned tracks: 1181
+
+Safety:
+- Read-only scan only
+- No deletion, modification, moving, renaming, downloading, or audio decoding performed
+
+Track classes:
+- fileTrack: 236
+- sharedTrack: 20
+
+Media kinds:
+- song: 256
+
+Cloud statuses:
+- matched: 112
+- uploaded: 96
+- unknown: 21
+- subscription: 14
+- removed: 9
+- duplicate: 3
+- no longer available: 1
+
+Tracks with file locations: 236
+Tracks without file locations: 20
+Top-level warnings: 0
+Track warnings/location errors: 20
+Playlist warnings: 11

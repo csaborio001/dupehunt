@@ -1,0 +1,90 @@
+Dupe Hunt Review Playlist Stage Summary
+=======================================
+Generated at: 2026-12-08T06:34:05.104992+00:00
+Source cleanup plan: /Users/csaborio/code/dupe-hunt/reports/gui/e635a9a3d9de412ea2be5e8233185bc6/cleanup_plan_20261208_055312.json
+Review playlist: DupeHunt Review
+Shared-file actions (KEEP FILE): 2
+Dry run: no
+Actions: 68
+Applied: 68
+Already present: 0
+Skipped: 0
+Failed: 0
+
+Safety:
+- Playlist-only staging operation.
+- No deletion, file moves, metadata changes, downloads, or audio decoding performed.
+- Duplicate copies were added to the review playlist only because --apply was used.
+
+Warnings:
+- Shared-file copies go to the separate Keep File playlist. Remove only the library entry and choose Keep File; never move its media file to the Bin/Trash. Check any older review playlists manually: existing memberships are not removed.
+
+Actions:
+- applied: Adiemus (Live) [3C8E16529558DE69] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Adiemus (Live) [98E5DC147D058A7C] from group high-1 -> DupeHunt Review (track added to review playlist)
+- applied: Noddings Dogs [1CFB55E1D78E67EC] from group high-33 -> DupeHunt Review (track added to review playlist)
+- applied: Noddings Dogs [BBBD6024A0735B01] from group high-33 -> DupeHunt Review (track added to review playlist)
+- applied: Spirit Of The Valley [0942D30812A24A64] from group high-57 -> DupeHunt Review (track added to review playlist)
+- applied: Spirit Of The Valley [FCADC1A2345EE0CE] from group high-57 -> DupeHunt Review (track added to review playlist)
+- applied: Angelique [5A782499991AEF0C] from group cross-album-high-3 -> DupeHunt Review (track added to review playlist)
+- applied: Bittersweet Faith [thievery Corporation Remix] [003BCC7BF82BCC23] from group cross-album-high-5 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Bittersweet Faith [thievery Corporation Remix] [ACCF674ACF4DABE0] from group cross-album-high-5 -> DupeHunt Review (track added to review playlist)
+- applied: Bittersweet Faith [thievery Corporation Remix] [DC64FF2F1167FD43] from group cross-album-high-5 -> DupeHunt Review - Shared File - Keep File (track added to review playlist; shared physical file: remove library entry only; KEEP FILE)
+- applied: Clubbed To Death (Kurayamino Variation) [04B94ABB03B5D338] from group cross-album-high-8 -> DupeHunt Review (track added to review playlist)
+- applied: Clubbed To Death (Kurayamino Variation) [B4E25CFB92F4B8FC] from group cross-album-high-8 -> DupeHunt Review (track added to review playlist)
+- applied: Desire (Ambient Mix) [A7F3D421F8BE9BD5] from group cross-album-high-11 -> DupeHunt Review (track added to review playlist)
+- applied: Eye Of The Beholder [3C270B2805E9B304] from group cross-album-high-12 -> DupeHunt Review (track added to review playlist)
+- applied: Eye Of The Beholder [512E245C997E6003] from group cross-album-high-12 -> DupeHunt Review (track added to review playlist)
+- applied: Eye Of The Beholder [862BFF77CB3DB5AC] from group cross-album-high-12 -> DupeHunt Review (track added to review playlist)
+- applied: Eye Of the Beholder [E493F500082A395B] from group cross-album-high-12 -> DupeHunt Review (track added to review playlist)
+- applied: Freak Of Nurture [2669ADE279B43638] from group cross-album-high-16 -> DupeHunt Review (track added to review playlist)
+- applied: Freak Of Nurture [D7F909A2DB7F5617] from group cross-album-high-16 -> DupeHunt Review (track added to review playlist)
+- applied: Freak Of Nurture [FC1028189FE38735] from group cross-album-high-16 -> DupeHunt Review (track added to review playlist)
+- applied: Free [D62CDE6DC752772E] from group cross-album-high-19 -> DupeHunt Review (track added to review playlist)
+- applied: Garden Children (ft. Lotus) [4826ED7807B8742D] from group cross-album-high-20 -> DupeHunt Review (track added to review playlist)
+- applied: Garden Children [7B1A7F538B1F51EA] from group cross-album-high-20 -> DupeHunt Review (track added to review playlist)
+- applied: Independent [49DE4BFCE9932266] from group cross-album-high-22 -> DupeHunt Review (track added to review playlist)
+- applied: Independent [8605F8E7110DBB9C] from group cross-album-high-22 -> DupeHunt Review (track added to review playlist)
+- applied: Independent [90CE4E3AC7B96DE6] from group cross-album-high-22 -> DupeHunt Review (track added to review playlist)
+- applied: Independent [A342139ED8ED0B22] from group cross-album-high-22 -> DupeHunt Review (track added to review playlist)
+- applied: Kyrie [1A28795DA5B47225] from group cross-album-high-26 -> DupeHunt Review (track added to review playlist)
+- applied: Lady Child's Dream [8EC0FE074F334554] from group cross-album-high-27 -> DupeHunt Review (track added to review playlist)
+- applied: Light My Heart [93E3CFCB43AD8B54] from group cross-album-high-28 -> DupeHunt Review (track added to review playlist)
+- applied: Like A Waterfall (Flipside Ambient Remix) [2C24190ED0093789] from group cross-album-high-29 -> DupeHunt Review (track added to review playlist)
+- applied: Longing For The Unknown [65B58F53F3C63358] from group cross-album-high-30 -> DupeHunt Review (track added to review playlist)
+- applied: Margherita [3F205B8CBAF37590] from group cross-album-high-31 -> DupeHunt Review (track added to review playlist)
+- applied: Marta's Song [DDE5A845EA0B39A9] from group cross-album-high-32 -> DupeHunt Review (track added to review playlist)
+- applied: Oceans Of Ecstasy [F6C4888A7A865EC1] from group cross-album-high-35 -> DupeHunt Review (track added to review playlist)
+- applied: On The Wind [BFDD89472C893C41] from group cross-album-high-36 -> DupeHunt Review (track added to review playlist)
+- applied: On The Wind [D33A0EBC9B92C768] from group cross-album-high-36 -> DupeHunt Review (track added to review playlist)
+- applied: Open Sky [FD28566F9E310489] from group cross-album-high-38 -> DupeHunt Review (track added to review playlist)
+- applied: Palladio [7B4861DDBEC14F01] from group cross-album-high-39 -> DupeHunt Review (track added to review playlist)
+- applied: Pilgrimage [E3184523CDC35B93] from group cross-album-high-40 -> DupeHunt Review (track added to review playlist)
+- applied: Pilgrimage [FCFAAA8B542D155E] from group cross-album-high-40 -> DupeHunt Review (track added to review playlist)
+- applied: Porcelain [1EBAA4F447408659] from group cross-album-high-42 -> DupeHunt Review (track added to review playlist)
+- applied: Porcelain [603B896CE76F2D61] from group cross-album-high-42 -> DupeHunt Review (track added to review playlist)
+- applied: Porcelain [22F305555B9BBAE4] from group cross-album-high-42 -> DupeHunt Review (track added to review playlist)
+- applied: Porcelain [70908406D4C72EEF] from group cross-album-high-42 -> DupeHunt Review (track added to review playlist)
+- applied: Purity [D67D9E2E1648CDDA] from group cross-album-high-46 -> DupeHunt Review (track added to review playlist)
+- applied: Searching For Satellite [57AA627FD6BFE724] from group cross-album-high-47 -> DupeHunt Review (track added to review playlist)
+- applied: Searching For Satellite [6EA6EF9BA5FE5A5F] from group cross-album-high-47 -> DupeHunt Review (track added to review playlist)
+- applied: Searching For Satellite [CDB34C1A6DCEB1BF] from group cross-album-high-47 -> DupeHunt Review (track added to review playlist)
+- applied: Shepherd Moons [00E4FECA28443287] from group cross-album-high-50 -> DupeHunt Review (track added to review playlist)
+- applied: Ship Leaving [670230618A7DFFD3] from group cross-album-high-52 -> DupeHunt Review (track added to review playlist)
+- applied: Ship Leaving [B21A666265073EA4] from group cross-album-high-52 -> DupeHunt Review (track added to review playlist)
+- applied: Silver Sands [2D9EE95CA0B8FCCD] from group cross-album-high-54 -> DupeHunt Review (track added to review playlist)
+- applied: Space In... [C346184A5208F5C6] from group cross-album-high-55 -> DupeHunt Review (track added to review playlist)
+- applied: Space In [F991A11BBBB00226] from group cross-album-high-55 -> DupeHunt Review (track added to review playlist)
+- applied: Spring Arrives [0132E709AECE4D46] from group cross-album-high-59 -> DupeHunt Review (track added to review playlist)
+- applied: Spring Arrives [4B83D9F795D9048E] from group cross-album-high-59 -> DupeHunt Review (track added to review playlist)
+- applied: Spring Arrives [5F124B48C6F4A102] from group cross-album-high-59 -> DupeHunt Review (track added to review playlist)
+- applied: Spring Arrives [A8B187B4618B11EA] from group cross-album-high-59 -> DupeHunt Review (track added to review playlist)
+- applied: Subterra [3F9E5C0FC990E3A3] from group cross-album-high-63 -> DupeHunt Review (track added to review playlist)
+- applied: Take Me Tenderly [1EA38C6583EF18F2] from group cross-album-high-64 -> DupeHunt Review (track added to review playlist)
+- applied: The Lantern [33429AB67E0F6EA0] from group cross-album-high-65 -> DupeHunt Review (track added to review playlist)
+- applied: The Lantern [51ED8522297ED74C] from group cross-album-high-65 -> DupeHunt Review (track added to review playlist)
+- applied: The Mummer's Dance [7D05C0FD05EF0900] from group cross-album-high-67 -> DupeHunt Review (track added to review playlist)
+- applied: The Mummers' Dance [A44A505E7E1A2FE4] from group cross-album-high-67 -> DupeHunt Review (track added to review playlist)
+- applied: Triangle (Retriangulated) [252EB44105C5EEAE] from group cross-album-high-69 -> DupeHunt Review (track added to review playlist)
+- applied: Triangle (Retriangulated) [597D959BCA3CA31D] from group cross-album-high-69 -> DupeHunt Review (track added to review playlist)
+- applied: Triangle (Retriangulated) [F610E4D3B9968444] from group cross-album-high-69 -> DupeHunt Review (track added to review playlist)

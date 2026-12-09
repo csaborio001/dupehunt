@@ -1,0 +1,119 @@
+Dupe Hunt Cleanup Plan Summary
+==================================
+Generated at: 2026-12-03T02:31:08.820199+00:00
+Source duplicate report: /Users/csaborio/code/dupe-hunt/reports/gui/97c16fd9ea2d4eabba4f8c67a30f3d38/duplicate_candidates_20261203_023108.json
+Source decision report: /Users/csaborio/code/dupe-hunt/reports/gui/97c16fd9ea2d4eabba4f8c67a30f3d38/duplicate_decisions_20261203_023108.json
+Dry run: yes
+Duplicate groups planned: 8
+Copies considered for later removal: 9
+Playlist migrations needed: 2
+Metadata preservation items: 3
+Executable groups now: 0
+
+Safety:
+- This is a read-only plan.
+- No deletion, modification, playlist edits, moving, renaming, downloading, or audio decoding performed.
+
+Decision gate:
+- Accepted groups: 8
+- Rejected groups: 0
+- Unresolved groups: 0
+- Only accepted groups were included in this plan.
+
+Global blockers:
+- duplicate removal is not implemented
+- backup has not been verified
+
+Warnings:
+- source scan had 11 playlist warnings
+
+[high-1] high
+Master: Don't Follow [F0881581BEAFF4C4]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Don't Follow [60A48F9B31D54157]
+Required editable playlist memberships before any future removal:
+- add master F0881581BEAFF4C4 to Grunge Goes Mellow before removing copy 60A48F9B31D54157
+- add master F0881581BEAFF4C4 to Techno Alternative Progressive Music before removing copy 60A48F9B31D54157
+Metadata preservation:
+- played_count: copy has higher play count (4 from 60A48F9B31D54157)
+- skipped_count: copy has higher skip count (3 from 60A48F9B31D54157)
+
+[high-3] high
+Master: Nutshell (Alternate Version) (live) [B09344086610E19E]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- nutshell (unplugged version) [A94412F964F54E8B]
+- Nutshell (Alternate Version) (live) [0CD3796BB2577DD6]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- comment: copy has a distinct comment ('www.torrentazos.com' from A94412F964F54E8B)
+
+[high-2] high
+Master: Nutshell (Live) [1C0AC7EF18A60AAD]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Nutshell (Live) [6252D3ABE7D75DF7]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-5] high
+Master: Over Now [1A58C97AC3DA4CDE]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Over Now [3C25A4DD93023B79]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-6] high
+Master: Over Now (Live) [203914A94C2F9FDF]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Over Now (Live) [D9019721A1A64918]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-7] high
+Master: rain when i die [77C990B28B45952C]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- rain when i die [91BB763D3633793B]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-8] high
+Master: rooster [628BE47261C5FE16]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- rooster [B42D0544A5156685]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
+
+[high-9] high
+Master: Would? [C819E3C8022CC610]
+Blockers:
+- duplicate removal is not implemented
+Would eventually remove:
+- Would? (Live) [20C3D0E1EA88D33C]
+Required editable playlist memberships before any future removal:
+- none needed from captured editable playlist memberships
+Metadata preservation:
+- none
